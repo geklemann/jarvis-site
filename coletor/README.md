@@ -44,9 +44,15 @@ ode` — nada é instalado no Windows;
    - pergunta (opcional) se o Coletor também vigia uma pasta de XML;
    - roda o diagnóstico e diz em linguagem simples: **"Tudo certo: o Coletor já está buscando as notas da EMPRESA"** (ou
      o que falta corrigir);
-   - cria a tarefa **Coletor Jarvis** no Agendador (liga com o Windows e volta se cair) e já faz a primeira busca;
-   - põe no menu Iniciar › Coletor Jarvis os atalhos **"Coletor Jarvis – ver situação"** (tarefa, diagnóstico e o fim do
-     log) e **"Desinstalar Coletor Jarvis"** (tira a tarefa, os atalhos, os arquivos e o .pfx local; o certificado
+   - **várias empresas no mesmo computador** (desde 30/11/2026, versão 2.2.0): cada empresa fica na sua pasta
+     (`%LOCALAPPDATA%\ColetorJarvis-<CNPJ>`), com a sua tarefa e o seu certificado; instalar uma empresa não desliga a
+     outra. Até a 2.1.0 havia uma pasta só (`%LOCALAPPDATA%\ColetorJarvis`, tarefa "Coletor Jarvis") e cada instalação
+     trocava a anterior: essa instalação antiga continua como está e só é atualizada pelo pacote da mesma empresa;
+   - cria a tarefa **Coletor Jarvis &lt;CNPJ&gt;** no Agendador (liga quando você entra no Windows, volta se cair e, de
+     hora em hora, religa se tiver parado) e já faz a primeira busca;
+   - põe no menu Iniciar › Coletor Jarvis os atalhos **"Coletor Jarvis – &lt;empresa&gt; – ver situação"** (tarefa,
+     diagnóstico e o fim do log) e **"Desinstalar Coletor Jarvis – &lt;empresa&gt;"** (tira a tarefa, os atalhos, os
+     arquivos e o .pfx local daquela empresa; o certificado
      instalado no Windows continua como estava; revogue o coletor no Jarvis).
 3. **Pronto**: em poucos minutos o coletor aparece como **Ligado** em Ligar uma pasta › Coletor Jarvis e as notas chegam
    em **Baixar notas da SEFAZ**.

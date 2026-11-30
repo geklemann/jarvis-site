@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import { varrer, mudancas, assinatura, abrir } from './varredura.mjs';
 
-export const VERSAO = '2.1.0';
+export const VERSAO = '2.2.0';
 export const LOTE = Object.freeze({ arquivos: 50, bytes: 5 * 1024 * 1024, hashes: 1000 });
 
 /** O que fazer com a resposta: ok, esperar (rede/servidor/limite), dividir (413), parar (token/acesso) ou descartar (400). */

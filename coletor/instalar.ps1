@@ -2,7 +2,9 @@
 # Coletor Jarvis › o instalador de UM duplo clique (pedido do dono em 26/11/2026: "na instalação ele já ficar preparado
 # para uso, sem o usuário ter que fazer um monte de passos"). Vem no pacote que o Jarvis Reforma monta no navegador (o
 # config.json com o token e a empresa já dentro) e é chamado pelo "Instalar Coletor Jarvis.cmd". Sem editar nada:
-#   1. copia o Coletor para %LOCALAPPDATA%\ColetorJarvis;
+#   1. copia o Coletor para %LOCALAPPDATA%\ColetorJarvis-<CNPJ> (uma pasta e uma tarefa por empresa: desde 30/11/2026 o
+#      mesmo computador atende várias empresas; a instalação antiga, em %LOCALAPPDATA%\ColetorJarvis com a tarefa
+#      "Coletor Jarvis", continua como está e só é atualizada quando o pacote é da mesma empresa);
 #   2. usa o Node.js instalado (20 ou mais novo) ou baixa o Node portátil oficial (versão fixa, conferida pelo SHA-256
 #      publicado no SHASUMS256.txt de nodejs.org) para %LOCALAPPDATA%\ColetorJarvis\node — nada é instalado no Windows;
 #   3. confere o token com o Jarvis e pega o CNPJ da empresa;
@@ -12,8 +14,9 @@
 #      "node coletor.mjs --certificado"). Sem certificado instalado (ou sem poder exportar): a janela para escolher o .pfx
 #      e a senha digitada aqui (Read-Host -AsSecureString). Nada disso vai para o Jarvis;
 #   5. roda o diagnóstico e diz em linguagem simples se está tudo certo;
-#   6. cria a tarefa "Coletor Jarvis" no Agendador (liga com o Windows e volta se cair) e já faz a primeira busca;
-#   7. os atalhos no menu Iniciar: "Coletor Jarvis – ver situação" e "Desinstalar Coletor Jarvis".
+#   6. cria a tarefa "Coletor Jarvis <CNPJ>" no Agendador (liga quando você entra no Windows, volta se cair e, de hora em
+#      hora, religa se tiver parado) e já faz a primeira busca;
+#   7. os atalhos no menu Iniciar: "Coletor Jarvis – <empresa> – ver situação" e "Desinstalar Coletor Jarvis – <empresa>".
 # O script não tem assinatura digital de código: o Windows pode mostrar o aviso do SmartScreen (README.md).
 # Uso:  powershell -ExecutionPolicy Bypass -File instalar.ps1               instala (o .cmd chama assim)
 #       powershell -ExecutionPolicy Bypass -File instalar.ps1 -Situacao     a situação (tarefa, diagnóstico, log)
@@ -35,11 +38,36 @@ $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 try { [Console]::OutputEncoding = New-Object System.Text.UTF8Encoding $false } catch { }
 $OutputEncoding = New-Object System.Text.UTF8Encoding $false   # o que o PowerShell manda para o node pela entrada
-if (-not $Destino) { $Destino = Join-Path $env:LOCALAPPDATA 'ColetorJarvis' }
-$Destino = [IO.Path]::GetFullPath($Destino)
 $origem = Split-Path -Parent $MyInvocation.MyCommand.Path
-$tarefa = 'Coletor Jarvis'
+$raizAntiga = Join-Path $env:LOCALAPPDATA 'ColetorJarvis'   # a instalação de antes de 30/11/2026 (uma empresa só)
 $menu = Join-Path ([Environment]::GetFolderPath('Programs')) 'Coletor Jarvis'
+<# O CNPJ (só os dígitos) do config.json de uma pasta, ou ''. #>
+function Get-CnpjDaPasta([string]$Pasta) {
+  $arq = Join-Path $Pasta 'config.json'
+  if (-not (Test-Path -LiteralPath $arq)) { return '' }
+  try { return ("$((Get-Content -LiteralPath $arq -Raw -Encoding UTF8 | ConvertFrom-Json).empresa.cnpj)" -replace '\D', '') } catch { return '' }
+}
+<# Onde instalar: a ver situação e o desinstalar rodam na própria pasta instalada (o atalho chama o instalar.ps1 de lá);
+   a instalação vai para ColetorJarvis-<CNPJ> ou, quando a instalação antiga é da mesma empresa, atualiza a antiga. #>
+if (-not $Destino) {
+  if ($Situacao -or $Desinstalar) { $Destino = $origem }
+  else {
+    $cnpjPacote = Get-CnpjDaPasta $origem
+    if ($cnpjPacote -and (Get-CnpjDaPasta $raizAntiga) -eq $cnpjPacote) { $Destino = $raizAntiga }
+    elseif ($cnpjPacote) { $Destino = Join-Path $env:LOCALAPPDATA "ColetorJarvis-$cnpjPacote" }
+    else { $Destino = $raizAntiga }
+  }
+}
+$Destino = [IO.Path]::GetFullPath($Destino)
+<# A tarefa do Agendador desta pasta: a antiga continua "Coletor Jarvis"; as novas, "Coletor Jarvis <CNPJ>". #>
+function Get-NomeTarefa([string]$Pasta) {
+  if ([IO.Path]::GetFullPath($Pasta).TrimEnd('\') -ieq [IO.Path]::GetFullPath($raizAntiga).TrimEnd('\')) { return 'Coletor Jarvis' }
+  $c = Get-CnpjDaPasta $Pasta
+  if (-not $c -and (Split-Path -Leaf $Pasta) -match '^ColetorJarvis-(\d{14})$') { $c = $Matches[1] }
+  if ($c) { return "Coletor Jarvis $c" }
+  return 'Coletor Jarvis'
+}
+$tarefa = Get-NomeTarefa $Destino
 # Node.js portátil: versão LTS fixa; os SHA-256 copiados de https://nodejs.org/dist/v22.23.5/SHASUMS256.txt.
 $NODE_VERSAO = '22.23.5'
 $NODE_SHA256 = @{
@@ -97,6 +125,11 @@ function Invoke-Node([string[]]$Argumentos, $Entrada = $null) {
 function Get-NodeUsavel {
   $local = Join-Path $Destino 'node\node.exe'
   if (Test-Path -LiteralPath $local) { return $local }
+  # o Node portátil de outra empresa já instalada neste computador serve (não baixa de novo)
+  foreach ($p in @(Get-ChildItem -LiteralPath $env:LOCALAPPDATA -Directory -Filter 'ColetorJarvis*' -ErrorAction SilentlyContinue)) {
+    $n = Join-Path $p.FullName 'node\node.exe'
+    if (Test-Path -LiteralPath $n) { return $n }
+  }
   $c = Get-Command node -ErrorAction SilentlyContinue
   if ($c) {
     try { $v = (& $c.Source -v) -replace '^v', ''; if ([int]($v.Split('.')[0]) -ge 20) { return $c.Source } } catch { }
@@ -240,10 +273,22 @@ function Set-Certificado($Empresa) {
 function Register-Tarefa {
   $cfgArq = Join-Path $Destino 'config.json'
   $acao = New-ScheduledTaskAction -Execute $script:node -Argument "`"$(Join-Path $Destino 'coletor.mjs')`" `"$cfgArq`"" -WorkingDirectory $Destino
-  $gatilho = New-ScheduledTaskTrigger -AtLogOn -User $env:USERNAME
-  $ajustes = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -RestartCount 999 -RestartInterval (New-TimeSpan -Minutes 5) -ExecutionTimeLimit ([TimeSpan]::Zero) -StartWhenAvailable
-  Register-ScheduledTask -TaskName $tarefa -Action $acao -Trigger $gatilho -Settings $ajustes -Description 'Jarvis: busca na SEFAZ as notas da empresa (e, se ligada, manda os XML novos da pasta) para o Jarvis Reforma.' -Force | Out-Null
+  # liga quando a pessoa entra no Windows e, de hora em hora, religa se tiver parado (a instância que já roda continua:
+  # IgnoreNew); volta sozinha se cair (RestartCount)
+  $gatilhos = @(
+    (New-ScheduledTaskTrigger -AtLogOn -User $env:USERNAME),
+    (New-ScheduledTaskTrigger -Once -At ((Get-Date).AddMinutes(5)) -RepetitionInterval (New-TimeSpan -Hours 1))
+  )
+  $ajustes = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -RestartCount 999 -RestartInterval (New-TimeSpan -Minutes 5) -ExecutionTimeLimit ([TimeSpan]::Zero) -StartWhenAvailable -MultipleInstances IgnoreNew
+  Register-ScheduledTask -TaskName $tarefa -Action $acao -Trigger $gatilhos -Settings $ajustes -Description "Jarvis: busca na SEFAZ as notas da empresa $(Get-CnpjDaPasta $Destino) (e, se ligada, manda os XML novos da pasta) para o Jarvis Reforma." -Force | Out-Null
   Start-ScheduledTask -TaskName $tarefa
+}
+<# O nome da empresa no atalho: curto, sem caracteres que o Windows não aceita no nome de arquivo. #>
+function Get-RotuloAtalho([string]$Nome, [string]$Cnpj) {
+  $n = ("$Nome" -replace '[\\/:*?"<>|]', ' ' -replace '\s+', ' ').Trim()
+  if ($n.Length -gt 40) { $n = $n.Substring(0, 40).Trim() }
+  if (-not $n) { $n = "CNPJ $Cnpj" }
+  return $n
 }
 function New-Atalho([string]$Nome, [string]$Argumentos) {
   New-Item -ItemType Directory -Force -Path $menu | Out-Null
@@ -257,7 +302,7 @@ function New-Atalho([string]$Nome, [string]$Argumentos) {
 function Stop-Coletor {
   Stop-ScheduledTask -TaskName $tarefa -ErrorAction SilentlyContinue
   try {
-    Get-CimInstance Win32_Process -Filter "Name='node.exe'" -ErrorAction Stop | Where-Object { "$($_.CommandLine)" -like "*$Destino*" } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
+    Get-CimInstance Win32_Process -Filter "Name='node.exe'" -ErrorAction Stop | Where-Object { "$($_.CommandLine)" -like "*$($Destino.TrimEnd('\'))\coletor.mjs*" } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
   } catch { }
 }
 
@@ -321,12 +366,13 @@ function Install-Coletor {
     if (-not $tudoCerto) { foreach ($l in $falhas) { Escrever ("  " + ($l -replace '^\[FALHA\]\s*', '')) 'Yellow' } }
   }
 
-  Passo '[6/6] Ligando o Coletor (tarefa "Coletor Jarvis", liga sozinha com o Windows) e os atalhos'
+  Passo "[6/6] Ligando o Coletor (tarefa `"$tarefa`", liga quando você entra no Windows) e os atalhos"
   if ($Simular) { Simulado "criaria a tarefa '$tarefa' e os atalhos em $menu" }
   else {
     Register-Tarefa
-    New-Atalho 'Coletor Jarvis – ver situação' '-Situacao'
-    New-Atalho 'Desinstalar Coletor Jarvis' '-Desinstalar'
+    $rotulo = Get-RotuloAtalho $empresa.nome $empresa.cnpj
+    New-Atalho "Coletor Jarvis – $rotulo – ver situação" '-Situacao'
+    New-Atalho "Desinstalar Coletor Jarvis – $rotulo" '-Desinstalar'
   }
 
   Write-Host ''
@@ -338,6 +384,8 @@ function Install-Coletor {
 
 function Show-Situacao {
   Escrever 'Coletor Jarvis: situação' 'Cyan'
+  $todas = @(Get-ScheduledTask -ErrorAction SilentlyContinue | Where-Object { $_.TaskName -like 'Coletor Jarvis*' })
+  if ($todas.Count -gt 1) { Escrever "Neste computador: $(($todas | ForEach-Object { "$($_.TaskName) ($($_.State))" }) -join '; ')." }
   $t = Get-ScheduledTask -TaskName $tarefa -ErrorAction SilentlyContinue
   if ($t) { $i = $t | Get-ScheduledTaskInfo; Escrever "Tarefa '$tarefa': $($t.State) (última execução $($i.LastRunTime))." } else { Escrever "A tarefa '$tarefa' não existe: rode o instalador de novo." 'Yellow' }
   $script:node = Get-NodeUsavel
@@ -359,7 +407,12 @@ function Remove-Coletor {
     if ("$q".Trim() -notmatch '^[sS]') { Escrever 'Nada foi removido.'; return }
     Stop-Coletor
     Unregister-ScheduledTask -TaskName $tarefa -Confirm:$false -ErrorAction SilentlyContinue
-    Remove-Item -LiteralPath $menu -Recurse -Force -ErrorAction SilentlyContinue
+    # só os atalhos que apontam para esta pasta (as outras empresas do computador continuam)
+    $ws = New-Object -ComObject WScript.Shell
+    foreach ($a in @(Get-ChildItem -LiteralPath $menu -Filter '*.lnk' -ErrorAction SilentlyContinue)) {
+      try { if ("$($ws.CreateShortcut($a.FullName).Arguments)" -like "*$($Destino.TrimEnd('\'))\instalar.ps1*") { Remove-Item -LiteralPath $a.FullName -Force } } catch { }
+    }
+    if (-not @(Get-ChildItem -LiteralPath $menu -ErrorAction SilentlyContinue).Count) { Remove-Item -LiteralPath $menu -Force -ErrorAction SilentlyContinue }
   } else { Simulado "removeria a tarefa '$tarefa' e os atalhos" }
   Set-Location -LiteralPath $env:TEMP
   Remove-Item -LiteralPath $Destino -Recurse -Force

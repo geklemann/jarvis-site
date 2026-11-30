@@ -237,15 +237,18 @@ p{margin:0;color:var(--muted);text-wrap:pretty}
 .mc-acao i{font-style:normal;font-size:15px;line-height:1;color:var(--pc,var(--p-neutro));transition:transform .2s}
 .susp-pain .mc:hover .mc-acao,.susp-pain .mc:focus-visible .mc-acao{color:var(--text)}.susp-pain .mc:hover .mc-acao i{transform:translate(2px,-2px)}
 /* número de produtos que sobra sozinho na última linha: no meio (3 colunas) ou na linha inteira (2 colunas) */
-.susp-pain .mc:last-child:nth-child(3n+2){grid-column:2}
-@media(max-width:1180px) and (min-width:981px){.susp-pain{width:min(620px,calc(100vw - 48px));grid-template-columns:repeat(2,minmax(0,1fr))}.susp-pain .mc:last-child:nth-child(3n+2){grid-column:auto}.susp-pain .mc:last-child:nth-child(even){grid-column:1/-1}}
+/* O Jarvis ERP Core na largura toda, no topo, antes do quadro 3 × 3 dos outros 9 (30/11/2026): a categoria e o nome à esquerda, a frase no meio e a ação à direita */
+.susp-pain .mc.mc-largo{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) auto;grid-template-areas:"cab txt acao" "nome txt acao";align-items:center;column-gap:24px;row-gap:6px;padding:16px 18px}
+.susp-pain .mc.mc-largo .mc-cab{grid-area:cab;justify-content:flex-start;gap:10px}.susp-pain .mc.mc-largo .mc-nome{grid-area:nome;font-size:19px}
+.susp-pain .mc.mc-largo .mc-txt{grid-area:txt;flex:none}.susp-pain .mc.mc-largo .mc-acao{grid-area:acao;margin:0;padding:0 0 0 22px;border-top:0;border-left:1px solid var(--line);align-self:stretch;gap:12px}
+@media(max-width:1180px) and (min-width:981px){.susp-pain{width:min(620px,calc(100vw - 48px));grid-template-columns:repeat(2,minmax(0,1fr))}.susp-pain .mc:not(.mc-largo):last-child:nth-child(odd){grid-column:1/-1}.susp-pain .mc.mc-largo{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"cab acao" "nome acao" "txt acao"}}
 .so-mob{display:none}
 @media(max-width:980px){.topo.aberto .menu .susp>summary{padding:14px 12px;font-size:16px;width:100%}
  .topo.aberto .menu .susp-pain{position:static;width:auto;max-width:none;max-height:none;overflow:visible;box-shadow:none;border:0;background:none;padding:2px 0 10px;grid-template-columns:1fr;gap:8px}
  .topo.aberto .menu .susp-tit,.topo.aberto .menu .mc-txt,.topo.aberto .menu .mc-acao>span{display:none}
  /* No menu do celular, compacto: categoria e selo em cima, o nome e a seta embaixo. */
  .topo.aberto .menu .susp-pain .mc{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"cab cab" "nome acao";gap:5px 10px;padding:11px 14px 11px;font-size:15px;grid-column:auto}
- .topo.aberto .menu .mc-cab{grid-area:cab}.topo.aberto .menu .mc-nome{grid-area:nome;font-size:16px}
+ .topo.aberto .menu .mc.mc-largo .mc-acao{border-left:0;padding:0;align-self:auto} .topo.aberto .menu .mc-cab{grid-area:cab}.topo.aberto .menu .mc-nome{grid-area:nome;font-size:16px}
  .topo.aberto .menu .mc-acao{grid-area:acao;margin:0;padding:0;border:0}.topo.aberto .menu .mc-acao i{font-size:17px}
  .topo.aberto .so-mob{display:grid;gap:2px;margin-top:8px;padding-top:10px;border-top:1px solid var(--line)}
  .so-mob span{font-size:12px;color:var(--muted);padding:6px 12px;text-transform:uppercase;letter-spacing:.12em}

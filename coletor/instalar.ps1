@@ -270,9 +270,19 @@ function Set-Certificado($Empresa) {
 }
 
 # ───────────────────────── tarefa e atalhos ─────────────────────────
+<# A ação da tarefa: o Node SEM janela (2.2.1, 01/12/2026: com o node.exe direto, a janela do terminal abria a cada
+   religada e, fechada no X, o Coletor parava e voltava 5 minutos depois). O conhost.exe --headless (Windows 10 1809 em
+   diante e 11) roda o console sem janela nenhuma, nem a do Windows Terminal; o registro fica no coletor.log e no atalho
+   "ver situação". Sem o conhost (Windows antigo), o Node direto, como antes. #>
+function Get-AcaoTarefa([string]$Node, [string]$Pasta) {
+  $argumentos = "`"$(Join-Path $Pasta 'coletor.mjs')`" `"$(Join-Path $Pasta 'config.json')`""
+  $conhost = Join-Path $env:SystemRoot 'System32\conhost.exe'
+  if (Test-Path -LiteralPath $conhost) { return @{ Execute = $conhost; Argument = "--headless `"$Node`" $argumentos" } }
+  return @{ Execute = $Node; Argument = $argumentos }
+}
 function Register-Tarefa {
-  $cfgArq = Join-Path $Destino 'config.json'
-  $acao = New-ScheduledTaskAction -Execute $script:node -Argument "`"$(Join-Path $Destino 'coletor.mjs')`" `"$cfgArq`"" -WorkingDirectory $Destino
+  $a = Get-AcaoTarefa $script:node $Destino
+  $acao = New-ScheduledTaskAction -Execute $a.Execute -Argument $a.Argument -WorkingDirectory $Destino
   # liga quando a pessoa entra no Windows e, de hora em hora, religa se tiver parado (a instância que já roda continua:
   # IgnoreNew); volta sozinha se cair (RestartCount)
   $gatilhos = @(
@@ -389,6 +399,11 @@ function Show-Situacao {
   $t = Get-ScheduledTask -TaskName $tarefa -ErrorAction SilentlyContinue
   if ($t) { $i = $t | Get-ScheduledTaskInfo; Escrever "Tarefa '$tarefa': $($t.State) (última execução $($i.LastRunTime))." } else { Escrever "A tarefa '$tarefa' não existe: rode o instalador de novo." 'Yellow' }
   $script:node = Get-NodeUsavel
+  # A instalação de antes da 2.2.1 abria a janela do terminal: a tarefa passa a rodar escondida, sem reinstalar.
+  if ($t -and $script:node -and "$($t.Actions[0].Execute)" -notlike '*conhost.exe' -and (Get-AcaoTarefa $script:node $Destino).Execute -like '*conhost.exe') {
+    if ($Simular) { Simulado 'religaria a tarefa sem a janela do terminal' } else { Stop-Coletor; Register-Tarefa }
+    Escrever 'A janela do Coletor não abre mais: ele passa a rodar escondido (o registro continua no coletor.log, aqui embaixo).' 'Green'
+  }
   if ($script:node -and (Test-Path -LiteralPath (Join-Path $Destino 'config.json'))) {
     Passo 'Diagnóstico'
     $d = Invoke-Node @((Join-Path $Destino 'coletor.mjs'), '--diagnostico', (Join-Path $Destino 'config.json'))

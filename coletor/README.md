@@ -158,6 +158,9 @@ Windows, o `segredo-sefaz.json` **não é cifrado**: fica só com a permissão d
 | `Este computador não reconheceu o certificado do servidor da SEFAZ` | Atualize o Windows e o Node.js; se continuar, ponha a cadeia em `sefaz.cadeia` |
 | `esperando a SEFAZ até …` | Normal: a SEFAZ pede 1 hora entre as consultas sem documento novo |
 | `Token do coletor inválido ou revogado` | Crie outro coletor no Jarvis e troque o token no config.json |
+| A janela do terminal com o Coletor abre sozinha (instalação anterior à 2.2.1) | Abra o atalho "Coletor Jarvis – … – ver situação": ele passa a tarefa para rodar escondida (o `conhost.exe --headless`), sem reinstalar. Não feche a janela no X: o Coletor para e a tarefa o religa 5 minutos depois |
+| `a SEFAZ acusou consumo indevido (656)` | Normal: consulta antes de 1 hora sem documento novo; o Coletor espera sozinho |
+| `O certificado usa criptografia antiga (RC2)` | Normal: o Coletor se religa com o `--openssl-legacy-provider` |
 
 ## O que ele faz com cada arquivo da pasta
 - Lê só `.xml` e `.zip` (o ZIP é aberto aqui mesmo, inclusive ZIP dentro de ZIP); pula os ocultos, os temporários do

@@ -20,6 +20,8 @@ Formato de cada arquivo: `{ tabela, fonte, capturado_em, conferido_em, total, it
 | `ncm.json` | 11.734 | Códigos de 8 dígitos (10.515): Siscomex/Classif (`portalunico.siscomex.gov.br/classif/api/publico/nomenclatura/download/json`). Texto das posições de 4 dígitos (1.219) e do nível intermediário: github.com/jansenfelipe/ncm, sem data e anterior ao SH 2022. | 20/09/2026 | Os **códigos** são os vigentes. As **descrições** foram montadas de duas fontes secundárias (posição — nível de cima — item), então tudo está marcado **conferir**. 68 itens de posições novas do SH 2022 (por exemplo 0309 e 2404) ficaram só com o texto do próprio item. |
 | `feriados.json` | 204 | `web/escritorio/motor/calendario.js` (Lei 662/1949 com a Lei 10.607/2002, Lei 6.802/1980, Lei 14.759/2023 e datas móveis pela Páscoa) | 19/10/2026 | Só os nacionais, de 2020 a 2035. Carnaval e Corpus Christi entram como "sem expediente bancário". Feriados estaduais e municipais o escritório acrescenta em `ctb_ref_feriados`. |
 
+`ipca.json` (GERADO por `node ops/indices/ipca.mjs`): o IPCA mensal oficial desde jan/2020, série 433 do SGS do Banco Central, para o simulador de Imóveis — veja [docs/modulos/sc-dados.md](../../../docs/modulos/sc-dados.md).
+
 `ctb_ref_indices` (índices econômicos) começa vazia: não houve fonte oficial acessível. Carregue IPCA, IGP-M, INPC e Selic do BCB/SGS, do IBGE e da FGV por migração.
 
 ## Trocar pela fonte oficial

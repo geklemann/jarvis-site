@@ -14,7 +14,9 @@
 //      (NT 2014.002) e um máximo de consultas por hora (padrão 20 por serviço);
 //   3. a manifestação do destinatário: o evento assinado AQUI (XMLDSig RSA-SHA1 com a chave do .pfx) e o retorno mandado
 //      ao Jarvis (sefaz_evento); o que não chegou ao Jarvis fica guardado e vai na próxima volta;
-//   4. o XML completo das notas com ciência (consChNFe), dentro da mesma cota.
+//   4. o XML completo das notas com ciência (consChNFe), dentro da mesma cota;
+//   5. a situação das chaves que o Jarvis Reforma pediu (consSitNFe na SEFAZ autorizadora da UF da chave, 01/12/2026): a
+//      chave citada existe? foi cancelada? As respostas vão ao Jarvis (ação sefaz_situacao); 656 (consumo indevido) para.
 // A rede e o Jarvis entram por parâmetro (o teste usa de mentira). Nada do XML nem da senha vai para o log.
 import https from 'node:https';
 import tls from 'node:tls';
@@ -22,7 +24,7 @@ import crypto from 'node:crypto';
 import * as D from './sefaz_dfe.mjs';
 import { classificar } from './envio.mjs';
 
-export const PADROES = Object.freeze({ maxConsultasHora: 20, bytesPorEnvio: 4.5 * 1024 * 1024, baixarPorVolta: 10, intervaloMin: 5 });
+export const PADROES = Object.freeze({ maxConsultasHora: 20, bytesPorEnvio: 4.5 * 1024 * 1024, baixarPorVolta: 10, intervaloMin: 5, situacoesPorVolta: 20 });
 const NOMES = { nfe: 'NF-e', cte: 'CT-e', nfse: 'NFS-e' };
 const hora = (ms) => new Date(ms).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
 
@@ -160,7 +162,7 @@ export async function umaVoltaSefaz(cfg, estado, dep) {
   const log = dep.log ?? (() => {});
   const max = Math.max(1, Math.min(60, Number(cfg.max_consultas_hora) || PADROES.maxConsultasHora));
   const base = { computador: cfg.computador || '', versao: cfg.versao || '' };
-  const r = { servicos: [], eventos: 0, baixados: 0, parou: null, resumo: '' };
+  const r = { servicos: [], eventos: 0, baixados: 0, situacoes: 0, parou: null, resumo: '' };
 
   // 0) retornos de manifestação que não chegaram ao Jarvis na volta passada
   for (const ev of [...estado.eventos]) {
@@ -179,7 +181,7 @@ export async function umaVoltaSefaz(cfg, estado, dep) {
   if (!s.cnpj) { r.resumo = 'SEFAZ: a empresa não tem CNPJ no Jarvis.'; return r; }
 
   const pendentes = (s.servicos || []).map((sv) => ({ sv, v: vencido(s.nsu?.[sv], s, estado, sv, agora()) })).filter((x) => x.v.vencido);
-  const temTrabalho = pendentes.length || (s.manifestacoes || []).length || (s.baixar || []).length;
+  const temTrabalho = pendentes.length || (s.manifestacoes || []).length || (s.baixar || []).length || (s.situacoes || []).length;
   for (const sv of s.servicos || []) if (!pendentes.some((x) => x.sv === sv)) { const v = vencido(s.nsu?.[sv], s, estado, sv, agora()); r.servicos.push({ servico: sv, pulado: v.motivo, ate: v.ate || null }); }
   if (!temTrabalho) return fim(r, estado, agora);
 
@@ -252,6 +254,21 @@ export async function umaVoltaSefaz(cfg, estado, dep) {
         r.baixados++;
       } catch (err) { log(`XML completo de uma nota: ${explicarFalha(err)}`); }
     }
+    // 2d) a situação das chaves que o Jarvis Reforma pediu (consSitNFe na autorizadora da UF de cada chave)
+    const respostas = [];
+    for (const chave of r.parou ? [] : (s.situacoes || []).slice(0, PADROES.situacoesPorVolta)) {
+      const onde = D.ondeConsultar(chave, 'producao');
+      if (onde.erro) { respostas.push({ chave, situacao: 'erro', cStat: null, motivo: onde.erro.slice(0, 250) }); continue; }
+      try {
+        const x = D.lerRetornoSituacao(await rede.soap(onde.url, D.SOAP_ACTION.consulta, D.envelope('consulta', D.xmlConsultaSituacao({ chave }))));
+        respostas.push({ chave, situacao: x.situacao, cStat: x.cStat, motivo: x.motivo, protocolo: x.protocolo, autorizada_em: x.autorizada_em, cancelada_em: x.cancelamento?.registrado_em ?? null });
+        if (x.cStat === 656) { log(`Situação das chaves: a SEFAZ (${onde.autorizador}) acusou consumo indevido (656): o resto fica para depois.`); break; }
+      } catch (err) { respostas.push({ chave, situacao: 'erro', cStat: null, motivo: `Falha na consulta (${onde.autorizador}): ${explicarFalha(err)}`.slice(0, 250) }); }
+    }
+    if (respostas.length) {
+      const x = await chamar(dep.enviar, { ...base, acao: 'sefaz_situacao', itens: respostas });
+      if (x.parou) r.parou = x.parou; else r.situacoes = respostas.length;
+    }
   } finally { try { rede?.fechar(); } catch { /* já fechada */ } }
   return fim(r, estado, agora);
 }
@@ -273,6 +290,7 @@ export function resumoSefaz(r) {
     return `${NOMES[x.servico]}: ${x.documentos} documento(s) em ${x.lotes} lote(s), cStat ${x.cStat}${x.motivo ? ` ${x.motivo}` : ''}`;
   });
   if (r.eventos) partes.push(`${r.eventos} manifestação(ões) enviada(s)`);
+  if (r.situacoes) partes.push(`${r.situacoes} chave(s) consultada(s) na SEFAZ`);
   if (r.baixados) partes.push(`${r.baixados} XML completo(s) baixado(s)`);
   const txt = partes.length ? `SEFAZ: ${partes.join('; ')}.` : 'SEFAZ: nada a fazer agora.';
   return r.parou ? `${txt} Parou: ${r.parou.motivo || 'o Jarvis não respondeu'}.` : txt;

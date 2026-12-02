@@ -9,7 +9,8 @@
 // (rustls) não faz renegociação ("Connection reset by peer"). O Node com OpenSSL faz: a busca na SEFAZ roda pelo Coletor.
 // O ADN da NFS-e pede o certificado já no primeiro aperto de mão (TLS 1.3): continua no servidor.
 // Sem dependências, sem rede, sem Deno nem Node: só JavaScript (DecompressionStream e atob existem nos dois).
-// Conteúdo: pedidos (distDFeInt da NF-e 1.01 e do CT-e 1.00, envEvento 1.00, a URL do ADN), envelopes SOAP 1.2, a leitura
+// Conteúdo: pedidos (distDFeInt da NF-e 1.01 e do CT-e 1.00, envEvento 1.00, consSitNFe 4.00 com o autorizador da UF, a URL
+// do ADN), envelopes SOAP 1.2, a leitura
 // dos retornos (retDistDFeInt, retEnvEvento, a falha SOAP, o JSON do ADN), o lote (cStat 137/138/656), a espera de 1 hora
 // (NT 2014.002), o laço de lotes (Sincronizador.BaixarServico do CRIVO), o gzip do docZip e as peças da assinatura
 // XMLDSig do infEvento (RSA-SHA1/SHA-1, C14N; a conta RSA fica com quem tem a chave). Testes: cap_servidor, cap_servicos e
@@ -29,6 +30,7 @@ export const WSDL = Object.freeze({
   distribuicao: 'http://www.portalfiscal.inf.br/nfe/wsdl/NFeDistribuicaoDFe',
   evento: 'http://www.portalfiscal.inf.br/nfe/wsdl/NFeRecepcaoEvento4',
   cte_distribuicao: 'http://www.portalfiscal.inf.br/cte/wsdl/CTeDistribuicaoDFe',
+  consulta: 'http://www.portalfiscal.inf.br/nfe/wsdl/NFeConsultaProtocolo4',
 });
 /** @type {Servico[]} */
 export const SERVICOS = ['nfe', 'cte', 'nfse'];
@@ -111,15 +113,15 @@ export function urlAdn(ambiente, ultNSU, cnpj) {
 }
 /**
  * O envelope SOAP 1.2 com o XML do pedido dentro de nfeDadosMsg (ou cteDadosMsg, na distribuição de CT-e).
- * @param {'distribuicao'|'evento'|'cte_distribuicao'} servico @param {string} corpo
+ * @param {'distribuicao'|'evento'|'cte_distribuicao'|'consulta'} servico @param {string} corpo
  */
 export function envelope(servico, corpo) {
   const operacao = servico === 'distribuicao' ? `<nfeDistDFeInteresse xmlns="${WSDL.distribuicao}"><nfeDadosMsg>${corpo}</nfeDadosMsg></nfeDistDFeInteresse>`
     : servico === 'cte_distribuicao' ? `<cteDistDFeInteresse xmlns="${WSDL.cte_distribuicao}"><cteDadosMsg>${corpo}</cteDadosMsg></cteDistDFeInteresse>`
-      : `<nfeDadosMsg xmlns="${WSDL.evento}">${corpo}</nfeDadosMsg>`;
+      : `<nfeDadosMsg xmlns="${servico === 'consulta' ? WSDL.consulta : WSDL.evento}">${corpo}</nfeDadosMsg>`;
   return `<?xml version="1.0" encoding="utf-8"?><soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope"><soap12:Body>${operacao}</soap12:Body></soap12:Envelope>`;
 }
-export const SOAP_ACTION = Object.freeze({ distribuicao: `${WSDL.distribuicao}/nfeDistDFeInteresse`, evento: `${WSDL.evento}/nfeRecepcaoEvento`, cte_distribuicao: `${WSDL.cte_distribuicao}/cteDistDFeInteresse` });
+export const SOAP_ACTION = Object.freeze({ distribuicao: `${WSDL.distribuicao}/nfeDistDFeInteresse`, evento: `${WSDL.evento}/nfeRecepcaoEvento`, cte_distribuicao: `${WSDL.cte_distribuicao}/cteDistDFeInteresse`, consulta: `${WSDL.consulta}/nfeConsultaNF` });
 /** O Content-Type do SOAP 1.2 com a action. @param {string} acao */
 export const tipoSoap = (acao) => `application/soap+xml; charset=utf-8; action="${acao}"`;
 
@@ -301,3 +303,82 @@ export function inserirAssinatura(envEvento, signedInfoXml, assinaturaBase64, ce
 }
 /** O Id do infEvento. @param {string} envEvento */
 export const idDoEvento = (envEvento) => /Id="([^"]+)"/.exec(envEvento)?.[1] ?? '';
+
+// ── a situação de uma NF-e na SEFAZ autorizadora (NFeConsultaProtocolo4, consSitNFe 4.00; 01/12/2026) ──
+// Para as regras que o XML sozinho não responde (a chave referenciada existe? foi cancelada? — NT 2025.002, 3BA02-10,
+// 3BA02-70, 11BC01-20) e para saber se uma nota lançada foi cancelada depois. Os endereços são os da "Relação de Serviços
+// Web" do Portal da NF-e (www.nfe.fazenda.gov.br/portal/webServices.aspx, lida em 01/12/2026), em produção: as UFs com
+// SEFAZ própria (AM, BA, GO, MG, MS, MT, PE, PR, RS, SP), o MA na SVAN e as demais na SVRS.
+
+/** O autorizador da NF-e de cada UF (o da UF da chave: os 2 primeiros dígitos). */
+export const AUTORIZADOR_NFE = Object.freeze({
+  AM: 'AM', BA: 'BA', GO: 'GO', MG: 'MG', MS: 'MS', MT: 'MT', PE: 'PE', PR: 'PR', RS: 'RS', SP: 'SP', MA: 'SVAN',
+  AC: 'SVRS', AL: 'SVRS', AP: 'SVRS', CE: 'SVRS', DF: 'SVRS', ES: 'SVRS', PA: 'SVRS', PB: 'SVRS', PI: 'SVRS', RJ: 'SVRS', RN: 'SVRS', RO: 'SVRS', RR: 'SVRS', SC: 'SVRS', SE: 'SVRS', TO: 'SVRS',
+});
+/** O NFeConsultaProtocolo 4.00 de cada autorizador, em produção. */
+export const CONSULTA_PROTOCOLO = Object.freeze({
+  AM: 'https://nfe.sefaz.am.gov.br/services2/services/NfeConsulta4',
+  BA: 'https://nfe.sefaz.ba.gov.br/webservices/NFeConsultaProtocolo4/NFeConsultaProtocolo4.asmx',
+  GO: 'https://nfe.sefaz.go.gov.br/nfe/services/NFeConsultaProtocolo4',
+  MG: 'https://nfe.fazenda.mg.gov.br/nfe2/services/NFeConsultaProtocolo4',
+  MS: 'https://nfe.sefaz.ms.gov.br/ws/NFeConsultaProtocolo4',
+  MT: 'https://nfe.sefaz.mt.gov.br/nfews/v2/services/NfeConsulta4',
+  PE: 'https://nfe.sefaz.pe.gov.br/nfe-service/services/NFeConsultaProtocolo4',
+  PR: 'https://nfe.sefa.pr.gov.br/nfe/NFeConsultaProtocolo4',
+  RS: 'https://nfe.sefazrs.rs.gov.br/ws/NfeConsulta/NfeConsulta4.asmx',
+  SP: 'https://nfe.fazenda.sp.gov.br/ws/nfeconsultaprotocolo4.asmx',
+  SVAN: 'https://www.sefazvirtual.fazenda.gov.br/NFeConsultaProtocolo4/NFeConsultaProtocolo4.asmx',
+  SVRS: 'https://nfe.svrs.rs.gov.br/ws/NfeConsulta/NfeConsulta4.asmx',
+});
+
+/**
+ * Onde consultar a chave: { uf, autorizador, url } ou { erro }. Só a NF-e (modelo 55) e só em produção
+ * (a tabela de homologação não foi lida).
+ * @param {string} chave @param {Ambiente} [ambiente]
+ */
+export function ondeConsultar(chave, ambiente = 'producao') {
+  const c = so(chave);
+  if (!chaveValida(c)) return { erro: 'Chave de acesso inválida (44 dígitos com o dígito verificador).' };
+  // A NFC-e (65) tem endereços próprios em cada UF (fora desta tabela): por isso aqui só a NF-e.
+  if (c.slice(20, 22) !== '55') return { erro: 'A consulta de situação aqui é só da NF-e (modelo 55).' };
+  if (ambiente !== 'producao') return { erro: 'A consulta de situação está ligada só em produção.' };
+  const uf = UF_DO_CODIGO[c.slice(0, 2)];
+  const autorizador = uf ? AUTORIZADOR_NFE[uf] : null;
+  if (!autorizador) return { erro: `Código de UF desconhecido na chave (${c.slice(0, 2)}).` };
+  return { uf, autorizador, url: CONSULTA_PROTOCOLO[autorizador] };
+}
+
+/** O pedido consSitNFe 4.00. @param {{ ambiente?: Ambiente, chave: string }} o */
+export const xmlConsultaSituacao = (o) => `<consSitNFe xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00"><tpAmb>${TP_AMB[o.ambiente || 'producao']}</tpAmb><xServ>CONSULTAR</xServ><chNFe>${so(o.chave)}</chNFe></consSitNFe>`;
+
+/**
+ * A situação pelo cStat do retConsSitNFe (MOC da NF-e, tabela de códigos de status): autorizada, cancelada, denegada,
+ * inexistente (217, "NF-e não consta na base de dados da SEFAZ"), antiga (526, a SEFAZ não consulta chave tão antiga),
+ * espera (656, consumo indevido: tentar depois) ou erro (qualquer outro: a resposta não decide).
+ */
+export const SITUACAO_POR_CSTAT = Object.freeze({
+  100: 'autorizada', 150: 'autorizada', 101: 'cancelada', 151: 'cancelada', 155: 'cancelada',
+  110: 'denegada', 301: 'denegada', 302: 'denegada', 303: 'denegada', 217: 'inexistente', 526: 'antiga', 656: 'espera',
+});
+
+/**
+ * O retorno da consulta (retConsSitNFe): { chave, cStat, motivo, situacao, protocolo, autorizada_em, cancelamento }.
+ * Com o protocolo de autorização (cStat 100) e um evento de cancelamento homologado (110111 com cStat 135 ou 155) a
+ * situação é "cancelada".
+ * @param {string} xml
+ */
+export function lerRetornoSituacao(xml) {
+  const ret = blocos(xml, 'retConsSitNFe')[0]?.corpo ?? '';
+  if (!ret) throw new Error('Retorno da consulta não encontrado (falta retConsSitNFe).');
+  const cStat = Number(tag(ret, 'cStat')) || null;
+  const inf = blocos(ret, 'infProt')[0]?.corpo ?? '';
+  const cancel = blocos(ret, 'infEvento').map((b) => b.corpo)
+    .find((i) => tag(i, 'tpEvento') === '110111' && ['135', '155'].includes(tag(i, 'cStat')));
+  let situacao = SITUACAO_POR_CSTAT[cStat] || 'erro';
+  if (situacao === 'autorizada' && cancel) situacao = 'cancelada';
+  return {
+    chave: tag(ret, 'chNFe') || tag(inf, 'chNFe'), cStat, motivo: tag(ret, 'xMotivo'), situacao,
+    protocolo: tag(inf, 'nProt') || null, autorizada_em: tag(inf, 'dhRecbto') || null,
+    cancelamento: cancel ? { protocolo: tag(cancel, 'nProt') || null, registrado_em: tag(cancel, 'dhRegEvento') || null } : null,
+  };
+}

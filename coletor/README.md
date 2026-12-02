@@ -136,6 +136,11 @@ Windows, o `segredo-sefaz.json` **não é cifrado**: fica só com a permissão d
   evento, **assina aqui** com o certificado (XMLDSig) e manda para a SEFAZ; o retorno (registrado ou rejeitado) volta ao
   Jarvis. Se o Jarvis estiver fora do ar nessa hora, o retorno fica guardado e vai na próxima volta.
 - **XML completo:** depois da ciência, o Coletor pede o XML completo pela chave (`consChNFe`).
+- **Situação das chaves citadas** (desde a 2.3.0, 01/12/2026): o Jarvis Reforma pede a situação das chaves de NF-e que as
+  notas da empresa citam e que não estão no Jarvis (referenciadas, pagamento antecipado, compra governamental); o Coletor
+  consulta cada uma na **SEFAZ autorizadora da UF da chave** (`consSitNFe`, NFeConsultaProtocolo4; até 20 por volta) e
+  devolve só a resposta: autorizada, cancelada, denegada ou que não consta. Depois de "consumo indevido" (656) o resto
+  fica para a próxima volta. Diário: [docs/modulos/sefaz-situacao.md](../../docs/modulos/sefaz-situacao.md).
 - O certificado antigo cifrado com RC2 abre sozinho (o Coletor se religa com `--openssl-legacy-provider`).
 
 ## Como saber se está funcionando
@@ -159,6 +164,7 @@ Windows, o `segredo-sefaz.json` **não é cifrado**: fica só com a permissão d
 | `esperando a SEFAZ até …` | Normal: a SEFAZ pede 1 hora entre as consultas sem documento novo |
 | `Token do coletor inválido ou revogado` | Crie outro coletor no Jarvis e troque o token no config.json |
 | A janela do terminal com o Coletor abre sozinha (instalação anterior à 2.2.1) | Abra o atalho "Coletor Jarvis – … – ver situação": ele passa a tarefa para rodar escondida (o `conhost.exe --headless`), sem reinstalar. Não feche a janela no X: o Coletor para e a tarefa o religa 5 minutos depois |
+| `Situação das chaves: a SEFAZ (…) acusou consumo indevido (656)` | Normal: as chaves que faltam vão na próxima volta |
 | `a SEFAZ acusou consumo indevido (656)` | Normal: consulta antes de 1 hora sem documento novo; o Coletor espera sozinho |
 | `O certificado usa criptografia antiga (RC2)` | Normal: o Coletor se religa com o `--openssl-legacy-provider` |
 

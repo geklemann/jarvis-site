@@ -54,6 +54,7 @@
    "local": "Local do domicílio principal do adquirente residente ou domiciliado no País. Nas aquisições indicadas no art. 11, §4º, II, considera-se domicílio principal do adquirente o estabelecimento matriz",
    "base": "Art. 11, X, \"a\", 1 e §º 11",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Endereço do Tomador/Adquirente"
   },
   "100102": {
@@ -62,6 +63,7 @@
    "local": "Local do domicílio principal do destinatário residente ou domiciliado no País, caso o adquirente não seja residente ou domiciliado no País",
    "base": "Art. 11, X, \"a\", 2 e §º11",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Endereço do Destinatário"
   },
   "100201": {
@@ -70,6 +72,7 @@
    "local": "local do domicílio principal do destinatário residente ou domiciliado no País",
    "base": "Art. 11, X, \"b\" e §º11",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Endereço do Destinatário"
   },
   "100301": {
@@ -78,6 +81,7 @@
    "local": "Local do domicílio principal do adquirente residente ou domiciliado no País. Nas aquisições indicadas no art. 11, §4º, II, considera-se domicílio principal do adquirente o estabelecimento matriz",
    "base": "Art. 11, X, \"a\", 1 e §§4º, II e 5º",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Endereço do Tomador/Adquirente"
   },
   "100302": {
@@ -86,6 +90,7 @@
    "local": "Local do domicílio principal do destinatário residente ou domiciliado no País, caso o adquirente não seja residente ou domiciliado no País",
    "base": "Art. 11, X, \"a\", 2 e §º5",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Endereço do Destinatário"
   },
   "100401": {
@@ -94,6 +99,7 @@
    "local": "local do domicílio principal do destinatário residente ou domiciliado no País",
    "base": "Art. 11, X, \"b\" e §º5",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Endereço do Destinatário"
   },
   "100501": {
@@ -102,6 +108,7 @@
    "local": "Local do domicílio principal do adquirente residente ou domiciliado no País. Nas aquisições indicadas no art. 11, §4º, II, considera-se domicílio principal do adquirente o estabelecimento matriz",
    "base": "Art. 11, X, \"a\", 1 e §4º, II",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Endereço do Tomador/Adquirente"
   },
   "100502": {
@@ -110,6 +117,7 @@
    "local": "Local do domicílio principal do destinatário residente ou domiciliado no País, caso o adquirente não seja residente ou domiciliado no País",
    "base": "Art. 11, X, \"a\", 2",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Endereço do Destinatário"
   },
   "100601": {
@@ -118,6 +126,7 @@
    "local": "local do domicílio principal do destinatário residente ou domiciliado no País",
    "base": "Art. 11, X, \"b\"",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Endereço do Destinatário"
   },
   "110101": {
@@ -126,6 +135,7 @@
    "local": "Local da entrega ou disponibilização",
    "base": "Art. 11, §7º, I",
    "nfse": false,
+   "nfe": false,
    "incidencia": null
   },
   "110201": {
@@ -134,6 +144,7 @@
    "local": "Local do estabelecimento principal do adquirente (assim considerada a matriz), conforme §4º do art. 11",
    "base": "Art. 11, §7º, II",
    "nfse": false,
+   "nfe": false,
    "incidencia": null
   },
   "120101": {
@@ -142,6 +153,7 @@
    "local": "Local do estabelecimento do agente ou de seus representados que figurem na posição devedora da liquidação financeira apurada pela Câmara de Comercialização de Energia Elétrica",
    "base": "Art. 11, §9º",
    "nfse": false,
+   "nfe": false,
    "incidencia": null
   },
   "130101": {
@@ -150,6 +162,7 @@
    "local": "Local do estabelecimento principal do fornecedor",
    "base": "Art. 11, §10, I",
    "nfse": false,
+   "nfe": false,
    "incidencia": null
   },
   "130201": {
@@ -158,6 +171,7 @@
    "local": "Local do estabelecimento principal do adquirente",
    "base": "Art. 11, §10, II",
    "nfse": false,
+   "nfe": false,
    "incidencia": null
   },
   "010101": {
@@ -166,6 +180,7 @@
    "local": "Estabelecimento do fornecedor como o local da entrega ou disponibilização do bem ao destinatário",
    "base": "Art. 11, I",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Estabelecimento do Prestador/Fornecedor"
   },
   "010102": {
@@ -174,6 +189,7 @@
    "local": "Local da realização da operação e sua retirada",
    "base": "Art. 11, I",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Local da Prestação"
   },
   "010103": {
@@ -182,6 +198,7 @@
    "local": "Endereço do destinatário fornecido para entrega ou disponibilização (assim considerado o destino final indicado pelo adquirente)",
    "base": "Art. 11, I e §1º, I",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Endereço do Destinatário"
   },
   "010104": {
@@ -190,6 +207,7 @@
    "local": "Local onde se encontra o bem móvel material",
    "base": "Art. 11, I e §1º, III, \"a\"",
    "nfse": false,
+   "nfe": true,
    "incidencia": null
   },
   "010105": {
@@ -198,6 +216,7 @@
    "local": "Local onde se encontra o bem móvel material (Local da retirada)",
    "base": "Art. 11, I e §1º, III, \"b\"",
    "nfse": false,
+   "nfe": true,
    "incidencia": null
   },
   "010106": {
@@ -206,6 +225,7 @@
    "local": "Local do domicílio principal do adquirente (estabelecimento matriz)",
    "base": "Art. 11, I e §4º",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Endereço do Tomador/Adquirente"
   },
   "010201": {
@@ -214,6 +234,7 @@
    "local": "Domicílio principal do destinatário",
    "base": "Art. 11, I e §1º, II",
    "nfse": false,
+   "nfe": false,
    "incidencia": null
   },
   "010202": {
@@ -222,6 +243,7 @@
    "local": "Domicílio principal do destinatário",
    "base": "Art. 11, I e §1º, II",
    "nfse": false,
+   "nfe": false,
    "incidencia": null
   },
   "020101": {
@@ -230,6 +252,7 @@
    "local": "Localidade do imóvel",
    "base": "Art. 11, II e §2º",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Localidade do Imóvel"
   },
   "020102": {
@@ -238,6 +261,7 @@
    "local": "Localidade do imóvel (BICE)",
    "base": "Art. 11, II e §2º",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Localidade do Imóvel"
   },
   "020201": {
@@ -246,6 +270,7 @@
    "local": "Localidade do imóvel",
    "base": "Art. 11, II e §2º",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Localidade do Imóvel"
   },
   "020202": {
@@ -254,6 +279,7 @@
    "local": "Localidade do imóvel (BICE)",
    "base": "Art. 11, II e §2º",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Localidade do Imóvel"
   },
   "020301": {
@@ -262,6 +288,7 @@
    "local": "Localidade do imóvel",
    "base": "Art. 11, II e §2º",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Localidade do Imóvel"
   },
   "020401": {
@@ -270,6 +297,7 @@
    "local": "Localidade do imóvel (BICE)",
    "base": "Art. 11, II e §2º",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Localidade do Imóvel"
   },
   "030101": {
@@ -278,6 +306,7 @@
    "local": "Estabelecimento do fornecedor como local da prestação",
    "base": "Art. 11, III",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Estabelecimento do Prestador/Fornecedor"
   },
   "030102": {
@@ -286,6 +315,7 @@
    "local": "Local da prestação do serviço diverso do estabelecimento do fornecedor",
    "base": "Art. 11, III",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Local da Prestação"
   },
   "040101": {
@@ -294,6 +324,7 @@
    "local": "Local do evento a que se refere o serviço",
    "base": "Art. 11, IV",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Local do Evento"
   },
   "050101": {
@@ -302,6 +333,7 @@
    "local": "Estabelecimento do fornecedor como local da prestação",
    "base": "Art. 11, V",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Estabelecimento do Prestador/Fornecedor"
   },
   "050102": {
@@ -310,6 +342,7 @@
    "local": "Local da prestação do serviço diverso do estabelecimento do fornecedor",
    "base": "Art. 11, V",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Local da Prestação"
   },
   "050201": {
@@ -318,6 +351,7 @@
    "local": "Local do porto como local da prestação",
    "base": "Art. 11, V",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Local da Prestação"
   },
   "060101": {
@@ -326,6 +360,7 @@
    "local": "Local de início do transporte",
    "base": "Art. 11, VI",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Local da Prestação (Início do Transporte)"
   },
   "070101": {
@@ -334,6 +369,7 @@
    "local": "Endereço fornecido para entrega do bem",
    "base": "Art. 11, VII",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Local da Prestação"
   },
   "070102": {
@@ -342,6 +378,7 @@
    "local": "Local da retirada do bem",
    "base": "Art. 11, VII",
    "nfse": true,
+   "nfe": false,
    "incidencia": "Local da Prestação (Local da Retirada)"
   },
   "080101": {
@@ -350,6 +387,7 @@
    "local": "Local da prestação correspondente à extensão da via explorada, proporcionalmente ao território dos entes tributantes",
    "base": "Art. 11, VIII",
    "nfse": false,
+   "nfe": false,
    "incidencia": "Localização do Trecho (NFS-e Via)"
   },
   "090101": {
@@ -358,6 +396,7 @@
    "local": "Local de instalação do terminal",
    "base": "Art. 11, IX",
    "nfse": false,
+   "nfe": false,
    "incidencia": null
   },
   "090102": {
@@ -366,6 +405,7 @@
    "local": "Local do domicílio principal do adquirente (assim considerada a matriz), nas aquisições realizadas de forma centralizada por contribuinte sujeito ao regime regular do IBS e da CBS que possui mais de um estabelecimento e que não estejam sujeitas a vedação à apropriação de créditos",
    "base": "Art. 11, IX e §4º, I e II",
    "nfse": false,
+   "nfe": false,
    "incidencia": null
   }
  },

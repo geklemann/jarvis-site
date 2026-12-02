@@ -1,0 +1,183 @@
+{
+ "tabela": "indice-mistura",
+ "fonte": {
+  "documento": "Informe Técnico 2025.004 v1.20",
+  "publicacao": "2026-08-25",
+  "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=8PcVWd9je0A=",
+  "informeTecnico": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=0rn5SbsoDi0=",
+  "obtidoEm": "2026-12-02",
+  "sha256": "c49a011503657fc6dda3857a7e4ab298385deca75c60b9b7e029d4376fb19c20",
+  "observacoes": "Abas pBioObrigatorio (vigente) e pBioObrigatorio_Historico da planilha do Portal da NF-e (Documentos › Diversos). pBio em fração, como na planilha (0,32 = 32% de etanol anidro na gasolina C). NT 2025.002-RTC: UB14-30, UB14-50, UB89a-10, UB94a-10, UB99a-10 e UB104a-10; LC 214/2025, art. 179, II, a e b."
+ },
+ "produtos": [
+  {
+   "cProdANP": "320102001",
+   "descricao": "GASOLINA C COMUM",
+   "periodos": [
+    {
+     "pBio": 0.27,
+     "inicio": "2015-03-16",
+     "fim": "2025-07-31"
+    },
+    {
+     "pBio": 0.3,
+     "inicio": "2025-08-01",
+     "fim": "2026-07-31"
+    },
+    {
+     "pBio": 0.32,
+     "inicio": "2026-08-01",
+     "fim": null
+    }
+   ]
+  },
+  {
+   "cProdANP": "320102002",
+   "descricao": "GASOLINA C COMUM ADITIVADA",
+   "periodos": [
+    {
+     "pBio": 0.27,
+     "inicio": "2015-03-16",
+     "fim": "2025-07-31"
+    },
+    {
+     "pBio": 0.3,
+     "inicio": "2025-08-01",
+     "fim": "2026-07-31"
+    },
+    {
+     "pBio": 0.32,
+     "inicio": "2026-08-01",
+     "fim": null
+    }
+   ]
+  },
+  {
+   "cProdANP": "320102003",
+   "descricao": "GASOLINA C PREMIUM",
+   "periodos": [
+    {
+     "pBio": 0.25,
+     "inicio": "2015-03-16",
+     "fim": null
+    }
+   ]
+  },
+  {
+   "cProdANP": "320102005",
+   "descricao": "GASOLINA C PREMIUM ADITIVADA",
+   "periodos": [
+    {
+     "pBio": 0.25,
+     "inicio": "2015-03-16",
+     "fim": null
+    }
+   ]
+  },
+  {
+   "cProdANP": "320103001",
+   "descricao": "GASOLINA DE REFERÊNCIA - NBR 16038",
+   "periodos": [
+    {
+     "pBio": 0.27,
+     "inicio": "2015-03-16",
+     "fim": "2025-07-31"
+    },
+    {
+     "pBio": 0.3,
+     "inicio": "2025-08-01",
+     "fim": "2026-07-31"
+    },
+    {
+     "pBio": 0.32,
+     "inicio": "2026-08-01",
+     "fim": null
+    }
+   ]
+  },
+  {
+   "cProdANP": "320103002",
+   "descricao": "OUTRAS GASOLINAS AUTOMOTIVAS",
+   "periodos": [
+    {
+     "pBio": 0.27,
+     "inicio": "2015-03-16",
+     "fim": "2025-07-31"
+    },
+    {
+     "pBio": 0.3,
+     "inicio": "2025-08-01",
+     "fim": "2026-07-31"
+    },
+    {
+     "pBio": 0.32,
+     "inicio": "2026-08-01",
+     "fim": null
+    }
+   ]
+  },
+  {
+   "cProdANP": "320103003",
+   "descricao": "GASOLINA DE REFERÊNCIA - PROCONVE L-6",
+   "periodos": [
+    {
+     "pBio": 0.27,
+     "inicio": "2015-03-16",
+     "fim": "2025-07-31"
+    },
+    {
+     "pBio": 0.3,
+     "inicio": "2025-08-01",
+     "fim": "2026-07-31"
+    },
+    {
+     "pBio": 0.32,
+     "inicio": "2026-08-01",
+     "fim": null
+    }
+   ]
+  },
+  {
+   "cProdANP": "320301001",
+   "descricao": "OUTRAS GASOLINAS",
+   "periodos": [
+    {
+     "pBio": 0.27,
+     "inicio": "2015-03-16",
+     "fim": "2025-07-31"
+    },
+    {
+     "pBio": 0.3,
+     "inicio": "2025-08-01",
+     "fim": "2026-07-31"
+    },
+    {
+     "pBio": 0.32,
+     "inicio": "2026-08-01",
+     "fim": null
+    }
+   ]
+  },
+  {
+   "cProdANP": "320301002",
+   "descricao": "GASOLINA PARA EXPORTAÇÃO",
+   "periodos": [
+    {
+     "pBio": 0.27,
+     "inicio": "2015-03-16",
+     "fim": "2025-07-31"
+    },
+    {
+     "pBio": 0.3,
+     "inicio": "2025-08-01",
+     "fim": "2026-07-31"
+    },
+    {
+     "pBio": 0.32,
+     "inicio": "2026-08-01",
+     "fim": null
+    }
+   ]
+  }
+ ]
+}

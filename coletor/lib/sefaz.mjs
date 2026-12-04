@@ -254,15 +254,17 @@ export async function umaVoltaSefaz(cfg, estado, dep) {
         r.baixados++;
       } catch (err) { log(`XML completo de uma nota: ${explicarFalha(err)}`); }
     }
-    // 2d) a situação das chaves que o Jarvis Reforma pediu (consSitNFe na autorizadora da UF de cada chave)
+    // 2d) a situação das chaves que o Jarvis Reforma pediu (consSitNFe ou, desde 04/12/2026, consSitCTe, na autorizadora
+    // da UF de cada chave). Depois do consumo indevido (656 na NF-e, 678 no CT-e) o resto fica para depois.
     const respostas = [];
     for (const chave of r.parou ? [] : (s.situacoes || []).slice(0, PADROES.situacoesPorVolta)) {
       const onde = D.ondeConsultar(chave, 'producao');
       if (onde.erro) { respostas.push({ chave, situacao: 'erro', cStat: null, motivo: onde.erro.slice(0, 250) }); continue; }
       try {
-        const x = D.lerRetornoSituacao(await rede.soap(onde.url, D.SOAP_ACTION.consulta, D.envelope('consulta', D.xmlConsultaSituacao({ chave }))));
+        const x = onde.documento === 'cte' ? await consultarCte(rede, onde.url, chave, estado)
+          : D.lerRetornoSituacao(await rede.soap(onde.url, D.SOAP_ACTION.consulta, D.envelope('consulta', D.xmlConsultaSituacao({ chave }))));
         respostas.push({ chave, situacao: x.situacao, cStat: x.cStat, motivo: x.motivo, protocolo: x.protocolo, autorizada_em: x.autorizada_em, cancelada_em: x.cancelamento?.registrado_em ?? null });
-        if (x.cStat === 656) { log(`Situação das chaves: a SEFAZ (${onde.autorizador}) acusou consumo indevido (656): o resto fica para depois.`); break; }
+        if (x.cStat === 656 || x.cStat === 678) { log(`Situação das chaves: a SEFAZ (${onde.autorizador}) acusou consumo indevido (${x.cStat}): o resto fica para depois.`); break; }
       } catch (err) { respostas.push({ chave, situacao: 'erro', cStat: null, motivo: `Falha na consulta (${onde.autorizador}): ${explicarFalha(err)}`.slice(0, 250) }); }
     }
     if (respostas.length) {
@@ -271,6 +273,26 @@ export async function umaVoltaSefaz(cfg, estado, dep) {
     }
   } finally { try { rede?.fechar(); } catch { /* já fechada */ } }
   return fim(r, estado, agora);
+}
+
+/**
+ * A consulta do CT-e (CTeConsultaV4). O namespace do WSDL está a conferir (sefaz_dfe.js › WSDL_CTE_CONSULTA): tenta o que
+ * respondeu da última vez e, se a SEFAZ recusar a chamada (soap:Fault, sem retConsSitCTe), o outro; guarda o que
+ * respondeu em estado.cteNamespace.
+ */
+async function consultarCte(rede, url, chave, estado) {
+  const primeiro = Number(estado.cteNamespace) || 0;
+  const ordem = [primeiro, ...D.WSDL_CTE_CONSULTA.map((_, i) => i).filter((i) => i !== primeiro)];
+  let falha = null;
+  for (const v of ordem) {
+    const c = D.chamadaSituacaoCte(chave, v);
+    try {
+      const x = D.lerRetornoSituacaoCte(await rede.soap(url, c.acao, c.corpo));
+      estado.cteNamespace = v;
+      return x;
+    } catch (err) { falha = err; if (!/recusou a chamada|retConsSitCTe/.test(String(err?.message))) throw err; }
+  }
+  throw falha;
 }
 
 function fim(r, estado, agora) {

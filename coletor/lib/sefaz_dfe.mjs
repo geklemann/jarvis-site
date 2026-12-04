@@ -331,21 +331,26 @@ export const CONSULTA_PROTOCOLO = Object.freeze({
   SVRS: 'https://nfe.svrs.rs.gov.br/ws/NfeConsulta/NfeConsulta4.asmx',
 });
 
+/** Os modelos que o CTeConsultaV4 atende (MOC do CT-e 4.00, item 4.5): o CT-e (57), o CT-e OS (67) e a GTV-e (64). */
+export const MODELOS_CTE = Object.freeze(['57', '67', '64']);
+
 /**
- * Onde consultar a chave: { uf, autorizador, url } ou { erro }. Só a NF-e (modelo 55) e só em produção
- * (a tabela de homologação não foi lida).
+ * Onde consultar a chave: { uf, autorizador, url, documento } ou { erro }. A NF-e (modelo 55) e, desde 04/12/2026, o CT-e
+ * (57, 67 e 64; documento 'cte'), só em produção (a tabela de homologação não foi lida).
  * @param {string} chave @param {Ambiente} [ambiente]
  */
 export function ondeConsultar(chave, ambiente = 'producao') {
   const c = so(chave);
   if (!chaveValida(c)) return { erro: 'Chave de acesso inválida (44 dígitos com o dígito verificador).' };
-  // A NFC-e (65) tem endereços próprios em cada UF (fora desta tabela): por isso aqui só a NF-e.
-  if (c.slice(20, 22) !== '55') return { erro: 'A consulta de situação aqui é só da NF-e (modelo 55).' };
+  // A NFC-e (65) tem endereços próprios em cada UF (fora desta tabela): por isso aqui só a NF-e e o CT-e.
+  const modelo = c.slice(20, 22);
+  const cte = MODELOS_CTE.includes(modelo);
+  if (modelo !== '55' && !cte) return { erro: 'A consulta de situação aqui é só da NF-e (modelo 55) e do CT-e (57, 67 e 64).' };
   if (ambiente !== 'producao') return { erro: 'A consulta de situação está ligada só em produção.' };
   const uf = UF_DO_CODIGO[c.slice(0, 2)];
-  const autorizador = uf ? AUTORIZADOR_NFE[uf] : null;
+  const autorizador = uf ? (cte ? AUTORIZADOR_CTE : AUTORIZADOR_NFE)[uf] : null;
   if (!autorizador) return { erro: `Código de UF desconhecido na chave (${c.slice(0, 2)}).` };
-  return { uf, autorizador, url: CONSULTA_PROTOCOLO[autorizador] };
+  return { uf, autorizador, url: (cte ? CONSULTA_CTE : CONSULTA_PROTOCOLO)[autorizador], documento: cte ? 'cte' : 'nfe' };
 }
 
 /** O pedido consSitNFe 4.00. @param {{ ambiente?: Ambiente, chave: string }} o */
@@ -380,5 +385,80 @@ export function lerRetornoSituacao(xml) {
     chave: tag(ret, 'chNFe') || tag(inf, 'chNFe'), cStat, motivo: tag(ret, 'xMotivo'), situacao,
     protocolo: tag(inf, 'nProt') || null, autorizada_em: tag(inf, 'dhRecbto') || null,
     cancelamento: cancel ? { protocolo: tag(cancel, 'nProt') || null, registrado_em: tag(cancel, 'dhRegEvento') || null } : null,
+  };
+}
+
+// ── a situação de um CT-e na SEFAZ autorizadora (CTeConsultaV4, consSitCTe 4.00; 04/12/2026) ──
+// Para as chaves de CT-e que as notas e os CT-e citam (o CT-e anterior, o substituído, o complementado, o do pagamento
+// antecipado) e para as rejeições do Anexo I do MOC do CT-e que o XML sozinho não responde. Os autorizadores e os
+// endereços são os da "Relação de Serviços Web" do Portal do CT-e (www.cte.fazenda.gov.br/portal/webServices.aspx, lida
+// em 04/12/2026), em produção: MT, MS, MG, PR, RS e SP com autorizador próprio, AP, PE e RR na SVSP e as demais na SVRS.
+// O pedido, o retorno e os códigos são os do MOC do CT-e 4.00 (Visão Geral), item 4.5.
+
+/** O autorizador do CT-e de cada UF (o da UF da chave). */
+export const AUTORIZADOR_CTE = Object.freeze({
+  MT: 'MT', MS: 'MS', MG: 'MG', PR: 'PR', RS: 'RS', SP: 'SP', AP: 'SVSP', PE: 'SVSP', RR: 'SVSP',
+  AC: 'SVRS', AL: 'SVRS', AM: 'SVRS', BA: 'SVRS', CE: 'SVRS', DF: 'SVRS', ES: 'SVRS', GO: 'SVRS', MA: 'SVRS', PA: 'SVRS', PB: 'SVRS', PI: 'SVRS', RJ: 'SVRS', RN: 'SVRS', RO: 'SVRS', SC: 'SVRS', SE: 'SVRS', TO: 'SVRS',
+});
+/** O CTeConsultaV4 de cada autorizador, em produção (o RS usa o mesmo endereço da SVRS; a SVSP, o de SP). */
+export const CONSULTA_CTE = Object.freeze({
+  MT: 'https://cte.sefaz.mt.gov.br/ctews2/services/CTeConsultaV4',
+  MS: 'https://producao.cte.ms.gov.br/ws/CTeConsultaV4',
+  MG: 'https://cte.fazenda.mg.gov.br/cte/services/CTeConsultaV4',
+  PR: 'https://cte.fazenda.pr.gov.br/cte4/CTeConsultaV4',
+  RS: 'https://cte.svrs.rs.gov.br/ws/CTeConsultaV4/CTeConsultaV4.asmx',
+  SP: 'https://nfe.fazenda.sp.gov.br/CTeWS/WS/CTeConsultaV4.asmx',
+  SVRS: 'https://cte.svrs.rs.gov.br/ws/CTeConsultaV4/CTeConsultaV4.asmx',
+  SVSP: 'https://nfe.fazenda.sp.gov.br/CTeWS/WS/CTeConsultaV4.asmx',
+});
+/**
+ * O namespace do WSDL do CTeConsultaV4. A CONFERIR na primeira consulta real: os WSDL não abriram daqui. O MOC dá o nome
+ * do serviço (CTeConsultaV4) e o método (cteConsultaCT), e no exemplo da recepção usa o nome sem o "V4"
+ * (…/wsdl/CTeRecepcaoSinc). Por isso o Coletor tenta o primeiro e, se a SEFAZ recusar a chamada, o segundo, e guarda o
+ * que respondeu.
+ */
+export const WSDL_CTE_CONSULTA = Object.freeze(['http://www.portalfiscal.inf.br/cte/wsdl/CTeConsultaV4', 'http://www.portalfiscal.inf.br/cte/wsdl/CTeConsulta']);
+
+/** O pedido consSitCTe 4.00. @param {{ ambiente?: Ambiente, chave: string }} o */
+export const xmlConsultaSituacaoCte = (o) => `<consSitCTe xmlns="http://www.portalfiscal.inf.br/cte" versao="4.00"><tpAmb>${TP_AMB[o.ambiente || 'producao']}</tpAmb><xServ>CONSULTAR</xServ><chCTe>${so(o.chave)}</chCTe></consSitCTe>`;
+
+/**
+ * A chamada SOAP 1.2 da consulta (XML sem compactação dentro de cteDadosMsg): { acao, corpo }.
+ * @param {string} chave @param {number} [variante] o índice em WSDL_CTE_CONSULTA
+ */
+export function chamadaSituacaoCte(chave, variante = 0) {
+  const ns = WSDL_CTE_CONSULTA[variante] || WSDL_CTE_CONSULTA[0];
+  return {
+    acao: `${ns}/cteConsultaCT`,
+    corpo: `<?xml version="1.0" encoding="utf-8"?><soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope"><soap12:Body><cteDadosMsg xmlns="${ns}">${xmlConsultaSituacaoCte({ chave })}</cteDadosMsg></soap12:Body></soap12:Envelope>`,
+  };
+}
+
+/**
+ * A situação pelo cStat do retConsSitCTe (MOC do CT-e 4.00, item 4.5): 100 autorizado, 101 cancelamento homologado,
+ * 217 não consta, 731 chave muito antiga (a consulta vai só até 180 dias da emissão) e 678 consumo indevido (o CT-e
+ * consultado mais de 10 vezes na hora: tentar depois). Qualquer outro (236, 216, 600…) não decide.
+ */
+export const SITUACAO_CTE_POR_CSTAT = Object.freeze({ 100: 'autorizada', 101: 'cancelada', 217: 'inexistente', 731: 'antiga', 678: 'espera' });
+
+/**
+ * O retorno da consulta (retConsSitCTe), no mesmo formato de lerRetornoSituacao. Com o protocolo de autorização e o
+ * evento de cancelamento (110111) registrado com cStat 135, a situação é "cancelada".
+ * @param {string} xml
+ */
+export function lerRetornoSituacaoCte(xml) {
+  const ret = blocos(xml, 'retConsSitCTe')[0]?.corpo ?? '';
+  if (!ret) throw new Error('Retorno da consulta não encontrado (falta retConsSitCTe).');
+  const cStat = Number(tag(ret, 'cStat')) || null;
+  const inf = blocos(ret, 'infProt')[0]?.corpo ?? '';
+  const cancel = blocos(ret, 'procEventoCTe').map((b) => b.corpo)
+    .find((p) => tag(p, 'tpEvento') === '110111' && tag(blocos(p, 'infEvento').at(-1)?.corpo ?? '', 'cStat') === '135');
+  const regCancel = cancel ? (blocos(cancel, 'infEvento').at(-1)?.corpo ?? '') : '';
+  let situacao = SITUACAO_CTE_POR_CSTAT[cStat] || 'erro';
+  if (situacao === 'autorizada' && cancel) situacao = 'cancelada';
+  return {
+    chave: tag(inf, 'chCTe') || null, cStat, motivo: tag(ret, 'xMotivo'), situacao,
+    protocolo: tag(inf, 'nProt') || null, autorizada_em: tag(inf, 'dhRecbto') || null,
+    cancelamento: cancel ? { protocolo: tag(regCancel, 'nProt') || null, registrado_em: tag(regCancel, 'dhRegEvento') || null } : null,
   };
 }

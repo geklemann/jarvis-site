@@ -140,7 +140,9 @@ Windows, o `segredo-sefaz.json` **não é cifrado**: fica só com a permissão d
   notas da empresa citam e que não estão no Jarvis (referenciadas, pagamento antecipado, compra governamental); o Coletor
   consulta cada uma na **SEFAZ autorizadora da UF da chave** (`consSitNFe`, NFeConsultaProtocolo4; até 20 por volta) e
   devolve só a resposta: autorizada, cancelada, denegada ou que não consta. Depois de "consumo indevido" (656) o resto
-  fica para a próxima volta. Diário: [docs/modulos/sefaz-situacao.md](../../docs/modulos/sefaz-situacao.md).
+  fica para a próxima volta. Desde a 2.4.0 (04/12/2026), também as chaves de **CT-e** (57, 67 e 64): `consSitCTe`
+  (CTeConsultaV4) no autorizador do CT-e da UF da chave; depois do "consumo indevido" do CT-e (678), o resto fica para a
+  próxima volta. Diário: [docs/modulos/sefaz-situacao.md](../../docs/modulos/sefaz-situacao.md).
 - O certificado antigo cifrado com RC2 abre sozinho (o Coletor se religa com `--openssl-legacy-provider`).
 
 ## Como saber se está funcionando

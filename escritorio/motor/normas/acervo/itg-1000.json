@@ -1,0 +1,203 @@
+{
+ "codigo": "ITG 1000",
+ "codigoNoTexto": null,
+ "titulo": "Normas aplicáveis e modelos de plano de contas e demonstrações contábeis para microentidade e pequena empresa",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/ITG%201000.pdf",
+  "pagina": null,
+  "arquivo": "ITG_1000.pdf",
+  "sha256": "d8ee81aeae70e900c58cd4d3515a0f08c3cecac67706cf03babe0baadfe43336"
+ },
+ "importadoEm": "2026-12-04",
+ "avisos": [],
+ "versao": "c4b54a951ecc",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "Esta Interpretação compila e esclarece as definições de empresa de grande porte, empresa de médio porte, pequena empresa e microentidade, bem como estabelece o conjunto de normas brasileiras de contabilidade aplicáveis em cada caso, conforme os itens 5 a 10."
+  },
+  {
+   "numero": "2",
+   "secao": null,
+   "texto": "Os modelos sugeridos nos itens 16 a 20 são aplicáveis às entidades qualificadas como pequenas empresas, conforme definido na alínea “c” do item 5."
+  },
+  {
+   "numero": "3",
+   "secao": null,
+   "texto": "Os modelos sugeridos nos itens 21 e 22 são aplicáveis às entidades qualificadas como microentidades, conforme definido na alínea “d” do item 5."
+  },
+  {
+   "numero": "4",
+   "secao": null,
+   "texto": "As pequenas empresas e as microentidades que adotarem a NBC TG 1001 e a NBC TG 1002, respectivamente, bem como esta Interpretação, deverão avaliar as exigências requeridas por outras legislações que lhe sejam aplicáveis."
+  },
+  {
+   "numero": "5",
+   "secao": "Definição do Tipo de Entidade e Normas Aplicáveis",
+   "texto": "Para fins das Normas Brasileiras de Contabilidade, considera-se: a) Empresa de grande porte: a Sociedade de Grande Porte definida nos termos do Parágrafo único do art. 3º da Lei nº 11.638/2007, ou seja, que tenha receita bruta superior a R$ 300.000.000,00 ou ativos superiores a R$ 240.000.000,00 no exercício anterior; b) Empresa de médio porte: a entidade cuja receita bruta do exercício anterior tenha sido superior a R$ 78.000.000,00 e igual ou inferior a R$ 300.000.000,00; c) Pequena Empresa: a entidade cuja receita bruta do exercício anterior tenha sido superior a R$ 4.800.000,00 e igual ou inferior a R$ 78.000.000,00; e d) Microentidade: a entidade cuja receita bruta do exercício anterior tenha sido igual ou inferior a R$ 4.800.000,00."
+  },
+  {
+   "numero": "6",
+   "secao": "Definição do Tipo de Entidade e Normas Aplicáveis",
+   "texto": "As Normas Brasileiras de Contabilidade Completas devem ser adotadas pelas empresas de grande porte e por quaisquer entidades que possuam obrigação pública de prestação de contas, nos termos do item 1.3 da NBC TG 1000."
+  },
+  {
+   "numero": "7",
+   "secao": "Definição do Tipo de Entidade e Normas Aplicáveis",
+   "texto": "A NBC TG 1000 – Contabilidade para Médias Empresas deve ser adotada pelas empresas de médio porte, ressalvada a hipótese de adoção das Normas Brasileiras de Contabilidade Completas."
+  },
+  {
+   "numero": "8",
+   "secao": "Definição do Tipo de Entidade e Normas Aplicáveis",
+   "texto": "A NBC TG 1001 – Contabilidade para Pequenas Empresas deve ser adotada pelas pequenas empresas, ressalvada a hipótese de adoção das normas de que tratam os itens 6 ou 7."
+  },
+  {
+   "numero": "9",
+   "secao": "Definição do Tipo de Entidade e Normas Aplicáveis",
+   "texto": "A NBC TG 1002 – Contabilidade para Microentidades deve ser adotada pelas microentidades, ressalvada a hipótese de adoção das normas de que tratam os itens 6, 7 ou 8."
+  },
+  {
+   "numero": "10",
+   "secao": "Definição do Tipo de Entidade e Normas Aplicáveis",
+   "texto": "A pequena empresa e a microentidade qualificadas como companhia fechada ou sujeitas à tributação com base no lucro real deverão seguir o que determina a Lei nº 6.404/76 e assim aplicar a norma contábil mais adequada."
+  },
+  {
+   "numero": "11",
+   "secao": "Definição do Tipo de Entidade e Normas Aplicáveis",
+   "texto": "Os limites de R$4.800.000,00 e R$78.000.000,00, previstos nas alíneas “b” a “d” do item 5, estão vinculados, respectivamente, ao inciso II do art. 3º da Lei Complementar nº 123/2006 e ao limite do Lucro Presumido de que trata o art. 13 da Lei nº 9.718/1998. Ocorrendo a alteração de tais limites, ela também será considerada para fins de categorização das entidades, independentemente da atualização das NBC TG 1001, NCT TG 1002 e desta Interpretação."
+  },
+  {
+   "numero": "12",
+   "secao": "Carta de Responsabilidade da Administração",
+   "texto": "Os itens 12 a 15 desta Interpretação tratam da Carta de Responsabilidade da Administração, que tem por objetivo definir e estabelecer a obrigatoriedade da existência formal de instrumento legal que evidencie e assegure a responsabilidade da administração na implantação e manutenção dos controles internos, bem como no fornecimento, ao profissional da contabilidade, das informações e documentações completas necessárias à adequada realização da escrituração contábil e à elaboração das demonstrações contábeis anuais."
+  },
+  {
+   "numero": "13",
+   "secao": "Carta de Responsabilidade da Administração",
+   "texto": "Para salvaguardar a sua responsabilidade, o profissional da contabilidade deve obter Carta de Responsabilidade da administração da entidade para a qual presta serviços, podendo, para tanto, seguir o modelo sugerido no Anexo 1 desta Interpretação."
+  },
+  {
+   "numero": "14",
+   "secao": "Carta de Responsabilidade da Administração",
+   "texto": "A Carta de Responsabilidade deve ser obtida ao término de cada exercício social."
+  },
+  {
+   "numero": "15",
+   "secao": "Carta de Responsabilidade da Administração",
+   "texto": "A Carta de Responsabilidade tem por objetivo salvaguardar o profissional da contabilidade no que se refere à sua responsabilidade pela realização da escrituração contábil do período-base encerrado, segregando-a e distinguindo-a das responsabilidades da administração da empresa, sobretudo no que se refere à manutenção dos controles internos e ao acesso às informações."
+  },
+  {
+   "numero": "16",
+   "secao": "Modelos de Demonstrações Contábeis e de Planos de Contas",
+   "texto": "Conforme o item 3.5 da NBC TG 1001, o conjunto completo de demonstrações contábeis de uma entidade de pequeno porte compreende: (a) balanço patrimonial; (b) demonstração do resultado do exercício; (c) demonstração das mutações do patrimônio líquido; (d) demonstração dos fluxos de caixa; e (e) notas explicativas, compreendendo o resumo das políticas contábeis significativas e outras informações explanatórias."
+  },
+  {
+   "numero": "17",
+   "secao": "Modelos de Demonstrações Contábeis e de Planos de Contas",
+   "texto": "Nos anexos abaixo indicados, constam os modelos de demonstrações contábeis que podem ser utilizados pelas pequenas empresas, sem prejuízo da utilização de modelos diferentes, desde que respeitadas as exigências de informação requeridas, para cada demonstração, pela NBC TG 1001: a) Anexo 2: Balanço Patrimonial; b) Anexo 3: Demonstração do Resultado do Exercício; c) Anexo 4: Demonstração das Mutações do Patrimônio Líquido; e d) Anexo 5: Demonstração dos Fluxos de Caixa."
+  },
+  {
+   "numero": "18",
+   "secao": "Modelos de Demonstrações Contábeis e de Planos de Contas",
+   "texto": "Conforme o item 6.2 da NBC TG 1001, na hipótese de as únicas movimentações do patrimônio líquido serem as constantes na conta de lucros ou prejuízos acumulados, a pequena empresa poderá apresentar a Demonstração de Lucros ou Prejuízos Acumulados em substituição à Demonstração das Mutações do Patrimônio Líquido. Neste caso, a pequena empresa poderá utilizar o modelo sugerido no Anexo 10 desta Interpretação, sem prejuízo da utilização de modelos diferentes, desde que respeitadas as exigências de informação requeridas pela NBC TG 1001."
+  },
+  {
+   "numero": "19",
+   "secao": "Modelos de Demonstrações Contábeis e de Planos de Contas",
+   "texto": "O Anexo 6 desta Interpretação apresenta um modelo para as Notas Explicativas a ser adotado pelas pequenas empresas, sem prejuízo da utilização de modelos diferentes, desde que respeitadas as exigências de informação requeridas nos itens 8.1 a 8.6 da NBC TG 1001."
+  },
+  {
+   "numero": "20",
+   "secao": "Modelos de Demonstrações Contábeis e de Planos de Contas",
+   "texto": "O Anexo 7 desta Interpretação apresenta um modelo sugerido de Plano de Contas para as pequenas empresas. No entanto, o contador poderá adotar Plano de Contas diferente, de acordo com o nível de detalhamento desejado para os registros contábeis."
+  },
+  {
+   "numero": "21",
+   "secao": "Modelos de Demonstrações Contábeis e de Planos de Contas",
+   "texto": "Nos anexos abaixo indicados, constam os modelos de demonstrações contábeis que podem ser utilizados pelas microentidades, sem prejuízo da utilização de modelos diferentes, desde que respeitadas as exigências de informação requeridas, para cada demonstração, pela NBC TG 1002: a) Anexo 8: Balanço Patrimonial; b) Anexo 9: Demonstração do Resultado do Exercício; e c) Anexo 10: Demonstração de Lucros ou Prejuízos Acumulados."
+  },
+  {
+   "numero": "22",
+   "secao": "Modelos de Demonstrações Contábeis e de Planos de Contas",
+   "texto": "O Anexo 11 apresenta um modelo sugerido de Plano de Contas para microentidades. No entanto, o contador poderá adotar Plano de Contas diferente, de acordo com o nível de detalhamento desejado para os registros contábeis."
+  },
+  {
+   "numero": "23",
+   "secao": "Modelos de Demonstrações Contábeis e de Planos de Contas",
+   "texto": "As demonstrações contábeis deverão ser assinadas pelo titular ou representante legal da entidade e pelo profissional de contabilidade regularmente habilitado no Conselho Regional de Contabilidade, devendo estar devidamente identificadas, com referência clara à data ou ao exercício a que se referem, à unidade monetária utilizada (reais, milhares ou milhões de reais), bem como ser apresentadas de forma a facilitar sua leitura e seu entendimento.\nVigência\nEsta Norma deve ser aplicada juntamente com a NBC TG 1001 e a NBC TG 1002 nos exercícios sociais iniciados a partir de 1º de janeiro de 2023, permitida a adoção antecipada para o exercício iniciado a partir de 1º de janeiro de 2022.\nBrasília, 15 de dezembro de 2022.\nCONTADOR AÉCIO PRADO DANTAS JÚNIOR Presidente Ata CFC nº 1.093. ANEXO 1\nCARTA DE RESPONSABILIDADE DA ADMINISTRAÇÃO\nLocal e data. À EMPRESA DE SERVIÇOS CONTÁBEIS XYZ CRC nº XX: Endereço: Cidade e Estado CEP\nPrezados Senhores:\nDeclaramos para os devidos fins, como administradores e responsáveis legais da empresa <<DENOMINAÇÃO SOCIAL>>, CNPJ xxxxxxx, que as informações relativas ao período-base <<xx.xx.xx>>, fornecidas a Vossas Senhorias para escrituração e elaboração das demonstrações contábeis, obrigações acessórias, apuração de impostos e arquivos eletrônicos exigidos pela fiscalização federal, estadual, municipal, trabalhista e previdenciária são fidedignas.\nTambém declaramos: (a) que os controles internos adotados pela nossa empresa são de responsabilidade da administração e estão adequados ao tipo de atividade e volume de transações; (b) que não realizamos qualquer tipo de operação que possa ser considerada ilegal, frente à legislação vigente; (c) que todos os documentos que geramos e recebemos de nossos fornecedores estão revestidos de total idoneidade; (d) que os estoques registrados em conta própria foram por nós avaliados, contados e levantados fisicamente e perfazem a realidade do período encerrado em <<ANO-BASE>>; (e) que as informações registradas no sistema de gestão e controle interno, denominado <<SISTEMA EM USO>>, são controladas e validadas com documentação suporte adequada, sendo de nossa inteira responsabilidade todo o conteúdo do banco de dados e arquivos eletrônicos gerados.\nAlém disso, declaramos que não temos conhecimento de quaisquer fatos adicionais ocorridos no período-base que possam afetar as demonstrações contábeis ou que as afetam até a data desta carta ou, ainda, que possam afetar a continuidade das operações da empresa.\nTambém confirmamos que não houve: (a) fraude envolvendo administração ou empregados em cargos de responsabilidade ou confiança; (b) fraude envolvendo terceiros que poderiam ter efeito material nas demonstrações contábeis; ou (c) violação ou possíveis violações de leis, normas ou regulamentos cujos efeitos deveriam ser considerados para divulgação nas demonstrações contábeis, ou mesmo dar origem ao registro de provisão para contingências passivas.\nAtenciosamente,\n......................................... Administrador da Empresa ABC Representante Legal ANEXO 2 BALANÇO PATRIMONIAL SUGERIDO PARA PEQUENA EMPRESA Empresa Modelo Ltda. CNPJ xx.xxx.xxx/xxxx-xx Balanços Patrimoniais em 31/12/x2 e 31/12/x1 (em R$) 20x 20x 20x 20x 2 1 2 1\nAtivo - - Passivo - -\nAtivo Circulante - - Passivo Circulante - -\nDisponibilidades - - Salários e Encargos Sociais - - Caixa Salários e Remunerações a Pagar Bancos Conta Movimento Encargos Sociais a Pagar Aplicações Financeiras Férias e encargos a Pagar\nClientes - - 13º Salário e encargos a Pagar\nContas a Receber Fornecedores - - (-) PECLD Fornecedores Nacionais\nOutros Recebíveis - - Fornecedores Estrangeiros Créditos de Funcionários Contas a Pagar Adiantamento a Fornecedores Aluguéis a Pagar Tributos Retidos na Fonte Adiantamento de Clientes Tributos a Recuperar Outras Contas a Pagar\nTributos a Compensar Empréstimos e Financiamentos CP - -\nEstoques - - Empréstimos e Financiamentos CP Estoques de Mercadorias para Revenda Obrigações Fiscais - - Estoques de Matérias-Primas Retenções a Recolher Estoques de Produtos Acabados Impostos a Pagar Estoques de Produtos em Processos Parcelamentos Fiscais Estoque de Materiais para Consumo Provisões - - Estoque de Materiais para Reposição Provisões Tributárias Despesas do Exercício Seguinte - - Outras Obrigações - - Despesas Antecipadas Lucros a Pagar Mútuo com Partes Relacionadas CP\nAtivo Não Circulante - - Ativo Realizável a Longo Prazo - - Passivo Não Circulante - -\nCréditos de LP Obrigações com Terceiros LP - - Tributos Diferidos Fornecedores LP\nInvestimentos - - Empréstimos e Financiamentos LP\nInvestimentos Societários Obrigações Fiscais - -\nImobilizado - - Parcelamentos Fiscais (LP) Bens Tangíveis Tributos Diferidos Obrigações com Partes Depreciação Acumulada Relacionadas - - Propriedades para Investimento Empréstimos de Sócios Mútuos com Partes Relacionadas Ativo Intangível - - LP Bens Intangíveis\nAmortização Acumulada Patrimônio Líquido - -\nCapital Social - - Capital Social Integralizado\nReservas de Capital - - Adiantamento para Futuro Aumento de Capital\nReservas de Lucro - - Lucros a Distribuir\nLucros ou Prejuízos Acumulados - - Lucros Acumulados Prejuízos Acumulados\nLocal, 31 de dezembro de 20XX.\nNome completo Categoria profissional Nome do Administrador Número do Registro no CRC Administrador Geral da Sociedade Nome da organização contábil (opcional) CPF xxx.xxx.xxx-xx CRC xxxxxxxxx/x-x ANEXO 3\nDEMONSTRAÇÃO DO RESULTADO DO PERÍODO SUGERIDA PARA PEQUENA EMPRESA\nEmpresa Modelo Ltda. CNPJ xx.xxx.xxx/xxxx-xx Demonstração do Resultado dos Exercícios de 20x2 e 20x1 (em R$) De 01/01/20x2 a De 01/01/20x1 a 31/12/20x2 31/12/20x1 Receita Bruta (-) Tributos sobre a receita bruta (-) Devoluções e Vendas Canceladas (-) Descontos Incondicionais (-) Juros de AVP Receita Líquida de Vendas\n(-) Custos - - Custos dos Produtos Vendidos Custo das Mercadorias Vendidas Custos dos Serviços Prestados\nResultado Bruto do Período - -\nDespesas Operacionais - - Despesas com Vendas Despesas Administrativas Outras Receitas/Despesas Operacionais Resultado de Equivalência Patrimonial Resultado antes das Receitas e Despesas Financeiras - -\nResultado Financeiro - - Receitas Financeiras Despesas Financeiras Resultado antes dos Tributos sobre o Lucro - -\nTributos sobre o Lucro - - Despesa com IRPJ e CSLL\nLucro (Prejuízo) Líquido do Período - -\nLocal, 31 de dezembro de 20XX.\nNome completo Categoria profissional Nome do Administrador Administrador Geral da Número do Registro no CRC Sociedade Nome da organização contábil (opcional) CPF xxx.xxx.xxx-xx CRC xxxxxxxxx/x-x ANEXO 4\nDEMONSTRAÇÃO DAS MUTAÇÕES DO PATRIMÔNIO LÍQUIDO SUGERIDA PARA PEQUENA EMPRESA\nEmpresa Modelo Ltda. CNPJ xx.xxx.xxx/xxxx-xx Demonstração das Mutações do Patrimônio Líquido de 20X2 e 20x1 (em R$) Lucro ou Capital Reservas de Reservas de Prejuízo Tot Social Capital Lucro Acumulad al o\nSaldo em 31 de dezembro de 20X0 -\nResultado do Exercício de 20x1 -\nLucros Distribuídos em 20X1 - Ajustes de exercícios anteriores Constituição (ou Reversão) Reservas de Lucros Aumento (ou redução) do capital social\nSaldo em 31 de dezembro de 20x1 - - - - -\nResultado do Exercício de 20x2 -\nLucros Distribuídos em 20X2 - Ajustes de exercícios anteriores Constituição (ou Reversão) Reservas de Lucros\nAumento (ou redução) do capital social\nSaldo em 31 de dezembro de 20x2 - - - - -\nLocal, 31 de dezembro de 20x2\nNome completo Categoria profissional Nome do Administrador Número do Registro no Administrador Geral da CRC Sociedade Nome da organização contábil (opcional) CPF xxx.xxx.xxx-xx CRC xxxxxxxxx/x-x ANEXO 5\nDEMONSTRAÇÃO DOS FLUXOS DE CAIXA SUGERIDA PARA PEQUENA EMPRESA\nEmpresa Modelo Ltda. CNPJ xx.xxx.xxx/xxxx-xx Demonstração dos Fluxos de Caixa de 20x2 e 20x1 (em R$) 20x2 20x1\nFLUXO DE CAIXA DAS ATIVIDADES OPERACIONAIS Lucro (Prejuízo) Líquido do Período (+/-) Ajustes (+) Depreciação/Amortização (+/-) PCLD (+/-) Provisões (+/-) Tributos Diferidos (+/-) Juros sobre Empréstimos Obtidos e Concedidos (+/-) (Lucro) Prejuízo na Venda de Imobilizado\nLucro (Prejuízo) Líquido Ajustado - - Variações ativas e passivas operacionais Clientes Outros Recebíveis Estoques Despesas do Exercício Seguinte Clientes LP Tributos Diferidos Salários e Encargos Sociais Fornecedores Contas a Pagar Obrigações Fiscais Fornecedores LP Parcelamentos Fiscais (LP) Caixa Líquido (Usado) Gerado nas Atividades Operacionais - -\nFLUXO DE CAIXA DAS ATIVIDADES DE INVESTIMENTO Aquisições de Investimentos Societários Aquisições de Imobilizados Aquisições de Intangíveis Venda de Investimentos Societários Venda de Imobilizados Venda de Intangíveis Empréstimos Concedidos Juros recebidos Lucros recebidos Caixa Líquido (Usado) Gerado nas Atividades de Investimento - -\nFLUXO DE CAIXA DAS ATIVIDADES DE FINANCIAMENTO Empréstimos e Financiamentos CP Empréstimos e Financiamentos LP Mútuo com Partes Relacionadas CP Empréstimos de Sócios Mútuos com Partes Relacionadas LP Juros pagos Aporte de Capital Lucros Distribuídos Caixa Líquido Proveniente das Atividades de Financiamento - -\nAumento (Diminuição) Líquido(a) de Caixa e Equivalentes de Caixa - -\nCaixa e Equivalentes de Caixa no Início do Período Caixa e Equivalentes de Caixa ao Fim do Período Local, 31 de dezembro de 20x2.\nNome completo Categoria profissional Nome do Administrador Administrador Geral da Número do Registro no CRC Sociedade Nome da organização contábil (opcional) CPF xxx.xxx.xxx-xx CRC xxxxxxxxx/x-x ANEXO 6"
+  },
+  {
+   "numero": "A6.1",
+   "secao": "DIRETRIZ GERAL PARA ELABORAÇÃO DAS NOTAS EXPLICATIVAS PARA PEQUENA EMPRESA",
+   "texto": "Esta Diretriz trata de questões de divulgação via notas explicativas, não alcançando questões de reconhecimento e de mensuração de ativos, passivos, receitas e despesas; mas é também aplicável na apresentação das demonstrações contábeis."
+  },
+  {
+   "numero": "A6.2",
+   "secao": "DIRETRIZ GERAL PARA ELABORAÇÃO DAS NOTAS EXPLICATIVAS PARA PEQUENA EMPRESA",
+   "texto": "Para fins desta Diretriz, a palavra relevância é tratada como sinônima de materialidade. E uma informação divulgada é relevante/material se for útil para usuários externos à entidade tomarem suas decisões de investimento, crédito e outras; e se sua omissão, distorção ou obscuridade puder influenciar as decisões desses usuários."
+  },
+  {
+   "numero": "A6.3",
+   "secao": "DIRETRIZ GERAL PARA ELABORAÇÃO DAS NOTAS EXPLICATIVAS PARA PEQUENA EMPRESA",
+   "texto": "Todas as informações que possam de fato influenciar investidores, credores e outros usuários externos, e apenas essas, devem ser divulgadas. A divulgação de informações irrelevantes costuma causar o mau efeito de desviar a atenção do usuário, o que contraria frontalmente o objetivo da divulgação fidedigna."
+  },
+  {
+   "numero": "A6.4",
+   "secao": "DIRETRIZ GERAL PARA ELABORAÇÃO DAS NOTAS EXPLICATIVAS PARA PEQUENA EMPRESA",
+   "texto": "A relevância ou a materialidade é baseada não só na magnitude do valor envolvido, mas também na natureza da informação, ou em ambas. Em razão disso, o julgamento sobre a relevância da informação será, praticamente, caso a caso, de responsabilidade da administração da entidade, mas também de observância pelo profissional da contabilidade que assinar as demonstrações."
+  },
+  {
+   "numero": "A6.5",
+   "secao": "DIRETRIZ GERAL PARA ELABORAÇÃO DAS NOTAS EXPLICATIVAS PARA PEQUENA EMPRESA",
+   "texto": "A entidade não precisa e não deve fornecer uma divulgação específica requerida em qualquer seção da NBC TG 1001 se a informação resultante da divulgação não for material/relevante."
+  },
+  {
+   "numero": "A6.6",
+   "secao": "DIRETRIZ GERAL PARA ELABORAÇÃO DAS NOTAS EXPLICATIVAS PARA PEQUENA EMPRESA",
+   "texto": "A entidade deve apresentar separadamente, nas demonstrações contábeis, cada classe material/relevante de itens semelhantes. Se um item não for individualmente material/relevante, deve ser agregado a outros itens, seja nas demonstrações contábeis, seja nas notas explicativas."
+  },
+  {
+   "numero": "A6.7",
+   "secao": "DIRETRIZ GERAL PARA ELABORAÇÃO DAS NOTAS EXPLICATIVAS PARA PEQUENA EMPRESA",
+   "texto": "A primeira nota explicativa deve informar sobre a entidade, seu objeto social, suas principais atividades, sua localização."
+  },
+  {
+   "numero": "A6.8",
+   "secao": "DIRETRIZ GERAL PARA ELABORAÇÃO DAS NOTAS EXPLICATIVAS PARA PEQUENA EMPRESA",
+   "texto": "A segunda nota explicativa deve conter a declaração da administração da entidade de que as demonstrações foram elaboradas conforme a NBC TG 1001 – Contabilidade para Pequenas Empresas, e de que todas as informações relevantes/materiais, e somente estas, estão sendo divulgadas."
+  },
+  {
+   "numero": "A6.9",
+   "secao": "DIRETRIZ GERAL PARA ELABORAÇÃO DAS NOTAS EXPLICATIVAS PARA PEQUENA EMPRESA",
+   "texto": "A ordem das demais notas explicativas deve seguir alguma forma sistemática de apresentação, podendo ser: a) pela sequência das contas apresentadas no balanço, na demonstração do resultado, na demonstração de fluxos de caixa e na demonstração das mutações do patrimônio líquido; b) pela relevância/materialidade decrescente dos itens das demonstrações; ou c) por outra ordem sistemática lógica e utilizada consistentemente ao longo do tempo.\nA ordem pode ser alterada em casos de certeza de melhoria na qualidade da apresentação, com identificação dessa mudança e dos motivos da alteração."
+  },
+  {
+   "numero": "A6.10",
+   "secao": "DIRETRIZ GERAL PARA ELABORAÇÃO DAS NOTAS EXPLICATIVAS PARA PEQUENA EMPRESA",
+   "texto": "É necessário, quando aplicável, haver identificação nos itens das demonstrações contábeis do número da nota explicativa que trata de cada um desses itens (referência cruzada)."
+  },
+  {
+   "numero": "A6.11",
+   "secao": "DIRETRIZ GERAL PARA ELABORAÇÃO DAS NOTAS EXPLICATIVAS PARA PEQUENA EMPRESA",
+   "texto": "Um resumo das políticas e práticas contábeis efetivamente relevantes/materiais, e totalmente específicas da entidade, e somente elas, deve ser apresentado como a terceira nota explicativa ou distribuído junto às notas relativas a cada item relevante/material sujeito a nota."
+  },
+  {
+   "numero": "A6.12",
+   "secao": "DIRETRIZ GERAL PARA ELABORAÇÃO DAS NOTAS EXPLICATIVAS PARA PEQUENA EMPRESA",
+   "texto": "Nas notas explicativas sobre as políticas e práticas contábeis específicas da entidade, não devem ser repetidos os textos dos atos normativos, mas apenas resumidos os aspectos principais relevantes e aplicáveis à entidade."
+  },
+  {
+   "numero": "A6.13",
+   "secao": "DIRETRIZ GERAL PARA ELABORAÇÃO DAS NOTAS EXPLICATIVAS PARA PEQUENA EMPRESA",
+   "texto": "Quando da existência de escolha possível de uma entre duas ou mais políticas contábeis permitidas à entidade e quando de mudança de política/prática contábil, a nota deve esclarecer detalhadamente tais fatos, razões da escolha ou da mudança e consequências junto às demonstrações contábeis."
+  },
+  {
+   "numero": "A6.14",
+   "secao": "DIRETRIZ GERAL PARA ELABORAÇÃO DAS NOTAS EXPLICATIVAS PARA PEQUENA EMPRESA",
+   "texto": "A versão emitida em 2002 da OCPC 07 (R1) – Evidenciação na Divulgação dos Relatórios Contábil-Financeiros de Propósito Geral possui três seções: a) A Orientação propriamente dita, da qual esta Diretriz é um resumo (até item 39); b) Excertos do documento Practice Statement 2 do IASB, com um diagrama a facilitar a definição sobre se uma informação é relevante/material ou não, com diversos exemplos de aplicação dessa metodologia (itens 40 a 46); c) Razões da emissão da Orientação (IN1 a IN 7).\nSugere-se fortemente a leitura dessa OCPC 07 (R1), principalmente o item “b” acima citado. ANEXO 7\nPLANO DE CONTAS SUGERIDO PARA PEQUENA EMPRESA\nCONTA DESCRIÇÃO CLASSE 1 Ativo Sintética"
+  }
+ ]
+}

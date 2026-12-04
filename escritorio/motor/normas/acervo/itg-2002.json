@@ -1,0 +1,187 @@
+{
+ "codigo": "ITG 2002",
+ "codigoNoTexto": null,
+ "titulo": "Entidade sem Finalidade de Lucros",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/ITG2002(R1).pdf",
+  "pagina": null,
+  "arquivo": "ITG2002R1.pdf",
+  "sha256": "d88b3a71ff793ba9234adf85c2bd325d92f7171b10a5aa622ee6dff7edd45469"
+ },
+ "importadoEm": "2026-12-04",
+ "avisos": [],
+ "versao": "c1f6d852caec",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "Esta Interpretação estabelece critérios e procedimentos específicos de avaliação, de reconhecimento das transações e variações patrimoniais, de estruturação das demonstrações contábeis e as informações mínimas a serem divulgadas em notas explicativas de entidade sem finalidade de lucros."
+  },
+  {
+   "numero": "2#anterior",
+   "secao": "Alcance",
+   "texto": "A entidade sem finalidade de lucros pode ser constituída sob a natureza jurídica de fundação de direito privado, associação, organização social, organização religiosa, partido político e entidade sindical.",
+   "anterior": true
+  },
+  {
+   "numero": "2",
+   "secao": "Alcance",
+   "texto": "A entidade sem finalidade de lucros pode ser constituída sob a natureza jurídica de fundação de direito privado, associação, organização social, organização religiosa e entidade sindical. (Alterado pela Revisão NBC 29)"
+  },
+  {
+   "numero": "3#anterior",
+   "secao": "Alcance",
+   "texto": "A entidade sem finalidade de lucros pode exercer atividades, tais como as de assistência social, saúde, educação, técnico-científica, esportiva, religiosa, política, cultural, beneficente, social e outras, administrando pessoas, coisas, fatos e interesses coexistentes, e coordenados em torno de um patrimônio com finalidade comum ou comunitária.",
+   "anterior": true
+  },
+  {
+   "numero": "3",
+   "secao": "Alcance",
+   "texto": "A entidade sem finalidade de lucros pode exercer atividades, tais como as de assistência social, saúde, educação, técnico-científica, esportiva, religiosa, cultural, beneficente, social e outras, administrando pessoas, coisas, fatos e interesses coexistentes, e coordenados em torno de um patrimônio com finalidade comum ou comunitária. (Alterado pela Revisão NBC 29)"
+  },
+  {
+   "numero": "4",
+   "secao": "Alcance",
+   "texto": "Aplicam-se à entidade sem finalidade de lucros os Princípios de Contabilidade e esta Interpretação. Aplica-se também a NBC TG 1000 – Contabilidade para Pequenas e Médias Empresas ou as normas completas (IFRS completas) naqueles aspectos não abordados por esta Interpretação."
+  },
+  {
+   "numero": "5",
+   "secao": "Alcance",
+   "texto": "Não estão abrangidos por esta Interpretação os Conselhos Federais, Regionais e Seccionais de profissões liberais, criados por lei federal, de inscrição compulsória, para o exercício legal da profissão."
+  },
+  {
+   "numero": "6",
+   "secao": "Alcance",
+   "texto": "Esta Interpretação aplica-se às pessoas jurídicas de direito privado sem finalidade de lucros, especialmente entidade imune, isenta de impostos e contribuições para a seguridade social, beneficente de assistência social e atendimento aos Ministérios que, direta ou indiretamente, têm relação com entidades sem finalidade de lucros e, ainda, Receita Federal do Brasil e demais órgãos federais, estaduais e municipais."
+  },
+  {
+   "numero": "7",
+   "secao": "Alcance",
+   "texto": "Esta Interpretação aplica-se também à entidade sindical, seja confederação, central, federação e sindicato; a qualquer associação de classe; às outras denominações que possam ter, abrangendo tanto a patronal como a de trabalhadores."
+  },
+  {
+   "numero": "8#anterior",
+   "secao": "Reconhecimento",
+   "texto": "As receitas e as despesas devem ser reconhecidas, respeitando-se o regime contábil de competência.",
+   "anterior": true
+  },
+  {
+   "numero": "8",
+   "secao": "Reconhecimento",
+   "texto": "As receitas e as despesas devem ser reconhecidas, respeitando-se o princípio da Competência. (Alterado pela ITG 2002 (R1))"
+  },
+  {
+   "numero": "9",
+   "secao": "Reconhecimento",
+   "texto": "As doações e as subvenções recebidas para custeio e investimento devem ser reconhecidas no resultado, observado o disposto na NBC TG 07 – Subvenção e Assistência Governamentais."
+  },
+  {
+   "numero": "9A",
+   "secao": "Reconhecimento",
+   "texto": "Somente as subvenções concedidas em caráter particular se enquadram na NBC TG 07. (Incluído pela ITG 2002 (R1))"
+  },
+  {
+   "numero": "9B",
+   "secao": "Reconhecimento",
+   "texto": "As imunidades tributárias não se enquadram no conceito de subvenções previsto na NBC TG 07, portanto, não devem ser reconhecidas como receita no resultado. (Incluído pela ITG 2002 (R1))"
+  },
+  {
+   "numero": "10",
+   "secao": "Reconhecimento",
+   "texto": "Os registros contábeis devem evidenciar as contas de receitas e despesas, com e sem gratuidade, superávit ou déficit, de forma segregada, identificáveis por tipo de atividade, tais como educação, saúde, assistência social e demais atividades."
+  },
+  {
+   "numero": "11",
+   "secao": "Reconhecimento",
+   "texto": "Enquanto não atendidos os requisitos para reconhecimento no resultado, a contrapartida da subvenção, de contribuição para custeio e investimento, bem como de isenção e incentivo fiscal registrados no ativo, deve ser em conta específica do passivo."
+  },
+  {
+   "numero": "12",
+   "secao": "Reconhecimento",
+   "texto": "As receitas decorrentes de doação, contribuição, convênio, parceria, auxílio e subvenção por meio de convênio, editais, contratos, termos de parceira e outros instrumentos, para aplicação específica, mediante constituição, ou não, de fundos, e as respectivas despesas devem ser registradas em contas próprias, inclusive as patrimoniais, segregadas das demais contas da entidade."
+  },
+  {
+   "numero": "13",
+   "secao": "Reconhecimento",
+   "texto": "Os benefícios concedidos pela entidade sem finalidade de lucros a título de gratuidade devem ser reconhecidos de forma segregada, destacando-se aqueles que devem ser utilizados em prestações de contas nos órgãos governamentais."
+  },
+  {
+   "numero": "14",
+   "secao": "Reconhecimento",
+   "texto": "A entidade sem finalidade de lucros deve constituir provisão em montante suficiente para cobrir as perdas esperadas sobre créditos a receber, com base em estimativa de seus prováveis valores de realização e baixar os valores prescritos, incobráveis e anistiados."
+  },
+  {
+   "numero": "15",
+   "secao": "Reconhecimento",
+   "texto": "O valor do superávit ou déficit deve ser incorporado ao Patrimônio Social. O superávit, ou parte de que tenha restrição para aplicação, deve ser reconhecido em conta específica do Patrimônio Líquido."
+  },
+  {
+   "numero": "16",
+   "secao": "Reconhecimento",
+   "texto": "O benefício concedido como gratuidade por meio da prestação de serviços deve ser reconhecido pelo valor efetivamente praticado."
+  },
+  {
+   "numero": "17",
+   "secao": "Reconhecimento",
+   "texto": "Os registros contábeis devem ser segregados de forma que permitam a apuração das informações para prestação de contas exigidas por entidades governamentais, aportadores, reguladores e usuários em geral."
+  },
+  {
+   "numero": "18",
+   "secao": "Reconhecimento",
+   "texto": "A dotação inicial disponibilizada pelo instituidor/fundador em ativo monetário ou não monetário, no caso das fundações, é considerada doação patrimonial e reconhecida em conta do patrimônio social."
+  },
+  {
+   "numero": "19#anterior",
+   "secao": "Reconhecimento",
+   "texto": "O trabalho voluntário deve ser reconhecido pelo valor justo da prestação do serviço como se tivesse ocorrido o desembolso financeiro.",
+   "anterior": true
+  },
+  {
+   "numero": "19",
+   "secao": "Reconhecimento",
+   "texto": "O trabalho voluntário, inclusive de membros integrantes dos órgãos da administração, no exercício de suas funções, deve ser reconhecido pelo valor justo da prestação do serviço como se tivesse ocorrido o desembolso financeiro. (Alterado pela ITG 2002 (R1))"
+  },
+  {
+   "numero": "20",
+   "secao": "Reconhecimento",
+   "texto": "Aplica-se aos ativos não monetários a Seção 27 da NBC TG 1000, que trata da redução ao valor recuperável de ativos e a NBC TG 01, quando aplicável."
+  },
+  {
+   "numero": "21",
+   "secao": "Reconhecimento",
+   "texto": "Na adoção inicial desta Interpretação e da NBC TG 1000 ou das normas completas (IFRS completas), a entidade pode adotar os procedimentos do custo atribuído (deemed cost) de que trata a ITG 10."
+  },
+  {
+   "numero": "22",
+   "secao": "Demonstrações contábeis",
+   "texto": "As demonstrações contábeis, que devem ser elaboradas pela entidade sem finalidade de lucros, são o Balanço Patrimonial, a Demonstração do Resultado do Período, a Demonstração das Mutações do Patrimônio Líquido, a Demonstração dos Fluxos de Caixa e as Notas Explicativas, conforme previsto na NBC TG 26 ou na Seção 3 da NBC TG 1000, quando aplicável."
+  },
+  {
+   "numero": "23",
+   "secao": "Demonstrações contábeis",
+   "texto": "No Balanço Patrimonial, a denominação da conta Capital deve ser substituída por Patrimônio Social, integrante do grupo Patrimônio Líquido. No Balanço Patrimonial e nas Demonstrações do Resultado do Período, das Mutações do Patrimônio Líquido e dos Fluxos de Caixa, as palavras lucro ou prejuízo devem ser substituídas por superávit ou déficit do período."
+  },
+  {
+   "numero": "24",
+   "secao": "Demonstrações contábeis",
+   "texto": "Na Demonstração do Resultado do Período, devem ser destacadas as informações de gratuidade concedidas e serviços voluntários obtidos, e divulgadas em notas explicativas por tipo de atividade."
+  },
+  {
+   "numero": "25",
+   "secao": "Demonstrações contábeis",
+   "texto": "Na Demonstração dos Fluxos de Caixa, as doações devem ser classificadas nos fluxos das atividades operacionais."
+  },
+  {
+   "numero": "26",
+   "secao": "Contas de compensação",
+   "texto": "Sem prejuízo das informações econômicas divulgadas nas demonstrações contábeis, a entidade pode controlar em conta de compensação transações referentes a isenções, gratuidades e outras informações para a melhor evidenciação contábil."
+  },
+  {
+   "numero": "27",
+   "secao": "Divulgação",
+   "texto": "As demonstrações contábeis devem ser complementadas por notas explicativas que contenham, pelo menos, as seguintes informações: (a) contexto operacional da entidade, incluindo a natureza social e econômica e os objetivos sociais; (b) os critérios de apuração da receita e da despesa, especialmente com gratuidade, doação, subvenção, contribuição e aplicação de recursos; (c) a renúncia fiscal relacionada com a atividade deve ser evidenciada nas demontrações contábeis como se a obrigação devida fosse; (c) relação dos tributos objeto de renúncia fiscal; (Alterada pela ITG 2002 (R1)) (d) as subvenções recebidas pela entidade, a aplicação dos recursos e as responsabilidades decorrentes dessas subvenções; (e) os recursos de aplicação restrita e as responsabilidades decorrentes de tais recursos; (f) os recursos sujeitos a restrição ou vinculação por parte do doador; (g) eventos subsequentes à data do encerramento do exercício que tenham, ou possam vir a ter, efeito relevante sobre a situação financeira e os resultados futuros da entidade; (h) as taxas de juros, as datas de vencimento e as garantias das obrigações em longo prazo; (i) informações sobre os seguros contratados; (j) a entidade educacional de ensino superior deve evidenciar a adequação da receita com a despesa de pessoal, segundo parâmetros estabelecidos pela Lei das Diretrizes e Bases da Educação e sua regulamentação; (k) os critérios e procedimentos do registro contábil de depreciação, amortização e exaustão do ativo imobilizado, devendo ser observado a obrigatoriedade do reconhecimento com base em estimativa de sua vida útil; (l) segregar os atendimentos com recursos próprios dos demais atendimentos realizados pela entidade; (m) todas as gratuidades praticadas devem ser registradas de forma segregada, destacando aquelas que devem ser utilizadas na prestação de contas nos órgãos governamentais, apresentando dados quantitativos, ou seja, valores dos benefícios, número de atendidos, número de atendimentos, número de bolsistas com valores e percentuais representativos; (n) a entidade deve demonstrar, comparativamente, o custo e o valor reconhecido quando este valor não cobrir os custos dos serviços prestados.\nAPÊNDICE A – EXEMPLOS DE DEMONSTRAÇÕES CONTÁBEIS PARA ENTIDADES SEM FINALIDADE DE LUCROS\nApresentam-se exemplos de demonstrações contábeis mencionadas nesta Interpretação, cujo objetivo é auxiliar os preparadores para divulgação das informações contábeis e financeiras das entidades sem finalidade de lucros. A entidade pode alterar e incluir contas para atender às especificidades da entidade, inclusive agregar contas similares para fins de divulgação das demonstrações contábeis, sempre que entender ser necessário. O Apêndice acompanha, mas não faz parte da Interpretação.\nI. BALANÇO PATRIMONIAL\n20x1 20x0 ATIVO Circulante Caixa e Equivalentes de Caixa Caixa Banco C/Movimento – Recursos sem Restrição Banco C/Movimento – Recursos com Restrição Aplicações Financeiras – Recursos sem Restrição Aplicações Financeiras – Recursos com Restrição Créditos a Receber Mensalidades de Terceiros Atendimentos Realizados Adiantamentos a Empregados Adiantamentos a Fornecedores Recursos de Parcerias em Projetos Tributos a Recuperar Despesas Antecipadas Estoques Produtos Próprios para Venda Produtos Doados para Venda Almoxarifado / Material de Expediente\nNão Circulante Realizável a Longo Prazo Aplicações Financeiras – Recursos sem Restrição Aplicações Financeiras – Recursos com Restrição Valores a Receber Investimentos Investimentos Permanentes Imobilizado Bens sem Restrição Bens com Restrição (-) Depreciação Acumulada Intangível Direitos de Uso de Softwares Direitos de Autor e de Marcas (-) Amortização Acumulada 20x1 20x0 PASSIVO + PATRIMÔNIO LÍQUIDO Circulante Fornecedores de bens e serviços Obrigações com Empregados Obrigações Tributárias Empréstimos e Financiamentos a Pagar Recursos de Projetos em Execução Recursos de Convênios em Execução Subvenções e Assistências Governamentais a Realizar Não Circulante Empréstimos e Financiamentos a Pagar Recursos de Projetos em Execução Recursos de Convênios em Execução Subvenções e Assistências Governamentais a Realizar PATRIMÔNIO LÍQUIDO Patrimônio Social Outras Reservas Ajustes de Avaliação Patrimonial Superávit ou Déficit Acumulado\nII. DEMONSTRAÇÃO DO RESULTADO DO PERÍODO\n20x1 20x0 RECEITAS OPERACIONAIS Com Restrição Programa (Atividades) de Educação Programa (Atividades) de Saúde Programa (Atividades) de Assistência Social Programa (Atividades) de Direitos Humanos Programa (Atividades) de Meio Ambiente Outros Programas (Atividades) Gratuidades Trabalho Voluntário Rendimentos Financeiros Sem Restrição Receitas de Serviços Prestados Contribuições e Doações Voluntárias Ganhos na Venda de Bens Rendimentos Financeiros Outros Recursos Recebidos CUSTOS E DESPESAS OPERACIONAIS Com Programas (Atividades) Educação Saúde Assistência Social Direitos Humanos Meio Ambiente Gratuidades Concedidas Trabalho Voluntário RESULTADO BRUTO DESPESAS OPERACIONAIS Administrativas Salários Encargos Sociais Impostos e Taxas Aluguéis Serviços Gerais Manutenção Depreciação e Amortização Perdas Diversas Outras despesas/receitas operacionais\nOPERAÇÕES DESCONTINUADAS (LÍQUIDO) SUPERÁVIT/DÉFICIT DO PERÍODO\nObservações: 1) As despesas administrativas se referem àquelas indiretas ao programa (atividades); 2) As gratuidades e o trabalho voluntário devem ser demonstrados por programa (atividades) em Nota Explicativa."
+  }
+ ]
+}

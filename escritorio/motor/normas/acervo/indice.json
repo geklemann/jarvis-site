@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-04",
+ "atualizado": "2026-12-04",
  "normas": [
   {
    "codigo": "CPC 00",
@@ -754,6 +754,38 @@
    "ficticio": false
   },
   {
+   "codigo": "CTG 2001",
+   "titulo": "Define as formalidades da escrituração contábil em forma digital para fins de atendimento ao Sistema Público de Escrituração Digital – SPED",
+   "arquivo": "ctg-2001.json",
+   "versao": "9c8465608da9",
+   "itens": 24,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/CTG2001(R3).pdf",
+    "pagina": null,
+    "arquivo": "CTG2001R3.pdf",
+    "sha256": "dfa85a8d9c70bc12b533166e2b57672d6cd51d2b7769b66263bff06cb68ad75b"
+   },
+   "importadoEm": "2026-12-04",
+   "ficticio": false
+  },
+  {
+   "codigo": "CTG 2002",
+   "titulo": "Laudo de Avaliação Emitido por Contador",
+   "arquivo": "ctg-2002.json",
+   "versao": "69befb03b0b2",
+   "itens": 38,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/CTG2002.pdf",
+    "pagina": null,
+    "arquivo": "CTG2002.pdf",
+    "sha256": "6f21a51e72ed87f76ba0cd89b14acb8cf54bef611fb66ca70a0f0df2c6dd7873"
+   },
+   "importadoEm": "2026-12-04",
+   "ficticio": false
+  },
+  {
    "codigo": "ICPC 01",
    "titulo": "Contratos de Concessão",
    "arquivo": "icpc-01.json",
@@ -1023,6 +1055,134 @@
     "sha256": "eae9319daf02e6e5e351240d458e29654df48ba98995f555c6ae1fa6f7578b43"
    },
    "importadoEm": "2026-11-04",
+   "ficticio": false
+  },
+  {
+   "codigo": "ITG 1000",
+   "titulo": "Normas aplicáveis e modelos de plano de contas e demonstrações contábeis para microentidade e pequena empresa",
+   "arquivo": "itg-1000.json",
+   "versao": "c4b54a951ecc",
+   "itens": 37,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/ITG%201000.pdf",
+    "pagina": null,
+    "arquivo": "ITG_1000.pdf",
+    "sha256": "d8ee81aeae70e900c58cd4d3515a0f08c3cecac67706cf03babe0baadfe43336"
+   },
+   "importadoEm": "2026-12-04",
+   "ficticio": false
+  },
+  {
+   "codigo": "ITG 2000",
+   "titulo": "Escrituração Contábil",
+   "arquivo": "itg-2000.json",
+   "versao": "056c1220192c",
+   "itens": 36,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/ITG2000(R1).pdf",
+    "pagina": null,
+    "arquivo": "ITG2000R1.pdf",
+    "sha256": "6b4355f83fb74d084248893d4dc3ce78258a624a151dabcaebb801d9a63042e5"
+   },
+   "importadoEm": "2026-12-04",
+   "ficticio": false
+  },
+  {
+   "codigo": "ITG 2001",
+   "titulo": "Entidade Fechada de Previdência Complementar",
+   "arquivo": "itg-2001.json",
+   "versao": "1c1f93113f3a",
+   "itens": 28,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/ITG%202001.pdf",
+    "pagina": null,
+    "arquivo": "ITG_2001.pdf",
+    "sha256": "6770f6709cabd521e4bf032a87b39c7beff7da2bc2770f46b4711e9b1b27926b"
+   },
+   "importadoEm": "2026-12-04",
+   "ficticio": false
+  },
+  {
+   "codigo": "ITG 2002",
+   "titulo": "Entidade sem Finalidade de Lucros",
+   "arquivo": "itg-2002.json",
+   "versao": "c1f6d852caec",
+   "itens": 33,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/ITG2002(R1).pdf",
+    "pagina": null,
+    "arquivo": "ITG2002R1.pdf",
+    "sha256": "d88b3a71ff793ba9234adf85c2bd325d92f7171b10a5aa622ee6dff7edd45469"
+   },
+   "importadoEm": "2026-12-04",
+   "ficticio": false
+  },
+  {
+   "codigo": "ITG 2003",
+   "titulo": "Entidade Desportiva",
+   "arquivo": "itg-2003.json",
+   "versao": "4ab31af6fc73",
+   "itens": 13,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/ITG2003_R2.pdf",
+    "pagina": null,
+    "arquivo": "ITG2003_R2.pdf",
+    "sha256": "bd9b9b30362149351b2bd89fca5ffbbb3ab273320202bbe2d7a51e0844c3ef90"
+   },
+   "importadoEm": "2026-12-04",
+   "ficticio": false
+  },
+  {
+   "codigo": "ITG 2004",
+   "titulo": "Entidade Cooperativa",
+   "arquivo": "itg-2004.json",
+   "versao": "b061c36560ef",
+   "itens": 24,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/ITG2004.pdf",
+    "pagina": null,
+    "arquivo": "ITG2004.pdf",
+    "sha256": "9b1175013acefab9554b1f482e66a655aef29bcf3bc084882660b73614581979"
+   },
+   "importadoEm": "2026-12-04",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TG 1001",
+   "titulo": "Dispõe sobre a Contabilidade para Pequenas Empresas",
+   "arquivo": "nbc-tg-1001.json",
+   "versao": "eb41f82354d2",
+   "itens": 313,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTG1001.pdf",
+    "pagina": null,
+    "arquivo": "NBCTG1001.pdf",
+    "sha256": "6f1b3a9f510837877ef19e4021fb843e89f695839fd6556c80ed65271559f141"
+   },
+   "importadoEm": "2026-12-04",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TG 1002",
+   "titulo": "Dispõe sobre a contabilidade para microentidades",
+   "arquivo": "nbc-tg-1002.json",
+   "versao": "36c0e9a8edec",
+   "itens": 125,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTG1002.pdf",
+    "pagina": null,
+    "arquivo": "NBCTG1002.pdf",
+    "sha256": "22e993c60f44fb4aedeea3a51af2a4a5a8fa3baf440d9e413e0fddcbda9bd335"
+   },
+   "importadoEm": "2026-12-04",
    "ficticio": false
   },
   {

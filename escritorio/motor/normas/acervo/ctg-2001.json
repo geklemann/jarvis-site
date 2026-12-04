@@ -1,0 +1,141 @@
+{
+ "codigo": "CTG 2001",
+ "codigoNoTexto": null,
+ "titulo": "Define as formalidades da escrituração contábil em forma digital para fins de atendimento ao Sistema Público de Escrituração Digital – SPED",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/CTG2001(R3).pdf",
+  "pagina": null,
+  "arquivo": "CTG2001R3.pdf",
+  "sha256": "dfa85a8d9c70bc12b533166e2b57672d6cd51d2b7769b66263bff06cb68ad75b"
+ },
+ "importadoEm": "2026-12-04",
+ "avisos": [],
+ "versao": "9c8465608da9",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "Este Comunicado Técnico (CT) tem por objetivo estabelecer os procedimentos técnicos e demais formalidades a serem observados pelos profissionais de Contabilidade quando da realização da escrituração contábil em forma digital."
+  },
+  {
+   "numero": "2",
+   "secao": "Disposições gerais",
+   "texto": "A escrituração contábil em forma digital deve ser executada em conformidade com os preceitos estabelecidos na Interpretação Técnica Geral (ITG 2000) que trata sobre “Escrituração Contábil”."
+  },
+  {
+   "numero": "3",
+   "secao": "Disposições gerais",
+   "texto": "Este Comunicado Técnico (CT) estabelece o detalhamento dos procedimentos a serem observados na escrituração contábil em forma digital para fins de atendimento ao Sistema Público de Escrituração Digital (SPED)."
+  },
+  {
+   "numero": "4",
+   "secao": "Execução da escrituração contábil",
+   "texto": "Em conformidade com os preceitos estabelecidos na ITG 2000 que trata sobre “Escrituração Contábil”, a escrituração contábil em forma digital deve ser executada da seguinte forma: (a) em idioma e em moeda corrente nacionais; (b) em forma contábil; (c) em ordem cronológica de dia, mês e ano; (d) com ausência de espaços em branco, entrelinhas, borrões, rasuras, emendas ou transportes para as margens; e (e) com base em documentos de origem externa ou interna ou, na sua falta, em elementos que comprovem ou evidenciem fatos contábeis."
+  },
+  {
+   "numero": "5",
+   "secao": "Forma contábil",
+   "texto": "A escrituração ‘em forma contábil’, de que trata a alínea “b” do item anterior, deve conter, no mínimo: (a) data do registro contábil, ou seja, a data em que o fato contábil ocorreu; (b) conta devedora; (c) conta credora; (d) histórico que represente a essência econômica da transação ou o código de histórico padronizado, neste caso baseado em tabela auxiliar inclusa em livro próprio; (e) valor do registro contábil; (f) informação que permita identificar, de forma unívoca, todos os registros que integram um mesmo lançamento contábil."
+  },
+  {
+   "numero": "6",
+   "secao": "Conteúdo do registro contábil",
+   "texto": "O registro contábil deve conter o número de identificação do lançamento relacionado ao respectivo documento de origem externa ou interna ou, na sua falta, em elementos que comprovem ou evidenciem os fatos patrimoniais."
+  },
+  {
+   "numero": "7",
+   "secao": "Lançamento contábil",
+   "texto": "O lançamento contábil deve ter como origem um único fato contábil e conter: (a) um registro a débito e um registro a crédito; ou (b) um registro a débito e vários registros a crédito; ou (c) vários registros a débito e um registro a crédito; ou (d) vários registros a débito e vários registros a crédito, quando relativos ao mesmo fato contábil."
+  },
+  {
+   "numero": "8#anterior",
+   "secao": "Plano de contas",
+   "texto": "O plano de contas, com todas as suas contas sintéticas e analíticas, deve conter, no mínimo, 4 (quatro) níveis e é parte integrante da escrituração contábil da entidade, devendo seguir a estrutura patrimonial prevista nos arts. 177 a 182 da Lei n.º 6.404/76.",
+   "anterior": true
+  },
+  {
+   "numero": "8",
+   "secao": "Plano de contas",
+   "texto": "O plano de contas, com todas as suas contas sintéticas e analíticas, deve conter, no mínimo, 4 (quatro) níveis e é parte integrante da escrituração contábil da entidade, devendo seguir a\nestrutura patrimonial prevista nos artigos de 177 a 182 da Lei n.º 6.404/1976. Na transmissão para o Sistema Público de Escrituração Digital (SPED) do plano de contas, juntamente com os livros Diário e Auxiliares, e documentos da escrituração contábil digital da entidade, devem constar apenas as contas que tenham saldo ou que tiveram movimento no período. (Alterado pelo CTG 2001 (R2))"
+  },
+  {
+   "numero": "9",
+   "secao": "Demonstrações contábeis",
+   "texto": "O Balanço Patrimonial e demais Demonstrações Contábeis de encerramento de exercício devem ser inseridos no Livro Diário, completando-se com as assinaturas digitais da entidade e do contabilista legalmente habilitado com registro ativo em Conselho Regional de Contabilidade."
+  },
+  {
+   "numero": "10",
+   "secao": "Livro diário e livro razão",
+   "texto": "O Livro Diário e o Livro Razão constituem registros permanentes da entidade e, quando escriturados em forma digital, são constituídos de um conjunto único de informações das quais eles se originam."
+  },
+  {
+   "numero": "11#anterior",
+   "secao": "Livro diário e livro razão",
+   "texto": "O Livro Diário, assinado digitalmente pela entidade e pelo contabilista legalmente habilitado, deve ser submetido ao registro público competente.",
+   "anterior": true
+  },
+  {
+   "numero": "11#anterior2",
+   "secao": "Livro diário e livro razão",
+   "texto": "O Livro Diário, assinado digitalmente pela entidade e pelo contabilista legalmente habilitado, quando exigível por legislação específica, deve ser autenticado no registro público ou entidade competente. (Alterado pelo CTG 2001 (R1))",
+   "anterior": true
+  },
+  {
+   "numero": "11",
+   "secao": "Livro diário e livro razão",
+   "texto": "O Livro Diário deve ser autenticado no registro público ou entidade competente, apenas quando for exigível por legislação específica. (Alterado pelo CTG 2001 (R2))"
+  },
+  {
+   "numero": "12",
+   "secao": "Livros de registros auxiliares",
+   "texto": "Os Livros de Registros Auxiliares da escrituração contábil devem obedecer aos preceitos estabelecidos na ITG 2000 que trata sobre “Escrituração Contábil”, bem como os demais procedimentos constantes neste CT, considerando as peculiaridades da sua função."
+  },
+  {
+   "numero": "13",
+   "secao": "Atribuições e responsabilidades",
+   "texto": "A escrituração contábil e a emissão de livros, relatórios, peças, análises, mapas, demonstrativos e demonstrações contábeis são de atribuição e responsabilidade exclusiva de contabilista legalmente habilitado com registro ativo em Conselho Regional de Contabilidade e devem conter certificado e assinatura digital da entidade e do contabilista."
+  },
+  {
+   "numero": "14",
+   "secao": "Armazenamento e guarda dos livros e demonstrações contábeis",
+   "texto": "O contabilista deve tomar as medidas necessárias para que a entidade titular da escrituração armazene, em meio digital, os livros e as demonstrações contábeis mencionados neste CT, devidamente assinados, visando a sua apresentação de forma integral, nos termos estritos das respectivas leis especiais, ou em juízo, quando previsto em lei."
+  },
+  {
+   "numero": "15",
+   "secao": "Substituição do livro diário e livro razão",
+   "texto": "Depois de autenticada pelo SPED, somente pode ser substituída escrituração contábil em forma digital que contenha erros que não possam ser corrigidos por meio da retificação de lançamento contábil extemporâneo, conforme previsto nos itens 31 a 36 da ITG 2000 – Escrituração Contábil. (Incluído pelo CTG 2001 (R3))"
+  },
+  {
+   "numero": "16",
+   "secao": "Substituição do livro diário e livro razão",
+   "texto": "O cancelamento da autenticação e a apresentação da escrituração substituta somente podem ser efetuados mediante apresentação de Termo de Verificação para Fins de Substituição que os justifique, o qual deve integrar a escrituração substituta e conter, além do detalhamento dos erros que motivaram a substituição: (a) a identificação da escrituração substituída; (b) a descrição pormenorizada dos erros; (c) a identificação clara e precisa dos registros que contenham os erros, exceto quando estes decorrerem de outro erro já discriminado; (d) a autorização expressa para acesso do Conselho Federal de Contabilidade a informações pertinentes às modificações; e (e) a descrição dos procedimentos pré-acordados executados pelos auditores independentes mencionados no item 19, alínea (b), quando estes julgarem necessário. (Incluído pelo CTG 2001 (R3))"
+  },
+  {
+   "numero": "17",
+   "secao": "Substituição do livro diário e livro razão",
+   "texto": "A escrituração substituta é de responsabilidade do profissional da contabilidade que a assinou. (Incluído pelo CTG 2001 (R3))"
+  },
+  {
+   "numero": "18",
+   "secao": "Substituição do livro diário e livro razão",
+   "texto": "A manifestação do profissional da contabilidade que não assina a escrituração se restringe às modificações relatadas no item 16, que fazem parte integrante do Termo de Verificação para Fins de Substituição. (Incluído pelo CTG 2001 (R3))"
+  },
+  {
+   "numero": "19",
+   "secao": "Substituição do livro diário e livro razão",
+   "texto": "O Termo de Verificação para Fins de Substituição deve ser assinado: (a) pelo próprio profissional da contabilidade que assina os livros contábeis substitutos; e (b) quando as demonstrações contábeis tenham sido auditadas por auditor independente, pelo próprio profissional da contabilidade que assina os livros contábeis substitutos e também pelo seu auditor independente. (Incluído pelo CTG 2001 (R3))"
+  },
+  {
+   "numero": "20",
+   "secao": "Substituição do livro diário e livro razão",
+   "texto": "Só é admitida a substituição da escrituração contábil em forma digital até o fim do prazo de entrega relativo ao ano-calendário subsequente. (Incluído pelo CTG 2001 (R3))"
+  },
+  {
+   "numero": "21",
+   "secao": "Substituição do livro diário e livro razão",
+   "texto": "São nulas as alterações efetuadas em desacordo com este comunicado ou com o Termo de Verificação para Fins de Substituição. (Incluído pelo CTG 2001 (R3))\nEm razão dessas alterações, as disposições não alteradas deste comunicado são mantidas e a sigla do CTG 2001 (R2), publicado no DOU, Seção 1, de 20/4/2016, passa a ser CTG 2001 (R3).\nAs alterações deste comunicado entram em vigor na data de sua publicação.\nBrasília, 18 de agosto de 2017.\nContador José Martonio Alves Coelho Presidente\nAta CFC n.º 1.032.\nNORMA BRASILEIRA DE CONTABILIDADE – CTG 2001 (R1), DE 5 DE DEZEMBRO DE 2014\nAltera o Comunicado Técnico CTG 2001 que define as formalidades da escrituração contábil em forma digital para fins de atendimento ao Sistema Público de Escrituração Digital (SPED).\nO CONSELHO FEDERAL DE CONTABILIDADE, no exercício de suas atribuições legais e regimentais e com fundamento no disposto na alínea “f” do art. 6º do Decreto-Lei n.º 9.295/46, alterado pela Lei n.º 12.249/10, faz saber que foi aprovada em seu Plenário a alteração da seguinte Norma Brasileira de Contabilidade (NBC):"
+  }
+ ]
+}

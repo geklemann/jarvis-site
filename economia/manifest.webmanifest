@@ -9,7 +9,7 @@
   "display_override": ["standalone", "minimal-ui"],
   "orientation": "any",
   "background_color": "#ffffff",
-  "theme_color": "#3f6b26",
+  "theme_color": "#1d4fd8",
   "lang": "pt-BR",
   "dir": "ltr",
   "categories": ["business", "finance", "education", "news"],

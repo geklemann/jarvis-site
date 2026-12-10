@@ -349,11 +349,13 @@ function Install-Coletor {
   # a pasta dos XML (opcional): a que já estava ligada continua; senão, pergunta uma vez
   if ($anterior -and $anterior.pasta -and (Test-Path -LiteralPath "$($anterior.pasta)")) { $cfg | Add-Member -NotePropertyName pasta -NotePropertyValue "$($anterior.pasta)" -Force }
   elseif (-not $SemPasta -and -not $Simular) {
-    $q = Read-Host 'Quer que o Coletor também vigie uma pasta de XML deste computador? Digite S para escolher (Enter = não)'
+    # 10/12/2026: a SEFAZ não devolve à empresa as NF-e que ela mesma emitiu; as notas de saída só entram por esta pasta.
+    Escrever 'As notas que a empresa EMITE (as de saída) não vêm da SEFAZ: elas entram pela pasta onde o sistema de emissão (ERP) salva os XML.' 'Yellow'
+    $q = Read-Host 'Quer que o Coletor vigie a pasta de XML do seu ERP neste computador? Digite S para escolher (Enter = não)'
     if ("$q".Trim() -match '^[sS]') {
       try {
         Add-Type -AssemblyName System.Windows.Forms
-        $f = New-Object System.Windows.Forms.FolderBrowserDialog; $f.Description = 'Escolha a pasta com os XML das notas (as subpastas entram)'
+        $f = New-Object System.Windows.Forms.FolderBrowserDialog; $f.Description = 'Escolha a pasta onde o ERP salva os XML das notas emitidas (as subpastas entram)'
         if ($f.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) { $cfg | Add-Member -NotePropertyName pasta -NotePropertyValue $f.SelectedPath -Force; Escrever "Pasta dos XML: $($f.SelectedPath)." }
       } catch { Escrever 'Não abriu a janela da pasta: dá para ligar depois (README.md).' 'Yellow' }
     }

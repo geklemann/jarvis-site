@@ -10,8 +10,8 @@
     },
     {
       "caminho": "instalar.ps1",
-      "tamanho": 29316,
-      "sha256": "7ba188aa88ffb7f7fc8d456b18d582c8751eab0e4acbdebf49d93cd12f276740"
+      "tamanho": 29623,
+      "sha256": "0cc729c92108baf948667e9773f97e54a3822d78510edd7b17074904346077ed"
     },
     {
       "caminho": "coletor.mjs",
@@ -25,8 +25,8 @@
     },
     {
       "caminho": "README.md",
-      "tamanho": 17481,
-      "sha256": "236d05b4237f618812b51d8f24da0809a1f99da09cfb0e9bcaf63b87142e022f"
+      "tamanho": 17652,
+      "sha256": "411dd5f06d3078a7c69f4934a3bf8fb2d1314f1e6ab1d6d29e73f82255f1d0e3"
     },
     {
       "caminho": "config.exemplo.json",

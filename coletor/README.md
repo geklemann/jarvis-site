@@ -41,7 +41,8 @@ ode` — nada é instalado no Windows;
      instalador**, guardada cifrada pela DPAPI no `segredo-sefaz.json` (o mesmo do `--certificado`). Sem certificado
      instalado no Windows, ou com a chave marcada como não exportável: abre a janela para escolher o arquivo **.pfx** e
      pede a senha (não aparece na tela). O certificado e a senha **nunca vão para o Jarvis**;
-   - pergunta (opcional) se o Coletor também vigia uma pasta de XML;
+   - pergunta (opcional) se o Coletor também vigia uma pasta de XML: é por ela que entram as **notas de saída** (a
+     SEFAZ não devolve à empresa as NF-e que ela mesma emitiu), então escolha a pasta onde o ERP salva os XML emitidos;
    - roda o diagnóstico e diz em linguagem simples: **"Tudo certo: o Coletor já está buscando as notas da EMPRESA"** (ou
      o que falta corrigir);
    - **várias empresas no mesmo computador** (desde 30/11/2026, versão 2.2.0): cada empresa fica na sua pasta

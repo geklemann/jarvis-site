@@ -23,14 +23,19 @@ export function entraNaLeitura(caminho) {
 }
 export const assinatura = (f) => `${Number(f?.tamanho) || 0}|${Number(f?.modificado) || 0}`;
 
-/** Os arquivos da pasta (com as subpastas): [{ caminho (relativo, com "/"), completo, tamanho, modificado }]. */
-export async function varrer(raiz, { limite = LIMITES.arquivos } = {}) {
+/**
+ * Os arquivos da pasta (com as subpastas): [{ caminho (relativo, com "/"), completo, tamanho, modificado }].
+ * Passou do limite: ficam os MAIS RECENTES (data de modificação), e a lista leva total (quantos a pasta tem). Até a 2.4.0
+ * a leitura parava no 50.000º arquivo na ordem do Windows (pasta por ano/mês: a mais nova por último), então numa pasta de
+ * ERP com anos de XML as notas novas ficavam de fora sem aviso (10/12/2026, as notas de saída da Maral).
+ */
+export async function varrer(raiz, { limite = LIMITES.arquivos, teto = LIMITES.arquivos * 20 } = {}) {
   const out = [];
   async function andar(dir, rel) {
     let itens;
     try { itens = await fs.promises.readdir(dir, { withFileTypes: true }); } catch { return; }
     for (const d of itens) {
-      if (out.length >= limite) return;
+      if (out.length >= teto) return;
       const r = rel ? `${rel}/${d.name}` : d.name;
       const completo = path.join(dir, d.name);
       if (d.isDirectory()) { if (!d.name.startsWith('.')) await andar(completo, r); continue; }
@@ -39,7 +44,10 @@ export async function varrer(raiz, { limite = LIMITES.arquivos } = {}) {
     }
   }
   await andar(raiz, '');
-  return out;
+  if (out.length <= limite) return out;
+  const recentes = out.sort((a, b) => b.modificado - a.modificado || (a.caminho < b.caminho ? -1 : 1)).slice(0, limite);
+  Object.defineProperty(recentes, 'total', { value: out.length, enumerable: false });
+  return recentes;
 }
 
 /** O que mudou: { novos, mudaram, pendentes, iguais, sumiram } (pendentes: os que não foram enviados da outra vez). */

@@ -176,6 +176,10 @@ Windows, o `segredo-sefaz.json` **não é cifrado**: fica só com a permissão d
   Office (`~$…`) e os downloads pela metade (`.crdownload`, `.part`, `.tmp`).
 - Sabe o que mudou pelo tamanho e pela data do arquivo; de cada XML, guarda só o **hash** (SHA-256) e pergunta ao Jarvis
   se ele já tem aquele arquivo antes de mandar (reinstalar o coletor não manda tudo de novo).
+- Pasta com mais de 50.000 arquivos XML/ZIP (a pasta do ERP com anos de notas): desde a 2.4.1 (10/12/2026) ficam os
+  **50.000 mais recentes** pela data do arquivo, e o log e o resumo da volta dizem quantos a pasta tem. Até a 2.4.0 a
+  leitura parava no 50.000º arquivo na ordem do Windows e as subpastas mais novas (2026 depois de 2019…) ficavam de fora sem
+  aviso. Para as notas mais antigas, importe-as em Coletor XML.
 - Manda em lotes de até 50 arquivos e 5 MB. Sem internet, guarda como "pendente" e tenta de novo (30 s, 1 min, 2 min…
   até 30 min). Com o token revogado, para e avisa no log.
 - No Jarvis: a nota emitida ou recebida pela empresa (pelo CNPJ do cadastro) é conferida e o XML fica guardado no Jarvis

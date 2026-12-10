@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import { varrer, mudancas, assinatura, abrir } from './varredura.mjs';
 
-export const VERSAO = '2.4.0';
+export const VERSAO = '2.4.1';
 export const LOTE = Object.freeze({ arquivos: 50, bytes: 5 * 1024 * 1024, hashes: 1000 });
 
 /** O que fazer com a resposta: ok, esperar (rede/servidor/limite), dividir (413), parar (token/acesso) ou descartar (400). */
@@ -44,6 +44,10 @@ export async function umaVolta(cfg, estado, { enviar, ler = (c) => fs.readFileSy
   const base = { computador: cfg.computador || '', versao: VERSAO };
   const lista = await varrer(cfg.pasta);
   r.arquivos = lista.length;
+  if (lista.total > lista.length) {
+    r.total = lista.total;
+    log(`A pasta tem ${lista.total} arquivos XML/ZIP: o Coletor lê só os ${lista.length} mais recentes. Para as notas antigas, aponte uma subpasta (do ano, por exemplo) ou importe em Coletor XML.`);
+  }
   const m = mudancas(estado.arquivos, lista);
   for (const c of m.sumiram) delete estado.arquivos[c];
   const aLer = [...m.novos, ...m.mudaram, ...m.pendentes];
@@ -109,6 +113,7 @@ async function chamar(enviar, corpo) {
 
 export function resumo(r) {
   if (r.parou) return `Parou: ${r.parou.motivo || 'servidor ocupado'}${r.enviados ? ` (${r.enviados} arquivo(s) enviados antes)` : ''}.`;
-  if (!r.lidos) return `Nada novo na pasta (${r.arquivos} arquivo(s)).`;
-  return `${r.lidos} arquivo(s) lido(s), ${r.enviados} XML enviado(s), ${r.conferidas} nota(s) conferida(s)${r.comErro ? `, ${r.comErro} com erro` : ''}${r.ja ? `, ${r.ja} já estavam no Jarvis` : ''}${r.outraEmpresa ? `, ${r.outraEmpresa} de outra empresa` : ''}${r.erros ? `, ${r.erros} com erro de leitura` : ''}.`;
+  const grande = r.total > r.arquivos ? ` A pasta tem ${r.total} arquivos: só os ${r.arquivos} mais recentes entram.` : '';
+  if (!r.lidos) return `Nada novo na pasta (${r.arquivos} arquivo(s)).${grande}`;
+  return `${r.lidos} arquivo(s) lido(s), ${r.enviados} XML enviado(s), ${r.conferidas} nota(s) conferida(s)${r.comErro ? `, ${r.comErro} com erro` : ''}${r.ja ? `, ${r.ja} já estavam no Jarvis` : ''}${r.outraEmpresa ? `, ${r.outraEmpresa} de outra empresa` : ''}${r.erros ? `, ${r.erros} com erro de leitura` : ''}.${grande}`;
 }

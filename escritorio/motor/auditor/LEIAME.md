@@ -38,6 +38,12 @@ CLA-13, com o leitor dos campos a mais em `leitor.js`) e `sistemas.js` (cada reg
 documento; as telas mostram os dois sistemas lado a lado). A conferência da NF-e aceita `{ cnpjEmpresa }` ou `{ papel }`, para
 as mensagens falarem com quem emitiu ou com quem recebeu.
 
+Desde 09/12/2026 (NT 2025.002-RTC v1.61, "imediato"): `regras/nt_v161.js` guarda a data da versão (`V161`, 09/12/2026, o dia
+da leitura: a NT não diz o dia) e `naV161(nota)`, que as regras ajustadas usam pela data de emissão — a UB122-12 na RTC-31 (alerta a conferir, não erro: ver o comentário em
+`regras/anexos.js`), as
+exceções novas da N11-10/N12-110 (ICM-07, ICM-08) e da UB120-20 (RTC-16), o nDPI na W11-10/W16-10 (CAL-11, CAL-08) e a saída
+da UB62a-10 e da UB63-10 (RTC-56). Testes: `testes/aud_nt2025002_v161.test.mjs`.
+
 `motor/auditor_fiscal.js` só reexporta `competencia.js` (`auditar`, `REGRAS`, `NCM_MONOFASICO`), para a tela
 `modulos/fiscal/telas/apur_auditor.js` e os testes que ainda importam de lá.
 

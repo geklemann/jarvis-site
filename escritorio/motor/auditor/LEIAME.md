@@ -43,6 +43,9 @@ da leitura: a NT não diz o dia) e `naV161(nota)`, que as regras ajustadas usam 
 `regras/anexos.js`), as
 exceções novas da N11-10/N12-110 (ICM-07, ICM-08) e da UB120-20 (RTC-16), o nDPI na W11-10/W16-10 (CAL-11, CAL-08) e a saída
 da UB62a-10 e da UB63-10 (RTC-56). Testes: `testes/aud_nt2025002_v161.test.mjs`.
+Desde 10/12/2026 (NT CT-e 2026.005 v1.01, Simples Nacional): o leitor do CT-e lê o `emit/tpRegimeIBSCBS` (`regimeIbsCbs`) e os
+subgrupos `gIBSSN`/`gCBSSN` do `gTribSN` (`ibsCbs.simples.temIbs`/`temCbs`); regras CTE-44 a CTE-47 (`regras/cte.js`, rejeições 1090
+a 1092, 1100 a 1109 e 909, produção em 14/12/2026) e a CBS zero do CRT 2 sem o regime regular na CTE-35.
 
 `motor/auditor_fiscal.js` só reexporta `competencia.js` (`auditar`, `REGRAS`, `NCM_MONOFASICO`), para a tela
 `modulos/fiscal/telas/apur_auditor.js` e os testes que ainda importam de lá.

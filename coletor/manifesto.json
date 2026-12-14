@@ -1,6 +1,6 @@
 {
   "produto": "Coletor Jarvis",
-  "versao": "2.5.0",
+  "versao": "2.5.1",
   "arquivos": [
     {
       "caminho": "Instalar Coletor Jarvis.cmd",
@@ -15,18 +15,18 @@
     },
     {
       "caminho": "coletor.mjs",
-      "tamanho": 21626,
-      "sha256": "ff2861c6d3b01a4cbcd928c11105b8c50fe5c9fbf4f46cd2b4ff04078edce3b5"
+      "tamanho": 22736,
+      "sha256": "0bec162f66d2f48b0038dcdf9f2f2943d46733be789724ce959def215743b750"
     },
     {
       "caminho": "package.json",
       "tamanho": 767,
-      "sha256": "c4e759de7293f37f5998f4473db704df18ace1fb62c571f66990f6daf8ee2451"
+      "sha256": "78ca4ce63fe94882f28d316f7815af7937e95772de61821096c0e864e27ff44e"
     },
     {
       "caminho": "README.md",
-      "tamanho": 21030,
-      "sha256": "11605f49ce08ecbdc92e2e17d0a9471844e8f1ced2b64772e7205a9955a9c9a9"
+      "tamanho": 21396,
+      "sha256": "d9a886d2448e976db234adc7574a869f4161078c8e45b7b3417944414ff9fe03"
     },
     {
       "caminho": "config.exemplo.json",
@@ -56,12 +56,12 @@
     {
       "caminho": "lib/envio.mjs",
       "tamanho": 8810,
-      "sha256": "80bd0578876a00d4d99d6031b35389c220547a43a9101edd48ecbf441073ebed"
+      "sha256": "3143980f08687be8e433e2cb65c27c6b837a91eb5fa20b0478a86ddf194a9f74"
     },
     {
       "caminho": "lib/pastas.mjs",
-      "tamanho": 15200,
-      "sha256": "b82fbaac23e597eb5237137d41e80b67bd603b687c03342441a404d9a30dfc39"
+      "tamanho": 16096,
+      "sha256": "b2607f315c8f8401b60cc19d2e2259176f4fe4fb1af90171721180ded7c3810e"
     },
     {
       "caminho": "lib/sefaz.mjs",

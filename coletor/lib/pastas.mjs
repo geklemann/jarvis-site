@@ -247,3 +247,17 @@ export async function confrontar({ chavesNaPasta, destino, meses = 3, voltas = 5
   }
   return r;
 }
+
+/**
+ * O resumo para a tela do Jarvis (Coletor 2.5.1, ação pasta_resumo): as pastas, quantas notas há nelas, os furos e o
+ * último confronto. Sem o XML e sem as chaves. pastas: [{ caminho, existe }]; confronto: { em, gravados, faltam,
+ * so_resumo, erro } ou null.
+ */
+export function montarResumo({ pastas = [], chaves = new Set(), furos: lista = [], confronto = null } = {}) {
+  return {
+    pastas: pastas.slice(0, 20).map((p) => ({ caminho: String(p.caminho), existe: p.existe !== false })),
+    notas: chaves.size ?? 0,
+    furos: lista.slice(0, 30).map((f) => ({ nome: f.nome, serie: f.serie, cnpj: f.cnpj, de: f.de, ate: f.ate, total: f.total, faltam: f.faltam.slice(0, 20) })),
+    confronto: confronto ? { em: confronto.em || null, gravados: confronto.gravados || 0, faltam: confronto.faltam || 0, so_resumo: confronto.so_resumo || 0, erro: confronto.erro || null } : null,
+  };
+}

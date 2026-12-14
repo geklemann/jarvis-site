@@ -20,7 +20,8 @@
 //                                                      CNPJ), numa linha JSON (o instalador mostra e pergunta uma vez)
 // Desde a 2.5.0: "pastas" (lista: entradas numa, saídas noutra…), "pastas_auto" (procura pastas novas da empresa uma vez
 // por dia), o XML que veio da SEFAZ e não estava nas pastas fica gravado em "<primeira pasta>/Baixados da SEFAZ" e os
-// furos de numeração das notas emitidas vão para o log (lib/pastas.mjs).
+// furos de numeração das notas emitidas vão para o log (lib/pastas.mjs). Desde a 2.5.1 o resumo (pastas, furos e o último
+// confronto) vai também para a tela Ligar uma pasta › Coletor Jarvis (ação pasta_resumo).
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -32,7 +33,7 @@ import { abrirPfx, ErroCertificado, mesmaEmpresa } from './lib/certificado.mjs';
 import { lerSegredo, gravarSegredo } from './lib/segredo.mjs';
 import { umaVoltaSefaz, redeSefaz, estadoVazio, PADROES } from './lib/sefaz.mjs';
 import { diagnostico, textoDiagnostico } from './lib/diagnostico.mjs';
-import { pastasDoConfig, descobrir, salvarDocumentos, textoFuros, confrontar, PASTA_BAIXADOS } from './lib/pastas.mjs';
+import { pastasDoConfig, descobrir, salvarDocumentos, textoFuros, confrontar, montarResumo, PASTA_BAIXADOS } from './lib/pastas.mjs';
 
 const args = process.argv.slice(2);
 const arquivo = path.resolve(args.find((a) => !a.startsWith('--') && /\.json$/i.test(a)) || 'config.json');
@@ -240,12 +241,27 @@ async function voltaConfronto({ agora = false } = {}) {
   depois.confronto_em = new Date().toISOString();
   depois.salvos = [...(depois.salvos || []), ...r.hashes].slice(-20000);
   try { gravarEstadoSefaz(depois); } catch (e) { log(`Confronto: não gravei o estado: ${e.message}`); }
+  depois.confronto = { em: depois.confronto_em, gravados: r.gravados, faltam: r.faltam, so_resumo: r.soResumo, erro: r.parou || null };
+  try { gravarEstadoSefaz(depois); } catch { /* ok */ }
   if (r.parou) { log(`Confronto com o Jarvis: ${r.parou}`); return; }
   const partes = [];
   if (r.gravados) partes.push(`${r.gravados} XML que estavam no Jarvis e faltavam nas pastas foram gravados em ${destino}`);
   if (r.faltam) partes.push(`ainda faltam ${r.faltam} (vêm na próxima volta)`);
   if (r.soResumo) partes.push(`${r.soResumo} NF-e de entrada a SEFAZ listou só com o resumo: o XML completo vem depois da ciência da operação (no Jarvis: Notas da SEFAZ, ou a ciência automática em Empresas e certificados › Captura)`);
   log(`Confronto das pastas com o Jarvis: ${partes.length ? partes.join('; ') : 'nada faltando'}.`);
+}
+
+/** Manda o resumo à tela do Jarvis quando mudou ou de hora em hora (o Jarvis antigo, sem a ação, só não mostra). */
+let resumoEnviado = '', resumoEm = 0;
+async function enviarResumo(furosLista) {
+  const est = lerEstadoSefaz();
+  const resumo = montarResumo({ pastas: pastasDoConfig(cfg, pastaDoConfig), chaves: chavesNaPasta, furos: furosLista, confronto: est.confronto || null });
+  const texto = JSON.stringify(resumo);
+  if (texto === resumoEnviado && Date.now() - resumoEm < 3600_000) return;
+  try {
+    const r = await enviar({ acao: 'pasta_resumo', resumo });
+    if (r.status === 200) { resumoEnviado = texto; resumoEm = Date.now(); }
+  } catch { /* sem rede: vai na próxima volta */ }
 }
 
 let cnpjConhecido = cnpjEmpresa;
@@ -263,6 +279,7 @@ async function voltaPasta() {
     if (f && f !== furosAvisados) log(`Furos de numeração nas notas emitidas (a SEFAZ não devolve as notas de saída: confira no sistema de emissão se foram inutilizadas ou se o XML não foi salvo na pasta): ${f}.`);
     furosAvisados = f;
     if (!r.parou) { try { await voltaConfronto(); } catch (e) { log(`Confronto: ${e.message}`); } }
+    if (!r.parou) await enviarResumo(r.furos || []);
     if (r.parou?.acao === 'parar') { parado = true; log('O coletor parou. Corrija o config.json e ligue de novo.'); if (!args.includes('--uma-vez')) process.exit(1); }
     else if (r.parou) { falhas++; const s = r.parou.segundos || espera(falhas); log(`Nova tentativa em ${s} s.`); setTimeout(() => { rodando = false; voltaPasta(); }, s * 1000); return; }
     else falhas = 0;

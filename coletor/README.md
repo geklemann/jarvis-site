@@ -202,6 +202,10 @@ Windows, o `segredo-sefaz.json` **não é cifrado**: fica só com a permissão d
 
 Comando: `node coletor.mjs --descobrir` mostra as pastas com XML da empresa neste computador (numa linha JSON).
 
+**Na tela do Jarvis** (desde a 2.5.1): em Jarvis Reforma › Ligar uma pasta › Coletor Jarvis, logo abaixo de cada coletor,
+aparecem as pastas vigiadas (e a desconectada), quantas notas há nelas, o último confronto com o Jarvis e os furos de
+numeração das notas emitidas. O Coletor manda esse resumo (sem XML e sem chaves) quando ele muda, e de hora em hora.
+
 ## O que ele faz com cada arquivo da pasta
 - Lê só `.xml` e `.zip` (o ZIP é aberto aqui mesmo, inclusive ZIP dentro de ZIP); pula os ocultos, os temporários do
   Office (`~$…`) e os downloads pela metade (`.crdownload`, `.part`, `.tmp`).

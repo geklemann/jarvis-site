@@ -1,5 +1,5 @@
 export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",tipo:"nfe",entrada:"captura",mostra:"NF-e correta: nenhum apontamento (com o ICMS fora da base do PIS/Cofins)",xml:`<?xml version="1.0" encoding="UTF-8"?>
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
   <NFe>
     <infNFe Id="NFe42261011222333000181550010000071011123456782" versao="4.00">
@@ -81,7 +81,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protNFe>
 </nfeProc>
 `},{id:"aud-amostra-demo-02-com-divergencias",empresa:"emp-demo-1",tipo:"nfe",entrada:"importacao",mostra:"NF-e com 10 erros plantados (chave, CFOP, alíquota, NCM, ICMS, cClassTrib, CBS, total, protocolo)",xml:`<?xml version="1.0" encoding="UTF-8"?>
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->
 <NFe xmlns="http://www.portalfiscal.inf.br/nfe">
   <infNFe Id="NFe42261011222333000181550010000071021876543214" versao="4.00">
     <ide>
@@ -156,7 +156,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </infNFe>
 </NFe>
 `},{id:"aud-amostra-demo-03-simples-sem-ibs-cbs",empresa:"emp-demo-1",tipo:"nfe",entrada:"importacao",mostra:"NF-e emitida pela empresa (Simples) sem IBS/CBS",xml:`<?xml version="1.0" encoding="UTF-8"?>
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
   <NFe>
     <infNFe Id="NFe42261031415926000171550010000071031112233447" versao="4.00">
@@ -434,7 +434,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   <Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#NFS42054072211222333000181000000000000126101234567890"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/><Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>AAAAAAAAAAAAAAAAAAAAAAAAAAA=</DigestValue></Reference></SignedInfo><SignatureValue>AAAA</SignatureValue><KeyInfo><X509Data><X509Certificate>AAAA</X509Certificate></X509Data></KeyInfo></Signature>
 </NFSe>
 `},{id:"aud-gabarito-16",empresa:"emp-demo-1",tipo:"nfe",entrada:"captura",mostra:"CLA-05 e RTC-55",xml:`<?xml version="1.0" encoding="UTF-8"?>\r
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->\r
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->\r
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">\r
   <NFe>\r
     <infNFe Id="NFe42261011222333000181550010000071051123456781" versao="4.00">\r
@@ -516,7 +516,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protNFe>\r
 </nfeProc>\r
 `},{id:"aud-gabarito-37",empresa:"emp-demo-1",tipo:"nfe",entrada:"captura",mostra:"RTC-10, RTC-19 e RTC-31",xml:`<?xml version="1.0" encoding="UTF-8"?>\r
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->\r
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->\r
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">\r
   <NFe>\r
     <infNFe Id="NFe42261011222333000181550010000071061123456789" versao="4.00">\r
@@ -598,7 +598,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protNFe>\r
 </nfeProc>\r
 `},{id:"aud-gabarito-56",empresa:"emp-demo-1",tipo:"nfe",entrada:"captura",mostra:"CAL-08",xml:`<?xml version="1.0" encoding="UTF-8"?>\r
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->\r
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->\r
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">\r
   <NFe>\r
     <infNFe Id="NFe42261011222333000181550010000071071123456786" versao="4.00">\r
@@ -680,7 +680,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protNFe>\r
 </nfeProc>\r
 `},{id:"aud-gabarito-106",empresa:"emp-demo-1",tipo:"nfe",entrada:"captura",mostra:"CAL-07 e RTC-06 (diferença de valor)",xml:`<?xml version="1.0" encoding="UTF-8"?>\r
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->\r
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->\r
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">\r
   <NFe>\r
     <infNFe Id="NFe42261011222333000181550010000071081123456783" versao="4.00">\r
@@ -762,7 +762,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protNFe>\r
 </nfeProc>\r
 `},{id:"aud-gabarito-229",empresa:"emp-demo-1",tipo:"nfe",entrada:"captura",mostra:"ICM-02, ICM-03, CAL-10",xml:`<?xml version="1.0" encoding="UTF-8"?>\r
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->\r
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->\r
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">\r
   <NFe>\r
     <infNFe Id="NFe42261011222333000181550010000071091123456780" versao="4.00">\r
@@ -844,7 +844,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protNFe>\r
 </nfeProc>\r
 `},{id:"aud-gabarito-214",empresa:"emp-demo-1",tipo:"nfe",entrada:"captura",mostra:"CLA-04, CLA-10, RTC-34",xml:`<?xml version="1.0" encoding="UTF-8"?>\r
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->\r
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->\r
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">\r
   <NFe>\r
     <infNFe Id="NFe42261011222333000181550010000071101123456781" versao="4.00">\r
@@ -926,7 +926,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protNFe>\r
 </nfeProc>\r
 `},{id:"aud-gabarito-211",empresa:"emp-demo-8",tipo:"nfe",entrada:"captura",mostra:"ICM-04",xml:`<?xml version="1.0" encoding="UTF-8"?>\r
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->\r
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->\r
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">\r
   <NFe>\r
     <infNFe Id="NFe42261011222333000181550010000071111123456789" versao="4.00">\r
@@ -1008,7 +1008,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protNFe>\r
 </nfeProc>\r
 `},{id:"aud-gabarito-237",empresa:"emp-demo-8",tipo:"nfe",entrada:"captura",mostra:"CAL-07, PIS-02, RTC-06",xml:`<?xml version="1.0" encoding="UTF-8"?>\r
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->\r
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->\r
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">\r
   <NFe>\r
     <infNFe Id="NFe42261011222333000181550010000071121123456786" versao="4.00">\r
@@ -1090,7 +1090,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protNFe>\r
 </nfeProc>\r
 `},{id:"aud-gabarito-122",empresa:"emp-demo-8",tipo:"nfe",entrada:"captura",mostra:"CAL-07, ICM-06, RTC-06",xml:`<?xml version="1.0" encoding="UTF-8"?>\r
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->\r
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->\r
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">\r
   <NFe>\r
     <infNFe Id="NFe42261011222333000181550010000071131123456783" versao="4.00">\r
@@ -1406,7 +1406,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protCTe>\r
 </cteProc>\r
 `},{id:"aud-gabarito-235",empresa:"emp-demo-real",tipo:"nfe",entrada:"captura",mostra:"CAL-07, ICM-05, RTC-06",xml:`<?xml version="1.0" encoding="UTF-8"?>\r
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->\r
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->\r
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">\r
   <NFe>\r
     <infNFe Id="NFe42261011222333000181550010000071151123456788" versao="4.00">\r
@@ -1488,7 +1488,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protNFe>\r
 </nfeProc>\r
 `},{id:"aud-gabarito-252",empresa:"emp-demo-real",tipo:"nfe",entrada:"captura",mostra:"CAL-07, ICM-03, RTC-06",xml:`<?xml version="1.0" encoding="UTF-8"?>\r
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->\r
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->\r
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">\r
   <NFe>\r
     <infNFe Id="NFe42261011222333000181550010000071161123456785" versao="4.00">\r
@@ -1570,7 +1570,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protNFe>\r
 </nfeProc>\r
 `},{id:"aud-gabarito-38",empresa:"emp-demo-real",tipo:"nfe",entrada:"captura",mostra:"RTC-05, RTC-10, RTC-11",xml:`<?xml version="1.0" encoding="UTF-8"?>\r
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->\r
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->\r
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">\r
   <NFe>\r
     <infNFe Id="NFe42261011222333000181550010000071171123456782" versao="4.00">\r
@@ -1652,7 +1652,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protNFe>\r
 </nfeProc>\r
 `},{id:"aud-gabarito-65",empresa:"emp-demo-real",tipo:"nfe",entrada:"captura",mostra:"RTC-01 e RTC-05",xml:`<?xml version="1.0" encoding="UTF-8"?>\r
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->\r
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->\r
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">\r
   <NFe>\r
     <infNFe Id="NFe42261011222333000181550010000071181123456780" versao="4.00">\r
@@ -1843,7 +1843,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protCTe>\r
 </cteProc>\r
 `},{id:"aud-amostra-demo-01-correta-outro-ncm",empresa:"emp-demo-1",tipo:"nfe",entrada:"captura",mostra:"CRZ-01: o mesmo produto do mesmo fornecedor com outro NCM",xml:`<?xml version="1.0" encoding="UTF-8"?>
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
   <NFe>
     <infNFe Id="NFe42261011222333000181550010000071201123456788" versao="4.00">
@@ -1925,7 +1925,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protNFe>
 </nfeProc>
 `},{id:"aud-construida-pis-com-icms",empresa:"emp-demo-1",tipo:"nfe",entrada:"captura",mostra:"PIS-04: o fornecedor não tirou o ICMS da base do PIS e da Cofins (Tema 69 do STF)",xml:`<?xml version="1.0" encoding="UTF-8"?>
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
   <NFe>
     <infNFe Id="NFe42261011222333000181550010000071211123456785" versao="4.00">
@@ -2007,7 +2007,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protNFe>
 </nfeProc>
 `},{id:"aud-construida-icms-st-fci",empresa:"emp-demo-1",tipo:"nfe",entrada:"captura",mostra:"ICM-10, ICM-15, ICM-16 e ICM-17: ST sem a MVA e sem CEST, importado sem FCI e IPI na base do ICMS",xml:`<?xml version="1.0" encoding="UTF-8"?>
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
   <NFe>
     <infNFe Id="NFe42261011222333000181550010000071221123456782" versao="4.00">
@@ -2111,7 +2111,7 @@ export const XML_DEMO=[{id:"aud-amostra-demo-01-correta",empresa:"emp-demo-1",ti
   </protNFe>
 </nfeProc>
 `},{id:"aud-construida-remessa-deson",empresa:"emp-demo-1",tipo:"nfe",entrada:"captura",mostra:"PIS-10 e ICM-13: remessa para conserto com PIS/Cofins e ICMS desonerado sem o motivo (nota emitida)",xml:`<?xml version="1.0" encoding="UTF-8"?>
-<!-- NOTA DE DEMONSTRAÇÃO (fictícia, do CRIVO, ajustada para a demonstração do Jarvis). Sem valor fiscal. -->
+<!-- NOTA DE DEMONSTRAÇÃO (fictícia, para a demonstração do Jarvis). Sem valor fiscal. -->
 <nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
   <NFe>
     <infNFe Id="NFe35261031415926000171550010000071231123456785" versao="4.00">

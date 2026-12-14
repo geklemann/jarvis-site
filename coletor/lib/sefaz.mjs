@@ -17,6 +17,8 @@
 //   4. o XML completo das notas com ciência (consChNFe), dentro da mesma cota;
 //   5. a situação das chaves que o Jarvis Reforma pediu (consSitNFe na SEFAZ autorizadora da UF da chave, 01/12/2026): a
 //      chave citada existe? foi cancelada? As respostas vão ao Jarvis (ação sefaz_situacao); 656 (consumo indevido) para.
+//   6. (2.5.0) o XML completo que chegou e ainda não está nas pastas da empresa é gravado na pasta de baixados
+//      (dep.salvar, lib/pastas.mjs › salvarDocumentos), depois que o Jarvis recebeu: a pasta fica completa.
 // A rede e o Jarvis entram por parâmetro (o teste usa de mentira). Nada do XML nem da senha vai para o log.
 import https from 'node:https';
 import tls from 'node:tls';
@@ -162,7 +164,8 @@ export async function umaVoltaSefaz(cfg, estado, dep) {
   const log = dep.log ?? (() => {});
   const max = Math.max(1, Math.min(60, Number(cfg.max_consultas_hora) || PADROES.maxConsultasHora));
   const base = { computador: cfg.computador || '', versao: cfg.versao || '' };
-  const r = { servicos: [], eventos: 0, baixados: 0, situacoes: 0, parou: null, resumo: '' };
+  const r = { servicos: [], eventos: 0, baixados: 0, situacoes: 0, salvos: 0, parou: null, resumo: '' };
+  const salvar = (docs) => { if (!dep.salvar) return; try { r.salvos += Number(dep.salvar(docs)) || 0; } catch (err) { log(`Não gravei na pasta o XML que veio da SEFAZ: ${err.message}`); } };
 
   // 0) retornos de manifestação que não chegaram ao Jarvis na volta passada
   for (const ev of [...estado.eventos]) {
@@ -231,6 +234,7 @@ export async function umaVoltaSefaz(cfg, estado, dep) {
           for (const p of partirLote(lote)) {
             const x = await chamar(dep.enviar, { ...base, acao: 'sefaz_lote', servico: sv, ambiente: s.ambiente || 'producao', nsu_de: de, ...p });
             if (x.parou) { const err = new Error(x.parou.motivo || 'O Jarvis não recebeu o lote.'); err.parou = x.parou; throw err; }
+            salvar(p.documentos);
             de = Math.max(de, Number(p.ret.ultNSU) || 0);
           }
         },
@@ -251,6 +255,7 @@ export async function umaVoltaSefaz(cfg, estado, dep) {
         if (!documentos.length) continue;
         const x = await chamar(dep.enviar, { ...base, acao: 'sefaz_lote', modo: 'chave', servico: 'nfe', ambiente: s.ambiente || 'producao', ret: { cStat: ret.cStat, motivo: ret.motivo }, documentos });
         if (x.parou) { r.parou = x.parou; break; }
+        salvar(documentos);
         r.baixados++;
       } catch (err) { log(`XML completo de uma nota: ${explicarFalha(err)}`); }
     }
@@ -314,6 +319,7 @@ export function resumoSefaz(r) {
   if (r.eventos) partes.push(`${r.eventos} manifestação(ões) enviada(s)`);
   if (r.situacoes) partes.push(`${r.situacoes} chave(s) consultada(s) na SEFAZ`);
   if (r.baixados) partes.push(`${r.baixados} XML completo(s) baixado(s)`);
+  if (r.salvos) partes.push(`${r.salvos} XML gravado(s) na pasta (não estavam lá)`);
   const txt = partes.length ? `SEFAZ: ${partes.join('; ')}.` : 'SEFAZ: nada a fazer agora.';
   return r.parou ? `${txt} Parou: ${r.parou.motivo || 'o Jarvis não respondeu'}.` : txt;
 }

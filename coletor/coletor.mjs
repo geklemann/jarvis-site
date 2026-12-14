@@ -16,6 +16,11 @@
 //       node coletor.mjs --certificado --pfx=<arquivo> --senha-stdin [--cnpj=<CNPJ>]   o mesmo, sem perguntas (o
 //                                                      instalador de um duplo clique, instalar.ps1; a senha pela entrada)
 //       node coletor.mjs --empresa [config.json]       a empresa e o CNPJ pelo Jarvis, numa linha JSON (o instalador)
+//       node coletor.mjs --descobrir [config.json]     procura neste computador as pastas com XML da empresa (pelo
+//                                                      CNPJ), numa linha JSON (o instalador mostra e pergunta uma vez)
+// Desde a 2.5.0: "pastas" (lista: entradas numa, saídas noutra…), "pastas_auto" (procura pastas novas da empresa uma vez
+// por dia), o XML que veio da SEFAZ e não estava nas pastas fica gravado em "<primeira pasta>/Baixados da SEFAZ" e os
+// furos de numeração das notas emitidas vão para o log (lib/pastas.mjs).
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -27,6 +32,7 @@ import { abrirPfx, ErroCertificado, mesmaEmpresa } from './lib/certificado.mjs';
 import { lerSegredo, gravarSegredo } from './lib/segredo.mjs';
 import { umaVoltaSefaz, redeSefaz, estadoVazio, PADROES } from './lib/sefaz.mjs';
 import { diagnostico, textoDiagnostico } from './lib/diagnostico.mjs';
+import { pastasDoConfig, descobrir, salvarDocumentos, textoFuros, confrontar, PASTA_BAIXADOS } from './lib/pastas.mjs';
 
 const args = process.argv.slice(2);
 const arquivo = path.resolve(args.find((a) => !a.startsWith('--') && /\.json$/i.test(a)) || 'config.json');
@@ -136,10 +142,26 @@ if (args.includes('--empresa')) {
   } catch (e) { console.error(`Sem conexão com o Jarvis: ${e.message}`); process.exit(1); }
 }
 
+const cnpjEmpresa = String(cfg.empresa?.cnpj || '').replace(/\D/g, '');
+/** O CNPJ da empresa: o do config.json (o pacote baixado traz) ou o que o Jarvis diz. */
+async function cnpjDaEmpresa() {
+  if (cnpjEmpresa.length === 14) return cnpjEmpresa;
+  try { const r = await enviar({ acao: 'sefaz_estado' }); return String(r.corpo?.sefaz?.cnpj || '').replace(/\D/g, ''); } catch { return ''; }
+}
+
+if (args.includes('--descobrir')) {
+  const cnpj = await cnpjDaEmpresa();
+  if (cnpj.length !== 14) { console.error('Não sei o CNPJ da empresa: confira o token com "node coletor.mjs --testar".'); process.exit(1); }
+  const achadas = await descobrir(cnpj, { ignorar: [pastaDoConfig] });
+  console.log(JSON.stringify({ cnpj, pastas: achadas.map((a) => ({ caminho: a.caminho, xml: a.xml, recente: a.recente ? new Date(a.recente).toISOString() : null })) }));
+  process.exit(0);
+}
+
 if (args.includes('--testar')) {
   try {
     const r = await enviar({ acao: 'testar' });
-    if (r.status === 200) log(`Tudo certo: coletor "${r.corpo.coletor}" da empresa ${r.corpo.empresa}.${cfg.pasta ? ` Pasta: ${path.resolve(pastaDoConfig, cfg.pasta)}` : ''}${sefazCfg ? ` SEFAZ: ${fs.existsSync(arqSegredo) ? 'certificado apontado' : 'falta apontar o certificado (node coletor.mjs --certificado)'}.` : ''}`);
+    const ps = pastasDoConfig(cfg, pastaDoConfig);
+    if (r.status === 200) log(`Tudo certo: coletor "${r.corpo.coletor}" da empresa ${r.corpo.empresa}.${ps.length ? ` Pasta(s): ${ps.map((p) => `${p.caminho}${p.existe ? '' : ' (NÃO EXISTE)'}`).join('; ')}` : ''}${sefazCfg ? ` SEFAZ: ${fs.existsSync(arqSegredo) ? 'certificado apontado' : 'falta apontar o certificado (node coletor.mjs --certificado)'}.` : ''}`);
     else log(`O Jarvis respondeu ${r.status}: ${r.corpo?.error || 'erro'}`);
     process.exit(r.status === 200 ? 0 : 1);
   } catch (e) { log(`Sem conexão com o Jarvis: ${e.message}`); process.exit(1); }
@@ -156,27 +178,91 @@ if (args.includes('--diagnostico')) {
   process.exit(passos.some((p) => p.ok === false) ? 1 : 0);
 }
 
-// ── o modo PASTA ──
-let pasta = null;
-if (cfg.pasta) {
-  pasta = path.resolve(pastaDoConfig, cfg.pasta);
-  if (!fs.existsSync(pasta) || !fs.statSync(pasta).isDirectory()) { console.error(`config.json: a pasta "${pasta}" não existe. Troque "pasta" pela pasta onde ficam os XML (ou tire a linha, se for usar só a SEFAZ).`); process.exit(1); }
+// ── o modo PASTA (uma ou várias pastas) ──
+// todas as pastas do config.json entram na volta (a desconectada, um disco de rede, volta sozinha e a ordem no estado não
+// muda); a que não existe só fica vazia até voltar
+let pastas = [];
+const existentes = () => pastasDoConfig(cfg, pastaDoConfig).filter((x) => x.existe).map((x) => x.caminho);
+function lerPastas({ avisar = true } = {}) {
+  const todas = pastasDoConfig(cfg, pastaDoConfig);
+  if (avisar) for (const p of todas.filter((x) => !x.existe)) log(`A pasta "${p.caminho}" do config.json não existe (ou está desconectada): fica de fora até voltar.`);
+  pastas = todas.map((x) => x.caminho);
+  return todas;
 }
-if (!pasta && !sefazCfg) { console.error('config.json: ligue a pasta ("pasta") ou a SEFAZ ("sefaz": { "ligado": true }).'); process.exit(1); }
+const configuradas = lerPastas();
+const pastasAuto = cfg.pastas_auto === true;
+if (configuradas.length && !configuradas.some((p) => p.existe) && !sefazCfg && !pastasAuto) { console.error(`config.json: nenhuma das pastas existe (${configuradas.map((p) => p.caminho).join('; ')}). Troque "pastas" pelas pastas onde ficam os XML (ou ligue a SEFAZ).`); process.exit(1); }
+if (!configuradas.length && !sefazCfg && !pastasAuto) { console.error('config.json: ligue as pastas ("pastas": ["C:\\XML\\Entradas", "C:\\XML\\Saidas"]) ou a SEFAZ ("sefaz": { "ligado": true }).'); process.exit(1); }
 religarSePreciso();
 const estadoArq = path.resolve(pastaDoConfig, cfg.estado || './estado-coletor.json');
 const minutos = intervalo(cfg.intervalo_min);
 const minutosSefaz = intervalo(sefazCfg?.intervalo_min ?? PADROES.intervaloMin);
 
+// o que já está nas pastas (chaves das notas, do estado) e o que o próprio Coletor gravou lá vindo da SEFAZ
+let chavesNaPasta = new Set(Object.values(lerEstado(estadoArq).arquivos).flatMap((a) => a.chaves || []));
+let furosAvisados = '';
+
+/** Onde gravar o XML que veio da SEFAZ: "sefaz.salvar_em" (false desliga) ou "<primeira pasta>/Baixados da SEFAZ". */
+function pastaDeBaixados() {
+  if (sefazCfg?.salvar_em === false) return null;
+  if (sefazCfg?.salvar_em) return path.resolve(pastaDoConfig, String(sefazCfg.salvar_em));
+  const [primeira] = existentes();
+  return primeira ? path.join(primeira, PASTA_BAIXADOS) : path.join(pastaDoConfig, PASTA_BAIXADOS);
+}
+
+/** Procura pastas novas da empresa neste computador e acrescenta no config.json ("pastas_auto": true). */
+async function procurarPastasNovas() {
+  const cnpj = await cnpjDaEmpresa();
+  if (cnpj.length !== 14) return;
+  const achadas = await descobrir(cnpj, { ignorar: [pastaDoConfig, ...pastas] });
+  const dentro = (c, p) => { const a = path.resolve(c).toLowerCase(), b = path.resolve(p).toLowerCase(); return a === b || a.startsWith(b + path.sep) || b.startsWith(a + path.sep); };
+  const novas = achadas.map((a) => a.caminho).filter((c) => !pastas.some((p) => dentro(c, p)));
+  if (!novas.length) return;
+  cfg.pastas = [...pastasDoConfig(cfg, pastaDoConfig).map((p) => p.caminho), ...novas];
+  delete cfg.pasta;
+  try { fs.writeFileSync(arquivo, `${JSON.stringify(cfg, null, 2)}\n`); } catch (e) { log(`Achei pastas novas, mas não consegui gravar o config.json: ${e.message}`); }
+  lerPastas({ avisar: false });
+  log(`Pastas novas com XML da empresa, ligadas sozinhas: ${novas.join('; ')}.`);
+}
+
+/**
+ * O confronto (de "confronto_horas" em "confronto_horas", padrão 6; 0 desliga): o que o Jarvis tem (da SEFAZ, do ADN, de
+ * arquivo ou da API) e as pastas não têm vai para a pasta de baixados. "confronto_meses" (padrão 3) é o período.
+ */
+const horasConfronto = Number(cfg.confronto_horas ?? 6);
+async function voltaConfronto({ agora = false } = {}) {
+  const destino = pastaDeBaixados();
+  if (!(horasConfronto > 0) || !destino || !existentes().length || parado) return;
+  const est = lerEstadoSefaz();
+  if (!agora && est.confronto_em && Date.now() - Date.parse(est.confronto_em) < horasConfronto * 3600_000) return;
+  const r = await confrontar({ chavesNaPasta, destino, meses: Number(cfg.confronto_meses) || 3 }, { enviar });
+  const depois = lerEstadoSefaz();
+  depois.confronto_em = new Date().toISOString();
+  depois.salvos = [...(depois.salvos || []), ...r.hashes].slice(-20000);
+  try { gravarEstadoSefaz(depois); } catch (e) { log(`Confronto: não gravei o estado: ${e.message}`); }
+  if (r.parou) { log(`Confronto com o Jarvis: ${r.parou}`); return; }
+  const partes = [];
+  if (r.gravados) partes.push(`${r.gravados} XML que estavam no Jarvis e faltavam nas pastas foram gravados em ${destino}`);
+  if (r.faltam) partes.push(`ainda faltam ${r.faltam} (vêm na próxima volta)`);
+  if (r.soResumo) partes.push(`${r.soResumo} NF-e de entrada a SEFAZ listou só com o resumo: o XML completo vem depois da ciência da operação (no Jarvis: Notas da SEFAZ, ou a ciência automática em Empresas e certificados › Captura)`);
+  log(`Confronto das pastas com o Jarvis: ${partes.length ? partes.join('; ') : 'nada faltando'}.`);
+}
+
+let cnpjConhecido = cnpjEmpresa;
 let falhas = 0, rodando = false, parado = false;
 async function voltaPasta() {
-  if (!pasta || rodando || parado) return;
+  if (!pastas.length || rodando || parado) return;
   rodando = true;
   const estado = lerEstado(estadoArq);
   try {
-    const r = await umaVolta({ pasta, computador }, estado, { enviar, log });
+    const r = await umaVolta({ pastas, computador, cnpj: cnpjConhecido, salvos: lerEstadoSefaz().salvos || [] }, estado, { enviar, log });
     gravarEstado(estadoArq, estado);
+    if (r.chaves) chavesNaPasta = r.chaves;
     log(r.resumo);
+    const f = r.furos?.length ? textoFuros(r.furos) : '';
+    if (f && f !== furosAvisados) log(`Furos de numeração nas notas emitidas (a SEFAZ não devolve as notas de saída: confira no sistema de emissão se foram inutilizadas ou se o XML não foi salvo na pasta): ${f}.`);
+    furosAvisados = f;
+    if (!r.parou) { try { await voltaConfronto(); } catch (e) { log(`Confronto: ${e.message}`); } }
     if (r.parou?.acao === 'parar') { parado = true; log('O coletor parou. Corrija o config.json e ligue de novo.'); if (!args.includes('--uma-vez')) process.exit(1); }
     else if (r.parou) { falhas++; const s = r.parou.segundos || espera(falhas); log(`Nova tentativa em ${s} s.`); setTimeout(() => { rodando = false; voltaPasta(); }, s * 1000); return; }
     else falhas = 0;
@@ -190,17 +276,31 @@ async function voltaSefaz() {
   rodandoSefaz = true;
   const estado = lerEstadoSefaz();
   try {
-    const r = await umaVoltaSefaz({ computador, versao: VERSAO, max_consultas_hora: sefazCfg.max_consultas_hora }, estado, { enviar, certificado: () => { certAberto = null; return certificado(); }, abrirRede, log });
+    const destino = pastaDeBaixados();
+    const salvar = destino ? (docs) => {
+      const s = salvarDocumentos(destino, docs, chavesNaPasta);
+      estado.salvos = [...(estado.salvos || []), ...s.salvos.map((x) => x.hash)].slice(-20000);
+      return s.salvos.length;
+    } : null;
+    const r = await umaVoltaSefaz({ computador, versao: VERSAO, max_consultas_hora: sefazCfg.max_consultas_hora }, estado, { enviar, certificado: () => { certAberto = null; return certificado(); }, abrirRede, log, salvar });
     log(r.resumo);
     if (r.parou?.acao === 'parar') { parado = true; log('O coletor parou (token). Corrija o config.json e ligue de novo.'); }
   } catch (e) { log(`SEFAZ: erro na volta: ${e.message}`); }
+  // o confronto pode ter gravado o estado no meio desta volta: junta os XML gravados na pasta e a hora dele
+  const atual = lerEstadoSefaz();
+  estado.salvos = [...new Set([...(atual.salvos || []), ...(estado.salvos || [])])].slice(-20000);
+  if (atual.confronto_em && !(estado.confronto_em >= atual.confronto_em)) estado.confronto_em = atual.confronto_em;
   try { gravarEstadoSefaz(estado); } catch (e) { log(`SEFAZ: não gravei o estado: ${e.message}`); }
   rodandoSefaz = false;
 }
 
-log(`Coletor Jarvis ${VERSAO} ligado (${computador}):${pasta ? ` pasta ${pasta}, de ${minutos} em ${minutos} minuto(s);` : ''}${sefazCfg ? ` SEFAZ de ${minutosSefaz} em ${minutosSefaz} minuto(s) (a espera da SEFAZ e a frequência da empresa no Jarvis valem).` : ''}`);
+log(`Coletor Jarvis ${VERSAO} ligado (${computador}):${pastas.length ? ` ${pastas.length > 1 ? `pastas ${pastas.join('; ')}` : `pasta ${pastas[0]}`}, de ${minutos} em ${minutos} minuto(s);` : ''}${pastasAuto ? ' procura pastas novas da empresa uma vez por dia;' : ''}${sefazCfg ? ` SEFAZ de ${minutosSefaz} em ${minutosSefaz} minuto(s) (a espera da SEFAZ e a frequência da empresa no Jarvis valem).` : ''}`);
+// o config.json antigo não traz o CNPJ (os furos de numeração precisam dele): pergunta ao Jarvis uma vez
+if (cnpjConhecido.length !== 14 && (pastas.length || pastasAuto)) cnpjConhecido = await cnpjDaEmpresa();
+if (pastasAuto && !args.includes('--uma-vez')) { try { await procurarPastasNovas(); } catch (e) { log(`Procurar pastas: ${e.message}`); } }
 await voltaPasta();
 await voltaSefaz();
 if (args.includes('--uma-vez')) process.exit(parado ? 1 : 0);
-if (pasta) setInterval(() => { voltaPasta(); }, minutos * 60000);
+if (pastas.length || pastasAuto) setInterval(() => { voltaPasta(); }, minutos * 60000);
+if (pastasAuto) setInterval(() => { procurarPastasNovas().catch((e) => log(`Procurar pastas: ${e.message}`)); }, 24 * 3600_000);
 if (sefazCfg) setInterval(() => { voltaSefaz(); }, minutosSefaz * 60000);

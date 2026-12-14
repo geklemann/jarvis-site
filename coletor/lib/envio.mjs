@@ -5,8 +5,9 @@
 // próxima volta (o que não foi aceito fica "pendente"); com o token revogado, para e avisa. Nada do XML vai para o log.
 import fs from 'node:fs';
 import { varrer, mudancas, assinatura, abrir } from './varredura.mjs';
+import { chaveDoArquivo, notaDoXml, furos } from './pastas.mjs';
 
-export const VERSAO = '2.4.1';
+export const VERSAO = '2.5.0';
 export const LOTE = Object.freeze({ arquivos: 50, bytes: 5 * 1024 * 1024, hashes: 1000 });
 
 /** O que fazer com a resposta: ok, esperar (rede/servidor/limite), dividir (413), parar (token/acesso) ou descartar (400). */
@@ -36,38 +37,52 @@ export function montarLotes(itens, { arquivos = LOTE.arquivos, bytes = LOTE.byte
 }
 
 /**
- * Uma volta do coletor. cfg: { pasta, computador }; estado: lerEstado(); enviar(corpo) → { status, corpo } (ou lança sem
- * rede); ler(caminho) → Buffer. Volta { lidos, novos, enviados, ja, erros, conferidas, parou, resumo } e muda o estado.
+ * Uma volta do coletor. cfg: { pastas: [caminho] (ou o pasta antigo), computador, cnpj (para os furos de numeração),
+ * salvos: Set de hashes que o próprio Coletor gravou na pasta (vieram da SEFAZ: não vão de novo) }; estado: lerEstado();
+ * enviar(corpo) → { status, corpo } (ou lança sem rede); ler(caminho) → Buffer. Volta { lidos, novos, enviados, ja, erros,
+ * conferidas, chaves (Set das notas que estão nas pastas), furos, parou, resumo } e muda o estado.
  */
 export async function umaVolta(cfg, estado, { enviar, ler = (c) => fs.readFileSync(c), log = () => {} } = {}) {
   const r = { arquivos: 0, lidos: 0, xml: 0, enviados: 0, ja: 0, erros: 0, conferidas: 0, comErro: 0, outraEmpresa: 0, parou: null };
   const base = { computador: cfg.computador || '', versao: VERSAO };
-  const lista = await varrer(cfg.pasta);
-  r.arquivos = lista.length;
-  if (lista.total > lista.length) {
-    r.total = lista.total;
-    log(`A pasta tem ${lista.total} arquivos XML/ZIP: o Coletor lê só os ${lista.length} mais recentes. Para as notas antigas, aponte uma subpasta (do ano, por exemplo) ou importe em Coletor XML.`);
+  const pastas = [].concat(cfg.pastas ?? cfg.pasta ?? []).filter(Boolean);
+  for (const h of cfg.salvos || []) estado.enviados.add(h);
+  const lista = [];
+  let todos = 0;
+  for (const [i, pasta] of pastas.entries()) {
+    const daPasta = await varrer(pasta);
+    for (const f of daPasta) lista.push({ ...f, caminho: chaveDoArquivo(i, pastas.length, f.caminho) });
+    todos += daPasta.total ?? daPasta.length;
+    if (daPasta.total > daPasta.length) {
+      log(`A pasta ${pasta} tem ${daPasta.total} arquivos XML/ZIP: o Coletor lê só os ${daPasta.length} mais recentes. Para as notas antigas, aponte uma subpasta (do ano, por exemplo) ou importe em Coletor XML.`);
+    }
   }
+  r.arquivos = lista.length;
+  if (todos > lista.length) r.total = todos;
   const m = mudancas(estado.arquivos, lista);
   for (const c of m.sumiram) delete estado.arquivos[c];
-  const aLer = [...m.novos, ...m.mudaram, ...m.pendentes];
+  // até a 2.4 o estado não guardava as chaves das notas: o arquivo já lido é aberto uma vez de novo (sem mandar nada)
+  const semChaves = m.iguais.filter((f) => !Array.isArray(estado.arquivos[f.caminho]?.chaves));
+  const aLer = [...m.novos, ...m.mudaram, ...m.pendentes, ...semChaves];
   // 1) abrir (o ZIP aqui mesmo) e juntar os XML que ainda não foram enviados
   const itens = [];
   const porArquivo = new Map();
   for (const f of aLer) {
     r.lidos++;
     let bytes;
-    try { bytes = ler(f.completo); } catch (e) { r.erros++; log(`Não deu para abrir ${f.caminho}: ${e.code || e.message}`); estado.arquivos[f.caminho] = { assinatura: assinatura(f), situacao: 'erro' }; continue; }
+    try { bytes = ler(f.completo); } catch (e) { r.erros++; log(`Não deu para abrir ${f.caminho}: ${e.code || e.message}`); estado.arquivos[f.caminho] = { assinatura: assinatura(f), situacao: 'erro', chaves: [] }; continue; }
     const abertos = abrir(f.caminho, bytes);
-    const hashes = [];
+    const hashes = [], chaves = [];
     for (const a of abertos) {
       if (a.erro) { r.erros++; log(`${a.nome}: ${a.erro}`); continue; }
       r.xml++;
       hashes.push(a.hash);
+      const nota = notaDoXml(a.texto);
+      if (nota && !chaves.includes(nota.chave)) chaves.push(nota.chave);
       if (estado.enviados.has(a.hash)) { r.ja++; continue; }
       if (!itens.some((x) => x.hash === a.hash)) itens.push({ nome: a.nome.slice(0, 200), hash: a.hash, xml: a.texto });
     }
-    porArquivo.set(f.caminho, { f, hashes });
+    porArquivo.set(f.caminho, { f, hashes, chaves });
   }
   // 2) o Jarvis já tem algum? (outro coletor, a reinstalação do programa)
   const conhecidos = new Set();
@@ -93,7 +108,10 @@ export async function umaVolta(cfg, estado, { enviar, ler = (c) => fs.readFileSy
     r.outraEmpresa += Number(res.corpo?.outra_empresa) || 0;
   }
   // 4) o estado de cada arquivo: lido (tudo enviado) ou pendente (tenta na próxima volta)
-  for (const [c, { f, hashes }] of porArquivo) estado.arquivos[c] = { assinatura: assinatura(f), situacao: hashes.every((h) => estado.enviados.has(h)) ? 'lido' : 'pendente' };
+  for (const [c, { f, hashes, chaves }] of porArquivo) estado.arquivos[c] = { assinatura: assinatura(f), situacao: hashes.every((h) => estado.enviados.has(h)) ? 'lido' : 'pendente', chaves };
+  // as notas que estão nas pastas (o modo SEFAZ não grava de novo o que já está aqui) e os furos das notas emitidas
+  r.chaves = new Set(Object.values(estado.arquivos).flatMap((a) => a.chaves || []));
+  r.furos = cfg.cnpj ? furos(r.chaves, cfg.cnpj) : [];
   // 5) sem nada para mandar, um "testar" mantém o último contato em dia na tela
   if (!itens.length && !r.parou) { const t = await chamar(enviar, { ...base, acao: 'testar' }); if (t.parou) r.parou = t.parou; }
   estado.ultima = new Date().toISOString();

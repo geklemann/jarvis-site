@@ -316,6 +316,16 @@ function Stop-Coletor {
   } catch { }
 }
 
+<# A janela para escolher uma pasta de XML: o caminho, ou nada. #>
+function Select-PastaXml {
+  try {
+    Add-Type -AssemblyName System.Windows.Forms
+    $f = New-Object System.Windows.Forms.FolderBrowserDialog; $f.Description = 'Escolha a pasta onde ficam os XML das notas (as subpastas entram)'
+    if ($f.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) { return $f.SelectedPath }
+  } catch { Escrever 'Não abriu a janela da pasta: dá para ligar depois (README.md).' 'Yellow' }
+  return $null
+}
+
 # ───────────────────────── os três modos ─────────────────────────
 function Install-Coletor {
   Escrever 'Coletor Jarvis: instalação' 'Cyan'
@@ -346,20 +356,42 @@ function Install-Coletor {
     Escrever "Token aceito: empresa $($empresa.nome) (CNPJ $($empresa.cnpj))." 'Green'
   }
 
-  # a pasta dos XML (opcional): a que já estava ligada continua; senão, pergunta uma vez
-  if ($anterior -and $anterior.pasta -and (Test-Path -LiteralPath "$($anterior.pasta)")) { $cfg | Add-Member -NotePropertyName pasta -NotePropertyValue "$($anterior.pasta)" -Force }
+  # as pastas dos XML (2.5.0): as que já estavam ligadas continuam; senão o Coletor PROCURA neste computador as pastas com
+  # XML desta empresa (pelo CNPJ) e pergunta uma vez (Enter = usar). As notas de saída só entram por elas: a SEFAZ não
+  # devolve à empresa as NF-e que ela mesma emitiu (10/12/2026).
+  $jaLigadas = @(@($anterior.pastas) + @($anterior.pasta) | Where-Object { $_ -and (Test-Path -LiteralPath "$_") } | ForEach-Object { "$_" } | Select-Object -Unique)
+  if ($jaLigadas.Count) {
+    $cfg | Add-Member -NotePropertyName pastas -NotePropertyValue $jaLigadas -Force
+    $cfg | Add-Member -NotePropertyName pastas_auto -NotePropertyValue ([bool]$anterior.pastas_auto) -Force
+    Escrever "Pastas dos XML (mantidas): $($jaLigadas -join '; ')."
+  }
   elseif (-not $SemPasta -and -not $Simular) {
-    # 10/12/2026: a SEFAZ não devolve à empresa as NF-e que ela mesma emitiu; as notas de saída só entram por esta pasta.
-    Escrever 'As notas que a empresa EMITE (as de saída) não vêm da SEFAZ: elas entram pela pasta onde o sistema de emissão (ERP) salva os XML.' 'Yellow'
-    $q = Read-Host 'Quer que o Coletor vigie a pasta de XML do seu ERP neste computador? Digite S para escolher (Enter = não)'
-    if ("$q".Trim() -match '^[sS]') {
-      try {
-        Add-Type -AssemblyName System.Windows.Forms
-        $f = New-Object System.Windows.Forms.FolderBrowserDialog; $f.Description = 'Escolha a pasta onde o ERP salva os XML das notas emitidas (as subpastas entram)'
-        if ($f.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) { $cfg | Add-Member -NotePropertyName pasta -NotePropertyValue $f.SelectedPath -Force; Escrever "Pasta dos XML: $($f.SelectedPath)." }
-      } catch { Escrever 'Não abriu a janela da pasta: dá para ligar depois (README.md).' 'Yellow' }
+    Escrever 'As notas que a empresa EMITE (as de saída) não vêm da SEFAZ: elas entram pelas pastas onde o sistema de emissão (ERP) salva os XML.' 'Yellow'
+    Escrever 'Procurando neste computador as pastas com XML desta empresa (pode levar até 2 minutos)...'
+    Write-Config $cfg $cfgArq
+    $achadas = @()
+    $d = Invoke-Node @((Join-Path $Destino 'coletor.mjs'), '--descobrir', $cfgArq)
+    try { $o = ($d.Linhas | Where-Object { $_ -like '{*' } | Select-Object -Last 1) | ConvertFrom-Json; $achadas = @($o.pastas | ForEach-Object { "$($_.caminho)" } | Where-Object { $_ }) } catch { }
+    $escolhidas = @()
+    if ($achadas.Count) {
+      Escrever 'Achei XML desta empresa nestas pastas (as subpastas entram):' 'Green'
+      $i = 0; foreach ($p in $achadas) { $i++; Escrever "  $i) $p" }
+      $q = Read-Host 'Enter = usar estas pastas; N = nenhuma; E = usar estas e escolher mais uma'
+      if ("$q".Trim() -match '^[nN]') { $escolhidas = @() }
+      elseif ("$q".Trim() -match '^[eE]') { $escolhidas = @($achadas + @(Select-PastaXml) | Where-Object { $_ } | Select-Object -Unique) }
+      else { $escolhidas = $achadas }
+    } else {
+      $q = Read-Host 'Não achei XML desta empresa neste computador. Quer escolher a pasta do ERP? Digite S para escolher (Enter = não)'
+      if ("$q".Trim() -match '^[sS]') { $escolhidas = @(Select-PastaXml | Where-Object { $_ }) }
+    }
+    if ($escolhidas.Count) {
+      $cfg | Add-Member -NotePropertyName pastas -NotePropertyValue $escolhidas -Force
+      # o Coletor procura sozinho, uma vez por dia, pasta nova com XML desta empresa (o ERP que muda de pasta no ano novo)
+      $cfg | Add-Member -NotePropertyName pastas_auto -NotePropertyValue $true -Force
+      Escrever "Pastas dos XML: $($escolhidas -join '; '). O Coletor também procura pastas novas desta empresa uma vez por dia." 'Green'
     }
   }
+  if ($cfg.PSObject.Properties['pasta']) { $cfg.PSObject.Properties.Remove('pasta') }
   Write-Config $cfg $cfgArq
   Set-SoEsteUsuario $cfgArq
 

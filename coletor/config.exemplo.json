@@ -1,7 +1,11 @@
 {
   "url": "https://SEU-PROJETO.supabase.co/functions/v1/reforma-coletor",
   "token": "jvc_COLE_AQUI_O_TOKEN_DO_COLETOR",
-  "pasta": "C:\\XML",
+  "pastas": [
+    "C:\\XML\\Entradas",
+    "C:\\XML\\Saidas"
+  ],
+  "pastas_auto": true,
   "intervalo_min": 10,
   "computador": "",
   "estado": "./estado-coletor.json",

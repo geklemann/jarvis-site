@@ -41,8 +41,10 @@ ode` — nada é instalado no Windows;
      instalador**, guardada cifrada pela DPAPI no `segredo-sefaz.json` (o mesmo do `--certificado`). Sem certificado
      instalado no Windows, ou com a chave marcada como não exportável: abre a janela para escolher o arquivo **.pfx** e
      pede a senha (não aparece na tela). O certificado e a senha **nunca vão para o Jarvis**;
-   - pergunta (opcional) se o Coletor também vigia uma pasta de XML: é por ela que entram as **notas de saída** (a
-     SEFAZ não devolve à empresa as NF-e que ela mesma emitiu), então escolha a pasta onde o ERP salva os XML emitidos;
+   - **procura sozinho as pastas com XML da empresa** neste computador (pelo CNPJ, na pasta do usuário e nos discos;
+     até 2 minutos), mostra o que achou e pergunta uma vez: **Enter** usa essas pastas, **N** nenhuma, **E** usa essas e
+     abre a janela para escolher mais uma. É pelas pastas que entram as **notas de saída** (a SEFAZ não devolve à
+     empresa as NF-e que ela mesma emitiu). Reinstalar mantém as pastas que já estavam ligadas (desde a 2.5.0);
    - roda o diagnóstico e diz em linguagem simples: **"Tudo certo: o Coletor já está buscando as notas da EMPRESA"** (ou
      o que falta corrigir);
    - **várias empresas no mesmo computador** (desde 30/11/2026, versão 2.2.0): cada empresa fica na sua pasta
@@ -103,7 +105,7 @@ tarefa nem atalho; é o que `testes/coletor_instalador.test.mjs` roda).
 | `sefaz.max_consultas_hora` | No máximo quantas consultas à SEFAZ por hora, por serviço (padrão 20) |
 | `sefaz.cadeia` | (raro) Um arquivo `.pem` com a cadeia pública do servidor da SEFAZ, se o diagnóstico disser que este computador não reconheceu o certificado do servidor |
 | `sefaz.segredo` / `sefaz.estado` | Onde ficam o certificado cifrado e o estado da busca (padrão `./segredo-sefaz.json` e `./estado-sefaz.json`) |
-| `pasta` | A pasta dos XML (as subpastas entram). Opcional se a SEFAZ estiver ligada |
+| `pastas` | As pastas dos XML (lista; as subpastas entram). Opcional se a SEFAZ estiver ligada. O `pasta` (uma só) das versões anteriores continua valendo |
 | `intervalo_min` | De quantos em quantos minutos olhar a pasta (padrão 10; de 1 a 1440) |
 | `computador` | O nome que aparece no Jarvis (vazio = o nome do computador) |
 | `estado` | Onde o coletor anota o que já leu da pasta (padrão `./estado-coletor.json`; sem o conteúdo das notas) |
@@ -170,6 +172,35 @@ Windows, o `segredo-sefaz.json` **não é cifrado**: fica só com a permissão d
 | `Situação das chaves: a SEFAZ (…) acusou consumo indevido (656)` | Normal: as chaves que faltam vão na próxima volta |
 | `a SEFAZ acusou consumo indevido (656)` | Normal: consulta antes de 1 hora sem documento novo; o Coletor espera sozinho |
 | `O certificado usa criptografia antiga (RC2)` | Normal: o Coletor se religa com o `--openssl-legacy-provider` |
+
+## Várias pastas e o Coletor que se completa sozinho (desde a 2.5.0, 14/12/2026)
+- **`pastas`**: uma lista (por exemplo, as entradas numa pasta e as saídas noutra, ou duas pastas de ERP); as subpastas
+  entram. O `pasta` das versões anteriores continua valendo. A pasta que estiver desconectada (um disco de rede) fica de
+  fora até voltar, sem atrapalhar as outras. Não precisa separar entrada de saída: o Jarvis separa pelo CNPJ.
+- **`pastas_auto`**: `true` faz o Coletor procurar, ao ligar e depois uma vez por dia, pasta nova com XML da empresa (o
+  ERP que passou a salvar noutro lugar) e acrescentá-la sozinho no `config.json` (o log diz qual).
+- **Baixados da SEFAZ**: o XML completo que chega da SEFAZ e ainda não está em nenhuma pasta é gravado em
+  `<primeira pasta>\Baixados da SEFAZ\AAAA-MM\` (ou em `sefaz.salvar_em`; `"salvar_em": false` desliga). O que já está
+  numa pasta não é gravado de novo, e o que o Coletor gravou não volta para o Jarvis.
+- **O confronto** (de 6 em 6 horas, `confronto_horas`; 0 desliga): o Coletor manda ao Jarvis as chaves das notas que estão
+  nas pastas (dos últimos 3 meses, `confronto_meses`) e o Jarvis devolve o XML completo que ele tem e as pastas não (o que
+  veio da SEFAZ, da NFS-e do portal nacional, de um arquivo ou da API), que vai para a pasta de baixados. As NF-e de
+  entrada que a SEFAZ listou **só com o resumo** aparecem no log: o XML completo delas só vem depois da **ciência da
+  operação**, que continua sendo decisão da empresa (o clique em Notas da SEFAZ ou a ciência automática em Empresas e
+  certificados › Captura).
+- **Furos de numeração**: com as chaves das notas EMITIDAS pela empresa que estão nas pastas (por CNPJ, modelo e série,
+  nos 12 meses mais recentes), o log aponta os números que faltam. A SEFAZ não devolve as notas de saída: o furo é a nota
+  que o ERP não salvou na pasta, uma inutilização ou uma nota que não chegou a ser emitida. Confira no sistema de emissão.
+
+| Campo | O que é |
+|---|---|
+| `pastas` | As pastas dos XML (lista; as subpastas entram) |
+| `pastas_auto` | Procura pastas novas da empresa uma vez por dia (o instalador liga quando você aceita as pastas achadas) |
+| `sefaz.salvar_em` | Onde gravar o XML que veio da SEFAZ e faltava nas pastas (padrão `<primeira pasta>\Baixados da SEFAZ`; `false` desliga) |
+| `confronto_horas` | De quantas em quantas horas confrontar as pastas com o Jarvis (padrão 6; 0 desliga) |
+| `confronto_meses` | Quantos meses o confronto olha (padrão 3) |
+
+Comando: `node coletor.mjs --descobrir` mostra as pastas com XML da empresa neste computador (numa linha JSON).
 
 ## O que ele faz com cada arquivo da pasta
 - Lê só `.xml` e `.zip` (o ZIP é aberto aqui mesmo, inclusive ZIP dentro de ZIP); pula os ocultos, os temporários do

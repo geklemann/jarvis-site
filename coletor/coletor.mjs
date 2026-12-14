@@ -33,7 +33,7 @@ import { abrirPfx, ErroCertificado, mesmaEmpresa } from './lib/certificado.mjs';
 import { lerSegredo, gravarSegredo } from './lib/segredo.mjs';
 import { umaVoltaSefaz, redeSefaz, estadoVazio, PADROES } from './lib/sefaz.mjs';
 import { diagnostico, textoDiagnostico } from './lib/diagnostico.mjs';
-import { pastasDoConfig, descobrir, salvarDocumentos, textoFuros, confrontar, montarResumo, PASTA_BAIXADOS } from './lib/pastas.mjs';
+import { pastasDoConfig, pastasNovas, descobrir, salvarDocumentos, textoFuros, confrontar, montarResumo, PASTA_BAIXADOS } from './lib/pastas.mjs';
 
 const args = process.argv.slice(2);
 const arquivo = path.resolve(args.find((a) => !a.startsWith('--') && /\.json$/i.test(a)) || 'config.json');
@@ -153,8 +153,12 @@ async function cnpjDaEmpresa() {
 if (args.includes('--descobrir')) {
   const cnpj = await cnpjDaEmpresa();
   if (cnpj.length !== 14) { console.error('Não sei o CNPJ da empresa: confira o token com "node coletor.mjs --testar".'); process.exit(1); }
-  const achadas = await descobrir(cnpj, { ignorar: [pastaDoConfig] });
-  console.log(JSON.stringify({ cnpj, pastas: achadas.map((a) => ({ caminho: a.caminho, xml: a.xml, recente: a.recente ? new Date(a.recente).toISOString() : null })) }));
+  // só as pastas novas: as que já estão no config.json (a reinstalação) ficam de fora da procura e da resposta
+  const ligadas = pastasDoConfig(cfg, pastaDoConfig).map((p) => p.caminho);
+  const todas = await descobrir(cnpj, { ignorar: [pastaDoConfig, ...ligadas] });
+  const novas = new Set(pastasNovas(todas, ligadas));
+  const achadas = todas.filter((a) => novas.has(a.caminho));
+  console.log(JSON.stringify({ cnpj, ligadas, pastas: achadas.map((a) => ({ caminho: a.caminho, xml: a.xml, recente: a.recente ? new Date(a.recente).toISOString() : null })) }));
   process.exit(0);
 }
 
@@ -216,8 +220,7 @@ async function procurarPastasNovas() {
   const cnpj = await cnpjDaEmpresa();
   if (cnpj.length !== 14) return;
   const achadas = await descobrir(cnpj, { ignorar: [pastaDoConfig, ...pastas] });
-  const dentro = (c, p) => { const a = path.resolve(c).toLowerCase(), b = path.resolve(p).toLowerCase(); return a === b || a.startsWith(b + path.sep) || b.startsWith(a + path.sep); };
-  const novas = achadas.map((a) => a.caminho).filter((c) => !pastas.some((p) => dentro(c, p)));
+  const novas = pastasNovas(achadas, pastas);
   if (!novas.length) return;
   cfg.pastas = [...pastasDoConfig(cfg, pastaDoConfig).map((p) => p.caminho), ...novas];
   delete cfg.pasta;

@@ -356,39 +356,51 @@ function Install-Coletor {
     Escrever "Token aceito: empresa $($empresa.nome) (CNPJ $($empresa.cnpj))." 'Green'
   }
 
-  # as pastas dos XML (2.5.0): as que já estavam ligadas continuam; senão o Coletor PROCURA neste computador as pastas com
-  # XML desta empresa (pelo CNPJ) e pergunta uma vez (Enter = usar). As notas de saída só entram por elas: a SEFAZ não
-  # devolve à empresa as NF-e que ela mesma emitiu (10/12/2026).
+  # as pastas dos XML (2.5.0): o Coletor PROCURA neste computador as pastas com XML desta empresa (pelo CNPJ) e pergunta
+  # uma vez (Enter = usar). As notas de saída só entram por elas: a SEFAZ não devolve à empresa as NF-e que ela mesma
+  # emitiu (10/12/2026). Na reinstalação (desde 14/12/2026) as pastas que já estavam ligadas continuam e a procura
+  # acontece do mesmo jeito: o "--descobrir" devolve só as pastas NOVAS, e a pergunta é se acrescenta.
   $jaLigadas = @(@($anterior.pastas) + @($anterior.pasta) | Where-Object { $_ -and (Test-Path -LiteralPath "$_") } | ForEach-Object { "$_" } | Select-Object -Unique)
   if ($jaLigadas.Count) {
     $cfg | Add-Member -NotePropertyName pastas -NotePropertyValue $jaLigadas -Force
     $cfg | Add-Member -NotePropertyName pastas_auto -NotePropertyValue ([bool]$anterior.pastas_auto) -Force
     Escrever "Pastas dos XML (mantidas): $($jaLigadas -join '; ')."
   }
-  elseif (-not $SemPasta -and -not $Simular) {
-    Escrever 'As notas que a empresa EMITE (as de saída) não vêm da SEFAZ: elas entram pelas pastas onde o sistema de emissão (ERP) salva os XML.' 'Yellow'
-    Escrever 'Procurando neste computador as pastas com XML desta empresa (pode levar até 2 minutos)...'
+  if (-not $SemPasta -and -not $Simular) {
+    if (-not $jaLigadas.Count) { Escrever 'As notas que a empresa EMITE (as de saída) não vêm da SEFAZ: elas entram pelas pastas onde o sistema de emissão (ERP) salva os XML.' 'Yellow' }
+    if ($jaLigadas.Count) { Escrever 'Procurando neste computador pastas NOVAS com XML desta empresa (pode levar até 2 minutos)...' }
+    else { Escrever 'Procurando neste computador as pastas com XML desta empresa (pode levar até 2 minutos)...' }
+    if ($cfg.PSObject.Properties['pasta']) { $cfg.PSObject.Properties.Remove('pasta') }
     Write-Config $cfg $cfgArq
     $achadas = @()
     $d = Invoke-Node @((Join-Path $Destino 'coletor.mjs'), '--descobrir', $cfgArq)
     try { $o = ($d.Linhas | Where-Object { $_ -like '{*' } | Select-Object -Last 1) | ConvertFrom-Json; $achadas = @($o.pastas | ForEach-Object { "$($_.caminho)" } | Where-Object { $_ }) } catch { }
     $escolhidas = @()
+    $recusou = $false
     if ($achadas.Count) {
-      Escrever 'Achei XML desta empresa nestas pastas (as subpastas entram):' 'Green'
+      if ($jaLigadas.Count) {
+        Escrever 'Achei XML desta empresa também nestas pastas, que ainda não estavam ligadas (as subpastas entram):' 'Green'
+      } else { Escrever 'Achei XML desta empresa nestas pastas (as subpastas entram):' 'Green' }
       $i = 0; foreach ($p in $achadas) { $i++; Escrever "  $i) $p" }
-      $q = Read-Host 'Enter = usar estas pastas; N = nenhuma; E = usar estas e escolher mais uma'
-      if ("$q".Trim() -match '^[nN]') { $escolhidas = @() }
+      $acao = if ($jaLigadas.Count) { 'acrescentar estas pastas' } else { 'usar estas pastas' }
+      $q = Read-Host "Enter = $acao; N = nenhuma; E = $acao e escolher mais uma"
+      if ("$q".Trim() -match '^[nN]') { $escolhidas = @(); $recusou = $true }
       elseif ("$q".Trim() -match '^[eE]') { $escolhidas = @($achadas + @(Select-PastaXml) | Where-Object { $_ } | Select-Object -Unique) }
       else { $escolhidas = $achadas }
+    } elseif ($jaLigadas.Count) {
+      $q = Read-Host 'Não achei pastas novas com XML desta empresa. Quer ligar mais uma pasta (a das notas de saída, por exemplo)? Digite S para escolher (Enter = não)'
+      if ("$q".Trim() -match '^[sS]') { $escolhidas = @(Select-PastaXml | Where-Object { $_ }) }
     } else {
       $q = Read-Host 'Não achei XML desta empresa neste computador. Quer escolher a pasta do ERP? Digite S para escolher (Enter = não)'
       if ("$q".Trim() -match '^[sS]') { $escolhidas = @(Select-PastaXml | Where-Object { $_ }) }
     }
-    if ($escolhidas.Count) {
-      $cfg | Add-Member -NotePropertyName pastas -NotePropertyValue $escolhidas -Force
-      # o Coletor procura sozinho, uma vez por dia, pasta nova com XML desta empresa (o ERP que muda de pasta no ano novo)
-      $cfg | Add-Member -NotePropertyName pastas_auto -NotePropertyValue $true -Force
-      Escrever "Pastas dos XML: $($escolhidas -join '; '). O Coletor também procura pastas novas desta empresa uma vez por dia." 'Green'
+    $todas = @(@($jaLigadas) + @($escolhidas) | Where-Object { $_ } | Select-Object -Unique)
+    if ($todas.Count) {
+      $cfg | Add-Member -NotePropertyName pastas -NotePropertyValue $todas -Force
+      # o Coletor procura sozinho, uma vez por dia, pasta nova com XML desta empresa (o ERP que muda de pasta no ano novo);
+      # só fica desligado quando a pessoa disse N às pastas achadas
+      if (-not $recusou) { $cfg | Add-Member -NotePropertyName pastas_auto -NotePropertyValue $true -Force }
+      if ($escolhidas.Count) { Escrever "Pastas dos XML: $($todas -join '; '). O Coletor também procura pastas novas desta empresa uma vez por dia." 'Green' }
     }
   }
   if ($cfg.PSObject.Properties['pasta']) { $cfg.PSObject.Properties.Remove('pasta') }

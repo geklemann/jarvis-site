@@ -10,13 +10,13 @@
     },
     {
       "caminho": "instalar.ps1",
-      "tamanho": 31576,
-      "sha256": "be193b1aa1d4b0c4a2eab7237f4755004a3d2a000d0e9456338d8853f68623b9"
+      "tamanho": 32778,
+      "sha256": "b0ba37d8bdbc3843ebf92df6debbea05f962368bf8861341ddf21fe024c7ac09"
     },
     {
       "caminho": "coletor.mjs",
-      "tamanho": 22736,
-      "sha256": "0bec162f66d2f48b0038dcdf9f2f2943d46733be789724ce959def215743b750"
+      "tamanho": 22842,
+      "sha256": "3442b13e9c45f65a1770c21b8e51a60af1b3e545f9e78ec0b55ae1cf18a2d9c2"
     },
     {
       "caminho": "package.json",
@@ -25,8 +25,8 @@
     },
     {
       "caminho": "README.md",
-      "tamanho": 21396,
-      "sha256": "d9a886d2448e976db234adc7574a869f4161078c8e45b7b3417944414ff9fe03"
+      "tamanho": 21543,
+      "sha256": "250b7573100a5f2b0efdeb3d9d6b61e4166de9c6a32424b68d26a515fa42da77"
     },
     {
       "caminho": "config.exemplo.json",
@@ -60,8 +60,8 @@
     },
     {
       "caminho": "lib/pastas.mjs",
-      "tamanho": 16096,
-      "sha256": "b2607f315c8f8401b60cc19d2e2259176f4fe4fb1af90171721180ded7c3810e"
+      "tamanho": 16525,
+      "sha256": "c504fea0c301d29d325f900e7f7ebf39f9ab0b6fe0dc6427b58f66b42445e882"
     },
     {
       "caminho": "lib/sefaz.mjs",

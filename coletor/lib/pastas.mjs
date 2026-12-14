@@ -193,6 +193,15 @@ export async function descobrir(cnpjEmpresa, { raizes = raizesPadrao(), profundi
   return juntar([...achadas.values()], travas);
 }
 
+/**
+ * As pastas achadas que ainda não estão ligadas: tira a que é igual, está dentro ou contém uma das ligadas (o instalador,
+ * na reinstalação, e a procura de uma vez por dia acrescentam só estas).
+ */
+export function pastasNovas(achadas, ligadas = []) {
+  return achadas.map((a) => (typeof a === 'string' ? a : a.caminho))
+    .filter((c) => c && !ligadas.some((p) => igualOuDentro(c, p) || igualOuDentro(p, c)));
+}
+
 /** Tira a subpasta de outra achada e sobe para o pai quando duas ou mais irmãs foram achadas (sem passar das raízes). */
 export function juntar(achadas, travas = []) {
   let l = achadas.map((a) => ({ ...a }));

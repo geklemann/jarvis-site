@@ -44,7 +44,9 @@ ode` — nada é instalado no Windows;
    - **procura sozinho as pastas com XML da empresa** neste computador (pelo CNPJ, na pasta do usuário e nos discos;
      até 2 minutos), mostra o que achou e pergunta uma vez: **Enter** usa essas pastas, **N** nenhuma, **E** usa essas e
      abre a janela para escolher mais uma. É pelas pastas que entram as **notas de saída** (a SEFAZ não devolve à
-     empresa as NF-e que ela mesma emitiu). Reinstalar mantém as pastas que já estavam ligadas (desde a 2.5.0) e procura do mesmo jeito: mostra só as
+     empresa as NF-e que ela mesma emitiu; das empresas de **Santa Catarina**, o servidor do Jarvis também as busca na
+     SEF-SC com o certificado do contador, em Parâmetros › Certificado do contador (SEF-SC), desde 15/12/2026 — veja
+     `docs/modulos/reforma-sefsc.md`). Reinstalar mantém as pastas que já estavam ligadas (desde a 2.5.0) e procura do mesmo jeito: mostra só as
      pastas **novas** (a das saídas que faltava, por exemplo) e pergunta se acrescenta (desde 14/12/2026);
    - roda o diagnóstico e diz em linguagem simples: **"Tudo certo: o Coletor já está buscando as notas da EMPRESA"** (ou
      o que falta corrigir);

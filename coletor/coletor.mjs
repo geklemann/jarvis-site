@@ -22,6 +22,9 @@
 // por dia), o XML que veio da SEFAZ e não estava nas pastas fica gravado em "<primeira pasta>/Baixados da SEFAZ" e os
 // furos de numeração das notas emitidas vão para o log (lib/pastas.mjs). Desde a 2.5.1 o resumo (pastas, furos e o último
 // confronto) vai também para a tela Ligar uma pasta › Coletor Jarvis (ação pasta_resumo).
+// Desde a 2.6.0 o Coletor se atualiza sozinho pelo site de onde o pacote veio (config.json › "site"; lib/atualizar.mjs):
+// confere o SHA-256 de cada arquivo, prova o código novo antes de trocar e desfaz se ele cair logo ao ligar.
+//       node coletor.mjs --versao                      só diz a versão (a prova do código novo antes de trocar)
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -33,7 +36,12 @@ import { abrirPfx, ErroCertificado, mesmaEmpresa } from './lib/certificado.mjs';
 import { lerSegredo, gravarSegredo } from './lib/segredo.mjs';
 import { umaVoltaSefaz, redeSefaz, estadoVazio, PADROES } from './lib/sefaz.mjs';
 import { diagnostico, textoDiagnostico } from './lib/diagnostico.mjs';
+import { atualizarSePreciso, desfazerAtualizacao, resumoDaAtualizacao, CODIGO_ATUALIZOU, SEGUNDOS_DE_PROVA } from './lib/atualizar.mjs';
+import { fileURLToPath } from 'node:url';
 import { pastasDoConfig, pastasNovas, descobrir, salvarDocumentos, textoFuros, confrontar, montarResumo, PASTA_BAIXADOS } from './lib/pastas.mjs';
+
+// a prova do código novo (lib/atualizar.mjs): abre todos os módulos e diz a versão, antes de ler qualquer config.json
+if (process.argv.includes('--versao')) { console.log(VERSAO); process.exit(0); }
 
 const args = process.argv.slice(2);
 const arquivo = path.resolve(args.find((a) => !a.startsWith('--') && /\.json$/i.test(a)) || 'config.json');
@@ -258,7 +266,7 @@ async function voltaConfronto({ agora = false } = {}) {
 let resumoEnviado = '', resumoEm = 0;
 async function enviarResumo(furosLista) {
   const est = lerEstadoSefaz();
-  const resumo = montarResumo({ pastas: pastasDoConfig(cfg, pastaDoConfig), chaves: chavesNaPasta, furos: furosLista, confronto: est.confronto || null });
+  const resumo = montarResumo({ pastas: pastasDoConfig(cfg, pastaDoConfig), chaves: chavesNaPasta, furos: furosLista, confronto: est.confronto || null, atualizacao: resumoDaAtualizacao(PASTA_DO_CODIGO) });
   const texto = JSON.stringify(resumo);
   if (texto === resumoEnviado && Date.now() - resumoEm < 3600_000) return;
   try {
@@ -314,6 +322,34 @@ async function voltaSefaz() {
   rodandoSefaz = false;
 }
 
+// ── a atualização automática (2.6.0) ──
+const PASTA_DO_CODIGO = path.dirname(fileURLToPath(import.meta.url));
+const siteColetor = cfg.atualizar === false ? '' : String(cfg.site || '');
+const horasAtualizar = Math.max(1, Number(cfg.atualizar_horas) || 6);
+let atualizando = false;
+/** Olha o site; com versão nova, troca e religa com o código novo. */
+async function voltaAtualizacao() {
+  if (!siteColetor || atualizando || args.includes('--uma-vez')) return;
+  atualizando = true;
+  try {
+    const r = await atualizarSePreciso({ pasta: PASTA_DO_CODIGO, site: siteColetor, versaoAtual: VERSAO }, { log });
+    if (r.aplicada) religarAtualizado(r);
+  } catch (e) { log(`Atualização: ${e.message}`); }
+  atualizando = false;
+}
+/** Religa com o código novo: o processo filho já supervisionado sai com o código combinado; senão, este passa a supervisionar. */
+function religarAtualizado(r) {
+  log(`Coletor atualizado sozinho de ${r.de} para ${r.versao}: religando com a versão nova.`);
+  if (process.env.COLETOR_SUPERVISIONADO === '1') process.exit(CODIGO_ATUALIZOU);
+  for (;;) {
+    const inicio = Date.now();
+    const filho = spawnSync(process.execPath, [...process.execArgv, ...process.argv.slice(1)], { stdio: 'inherit', env: { ...process.env, COLETOR_SUPERVISIONADO: '1' } });
+    if (filho.status === CODIGO_ATUALIZOU) continue; // atualizou de novo: religa com o mais novo
+    if (filho.status !== 0 && Date.now() - inicio < SEGUNDOS_DE_PROVA * 1000 && desfazerAtualizacao(PASTA_DO_CODIGO, { log })) continue;
+    process.exit(filho.status ?? 1);
+  }
+}
+
 log(`Coletor Jarvis ${VERSAO} ligado (${computador}):${pastas.length ? ` ${pastas.length > 1 ? `pastas ${pastas.join('; ')}` : `pasta ${pastas[0]}`}, de ${minutos} em ${minutos} minuto(s);` : ''}${pastasAuto ? ' procura pastas novas da empresa uma vez por dia;' : ''}${sefazCfg ? ` SEFAZ de ${minutosSefaz} em ${minutosSefaz} minuto(s) (a espera da SEFAZ e a frequência da empresa no Jarvis valem).` : ''}`);
 // o config.json antigo não traz o CNPJ (os furos de numeração precisam dele): pergunta ao Jarvis uma vez
 if (cnpjConhecido.length !== 14 && (pastas.length || pastasAuto)) cnpjConhecido = await cnpjDaEmpresa();
@@ -324,3 +360,9 @@ if (args.includes('--uma-vez')) process.exit(parado ? 1 : 0);
 if (pastas.length || pastasAuto) setInterval(() => { voltaPasta(); }, minutos * 60000);
 if (pastasAuto) setInterval(() => { procurarPastasNovas().catch((e) => log(`Procurar pastas: ${e.message}`)); }, 24 * 3600_000);
 if (sefazCfg) setInterval(() => { voltaSefaz(); }, minutosSefaz * 60000);
+// a primeira olhada 2 minutos depois de ligar ("atualizar_espera_s"); depois de "atualizar_horas" em "atualizar_horas" (padrão 6), com um sorteio
+// de até 30 minutos para os coletores não irem ao site todos juntos
+if (siteColetor) {
+  setTimeout(() => { voltaAtualizacao(); }, Math.max(1, Number(cfg.atualizar_espera_s) || 120) * 1000);
+  setInterval(() => { setTimeout(() => { voltaAtualizacao(); }, Math.floor(Math.random() * 30 * 60000)); }, horasAtualizar * 3600_000);
+}

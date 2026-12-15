@@ -403,6 +403,8 @@ function Install-Coletor {
       if ($escolhidas.Count) { Escrever "Pastas dos XML: $($todas -join '; '). O Coletor também procura pastas novas desta empresa uma vez por dia." 'Green' }
     }
   }
+  # a atualização automática (2.6.0): quem desligou à mão ("atualizar": false) continua desligado na reinstalação
+  if ($anterior -and $anterior.PSObject.Properties['atualizar'] -and $anterior.atualizar -eq $false) { $cfg | Add-Member -NotePropertyName atualizar -NotePropertyValue $false -Force }
   if ($cfg.PSObject.Properties['pasta']) { $cfg.PSObject.Properties.Remove('pasta') }
   Write-Config $cfg $cfgArq
   Set-SoEsteUsuario $cfgArq

@@ -120,6 +120,7 @@ node coletor.mjs --empresa       # a empresa e o CNPJ pelo Jarvis, numa linha JS
 node coletor.mjs --diagnostico   # testa token, certificado, conexão com a SEFAZ e uma consulta em homologação
 node coletor.mjs --testar        # só confere o token e o endereço
 node coletor.mjs --uma-vez       # uma volta (pasta e SEFAZ) e sai
+node coletor.mjs --versao        # só diz a versão (a prova do código novo antes de trocar)
 node coletor.mjs                 # liga
 powershell -ExecutionPolicy Bypass -File instalar-windows.ps1 -Remover   # tira a tarefa do Agendador
 powershell -ExecutionPolicy Bypass -File instalar.ps1 -Situacao         # a situação (o atalho do menu Iniciar)
@@ -207,6 +208,31 @@ Comando: `node coletor.mjs --descobrir` mostra as pastas com XML da empresa nest
 aparecem as pastas vigiadas (e a desconectada), quantas notas há nelas, o último confronto com o Jarvis e os furos de
 numeração das notas emitidas. O Coletor manda esse resumo (sem XML e sem chaves) quando ele muda, e de hora em hora.
 
+## O Coletor se atualiza sozinho (desde a 2.6.0, 14/12/2026)
+Não é mais preciso baixar e reinstalar a cada versão nova. De 6 em 6 horas (e 2 minutos depois de ligar) o Coletor olha o
+`manifesto.json` do site de onde o pacote veio (`site` no `config.json`, que o pacote baixado no Jarvis já traz) e, se a
+versão publicada for mais nova:
+1. baixa cada arquivo para a pasta `.atualizacao` e confere o tamanho e o **SHA-256** de cada um com o manifesto (um
+   arquivo diferente do publicado e nada é trocado);
+2. roda o código novo só para ele dizer a versão (`node coletor.mjs --versao`): se não abrir neste computador, nada é
+   trocado;
+3. guarda os arquivos de agora em `.anterior` e troca. **Nunca** mexe no `config.json`, no certificado, no
+   `segredo-sefaz.json`, nos `estado-*.json` nem no log;
+4. religa com a versão nova sem esperar o Agendador. Se a versão nova cair nos primeiros 2 minutos, o Coletor volta
+   sozinho para a de antes e não tenta mais aquela versão.
+
+Nunca volta para uma versão mais velha. O resultado aparece no log e na tela Ligar uma pasta › Coletor Jarvis (a versão
+de cada coletor, se é a mais nova, e a última atualização ou o erro dela). A cópia de desenvolvimento (a pasta do
+repositório) não se atualiza.
+
+| Campo | O que é |
+|---|---|
+| `site` | A pasta `/coletor/` do site (o pacote baixado no Jarvis já traz; só https) |
+| `atualizar` | `false` desliga a atualização automática (a reinstalação respeita) |
+| `atualizar_horas` | De quantas em quantas horas olhar o site (padrão 6, com um sorteio de até 30 minutos) |
+
+Quem instalou uma versão anterior à 2.6.0 precisa baixar e reinstalar **uma última vez**; a tela avisa ("reinstale").
+
 ## O que ele faz com cada arquivo da pasta
 - Lê só `.xml` e `.zip` (o ZIP é aberto aqui mesmo, inclusive ZIP dentro de ZIP); pula os ocultos, os temporários do
   Office (`~$…`) e os downloads pela metade (`.crdownload`, `.part`, `.tmp`).
@@ -230,6 +256,9 @@ numeração das notas emitidas. O Coletor manda esse resumo (sem XML e sem chave
 - Perdeu ou trocou o computador? **Revogue** o coletor no Jarvis: o token para de valer na hora.
 - O coletor age em nome de quem o criou: se essa pessoa sair da empresa no Jarvis, o coletor para (crie outro).
 - Nada do conteúdo das notas, nem a senha, vai para o log.
+- A atualização automática só aceita o que o site publicou: os nomes de uma lista fechada (os arquivos do Coletor e
+  `lib/*.mjs`), cada um conferido pelo SHA-256 do manifesto, por https. Ela nunca troca o `config.json`, o certificado,
+  o segredo nem o estado.
 
 ## Para a equipe Jarvis
 - A parte pura da Distribuição DF-e (`lib/sefaz_dfe.mjs`) é uma **cópia** de `supabase/functions/_shared/sefaz_dfe.js`

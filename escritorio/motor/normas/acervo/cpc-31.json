@@ -8,11 +8,34 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/336_CPC_31_rev%2021_ComAVISO.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=62",
   "arquivo": "cpc-31.pdf",
-  "sha256": "51d9d63af5bb4b186a8d75a196f242960753b09e0546539568d96e02f0de19fc"
+  "sha256": "51d9d63af5bb4b186a8d75a196f242960753b09e0546539568d96e02f0de19fc",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "44N"
+    ],
+    "alterados": [
+     "2",
+     "3",
+     "5A",
+     "5B",
+     "13",
+     "17",
+     "26A",
+     "38",
+     "39"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "9f321635394b",
+ "versao": "d19dd3de603c",
  "itens": [
   {
    "numero": "1",
@@ -22,12 +45,24 @@
   {
    "numero": "2",
    "secao": "Alcance",
-   "texto": "Os requisitos de classificação e de apresentação deste Pronunciamento Técnico aplicam-se a todos os ativos não circulantes reconhecidos e a todos os grupos de ativos mantidos para venda da entidade. Os requisitos de mensuração deste Pronunciamento aplicam-se a todos os ativos não circulantes reconhecidos e aos grupos de ativos mantidos para venda (tal como definido no item 4), com exceção dos ativos listados no item 5, que devem continuar a ser mensurados de acordo com os pronunciamentos específicos aplicáveis."
+   "texto": "Os requisitos de classificação e de apresentação deste Pronunciamento Técnico aplicam-se a todos os ativos não circulantes reconhecidos e a todos os grupos de ativos mantidos para venda da entidade. Os requisitos de mensuração deste Pronunciamento aplicam-se a todos os ativos não circulantes reconhecidos e aos grupos de ativos mantidos para venda (tal como definido no item 4), com exceção dos ativos listados no item 5, que devem continuar a ser mensurados de acordo com os pronunciamentos específicos aplicáveis.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Os requisitos de classificação, apresentação e divulgação deste Pronunciamento Técnico aplicam-se a todos os ativos não circulantes reconhecidos e a todos os grupos de ativos mantidos para venda da entidade. Os requisitos de mensuração deste Pronunciamento aplicam-se a todos os ativos não circulantes reconhecidos e aos grupos de ativos mantidos para venda (tal como definido no item 4), com exceção dos ativos listados no item 5, que devem continuar a ser mensurados de acordo com os pronunciamentos específicos aplicáveis."
+    }
+   ]
   },
   {
    "numero": "3",
    "secao": "Alcance",
-   "texto": "Os ativos classificados como não circulantes, de acordo com o Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, não devem ser reclassificados para ativos circulantes enquanto não satisfizerem aos critérios de classificação como mantidos para venda de acordo com este Pronunciamento. Os ativos de uma classe que a entidade normalmente consideraria como não circulante, e que sejam adquiridos para revenda, não devem ser classificados como circulantes, a não ser que satisfaçam aos critérios de classificação como mantidos para venda de acordo com este Pronunciamento Técnico."
+   "texto": "Os ativos classificados como não circulantes, de acordo com o Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, não devem ser reclassificados para ativos circulantes enquanto não satisfizerem aos critérios de classificação como mantidos para venda de acordo com este Pronunciamento. Os ativos de uma classe que a entidade normalmente consideraria como não circulante, e que sejam adquiridos para revenda, não devem ser classificados como circulantes, a não ser que satisfaçam aos critérios de classificação como mantidos para venda de acordo com este Pronunciamento Técnico.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Os ativos classificados como não circulantes, de acordo com o Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis , não devem ser reclassificados para ativos circulantes enquanto não satisfizerem aos critérios de classificação como mantidos para venda de acordo com este Pronunciamento. Os ativos de uma classe que a entidade normalmente consideraria como não circulante, e que sejam adquiridos para revenda, não devem ser classificados como circulantes, a não ser que satisfaçam aos critérios de classificação como mantidos para venda de acordo com este Pronunciamento Técnico.\n..."
+    }
+   ]
   },
   {
    "numero": "4",
@@ -42,12 +77,24 @@
   {
    "numero": "5A",
    "secao": "Alcance",
-   "texto": "A classificação, a apresentação e a mensuração requeridas neste Pronunciamento Técnico aplicáveis a ativo não circulante (ou grupo de ativos) classificado como mantido para venda também se aplicam a ativo não circulante (ou grupo de ativos) que seja classificado como destinado a ser distribuído aos sócios na sua condição de proprietários (mantido para distribuição aos proprietários)."
+   "texto": "A classificação, a apresentação e a mensuração requeridas neste Pronunciamento Técnico aplicáveis a ativo não circulante (ou grupo de ativos) classificado como mantido para venda também se aplicam a ativo não circulante (ou grupo de ativos) que seja classificado como destinado a ser distribuído aos sócios na sua condição de proprietários (mantido para distribuição aos proprietários).",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A classificação, apresentação, mensuração e divulgação requeridas neste Pronunciamento Técnico aplicáveis a ativo não circulante (ou grupo de ativos) classificado como mantido para venda também se aplicam a ativo não circulante (ou grupo de ativos) que seja classificado como destinado a ser distribuído aos sócios na sua condição de proprietários (mantido para distribuição aos proprietários)."
+    }
+   ]
   },
   {
    "numero": "5B",
    "secao": "Alcance",
-   "texto": "Este Pronunciamento especifica as divulgações requeridas sobre ativos não circulantes (ou grupos de ativos) classificados como mantidos para venda ou operações descontinuadas. Divulgações exigidas por outros Pronunciamentos Técnicos não se aplicam a esses ativos (ou grupos de ativos) a menos que esses Pronunciamentos exijam: (a) divulgação específica a respeito dos ativos não circulantes (ou grupos de ativos) classificados como mantidos para venda ou operações descontinuadas; ou (b) divulgação sobre mensuração de ativos e passivos de grupo de ativos mantidos para venda que não estejam dentro do alcance das exigências de mensuração deste Pronunciamento Técnico e que essas divulgações não estejam já disponíveis em outras notas às demonstrações contábeis. Divulgações adicionais sobre ativos não circulantes (ou grupos de ativos) classificados como mantidos para venda ou operações descontinuadas podem ser necessárias para o atendimento aos requisitos gerais do Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, em particular seus itens 15 e 125."
+   "texto": "Este Pronunciamento especifica as divulgações requeridas sobre ativos não circulantes (ou grupos de ativos) classificados como mantidos para venda ou operações descontinuadas. Divulgações exigidas por outros Pronunciamentos Técnicos não se aplicam a esses ativos (ou grupos de ativos) a menos que esses Pronunciamentos exijam: (a) divulgação específica a respeito dos ativos não circulantes (ou grupos de ativos) classificados como mantidos para venda ou operações descontinuadas; ou (b) divulgação sobre mensuração de ativos e passivos de grupo de ativos mantidos para venda que não estejam dentro do alcance das exigências de mensuração deste Pronunciamento Técnico e que essas divulgações não estejam já disponíveis em outras notas às demonstrações contábeis. Divulgações adicionais sobre ativos não circulantes (ou grupos de ativos) classificados como mantidos para venda ou operações descontinuadas podem ser necessárias para o atendimento aos requisitos gerais do Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, em particular seus itens 15 e 125.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Este Pronunciamento especifica as divulgações requeridas sobre ativos não circulantes (ou grupos de ativos) classificados como mantidos para venda ou operações descontinuadas. Divulgações exigidas por outros Pronunciamentos Técnicos não se aplicam a esses ativos (ou grupos de ativos) a menos que esses Pronunciamentos exijam:\n(a) divulgação específica a respeito dos ativos não circulantes (ou grupos de ativos) classificados como mantidos para venda ou operações descontinuadas; ou\n(b) divulgação sobre mensuração de ativos e passivos de grupo de ativos mantidos para venda que não estejam dentro do alcance das exigências de mensuração deste Pronunciamento Técnico e que essas divulgações não estejam já disponíveis em outras notas às demonstrações contábeis. Divulgações adicionais sobre ativos não circulantes (ou grupos de ativos) classificados como mantidos para venda ou operações descontinuadas podem ser necessárias para o atendimento aos requisitos de divulgação do CPC 51 e os requisitos do CPC 23 – Base de Preparação das Demonstrações Contábeis , em particular os itens 6A e 31A do CPC 23 . Classificação de ativo não circulante (ou grupos de ativos) como mantido para venda ou mantido para distribuição a sócios\n... Ativo não circulante a ser baixado"
+    }
+   ]
   },
   {
    "numero": "6",
@@ -97,7 +144,13 @@
   {
    "numero": "13",
    "secao": "Ativo não circulante a ser baixado",
-   "texto": "A entidade não deve classificar como mantido para venda o ativo não circulante ou o grupo de ativos destinado a ser baixado. Isso se deve ao fato de o seu valor contábil ser recuperado principalmente por meio do uso contínuo. Contudo, se o grupo de ativos classificado como mantido para venda que será baixado satisfizer aos critérios do item 32(a) a (c), a entidade deve apresentar os resultados e os fluxos de caixa do ativo mantido para venda como operações descontinuadas, de acordo com os itens 33 e 34, na data na qual ele deixar de ser usado. Os ativos não circulantes a serem baixados incluem ativos que devem ser usados até o final da sua vida econômica e ativos não circulantes que devem ser fechados em vez de vendidos."
+   "texto": "A entidade não deve classificar como mantido para venda o ativo não circulante ou o grupo de ativos destinado a ser baixado. Isso se deve ao fato de o seu valor contábil ser recuperado principalmente por meio do uso contínuo. Contudo, se o grupo de ativos classificado como mantido para venda que será baixado satisfizer aos critérios do item 32(a) a (c), a entidade deve apresentar os resultados e os fluxos de caixa do ativo mantido para venda como operações descontinuadas, de acordo com os itens 33 e 34, na data na qual ele deixar de ser usado. Os ativos não circulantes a serem baixados incluem ativos que devem ser usados até o final da sua vida econômica e ativos não circulantes que devem ser fechados em vez de vendidos.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A entidade não deve classificar como mantido para venda o ativo não circulante ou o grupo de ativos destinado a ser baixado. Isso se deve ao fato de o seu valor contábil ser recuperado principalmente por meio do uso contínuo. Contudo, se o grupo de ativos classificado como mantido para venda que será baixado satisfizer aos critérios do item 32(a) a (c), a entidade deve apresentar ou divulgar os resultados e os fluxos de caixa do ativo mantido para venda como operações descontinuadas, de acordo com os itens 33 e 34, na data na qual ele deixar de ser usado. Os ativos não circulantes a serem baixados incluem ativos que devem ser usados até o final da sua vida econômica e ativos não circulantes que devem ser fechados em vez de vendidos.\n... Mensuração de ativo não circulante (ou grupos de ativos) classificado como mantidos para venda Mensuração de ativo não circulante (ou grupos de ativos)\n..."
+    }
+   ]
   },
   {
    "numero": "14",
@@ -122,7 +175,13 @@
   {
    "numero": "17",
    "secao": "Mensuração de ativo não circulante mantido para venda",
-   "texto": "Quando se espera que a venda ocorra após um ano, a entidade deve mensurar as despesas de venda pelo valor presente. Qualquer aumento no valor presente das despesas de venda que resulte da passagem do tempo deve ser apresentado nos resultados como despesa financeira, aplicando-se no que couber as disposições do Pronunciamento Técnico CPC 12 – Ajuste a Valor Presente. CPC_31"
+   "texto": "Quando se espera que a venda ocorra após um ano, a entidade deve mensurar as despesas de venda pelo valor presente. Qualquer aumento no valor presente das despesas de venda que resulte da passagem do tempo deve ser apresentado nos resultados como despesa financeira, aplicando-se no que couber as disposições do Pronunciamento Técnico CPC 12 – Ajuste a Valor Presente. CPC_31",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Quando se espera que a venda ocorra após um ano, a entidade deve mensurar as despesas de venda pelo valor presente. Qualquer aumento no valor presente das despesas de venda que resulte da passagem do tempo deve ser classificado nos resultados aplicando os requisitos do CPC 51 relativos a receitas e despesas decorrentes da remensuração de um ativo não circulante (ou grupo de ativos) classificado como mantido para venda.\n... Alteração em plano de venda ou em plano de distribuição aos proprietários\n..."
+    }
+   ]
   },
   {
    "numero": "18",
@@ -178,7 +237,13 @@
   {
    "numero": "26A",
    "secao": "Alteração em plano de venda ou em plano de distribuição aos proprietários",
-   "texto": "Se a entidade reclassificar um ativo (ou grupo de ativos) diretamente de mantido para venda para mantido para distribuição aos proprietários, ou diretamente de mantido para distribuição aos proprietários para mantido para venda, então, a mudança na classificação deve ser considerada como continuação do plano original de alienação. A entidade: (a) não deve seguir a orientação dos itens 27 a 29 para contabilizar essa mudança. A entidade deve aplicar os requisitos de classificação, apresentação e mensuração deste pronunciamento aplicáveis ao novo método de alienação; (b) deve mensurar o ativo não circulante (ou grupo de ativos), seguindo os requisitos do item 15 (se reclassificado como mantido para venda) ou 15A (se reclassificado como mantido para distribuição aos proprietários) e deve reconhecer qualquer redução ou aumento do valor justo menos as despesas de venda ou de distribuição do ativo não circulante (ou grupo de ativos), seguindo os requisitos dos itens 20 a 25; (c) não deve alterar a data da classificação, de acordo com os itens 8 e 12A. Isso não impede a extensão do período necessário para concluir a venda ou a distribuição aos proprietários, se forem atendidas as condições do item 9. (Incluído pela Revisão CPC 08)"
+   "texto": "Se a entidade reclassificar um ativo (ou grupo de ativos) diretamente de mantido para venda para mantido para distribuição aos proprietários, ou diretamente de mantido para distribuição aos proprietários para mantido para venda, então, a mudança na classificação deve ser considerada como continuação do plano original de alienação. A entidade: (a) não deve seguir a orientação dos itens 27 a 29 para contabilizar essa mudança. A entidade deve aplicar os requisitos de classificação, apresentação e mensuração deste pronunciamento aplicáveis ao novo método de alienação; (b) deve mensurar o ativo não circulante (ou grupo de ativos), seguindo os requisitos do item 15 (se reclassificado como mantido para venda) ou 15A (se reclassificado como mantido para distribuição aos proprietários) e deve reconhecer qualquer redução ou aumento do valor justo menos as despesas de venda ou de distribuição do ativo não circulante (ou grupo de ativos), seguindo os requisitos dos itens 20 a 25; (c) não deve alterar a data da classificação, de acordo com os itens 8 e 12A. Isso não impede a extensão do período necessário para concluir a venda ou a distribuição aos proprietários, se forem atendidas as condições do item 9. (Incluído pela Revisão CPC 08)",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Se a entidade reclassificar um ativo (ou grupo de ativos) diretamente de mantido para venda para mantido para distribuição aos proprietários, ou diretamente de mantido para distribuição aos proprietários para mantido para venda, então, a mudança na classificação deve ser considerada como continuação do plano original de alienação. A entidade:\n(a) não deve seguir a orientação dos itens 27 a 29 para contabilizar essa mudança. A entidade deve aplicar os requisitos de classificação, apresentação, mensuração e divulgação deste pronunciamento aplicáveis ao novo método de alienação;\n...\n... Apresentação e divulgação\n... Operação descontinuada 31 Um componente da entidade compreende operações e fluxos de caixa que podem ser claramente distinguidos, operacionalmente e para fins de divulgação nas demonstrações contábeis, do resto da entidade. Em outras palavras, um componente da entidade terá sido uma unidade geradora de caixa ou um grupo de unidades geradoras de caixa enquanto mantido em uso.\n... 33 A entidade deve apresentar ou evidenciar:\n...\n(b) análise da quantia única referida na alínea (a) com:\n(i) as receitas, as despesas e o resultado antes dos tributos das operações descontinuadas;\n(ii) as despesas com os tributos sobre o lucro relacionadas conforme exigido pelo item 81(h) do Pronunciamento Técnico CPC 32 – Tributos sobre o Lucro;\n(iii) os ganhos ou as perdas reconhecidas na mensuração pelo valor justo menos as despesas de venda ou na alienação de ativos ou de grupo de ativos mantidos para venda que constitua a operação descontinuada; e\n(iv) as despesas de tributos sobre o lucro relacionadas conforme exigido pelo item 81(h) do Pronunciamento Técnico CPC 32. A análise pode ser apresentada na demonstração do resultado ou divulgada nas notas explicativas . Se for apresentada na demonstração do resultado, deve ser classificada na categoria de operações descontinuadas , isto é, separadamente das operações em continuidade. A análise não é exigida para grupos de ativos mantidos para venda que sejam controladas recém-adquiridas que satisfaçam aos critérios de classificação como destinadas à venda no momento da aquisição (ver item 11).\n(c) os fluxos de caixa líquidos atribuíveis às atividades operacionais, de investimento e de financiamento de operações descontinuadas. Essas informações podem ser apresentadas na demonstração dos fluxos de caixa ou divulgadas nas notas explicativas . Essas evidenciações não são exigidas para grupos de alienação que sejam subsidiárias recém-adquiridas que atendam aos critérios para serem classificadas como mantidas para venda na aquisição (ver item 11).\n(d) o montante do resultado das operações continuadas e o das operações descontinuadas atribuível aos acionistas controladores. Essas informações podem ser apresentadas na demonstração do resultado ou divulgadas nas notas explicativas . 33A Se a entidade apresentar a demonstração do resultado como uma demonstração separada, conforme descrito no item 12(b) do CPC 51 , uma categoria identificada como relacionada às operações descontinuadas deve ser apresentada na demonstração do resultado. 34 A entidade deve reapresentar as apresentações e divulgações do item 33 para períodos anteriores apresentados nas demonstrações contábeis, de forma que as apresentações e divulgações se relacionem com todas as operações que tenham sido descontinuadas à data do balanço do último período apresentado. 35 Os ajustes efetuados no período corrente nos montantes anteriormente classificados na categoria de operações descontinuadas , que estejam diretamente relacionados com a baixa de operação descontinuada em período anterior também devem ser classificados separadamente na categoria de operações descontinuadas . A natureza e o montante desses ajustes devem ser divulgados. Exemplos de circunstâncias em que esses ajustes podem ocorrer incluem o seguinte:\n... 36 Se a entidade deixar de classificar um componente como mantido para venda, os resultados das operações do componente anteriormente classificado na categoria de operações descontinuadas , de acordo com os itens 33 a 35, devem ser reclassificados e incluídos no resultado das operações em continuidade em todos os períodos apresentados. Os montantes relativos a períodos anteriores devem ser descritos como tendo sido novamente apresentados. 36A A entidade que esteja compromissada com plano de venda do controle de uma controlada deve apresentar ou divulgar as informações requeridas nos itens 33 a 36 quando a controlada for um grupo de ativos e passivos mantidos para venda dentro da definição de operação descontinuada conforme o item 32.\n... Ativo não circulante ou grupo de ativos classificado como mantido para venda"
+    }
+   ]
   },
   {
    "numero": "27#anterior",
@@ -272,12 +337,24 @@
   {
    "numero": "38",
    "secao": "Apresentação de ativo não circulante classificado como mantido para venda",
-   "texto": "A entidade deve apresentar o ativo não circulante classificado como mantido para venda separadamente dos outros ativos no balanço patrimonial. Os passivos de grupo de ativos classificado como mantido para venda devem ser apresentados separadamente dos outros passivos no balanço patrimonial. Esses ativos e passivos não devem ser compensados nem apresentados em um único montante. As principais classes de ativos e passivos classificados como mantidos para venda devem ser divulgadas separadamente no balanço patrimonial ou nas notas explicativas, exceto conforme permitido pelo item 39. A entidade deve apresentar separadamente qualquer receita ou despesa acumulada reconhecida diretamente no patrimônio CPC_31 líquido (outros resultados abrangentes) relacionada a um ativo não circulante ou a um grupo de ativos classificado como mantido para venda."
+   "texto": "A entidade deve apresentar o ativo não circulante classificado como mantido para venda separadamente dos outros ativos no balanço patrimonial. Os passivos de grupo de ativos classificado como mantido para venda devem ser apresentados separadamente dos outros passivos no balanço patrimonial. Esses ativos e passivos não devem ser compensados nem apresentados em um único montante. As principais classes de ativos e passivos classificados como mantidos para venda devem ser divulgadas separadamente no balanço patrimonial ou nas notas explicativas, exceto conforme permitido pelo item 39. A entidade deve apresentar separadamente qualquer receita ou despesa acumulada reconhecida diretamente no patrimônio CPC_31 líquido (outros resultados abrangentes) relacionada a um ativo não circulante ou a um grupo de ativos classificado como mantido para venda.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A entidade deve apresentar o ativo não circulante classificado como mantido para venda separadamente dos outros ativos no balanço patrimonial. Os passivos de grupo de ativos classificado como mantido para venda devem ser apresentados separadamente dos outros passivos no balanço patrimonial. Esses ativos e passivos não devem ser compensados nem apresentados em um único montante. As principais classes de ativos e passivos classificados como mantidos para venda devem ser apresentadas separadamente no balanço patrimonial ou divulgadas nas notas explicativas, exceto conforme permitido pelo item 39. A entidade deve apresentar separadamente qualquer receita ou despesa acumulada reconhecida diretamente no patrimônio líquido (outros resultados abrangentes) relacionada a um ativo não circulante ou a um grupo de ativos classificado como mantido para venda."
+    }
+   ]
   },
   {
    "numero": "39",
    "secao": "Apresentação de ativo não circulante classificado como mantido para venda",
-   "texto": "Se o grupo de ativos mantido para venda for controlada recém-adquirida que satisfaça aos critérios de classificação como destinada à venda no momento da aquisição (ver item 11), não é exigida a divulgação das principais classes de ativos e passivos."
+   "texto": "Se o grupo de ativos mantido para venda for controlada recém-adquirida que satisfaça aos critérios de classificação como destinada à venda no momento da aquisição (ver item 11), não é exigida a divulgação das principais classes de ativos e passivos.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Se o grupo de ativos mantido para venda for controlada recém-adquirida que satisfaça aos critérios de classificação como destinada à venda no momento da aquisição (ver item 11), não é exigida a apresentação ou divulgação das principais classes de ativos e passivos.\n... Data de vigência\n..."
+    }
+   ]
   },
   {
    "numero": "40",
@@ -297,7 +374,18 @@
   {
    "numero": "43",
    "secao": "Disposição transitória",
-   "texto": "A entidade pode aplicar retrospectivamente os requisitos do Pronunciamento Técnico a todos os ativos não circulantes ou a grupos de ativos que satisfaçam aos critérios de classificação como mantidos para venda e a operações que satisfaçam aos critérios de classificação como descontinuadas, desde que as avaliações e as outras informações necessárias para aplicar este Pronunciamento Técnico tenham sido obtidas no momento em que esses critérios foram originalmente satisfeitos.\nData de Vigência (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21) 44M A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou o item 5. A entidade deve aplicar essa alteração quando aplicar o CPC 50. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)\nCPC_31 Apêndice A – Definição de termos Este Apêndice é parte integrante deste Pronunciamento Técnico.\nUnidade geradora de caixa é o menor grupo identificável de ativos que gera fluxos de entrada de caixa e que seja amplamente independente dos fluxos de entrada de caixa de outros ativos ou grupos de ativos.\nComponente de uma entidade é a operação e o fluxo de caixa que podem ser claramente distinguidos, operacionalmente e para fins de demonstrações contábeis, do resto da entidade.\nDespesa de venda é a despesa incremental diretamente atribuível à alienação de ativo ou grupo de ativos mantido para venda, excluindo despesa financeira e tributo sobre o lucro.\nAtivo circulante é o ativo que satisfaz a qualquer um dos seguintes critérios: (a) espera-se que seja realizado, ou pretende-se que seja vendido ou consumido no curso normal do ciclo operacional da entidade; (b) é mantido essencialmente com o propósito de ser negociado; (c) espera-se que seja realizado no período de até doze meses após a data do balanço; ou (d) é caixa ou equivalente de caixa, a menos que sua troca ou seu uso tenha limitações para a liquidação de passivo durante, pelo menos, doze meses após a data do balanço.\nOperação descontinuada é o componente da entidade que tenha sido alienado ou esteja classificado como mantido para venda e: (a) representa uma importante linha separada de negócios ou área geográfica de operações; (b) é parte integrante de um único plano coordenado para vender uma importante linha separada de negócios ou área geográfica de operações; ou (c) é uma controlada adquirida exclusivamente com o objetivo de revenda.\nGrupo de ativos mantido para venda (colocado à venda) é um grupo de ativos a ser alienado, por venda ou de outra forma, em conjunto como um grupo de ativos em uma só transação, e passivos diretamente associados a esses ativos que serão transferidos na transação. O grupo de ativos inclui ágio por expectativa de rentabilidade futura (goodwill) adquirido em combinação de negócios se o grupo de ativos for uma unidade geradora de caixa à qual tenha sido alocado ágio (goodwill) de acordo com os requisitos dos itens 77 a 83 do Pronunciamento Técnico CPC 01 - Redução ao Valor Recuperável de Ativos ou se for uma operação dentro dessa unidade geradora de caixa.\nValor justo é o montante pelo qual um ativo pode ser trocado, ou um passivo liquidado, entre partes independentes com conhecimento do negócio e interesse em realizá-lo, em transação em que não há favorecidos.\nValor justo é o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração (ver Pronunciamento Técnico CPC 46). (Alterada pela Revisão CPC 03)\nCompromisso firme de compra é um acordo com uma parte não relacionada, vinculando ambas as CPC_31 partes e geralmente com vínculo jurídico, que (a) especifica todos os termos significativos, incluindo o preço e o cronograma da transação, e (b) inclui uma penalidade por não desempenho, que é suficientemente grande para tornar o desempenho altamente provável.\nAltamente provável significa mais provável que simplesmente provável.\nAtivo não circulante é um ativo que não satisfaz à definição de ativo circulante.\nProvável é o que tem mais chance de ocorrer do que de não ocorrer.\nMontante recuperável é o valor mais alto entre o valor justo de um ativo menos as despesas de venda e o seu valor de uso.\nValor de uso é o valor presente dos fluxos de caixa futuros estimados que se espera que surjam do uso contínuo de um ativo e da sua disposição ao final da sua vida útil.\nApêndice B – Suplemento de aplicação Este Apêndice é parte integrante deste Pronunciamento Técnico."
+   "texto": "A entidade pode aplicar retrospectivamente os requisitos do Pronunciamento Técnico a todos os ativos não circulantes ou a grupos de ativos que satisfaçam aos critérios de classificação como mantidos para venda e a operações que satisfaçam aos critérios de classificação como descontinuadas, desde que as avaliações e as outras informações necessárias para aplicar este Pronunciamento Técnico tenham sido obtidas no momento em que esses critérios foram originalmente satisfeitos."
+  },
+  {
+   "numero": "44M",
+   "secao": "Data de Vigência (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou o item 5. A entidade deve aplicar essa alteração quando aplicar o CPC 50. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)\nCPC_31 Apêndice A – Definição de termos Este Apêndice é parte integrante deste Pronunciamento Técnico.\nUnidade geradora de caixa é o menor grupo identificável de ativos que gera fluxos de entrada de caixa e que seja amplamente independente dos fluxos de entrada de caixa de outros ativos ou grupos de ativos.\nComponente de uma entidade é a operação e o fluxo de caixa que podem ser claramente distinguidos, operacionalmente e para fins de demonstrações contábeis, do resto da entidade.\nDespesa de venda é a despesa incremental diretamente atribuível à alienação de ativo ou grupo de ativos mantido para venda, excluindo despesa financeira e tributo sobre o lucro.\nAtivo circulante é o ativo que satisfaz a qualquer um dos seguintes critérios: (a) espera-se que seja realizado, ou pretende-se que seja vendido ou consumido no curso normal do ciclo operacional da entidade; (b) é mantido essencialmente com o propósito de ser negociado; (c) espera-se que seja realizado no período de até doze meses após a data do balanço; ou (d) é caixa ou equivalente de caixa, a menos que sua troca ou seu uso tenha limitações para a liquidação de passivo durante, pelo menos, doze meses após a data do balanço.\nOperação descontinuada é o componente da entidade que tenha sido alienado ou esteja classificado como mantido para venda e: (a) representa uma importante linha separada de negócios ou área geográfica de operações; (b) é parte integrante de um único plano coordenado para vender uma importante linha separada de negócios ou área geográfica de operações; ou (c) é uma controlada adquirida exclusivamente com o objetivo de revenda.\nGrupo de ativos mantido para venda (colocado à venda) é um grupo de ativos a ser alienado, por venda ou de outra forma, em conjunto como um grupo de ativos em uma só transação, e passivos diretamente associados a esses ativos que serão transferidos na transação. O grupo de ativos inclui ágio por expectativa de rentabilidade futura (goodwill) adquirido em combinação de negócios se o grupo de ativos for uma unidade geradora de caixa à qual tenha sido alocado ágio (goodwill) de acordo com os requisitos dos itens 77 a 83 do Pronunciamento Técnico CPC 01 - Redução ao Valor Recuperável de Ativos ou se for uma operação dentro dessa unidade geradora de caixa.\nValor justo é o montante pelo qual um ativo pode ser trocado, ou um passivo liquidado, entre partes independentes com conhecimento do negócio e interesse em realizá-lo, em transação em que não há favorecidos.\nValor justo é o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração (ver Pronunciamento Técnico CPC 46). (Alterada pela Revisão CPC 03)\nCompromisso firme de compra é um acordo com uma parte não relacionada, vinculando ambas as CPC_31 partes e geralmente com vínculo jurídico, que (a) especifica todos os termos significativos, incluindo o preço e o cronograma da transação, e (b) inclui uma penalidade por não desempenho, que é suficientemente grande para tornar o desempenho altamente provável.\nAltamente provável significa mais provável que simplesmente provável.\nAtivo não circulante é um ativo que não satisfaz à definição de ativo circulante.\nProvável é o que tem mais chance de ocorrer do que de não ocorrer.\nMontante recuperável é o valor mais alto entre o valor justo de um ativo menos as despesas de venda e o seu valor de uso.\nValor de uso é o valor presente dos fluxos de caixa futuros estimados que se espera que surjam do uso contínuo de um ativo e da sua disposição ao final da sua vida útil.\nApêndice B – Suplemento de aplicação Este Apêndice é parte integrante deste Pronunciamento Técnico."
+  },
+  {
+   "numero": "44N",
+   "secao": "Data de Vigência (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou os itens 2, 3, 5A, 5B, 13, 17, 26A, 33–36A, 38 e 39, e os títulos antes dos itens 31 e\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   },
   {
    "numero": "B1",

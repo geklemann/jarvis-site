@@ -8,11 +8,46 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/183_CPC_03_R2_rev%2024.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=34",
   "arquivo": "cpc-03.pdf",
-  "sha256": "0aa75f14f80cf45e0c9de00e1d5e52f52e368c0d73ffa41ea9d67e37d277571c"
+  "sha256": "0aa75f14f80cf45e0c9de00e1d5e52f52e368c0d73ffa41ea9d67e37d277571c",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "33A",
+     "34B",
+     "34C",
+     "34D",
+     "64"
+    ],
+    "alterados": [
+     "6",
+     "10",
+     "12",
+     "14",
+     "16",
+     "17",
+     "18",
+     "20",
+     "20A",
+     "31",
+     "32",
+     "34A",
+     "35",
+     "46"
+    ],
+    "eliminados": [
+     "33",
+     "34"
+    ]
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "fad6289698c5",
+ "versao": "4754e9ba410b",
  "itens": [
   {
    "numero": "1",
@@ -42,7 +77,13 @@
   {
    "numero": "6",
    "secao": "Definições",
-   "texto": "Os seguintes termos são usados neste Pronunciamento Técnico, com os significados abaixo especificados:\nCaixa compreende numerário em espécie e depósitos bancários disponíveis.\nEquivalentes de caixa são aplicações financeiras de curto prazo, de alta liquidez, que são prontamente conversíveis em montante conhecido de caixa e que estão sujeitas a um insignificante risco de mudança de valor.\nFluxos de caixa são as entradas e saídas de caixa e equivalentes de caixa.\nAtividades operacionais são as principais atividades geradoras de receita da entidade e outras atividades que não são de investimento e tampouco de financiamento.\nAtividades de investimento são as referentes à aquisição e à venda de ativos de longo prazo e de outros investimentos não incluídos nos equivalentes de caixa.\nAtividades de financiamento são aquelas que resultam em mudanças no tamanho e na composição do capital próprio e no capital de terceiros da entidade."
+   "texto": "Os seguintes termos são usados neste Pronunciamento Técnico, com os significados abaixo especificados:\nCaixa compreende numerário em espécie e depósitos bancários disponíveis.\nEquivalentes de caixa são aplicações financeiras de curto prazo, de alta liquidez, que são prontamente conversíveis em montante conhecido de caixa e que estão sujeitas a um insignificante risco de mudança de valor.\nFluxos de caixa são as entradas e saídas de caixa e equivalentes de caixa.\nAtividades operacionais são as principais atividades geradoras de receita da entidade e outras atividades que não são de investimento e tampouco de financiamento.\nAtividades de investimento são as referentes à aquisição e à venda de ativos de longo prazo e de outros investimentos não incluídos nos equivalentes de caixa.\nAtividades de financiamento são aquelas que resultam em mudanças no tamanho e na composição do capital próprio e no capital de terceiros da entidade.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Os seguintes termos são usados neste Pronunciamento Técnico, com os significados abaixo especificados:\n... Atividades de investimento são as referentes à aquisição e à venda de ativos de longo prazo e de outros investimentos não incluídos nos equivalentes de caixa e o recebimento de juros e dividendos conforme descrito nos itens 34A a 34D.\n... Apresentação da demonstração dos fluxos de caixa"
+    }
+   ]
   },
   {
    "numero": "7",
@@ -62,7 +103,13 @@
   {
    "numero": "10",
    "secao": "Apresentação da demonstração dos fluxos de caixa",
-   "texto": "A demonstração dos fluxos de caixa deve apresentar os fluxos de caixa do período classificados por atividades operacionais, de investimento e de financiamento."
+   "texto": "A demonstração dos fluxos de caixa deve apresentar os fluxos de caixa do período classificados por atividades operacionais, de investimento e de financiamento.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A demonstração dos fluxos de caixa deve apresentar os fluxos de caixa do período classificados por atividades operacionais, de investimento e de financiamento. Ao elaborar a demonstração dos fluxos de caixa, uma entidade aplicará este Pronunciamento e também aplicará os requisitos gerais para demonstrações contábeis nos itens de 9 a 43, 113 e 114 do CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis.\n..."
+    }
+   ]
   },
   {
    "numero": "11",
@@ -72,7 +119,13 @@
   {
    "numero": "12",
    "secao": "Apresentação da demonstração dos fluxos de caixa",
-   "texto": "Uma única transação pode incluir fluxos de caixa classificados em mais de uma atividade. Por exemplo, quando o desembolso de caixa para pagamento de empréstimo inclui tanto os juros como o principal, a parte dos juros pode ser classificada como atividade operacional, mas a parte do principal deve ser classificada como atividade de financiamento."
+   "texto": "Uma única transação pode incluir fluxos de caixa classificados em mais de uma atividade. Por exemplo, quando o desembolso de caixa para pagamento de empréstimo inclui tanto os juros como o principal, a parte dos juros pode ser classificada como atividade operacional, mas a parte do principal deve ser classificada como atividade de financiamento.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Uma única transação pode incluir fluxos de caixa classificados em mais de uma atividade. Atividades operacionais\n..."
+    }
+   ]
   },
   {
    "numero": "13",
@@ -82,7 +135,13 @@
   {
    "numero": "14",
    "secao": "Atividades operacionais",
-   "texto": "Os fluxos de caixa advindos das atividades operacionais são basicamente derivados das principais atividades geradoras de receita da entidade. Portanto, eles geralmente resultam de transações e de outros eventos que entram na apuração do lucro líquido ou prejuízo. Exemplos de fluxos de caixa que decorrem das atividades operacionais são: (a) recebimentos de caixa pela venda de mercadorias e pela prestação de serviços; (b) recebimentos de caixa decorrentes de royalties, honorários, comissões e outras receitas; (c) pagamentos de caixa a fornecedores de mercadorias e serviços; (d) pagamentos de caixa a empregados ou por conta de empregados; (e) recebimentos e pagamentos de caixa por seguradora de prêmios e sinistros, anuidades e outros benefícios da apólice; (Eliminado pela Revisão de Pronunciamentos Técnicos n.º 21) (f) pagamentos ou restituição de caixa de impostos sobre a renda, a menos que possam ser especificamente identificados com as atividades de financiamento ou de investimento; e (g) recebimentos e pagamentos de caixa de contratos mantidos para negociação imediata ou disponíveis para venda futura. Algumas transações, como a venda de item do imobilizado, podem resultar em ganho ou perda, que é incluído na apuração do lucro líquido ou prejuízo. Os fluxos de caixa relativos a tais transações são fluxos de caixa provenientes de atividades de investimento. Entretanto, pagamentos em caixa para a produção ou a aquisição de ativos mantidos para aluguel a terceiros que, em sequência, são vendidos, conforme descrito no item 68A do Pronunciamento Técnico CPC 27 - Ativo Imobilizado, são fluxos de caixa advindos das atividades operacionais. Os recebimentos de aluguéis e das vendas subsequentes de tais ativos são também fluxos de caixa das atividades operacionais."
+   "texto": "Os fluxos de caixa advindos das atividades operacionais são basicamente derivados das principais atividades geradoras de receita da entidade. Portanto, eles geralmente resultam de transações e de outros eventos que entram na apuração do lucro líquido ou prejuízo. Exemplos de fluxos de caixa que decorrem das atividades operacionais são: (a) recebimentos de caixa pela venda de mercadorias e pela prestação de serviços; (b) recebimentos de caixa decorrentes de royalties, honorários, comissões e outras receitas; (c) pagamentos de caixa a fornecedores de mercadorias e serviços; (d) pagamentos de caixa a empregados ou por conta de empregados; (e) recebimentos e pagamentos de caixa por seguradora de prêmios e sinistros, anuidades e outros benefícios da apólice; (Eliminado pela Revisão de Pronunciamentos Técnicos n.º 21) (f) pagamentos ou restituição de caixa de impostos sobre a renda, a menos que possam ser especificamente identificados com as atividades de financiamento ou de investimento; e (g) recebimentos e pagamentos de caixa de contratos mantidos para negociação imediata ou disponíveis para venda futura. Algumas transações, como a venda de item do imobilizado, podem resultar em ganho ou perda, que é incluído na apuração do lucro líquido ou prejuízo. Os fluxos de caixa relativos a tais transações são fluxos de caixa provenientes de atividades de investimento. Entretanto, pagamentos em caixa para a produção ou a aquisição de ativos mantidos para aluguel a terceiros que, em sequência, são vendidos, conforme descrito no item 68A do Pronunciamento Técnico CPC 27 - Ativo Imobilizado, são fluxos de caixa advindos das atividades operacionais. Os recebimentos de aluguéis e das vendas subsequentes de tais ativos são também fluxos de caixa das atividades operacionais.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Os fluxos de caixa advindos das atividades operacionais são basicamente derivados das principais atividades geradoras de receita da entidade. Portanto, eles geralmente resultam de transações e de outros eventos que entram na apuração do lucro líquido ou prejuízo. Exemplos de fluxos de caixa que decorrem das atividades operacionais são:\n(a) recebimentos à vista pela venda de bens e prestação de serviços;\n(b) recebimentos à vista provenientes de royalties, honorários, comissões e outras receitas;\n(c) pagamentos à vista a fornecedores por bens e serviços;\n(d) pagamentos à vista a empregados e em seu nome;\n(e) [excluído]\n(f) pagamentos ou restituições à vista referentes a impostos sobre a renda, a menos que possam ser especificamente associados a atividades de financiamento e de investimento;\n(g) recebimentos e pagamentos de caixa de contratos mantidos para negociação imediata ou disponíveis para venda futura.\n(h) recebimentos de caixa de dividendos e recebimentos e pagamentos de caixa de juros conforme descrito nos itens 34B a 34D. Algumas transações, como a venda de item do imobilizado, podem resultar em ganho ou perda, que é incluído na apuração do lucro líquido ou prejuízo. Os fluxos de caixa relativos a tais transações são fluxos de caixa provenientes de atividades de investimento. Entretanto, pagamentos em caixa para a produção ou a aquisição de ativos mantidos para aluguel a terceiros que, em sequência, são vendidos, conforme descrito no item 68A do Pronunciamento Técnico CPC 27 - Ativo Imobilizado, são fluxos de caixa advindos das atividades operacionais. Os recebimentos de aluguéis e das vendas subsequentes de tais ativos são também fluxos de caixa das atividades operacionais.\n... Atividades de investimento"
+    }
+   ]
   },
   {
    "numero": "15",
@@ -92,17 +151,35 @@
   {
    "numero": "16",
    "secao": "Atividades de investimento",
-   "texto": "A divulgação em separado dos fluxos de caixa advindos das atividades de investimento é importante em função de tais fluxos de caixa representarem a extensão em que os dispêndios de recursos são feitos pela entidade com a finalidade de gerar lucros e fluxos de caixa no futuro. Somente desembolsos que resultam em ativo reconhecido nas demonstrações contábeis são passíveis de classificação como atividades de investimento. Exemplos de fluxos de caixa advindos das atividades de investimento são: (a) pagamentos em caixa para aquisição de ativo imobilizado, intangíveis e outros ativos de longo prazo. Esses pagamentos incluem aqueles relacionados aos custos de desenvolvimento ativados e aos ativos imobilizados de construção própria; (b) recebimentos de caixa resultantes da venda de ativo imobilizado, intangíveis e outros ativos de longo prazo; (c) pagamentos em caixa para aquisição de instrumentos patrimoniais ou instrumentos de dívida de outras entidades e participações societárias em joint ventures (exceto aqueles pagamentos referentes a títulos considerados como equivalentes de caixa ou aqueles mantidos para negociação imediata ou futura); (d) recebimentos de caixa provenientes da venda de instrumentos patrimoniais ou instrumentos de dívida de outras entidades e participações societárias em joint ventures (exceto aqueles recebimentos referentes aos títulos considerados como equivalentes de caixa e aqueles mantidos para negociação imediata ou futura); (e) adiantamentos em caixa e empréstimos feitos a terceiros (exceto aqueles adiantamentos e empréstimos feitos por instituição financeira); (f) recebimentos de caixa pela liquidação de adiantamentos ou amortização de empréstimos concedidos a terceiros (exceto aqueles adiantamentos e empréstimos de instituição financeira); (g) pagamentos em caixa por contratos futuros, a termo, de opção e swap, exceto quando tais contratos forem mantidos para negociação imediata ou futura, ou os pagamentos forem classificados como atividades de financiamento; e (h) recebimentos de caixa por contratos futuros, a termo, de opção e swap, exceto quando tais contratos forem mantidos para negociação imediata ou venda futura, ou os recebimentos forem classificados como atividades de financiamento. Quando um contrato for contabilizado como proteção (hedge) de posição identificável, os fluxos de caixa do contrato devem ser classificados do mesmo modo como foram classificados os fluxos de caixa da posição que estiver sendo protegida."
+   "texto": "A divulgação em separado dos fluxos de caixa advindos das atividades de investimento é importante em função de tais fluxos de caixa representarem a extensão em que os dispêndios de recursos são feitos pela entidade com a finalidade de gerar lucros e fluxos de caixa no futuro. Somente desembolsos que resultam em ativo reconhecido nas demonstrações contábeis são passíveis de classificação como atividades de investimento. Exemplos de fluxos de caixa advindos das atividades de investimento são: (a) pagamentos em caixa para aquisição de ativo imobilizado, intangíveis e outros ativos de longo prazo. Esses pagamentos incluem aqueles relacionados aos custos de desenvolvimento ativados e aos ativos imobilizados de construção própria; (b) recebimentos de caixa resultantes da venda de ativo imobilizado, intangíveis e outros ativos de longo prazo; (c) pagamentos em caixa para aquisição de instrumentos patrimoniais ou instrumentos de dívida de outras entidades e participações societárias em joint ventures (exceto aqueles pagamentos referentes a títulos considerados como equivalentes de caixa ou aqueles mantidos para negociação imediata ou futura); (d) recebimentos de caixa provenientes da venda de instrumentos patrimoniais ou instrumentos de dívida de outras entidades e participações societárias em joint ventures (exceto aqueles recebimentos referentes aos títulos considerados como equivalentes de caixa e aqueles mantidos para negociação imediata ou futura); (e) adiantamentos em caixa e empréstimos feitos a terceiros (exceto aqueles adiantamentos e empréstimos feitos por instituição financeira); (f) recebimentos de caixa pela liquidação de adiantamentos ou amortização de empréstimos concedidos a terceiros (exceto aqueles adiantamentos e empréstimos de instituição financeira); (g) pagamentos em caixa por contratos futuros, a termo, de opção e swap, exceto quando tais contratos forem mantidos para negociação imediata ou futura, ou os pagamentos forem classificados como atividades de financiamento; e (h) recebimentos de caixa por contratos futuros, a termo, de opção e swap, exceto quando tais contratos forem mantidos para negociação imediata ou venda futura, ou os recebimentos forem classificados como atividades de financiamento. Quando um contrato for contabilizado como proteção (hedge) de posição identificável, os fluxos de caixa do contrato devem ser classificados do mesmo modo como foram classificados os fluxos de caixa da posição que estiver sendo protegida.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A apresentação em separado dos fluxos de caixa advindos das atividades de investimento é importante em função de tais fluxos de caixa representarem a extensão em que os dispêndios de recursos são feitos pela entidade com a finalidade de gerar lucros e fluxos de caixa no futuro. Somente desembolsos que resultam em ativo reconhecido nas demonstrações contábeis são passíveis de classificação como atividades de investimento. Exemplos de fluxos de caixa advindos das atividades de investimento são:\n(a) pagamentos em caixa para aquisição de ativo imobilizado, intangíveis e outros ativos de longo prazo. Esses pagamentos incluem aqueles relacionados aos custos de desenvolvimento ativados e aos ativos imobilizados de construção própria.\n(b) recebimentos de caixa resultantes da venda de ativo imobilizado, intangíveis e outros ativos de longo prazo.\n(c) pagamentos em caixa para aquisição de instrumentos patrimoniais ou instrumentos de dívida de outras entidades incluindo participações societárias em coligadas e joint ventures (exceto aqueles pagamentos referentes a títulos considerados como equivalentes de caixa ou aqueles mantidos para negociação imediata ou futura).\n(d) recebimentos de caixa provenientes da venda de instrumentos patrimoniais ou instrumentos de dívida de outras entidades incluindo participações societárias em coligadas e empreendimentos em conjunto (exceto aqueles recebimentos referentes aos títulos considerados como equivalentes de caixa e aqueles mantidos para negociação imediata ou futura).\n(e) adiantamentos em caixa e empréstimos feitos a terceiros (exceto aqueles adiantamentos e empréstimos feitos por instituição financeira).\n(f) recebimentos de caixa pela liquidação de adiantamentos ou amortização de empréstimos concedidos a terceiros (exceto aqueles adiantamentos e empréstimos de instituição financeira).\n(g) pagamentos à vista referentes a contratos de futuros, contratos a termo, contratos de opções e contratos de swap, exceto quando esses contratos sejam mantidos para fins de negociação ou comercialização ou quando os pagamentos sejam classificados como atividades de financiamento.\n(h) recebimentos de caixa por contratos futuros, a termo, de opção e swap, exceto quando tais contratos forem mantidos para negociação imediata ou venda futura, ou os recebimentos forem classificados como atividades de financiamento.\n(i) recebimentos de caixa de juros e dividendos conforme descrito nos itens 34A a 34D. Quando um contrato for contabilizado como proteção (hedge) de posição identificável, os fluxos de caixa do contrato devem ser classificados do mesmo modo como foram classificados os fluxos de caixa da posição que estiver sendo protegida. Atividades de financiamento"
+    }
+   ]
   },
   {
    "numero": "17",
    "secao": "Atividades de financiamento",
-   "texto": "A divulgação separada dos fluxos de caixa advindos das atividades de financiamento é importante por ser útil na predição de exigências de fluxos futuros de caixa por parte de fornecedores de capital à entidade. Exemplos de fluxos de caixa advindos das atividades de financiamento são: (a) caixa recebido pela emissão de ações ou outros instrumentos patrimoniais; (b) pagamentos em caixa a investidores para adquirir ou resgatar ações da entidade; (c) caixa recebido pela emissão de debêntures, empréstimos, notas promissórias, outros títulos de dívida, hipotecas e outros empréstimos de curto e longo prazos; (d) amortização de empréstimos e financiamentos; e (e) pagamentos em caixa pelo arrendatário para redução do passivo relativo a arrendamento mercantil financeiro. (e) pagamentos em caixa pelo arrendatário para redução do passivo relativo a arrendamento mercantil. (Alterada pela Revisão CPC 13) (e) pagamentos em caixa pelo arrendatário para redução do passivo relativo a arrendamento. (A expressão “arrendamento mercantil” foi substituída em todo o pronunciamento por “arrendamento” pela Revisão CPC 14)"
+   "texto": "A divulgação separada dos fluxos de caixa advindos das atividades de financiamento é importante por ser útil na predição de exigências de fluxos futuros de caixa por parte de fornecedores de capital à entidade. Exemplos de fluxos de caixa advindos das atividades de financiamento são: (a) caixa recebido pela emissão de ações ou outros instrumentos patrimoniais; (b) pagamentos em caixa a investidores para adquirir ou resgatar ações da entidade; (c) caixa recebido pela emissão de debêntures, empréstimos, notas promissórias, outros títulos de dívida, hipotecas e outros empréstimos de curto e longo prazos; (d) amortização de empréstimos e financiamentos; e (e) pagamentos em caixa pelo arrendatário para redução do passivo relativo a arrendamento mercantil financeiro. (e) pagamentos em caixa pelo arrendatário para redução do passivo relativo a arrendamento mercantil. (Alterada pela Revisão CPC 13) (e) pagamentos em caixa pelo arrendatário para redução do passivo relativo a arrendamento. (A expressão “arrendamento mercantil” foi substituída em todo o pronunciamento por “arrendamento” pela Revisão CPC 14)",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A apresentação separada dos fluxos de caixa advindos das atividades de financiamento é importante por ser útil na predição de exigências de fluxos futuros de caixa por parte de fornecedores de capital à entidade. Exemplos de fluxos de caixa advindos das atividades de financiamento são:\n(a) caixa recebido pela emissão de ações ou outros instrumentos de patrimônio;\n(b) pagamentos em caixa a investidores para adquirir ou resgatar ações da entidade;\n(c) caixa recebido pela emissão de debêntures, empréstimos, notas promissórias, outros títulos de dívida, hipotecas e outros empréstimos de curto e longo prazos;\n(d) amortização de empréstimos e financiamentos;\n(e) pagamentos em caixa pelo arrendatário para redução do passivo relativo a arrendamento;\n(f) pagamentos em caixa de dividendos conforme descrito no item 33A; e\n(g) pagamentos em caixa de juros conforme descrito nos itens 34A a 34D. Apresentação dos fluxos de caixa de atividades operacionais"
+    }
+   ]
   },
   {
    "numero": "18",
    "secao": "Apresentação dos fluxos de caixa das atividades operacionais",
-   "texto": "A entidade deve apresentar os fluxos de caixa das atividades operacionais, usando alternativamente: (a) o método direto, segundo o qual as principais classes de recebimentos brutos e pagamentos brutos são divulgadas; ou (b) o método indireto, segundo o qual o lucro líquido ou o prejuízo é ajustado pelos efeitos de transações que não envolvem caixa, pelos efeitos de quaisquer diferimentos ou apropriações por competência sobre recebimentos de caixa ou pagamentos em caixa operacionais passados ou futuros, e pelos efeitos de itens de receita ou despesa associados com fluxos de caixa das atividades de investimento ou de financiamento."
+   "texto": "A entidade deve apresentar os fluxos de caixa das atividades operacionais, usando alternativamente: (a) o método direto, segundo o qual as principais classes de recebimentos brutos e pagamentos brutos são divulgadas; ou (b) o método indireto, segundo o qual o lucro líquido ou o prejuízo é ajustado pelos efeitos de transações que não envolvem caixa, pelos efeitos de quaisquer diferimentos ou apropriações por competência sobre recebimentos de caixa ou pagamentos em caixa operacionais passados ou futuros, e pelos efeitos de itens de receita ou despesa associados com fluxos de caixa das atividades de investimento ou de financiamento.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A entidade deve apresentar os fluxos de caixa das atividades operacionais, usando alternativamente:\n(a) o método direto, segundo o qual as principais classes de recebimentos brutos e pagamentos brutos são divulgadas; ou\n(b) o método indireto, pelo qual o lucro líquido ou o prejuízo operacional é ajustado para:\n(i) efeitos de transações que não envolvem caixa;\n(ii) efeitos de quaisquer diferimentos ou apropriações por competência sobre recebimentos de caixa ou pagamentos em caixa operacionais passados ou futuros;\n(iii) receitas ou despesas classificadas na categoria operacional na demonstração do resultado para as quais os fluxos de caixa associados são classificados como fluxos de caixa de atividades de investimento ou de financiamento; e\n(iv) fluxos de caixa de atividades operacionais para os quais as receitas ou despesas associadas não são classificadas na categoria operacional da demonstração do resultado .\n..."
+    }
+   ]
   },
   {
    "numero": "19",
@@ -112,12 +189,24 @@
   {
    "numero": "20",
    "secao": "Apresentação dos fluxos de caixa das atividades operacionais",
-   "texto": "De acordo com o método indireto, o fluxo de caixa líquido advindo das atividades operacionais é determinado ajustando o lucro líquido ou prejuízo quanto aos efeitos de: (a) variações ocorridas no período nos estoques e nas contas operacionais a receber e a pagar; (b) itens que não afetam o caixa, tais como depreciação, provisões, tributos diferidos, ganhos e perdas cambiais não realizados e resultado de equivalência patrimonial quando aplicável; e (c) todos os outros itens tratados como fluxos de caixa advindos das atividades de investimento e de financiamento. Alternativamente, o fluxo de caixa líquido advindo das atividades operacionais pode ser apresentado pelo método indireto, mostrando-se as receitas e as despesas divulgadas na demonstração do resultado ou resultado abrangente e as variações ocorridas no período nos estoques e nas contas operacionais a receber e a pagar."
+   "texto": "De acordo com o método indireto, o fluxo de caixa líquido advindo das atividades operacionais é determinado ajustando o lucro líquido ou prejuízo quanto aos efeitos de: (a) variações ocorridas no período nos estoques e nas contas operacionais a receber e a pagar; (b) itens que não afetam o caixa, tais como depreciação, provisões, tributos diferidos, ganhos e perdas cambiais não realizados e resultado de equivalência patrimonial quando aplicável; e (c) todos os outros itens tratados como fluxos de caixa advindos das atividades de investimento e de financiamento. Alternativamente, o fluxo de caixa líquido advindo das atividades operacionais pode ser apresentado pelo método indireto, mostrando-se as receitas e as despesas divulgadas na demonstração do resultado ou resultado abrangente e as variações ocorridas no período nos estoques e nas contas operacionais a receber e a pagar.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "De acordo com o método indireto, o fluxo de caixa líquido advindo das atividades operacionais é determinado ajustando o lucro líquido ou prejuízo operacional quanto aos efeitos de:\n(a) variações ocorridas no período nos estoques e nas contas operacionais a receber e a pagar;\n(b) itens que não afetam o caixa, como depreciação, provisões e ganhos e perdas cambiais não realizados classificados na categoria operacional ;\n(c) receitas ou despesas classificadas na categoria operacional na demonstração do resultado tratadas como fluxos de caixa advindas das atividades de investimento e de financiamento; e\n(d) fluxos de caixa operacionais, tais como tributos sobre o lucro (de acordo com o item 35), para os quais as receitas ou despesas correspondentes não são classificadas na categoria operacional na demonstração do resultado. Alternativamente, o fluxo de caixa líquido advindo das atividades operacionais pode ser apresentado pelo método indireto, mostrando-se as receitas e despesas classificadas na demonstração do resultado, as variações ocorridas no período nos estoques e nas contas operacionais a receber e a pagar e quaisquer outros fluxos de caixa operacionais para os quais as correspondentes receitas ou despesas não são classificadas na categoria operacional."
+    }
+   ]
   },
   {
    "numero": "20A",
    "secao": "Apresentação dos fluxos de caixa das atividades operacionais",
-   "texto": "A conciliação entre o lucro líquido e o fluxo de caixa líquido das atividades operacionais deve ser fornecida, obrigatoriamente, caso a entidade use o método direto para apurar o fluxo líquido das atividades operacionais. A conciliação deve apresentar, separadamente, por categoria, os principais itens a serem conciliados, à semelhança do que deve fazer a entidade que usa o método indireto em relação aos ajustes ao lucro líquido ou prejuízo para apurar o fluxo de caixa líquido das atividades operacionais."
+   "texto": "A conciliação entre o lucro líquido e o fluxo de caixa líquido das atividades operacionais deve ser fornecida, obrigatoriamente, caso a entidade use o método direto para apurar o fluxo líquido das atividades operacionais. A conciliação deve apresentar, separadamente, por categoria, os principais itens a serem conciliados, à semelhança do que deve fazer a entidade que usa o método indireto em relação aos ajustes ao lucro líquido ou prejuízo para apurar o fluxo de caixa líquido das atividades operacionais.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A conciliação entre o lucro ou prejuízo operacional e o fluxo de caixa líquido das atividades operacionais deve ser fornecida, obrigatoriamente, caso a entidade use o método direto para apurar o fluxo líquido das atividades operacionais. A conciliação deve apresentar, separadamente, por categoria, os principais itens a serem conciliados, à semelhança do que deve fazer a entidade que usa o método indireto em relação aos ajustes ao lucro ou prejuízo operacional para apurar o fluxo de caixa líquido das atividades operacionais.\n... Juros e dividendos"
+    }
+   ]
   },
   {
    "numero": "21",
@@ -167,32 +256,58 @@
   {
    "numero": "31",
    "secao": "Juros e dividendos",
-   "texto": "Os fluxos de caixa referentes a juros, dividendos e juros sobre o capital próprio recebidos e pagos devem ser apresentados separadamente. Cada um deles deve ser classificado de maneira consistente, de período a período, como decorrentes de atividades operacionais, de investimento ou de financiamento."
+   "texto": "Os fluxos de caixa referentes a juros, dividendos e juros sobre o capital próprio recebidos e pagos devem ser apresentados separadamente. Cada um deles deve ser classificado de maneira consistente, de período a período, como decorrentes de atividades operacionais, de investimento ou de financiamento.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Os fluxos de caixa referentes a juros, dividendos e juros sobre capital próprio recebidos e pagos devem ser apresentados separadamente. Cada um deles deve ser classificado de maneira consistente, de período a período, aplicando os itens 32, 33A e 34A a 34D ."
+    }
+   ]
   },
   {
    "numero": "32",
    "secao": "Juros e dividendos",
-   "texto": "O montante total dos juros pagos durante o período é divulgado na demonstração dos fluxos de caixa, quer tenha sido reconhecido como despesa na demonstração do resultado, quer tenha sido capitalizado, conforme o Pronunciamento Técnico CPC 20 – Custos de Empréstimos."
+   "texto": "O montante total dos juros pagos durante o período é divulgado na demonstração dos fluxos de caixa, quer tenha sido reconhecido como despesa na demonstração do resultado, quer tenha sido capitalizado, conforme o Pronunciamento Técnico CPC 20 – Custos de Empréstimos.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "O montante total dos juros pagos durante o período é incluído na demonstração dos fluxos de caixa, quer tenha sido reconhecido como despesa na demonstração do resultado, quer tenha sido capitalizado, conforme o Pronunciamento Técnico CPC 20 – Custos de Empréstimos. 33 [Excluído]"
+    }
+   ]
   },
   {
    "numero": "33",
    "secao": "Juros e dividendos",
-   "texto": "Os juros pagos e recebidos e os dividendos e os juros sobre o capital próprio recebidos são comumente classificados como fluxos de caixa operacionais em instituições financeiras. Todavia, não há consenso sobre a classificação desses fluxos de caixa para outras entidades. Os juros pagos e recebidos e os dividendos e os juros sobre o capital próprio recebidos podem ser classificados como fluxos de caixa operacionais, porque eles entram na determinação do lucro líquido ou prejuízo. Alternativamente, os juros pagos e os juros, os dividendos e os juros sobre o capital próprio recebidos podem ser classificados, respectivamente, como fluxos de caixa de financiamento e fluxos de caixa de investimento, porque são custos de obtenção de recursos financeiros ou retornos sobre investimentos."
+   "texto": "Os juros pagos e recebidos e os dividendos e os juros sobre o capital próprio recebidos são comumente classificados como fluxos de caixa operacionais em instituições financeiras. Todavia, não há consenso sobre a classificação desses fluxos de caixa para outras entidades. Os juros pagos e recebidos e os dividendos e os juros sobre o capital próprio recebidos podem ser classificados como fluxos de caixa operacionais, porque eles entram na determinação do lucro líquido ou prejuízo. Alternativamente, os juros pagos e os juros, os dividendos e os juros sobre o capital próprio recebidos podem ser classificados, respectivamente, como fluxos de caixa de financiamento e fluxos de caixa de investimento, porque são custos de obtenção de recursos financeiros ou retornos sobre investimentos.",
+   "eliminadoPor": "Revisão CPC 28"
   },
   {
    "numero": "34",
    "secao": "Juros e dividendos",
-   "texto": "Os dividendos e os juros sobre o capital próprio pagos podem ser classificados como fluxo de caixa de financiamento porque são custos da obtenção de recursos financeiros. Alternativamente, os dividendos e os juros sobre o capital próprio pagos podem ser classificados como componente dos fluxos de caixa das atividades operacionais, a fim de auxiliar os usuários a determinar a capacidade de a entidade pagar dividendos e juros sobre o capital próprio utilizando os fluxos de caixa operacionais."
+   "texto": "Os dividendos e os juros sobre o capital próprio pagos podem ser classificados como fluxo de caixa de financiamento porque são custos da obtenção de recursos financeiros. Alternativamente, os dividendos e os juros sobre o capital próprio pagos podem ser classificados como componente dos fluxos de caixa das atividades operacionais, a fim de auxiliar os usuários a determinar a capacidade de a entidade pagar dividendos e juros sobre o capital próprio utilizando os fluxos de caixa operacionais.",
+   "eliminadoPor": "Revisão CPC 28"
   },
   {
    "numero": "34A",
    "secao": "Juros e dividendos",
-   "texto": "Este Pronunciamento encoraja fortemente as entidades a classificarem os juros, recebidos ou pagos, e os dividendos e juros sobre o capital próprio recebidos como fluxos de caixa das atividades operacionais, e os dividendos e juros sobre o capital próprio pagos como fluxos de caixa das atividades de financiamento. Alternativa diferente deve ser seguida de nota evidenciando esse fato."
+   "texto": "Este Pronunciamento encoraja fortemente as entidades a classificarem os juros, recebidos ou pagos, e os dividendos e juros sobre o capital próprio recebidos como fluxos de caixa das atividades operacionais, e os dividendos e juros sobre o capital próprio pagos como fluxos de caixa das atividades de financiamento. Alternativa diferente deve ser seguida de nota evidenciando esse fato.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": null
+    }
+   ]
   },
   {
    "numero": "35",
    "secao": "Imposto de renda e contribuição social sobre o lucro líquido",
-   "texto": "Os fluxos de caixa referentes ao imposto de renda (IR) e contribuição social sobre o lucro líquido (CSLL) devem ser divulgados separadamente e devem ser classificados como fluxos de caixa das atividades operacionais, a menos que possam ser identificados especificamente como atividades de financiamento e de investimento."
+   "texto": "Os fluxos de caixa referentes ao imposto de renda (IR) e contribuição social sobre o lucro líquido (CSLL) devem ser divulgados separadamente e devem ser classificados como fluxos de caixa das atividades operacionais, a menos que possam ser identificados especificamente como atividades de financiamento e de investimento.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Fluxos de caixa referentes a tributos sobre o lucro devem ser apresentados separadamente e devem ser classificados como fluxos de caixa das atividades operacionais, a menos que possam ser identificados especificamente como atividades de financiamento e de investimento.\n... Componentes de caixa e equivalentes de caixa\n..."
+    }
+   ]
   },
   {
    "numero": "36",
@@ -340,7 +455,13 @@
   {
    "numero": "46",
    "secao": "Componentes de caixa e equivalentes de caixa",
-   "texto": "Em função da variedade de práticas de gestão de caixa e de produtos bancários ao redor do mundo, e com vistas a atentar para o Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, a entidade deve divulgar a política que adota na determinação da composição do caixa e equivalentes de caixa."
+   "texto": "Em função da variedade de práticas de gestão de caixa e de produtos bancários ao redor do mundo, e com vistas a atentar para o Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, a entidade deve divulgar a política que adota na determinação da composição do caixa e equivalentes de caixa.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Em função da variedade de práticas de gestão de caixa e de produtos bancários ao redor do mundo, e com vistas a atentar para o Pronunciamento Técnico CPC 23 – Base de Preparação das Demonstrações Contábeis , a entidade deve divulgar a política que adota na determinação da composição do caixa e equivalentes de caixa."
+    }
+   ]
   },
   {
    "numero": "47",
@@ -441,6 +562,36 @@
    "numero": "2#4",
    "secao": "B. Demonstração dos fluxos de caixa para instituição financeira",
    "texto": "O exemplo mostra apenas os valores do período corrente. Os valores correspondentes do período anterior devem ser apresentados, de acordo com o CPC 26 – Apresentação das Demonstrações Contábeis.\n20X1 Fluxo de Alterações de não caixa 20X2 caixa\nAquisição Movimento Alteração de taxa de no valor câmbio justo\nEmpréstimos de longo 22.000 (1.000) – – – 21.000 prazo\nEmpréstimos de curto 10.000 (500) – 200 – 9.700 prazo\nObrigações de 4.000 (800) 300 – – 3.500 arrendamento\nAtivos mantidos para (675) 150 – – (25) (550) proteção de empréstimos de longo prazo\nTotal de passivos de 35.325 (2.150) 300 200 (25) 33.650 atividades de financiamento\nNOTA EXPLICATIVA AO PRONUNCIAMENTO NE1. Esta nota explicativa acompanha, mas não é parte integrante do Pronunciamento. Destina-se esta nota a evidenciar situações em que o Pronunciamento possui certas diferenças com relação às Normas Internacionais de Contabilidade emitidas pelo IASB e, após isso, comentá-las.\nNE2. No item 18 do Pronunciamento não é dada preferência ao método direto ou ao método indireto na apresentação da Demonstração dos Fluxos de Caixa. O IASB menciona, nesse item, sua preferência pelo método direto e o incentiva.\nNE3. O item 20A não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições.\nNE4. O item 34A não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições.\nNE4. O item 50(e) não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições.\nNE5. O item 52A não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições.\nNE6. O IASB, por meio do seu documento denominado Statement of Best Practice: Working Relationships between the IASB and other Accounting Standard-Setters, admite que as jurisdições limitem as opções por ele dadas, bem como que as jurisdições façam exigências de informações adicionais às requeridas por ele e declara que isso não impede que as demonstrações contábeis assim elaboradas possam ser declaradas como estando conforme as Normas Internacionais de Contabilidade por ele emitidas.\nNE7. Assim, a existência das diferenças comentadas nos itens NE2 a NE5 não faz com que as demonstrações dos fluxos de caixa elaboradas conforme este Pronunciamento não estejam em conformidade com as normas do IASB."
+  },
+  {
+   "numero": "33A",
+   "secao": "B. Demonstração dos fluxos de caixa para instituição financeira",
+   "texto": "A entidade deve classificar os dividendos pagos como fluxos de caixa das atividades de financiamento. 34 [Excluído] 34A A entidade, que não as entidades descritas no item 34B, deve classificar:\n(a) juros pagos (conforme descrito no item 32) como fluxos de caixa das atividades de financiamento.\n(b) juros e dividendos recebidos como fluxos de caixa das atividades de investimento.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "34B",
+   "secao": "B. Demonstração dos fluxos de caixa para instituição financeira",
+   "texto": "A entidade que investe em ativos ou concede financiamento a clientes como atividade de negócios principal (conforme determinado pela aplicação dos itens B30 a B41 do CPC 51) determinará como classificar os dividendos recebidos, os juros recebidos e os juros pagos na demonstração dos fluxos de caixa, referindo-se sobre como – aplicando o CPC 51 – classifica a receita de dividendos, a receita de juros e as despesas com juros na demonstração do resultado. A entidade classificará o total de cada um destes fluxos de caixa em uma única categoria na demonstração dos fluxos de caixa (ou seja, como atividades operacionais, de investimento ou de financiamento).\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "34C",
+   "secao": "B. Demonstração dos fluxos de caixa para instituição financeira",
+   "texto": "Ao aplicar o item 34B, se a entidade classificar o total de cada uma das receitas de dividendos, receitas de juros e despesas de juros em uma única categoria da demonstração do resultado, a entidade classificará o total de cada um dos dividendos recebidos, juros recebidos e juros pagos como fluxos de caixa decorrentes da atividade associada na demonstração dos fluxos de caixa. Por exemplo, se uma entidade classificar todas as suas despesas de juros na categoria de financiamento da demonstração do resultado, a entidade classificaria todos os seus juros pagos como fluxos de caixa das atividades de financiamento.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "34D",
+   "secao": "B. Demonstração dos fluxos de caixa para instituição financeira",
+   "texto": "Ao aplicar o CPC 51, a entidade pode ser obrigada a classificar cada uma das receitas de dividendos, receitas de juros e despesas de juros em mais de uma categoria da demonstração do resultado. Nesse caso, ao aplicar o item 34B, a entidade fará uma escolha de política contábil para classificar os fluxos de caixa correspondentes em uma das atividades associadas na demonstração dos fluxos de caixa. Por exemplo, se uma entidade classificar despesas com juros na categoria operacional e na categoria de financiamento da demonstração do resultado, a entidade classificará todos os seus juros pagos de acordo com a sua política contábil como fluxos de caixa das atividades operacionais ou fluxos de caixa das atividades de financiamento. Impostos sobre a renda e contribuição social sobre o lucro líquido\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "64",
+   "secao": "B. Demonstração dos fluxos de caixa para instituição financeira",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou os itens 6, 10, 12, 14, 16, 17, 18, 20, 20A, 31, 32, 35, 46 e 47, acrescentou os itens 33A e de 34B a 34D, e excluiu os itens 33 e 34. A entidade aplicará essas alterações quando aplicar o CPC 51.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   }
  ]
 }

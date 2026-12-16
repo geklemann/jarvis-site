@@ -8,11 +8,26 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/434_CPC_45_rev%2012_ComAVISO.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=75",
   "arquivo": "cpc-45.pdf",
-  "sha256": "4d954f2c320c85d912d49b7cfe6e1037260a924c58efd95141dd07291cbb42cd"
+  "sha256": "4d954f2c320c85d912d49b7cfe6e1037260a924c58efd95141dd07291cbb42cd",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "C1E"
+    ],
+    "alterados": [
+     "B14"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "540bab432b2f",
+ "versao": "5b0e52d4c15c",
  "itens": [
   {
    "numero": "1",
@@ -297,7 +312,13 @@
   {
    "numero": "B14",
    "secao": "Participação em outras entidades",
-   "texto": "As informações financeiras resumidas, apresentadas de acordo com os itens B12 e B13, devem ser os valores incluídos nas demonstrações contábeis, elaboradas em conformidade com os Pronunciamentos, Interpretações e Orientações do CPC, do empreendimento controlado em conjunto (joint venture) ou da coligada (e não a parcela da entidade sobre esses valores). Se a entidade contabilizar sua participação no empreendimento controlado em conjunto (joint venture) ou na coligada usando o método da equivalência patrimonial: (a) os valores incluídos nas demonstrações contábeis, elaboradas em conformidade com os Pronunciamentos, Interpretações e Orientações do CPC, do empreendimento controlado em conjunto (joint venture) ou da coligada devem ser ajustados para refletir ajustes feitos pela entidade ao utilizar o método da equivalência patrimonial, como, por exemplo, ajustes ao valor justo feitos por ocasião da aquisição e ajustes para refletir diferenças nas políticas contábeis; (b) a entidade deve fornecer uma conciliação das informações financeiras resumidas apresentadas com o valor contábil de sua participação no empreendimento controlado em conjunto (joint venture) ou na coligada."
+   "texto": "As informações financeiras resumidas, apresentadas de acordo com os itens B12 e B13, devem ser os valores incluídos nas demonstrações contábeis, elaboradas em conformidade com os Pronunciamentos, Interpretações e Orientações do CPC, do empreendimento controlado em conjunto (joint venture) ou da coligada (e não a parcela da entidade sobre esses valores). Se a entidade contabilizar sua participação no empreendimento controlado em conjunto (joint venture) ou na coligada usando o método da equivalência patrimonial: (a) os valores incluídos nas demonstrações contábeis, elaboradas em conformidade com os Pronunciamentos, Interpretações e Orientações do CPC, do empreendimento controlado em conjunto (joint venture) ou da coligada devem ser ajustados para refletir ajustes feitos pela entidade ao utilizar o método da equivalência patrimonial, como, por exemplo, ajustes ao valor justo feitos por ocasião da aquisição e ajustes para refletir diferenças nas políticas contábeis; (b) a entidade deve fornecer uma conciliação das informações financeiras resumidas apresentadas com o valor contábil de sua participação no empreendimento controlado em conjunto (joint venture) ou na coligada.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "As informações financeiras resumidas, divulgadas de acordo com os itens B12 e B13, devem ser os valores incluídos nas demonstrações contábeis, elaboradas em conformidade com os Pronunciamentos, Interpretações e Orientações do CPC, do empreendimento controlado em conjunto (joint venture) ou da coligada (e não a parcela da entidade sobre esses valores). Se a entidade contabilizar sua participação no empreendimento controlado em conjunto (joint venture) ou na coligada usando o método da equivalência patrimonial:\n(a) os valores incluídos nas demonstrações contábeis, elaboradas em conformidade com os Pronunciamentos, Interpretações e Orientações do CPC, do empreendimento controlado em conjunto (joint venture) ou da coligada devem ser ajustados para refletir ajustes feitos pela entidade ao utilizar o método da equivalência patrimonial, como, por exemplo, ajustes ao valor justo feitos por ocasião da aquisição e ajustes para refletir diferenças nas políticas contábeis;\n(b) a entidade deve fornecer uma conciliação das informações financeiras resumidas divulgadas com o valor contábil de sua participação no empreendimento controlado em conjunto (joint venture) ou na coligada.\n... Apêndice C Data de vigência e transição\n..."
+    }
+   ]
   },
   {
    "numero": "B15",
@@ -364,6 +385,12 @@
    "numero": "B26",
    "secao": "Entidade estruturada",
    "texto": "São exemplos de informações adicionais que, dependendo das circunstâncias, podem ser relevantes para avaliação dos riscos aos quais a entidade está exposta quando tem participação em entidade estruturada não consolidada: (a) os termos do acordo que poderia exigir que a entidade fornecesse suporte financeiro à entidade estruturada não consolidada (por exemplo, acordos de liquidez ou gatilhos de classificação de crédito associados a obrigações de comprar ativos da entidade estruturada ou de fornecer suporte financeiro), incluindo: (i) descrição de eventos ou circunstâncias que podem expor a entidade que reporta a informação a uma perda;\n(ii) se há quaisquer termos que limitam a obrigação; (iii) se há quaisquer outras partes que fornecem suporte financeiro e, em caso afirmativo, como a obrigação da entidade que reporta a informação se classifica em relação às obrigações das demais partes; (b) perdas incorridas pela entidade durante o período de reporte em relação às suas participações em entidades estruturadas não consolidadas; (c) os tipos de receitas que a entidade recebeu durante o período de reporte em decorrência de suas participações em entidades estruturadas não consolidadas; (d) se a entidade está obrigada a absorver perdas da entidade estruturada não consolidada antes de outras partes, o limite máximo dessas perdas para a entidade e (se relevante) o ordenamento (ranking) e os valores de potenciais perdas assumidas por partes cujas participações se classifiquem abaixo da participação da entidade na entidade estruturada não consolidada; (e) informações sobre quaisquer acordos de liquidez, garantias ou outros compromissos com terceiros que possam afetar o valor justo ou o risco das participações da entidade em entidades estruturadas não consolidadas; (f) quaisquer dificuldades que a entidade estruturada não consolidada tenha experimentado ao financiar suas atividades durante o período de reporte; (g) em relação à estrutura de financiamento da entidade estruturada não consolidada, as formas de financiamento (por exemplo, títulos negociáveis de curto prazo (commercial papers) ou títulos de médio prazo) e sua vida média ponderada. Tais informações podem incluir análise de vencimento dos ativos e do financiamento de uma entidade estruturada não consolidada, se a entidade estruturada tiver ativos de prazo mais longo financiados por passivos de prazo mais curto."
+  },
+  {
+   "numero": "C1E",
+   "secao": null,
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou o item B14. A entidade deve aplicar essas alterações quando aplicar o CPC 51.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   }
  ]
 }

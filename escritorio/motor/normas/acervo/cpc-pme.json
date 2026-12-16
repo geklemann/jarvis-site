@@ -10,13 +10,64 @@
   "arquivo": "cpc-pme.pdf",
   "sha256": "47929786b81dd5bd179501667d55d2b91f912d2e4e7576f90f40c9b4c111fefc"
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "55d8c752ca54",
+ "versao": "490917408774",
  "itens": [
   {
-   "numero": "1.1",
+   "numero": "P1",
    "secao": null,
+   "texto": "O Comitê de Pronunciamentos Contábeis (CPC) alcança seus objetivos primariamente por meio do desenvolvimento e publicação dos seus Pronunciamentos Técnicos, Interpretações e Orientações de forma convergente com as Normas Internacionais de Contabilidade emitidas pelo IASB e promoção do uso desses documentos em demonstrações contábeis para fins gerais no Brasil e outros relatórios financeiros. Outros relatórios financeiros compreendem informações fornecidas fora das demonstrações contábeis que auxiliam na interpretação do conjunto completo de demonstrações contábeis ou melhoram a capacidade do usuário de tomar decisões econômicas eficientes."
+  },
+  {
+   "numero": "P2#anterior",
+   "secao": null,
+   "texto": "Os Pronunciamentos, Interpretações e Orientações definem as exigências de reconhecimento, mensuração, apresentação e divulgação relacionados a transações e outros eventos e condições que são importantes em demonstrações contábeis para fins gerais. Elas também podem definir as exigências para transações, eventos e condições que surgem principalmente em segmentos específicos. São baseadas no Pronunciamento Conceitual Básico – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro, que aborda os conceitos subjacentes à informação apresentada em demonstrações contábeis para fins gerais.",
+   "anterior": true
+  },
+  {
+   "numero": "P2",
+   "secao": null,
+   "texto": "Os Pronunciamentos, Interpretações e Orientações definem as exigências de reconhecimento, mensuração, apresentação e divulgação relacionados a transações e outros eventos e condições que são importantes em demonstrações contábeis para fins gerais. Eles também podem definir as exigências para transações, eventos e condições que surgem principalmente em segmentos específicos. São baseados no Pronunciamento Conceitual Básico – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro, que aborda os conceitos subjacentes à informação apresentada em\ndemonstrações contábeis para fins gerais. (Alterado pela Revisão CPC 11)"
+  },
+  {
+   "numero": "P3",
+   "secao": null,
+   "texto": "O objetivo do Pronunciamento Conceitual Básico é facilitar a formulação consistente e lógica dos CPCs. Ele também fornece uma base para o uso de julgamento na solução de problemas de contabilidade."
+  },
+  {
+   "numero": "P4",
+   "secao": "Demonstrações contábeis para fins gerais",
+   "texto": "Os Pronunciamentos, Interpretações e Orientações são projetados para serem aplicados às demonstrações contábeis para fins gerais e outros relatórios financeiros de todas as empresas com fins lucrativos. As demonstrações contábeis para fins gerais são dirigidas às necessidades comuns de vasta gama de usuários externos à entidade, por exemplo, sócios, acionistas, credores, empregados e o público em geral. O objetivo das demonstrações contábeis é oferecer informação sobre a posição financeira (balanço patrimonial), o desempenho (demonstração do resultado) e fluxos de caixa da entidade, de modo que seja útil aos usuários para a tomada de decisões econômicas."
+  },
+  {
+   "numero": "P5",
+   "secao": "Demonstrações contábeis para fins gerais",
+   "texto": "Demonstrações contábeis para fins gerais são aquelas direcionadas às necessidades de informação financeira gerais de vasta gama de usuários que não estão em posição de exigir relatórios feitos sob medida para atender suas necessidades particulares de informação. As demonstrações contábeis de uso geral incluem aquelas que são apresentadas separadamente ou dentro de outro documento público como um relatório anual ou um prospecto."
+  },
+  {
+   "numero": "P6",
+   "secao": "Contabilidade para pequenas e médias empresas (PMEs)",
+   "texto": "O CPC está emitindo em separado este Pronunciamento Técnico PME para aplicação às demonstrações contábeis para fins gerais de empresas de pequeno e médio porte (PMEs), conjunto esse composto por sociedades fechadas e sociedades que não sejam requeridas a fazer prestação pública de suas contas. Este Pronunciamento é denominado: Contabilidade para Pequenas e Médias Empresas (PMEs)."
+  },
+  {
+   "numero": "P7",
+   "secao": "Contabilidade para pequenas e médias empresas (PMEs)",
+   "texto": "O termo empresas de pequeno e médio porte adotado neste Pronunciamento não inclui (i) as companhias abertas, reguladas pela Comissão de Valores Mobiliários – CVM; (ii) as sociedades de grande porte, como definido na Lei nº. 11.638/07; (iii) as sociedades reguladas pelo Banco Central do Brasil, pela Superintendência de Seguros Privados e outras sociedades cuja prática contábil é ditada pelo correspondente órgão regulador com poder legal para tanto. Ver Seção 1."
+  },
+  {
+   "numero": "P8",
+   "secao": "Contabilidade para pequenas e médias empresas (PMEs)",
+   "texto": "As PMEs muitas vezes produzem demonstrações contábeis apenas para o uso de proprietários-administradores ou apenas para o uso de autoridades fiscais ou outras autoridades governamentais. Demonstrações contábeis produzidas apenas para esses propósitos não são, necessariamente, demonstrações contábeis para fins gerais."
+  },
+  {
+   "numero": "P9",
+   "secao": "Contabilidade para pequenas e médias empresas (PMEs)",
+   "texto": "As leis fiscais são específicas, e os objetivos das demonstrações contábeis para fins gerais diferem dos objetivos das demonstrações contábeis destinadas a apurar lucros tributáveis. Assim, não se pode esperar que demonstrações contábeis elaboradas de acordo com este Pronunciamento para PMEs sejam totalmente compatíveis com as exigências legais para fins fiscais ou outros fins específicos. Uma forma de compatibilizar ambos os requisitos é a estruturação de controles fiscais com conciliações dos resultados apurados de acordo com este Pronunciamento e por outros meios.\nAplicabilidade deste pronunciamento para PMEs\nP10 Uma definição clara por parte dos reguladores e autoridades que aprovarem a adoção deste Pronunciamento para a classe de empresas para a qual o Pronunciamento Técnico PME se destina – como definido na Seção 1 deste Pronunciamento – é essencial para que (a) o\nCPC possa decidir sobre requisitos de contabilidade e divulgação apropriadas para aquela classe de empresas e (b) as autoridades legislativas e regulatórias, preparadores, e empresas que emitem demonstrações contábeis e seus auditores estejam cientes do alcance da aplicabilidade do Pronunciamento para PMEs. Uma definição clara também é essencial para que empresas que não são de pequeno e médio porte, e, portanto, não são elegíveis para usar a o Pronunciamento para PMEs, não afirmem que estão em conformidade com ela (ver item 1.5).\nOrganização do pronunciamento\nP11 Este Pronunciamento para PMEs está organizado por tópicos, cada tópico sendo apresentado em seção numerada em separado. Referências cruzadas para itens são identificadas pelo número da seção, seguido do número do item. Os números dos itens estão no formato xx.yy, onde xx é o número da seção e yy é o número sequencial do item dentro daquela seção. Em exemplos que incluem quantias monetárias, a unidade de medida é apresentada como sendo $.\nP12 Todos os itens no Pronunciamento têm igual autoridade. Algumas seções incluem apêndices de orientação para implementação, que não são parte do Pronunciamento, mas sim orientação para sua aplicação.\nManutenção do conteúdo do pronunciamento\nP13 O CPC espera fazer uma revisão abrangente da experiência da adoção da Contabilidade para PMEs depois de um período de dois anos de utilização. O CPC espera propor emendas para abordar problemas de implementação identificados nessa revisão. Ele também considera novos Pronunciamentos e emendas aos existentes que venham vir a ser adotados. (Eliminado pela Revisão CPC 11)\nP14 Depois da revisão inicial de implementação, o CPC espera propor emendas pela publicação de uma minuta para discussão aproximadamente uma vez a cada três anos. No desenvolvimento dessas minutas para discussão, ele espera considerar os novos Pronunciamentos e as emendas aos existentes que foram adotadas nos três anos anteriores, assim como problemas específicos que tenham sido trazidos à sua atenção a respeito de possíveis melhorias a este Pronunciamento. A intenção é que esse ciclo de três anos seja um plano probatório, e não um compromisso firme. De acordo com a ocasião, ele pode identificar um problema para o qual uma emenda possa precisar ser considerada mais cedo do que no ciclo normal de três anos. Até que este Pronunciamento seja alterado, quaisquer mudanças que o CPC possa fazer ou propor com respeito aos seus Pronunciamentos Técnicos, Interpretações e Orientações não se aplicam à Contabilidade para PMEs.\nP14 O CPC espera propor alterações pela publicação de minuta para discussão periodicamente, mas não mais frequentemente do que aproximadamente uma vez a cada três anos. No desenvolvimento dessas minutas para discussão, ele espera considerar os novos Pronunciamentos e as alterações aos existentes, assim como problemas específicos que tenham sido trazidos à sua atenção a respeito da aplicação deste Pronunciamento. De acordo com a ocasião, ele pode identificar um problema urgente para o qual uma emenda possa precisar ser considerada fora do processo de revisão periódica. Entretanto, espera-se que essas ocasiões sejam raras. Até que este Pronunciamento seja alterado, quaisquer mudanças que o CPC possa fazer ou propor com respeito aos seus Pronunciamentos Técnicos, Interpretações e Orientações não se aplicam à Contabilidade para PMEs. (Alterado pela Revisão CPC 11)\nP15 O CPC espera que haja um exercício de, pelo menos, um ano entre o momento em que as alterações à Contabilidade para PMEs venham a ser emitidas e a data efetiva de adoção dessas alterações.\nP16 Alterações feitas nos pronunciamentos completos (full IFRS) não se aplicam a este pronunciamento, enquanto ele não for alterado. Este pronunciamento é um documento individual. Alterações feitas nos pronunciamentos completos (full IFRS) não se aplicam a este pronunciamento antes que essas alterações sejam incorporadas a este pronunciamento, salvo se, na falta de orientação específica neste pronunciamento, a entidade decidir aplicar a orientação dos pronunciamentos completos (full IFRS) e esses princípios não entrarem em conflito com os requisitos na hierarquia dos itens 10.4 e 10.5. (Incluído pela Revisão CPC 11)"
+  },
+  {
+   "numero": "1.1",
+   "secao": "Alcance",
    "texto": "Este Pronunciamento se destina à utilização por pequenas e médias empresas (PMEs). Esta seção descreve as características das PMEs."
   },
   {

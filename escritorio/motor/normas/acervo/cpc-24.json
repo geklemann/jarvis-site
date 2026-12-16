@@ -8,11 +8,27 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/300_CPC_24%20_rev%2012_ComAVISO.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=55",
   "arquivo": "cpc-24.pdf",
-  "sha256": "002601961b02de0be4f5f1e093178f0478950e00b89e09abc0e82a2fef057692"
+  "sha256": "002601961b02de0be4f5f1e093178f0478950e00b89e09abc0e82a2fef057692",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "23D"
+    ],
+    "alterados": [
+     "13",
+     "16"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "cde0b311e19b",
+ "versao": "3448400a7317",
  "itens": [
   {
    "numero": "1",
@@ -83,7 +99,13 @@
   {
    "numero": "13",
    "secao": "Dividendos",
-   "texto": "Se forem declarados dividendos após o período contábil a que se referem as demonstrações contábeis, mas antes da data da autorização de emissão dessas demonstrações esses dividendos não devem ser reconhecidos como passivo ao final daquele período, em virtude de não atenderem aos critérios de obrigação presente na data das demonstrações contábeis como definido no Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes. Tais dividendos devem ser divulgados nas notas explicativas em conformidade com o Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis."
+   "texto": "Se forem declarados dividendos após o período contábil a que se referem as demonstrações contábeis, mas antes da data da autorização de emissão dessas demonstrações esses dividendos não devem ser reconhecidos como passivo ao final daquele período, em virtude de não atenderem aos critérios de obrigação presente na data das demonstrações contábeis como definido no Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes. Tais dividendos devem ser divulgados nas notas explicativas em conformidade com o Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Se forem declarados dividendos após o período contábil a que se referem as demonstrações contábeis, mas antes da data da autorização de emissão dessas demonstrações esses dividendos não devem ser reconhecidos como passivo ao final daquele período, em virtude de não atenderem aos critérios de obrigação presente na data das demonstrações contábeis como definido no Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes. Tais dividendos devem ser divulgados nas notas explicativas em conformidade com o Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis Continuidade\n..."
+    }
+   ]
   },
   {
    "numero": "14",
@@ -98,7 +120,13 @@
   {
    "numero": "16",
    "secao": "Continuidade",
-   "texto": "O Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis especifica as divulgações exigidas se: (a) as demonstrações contábeis não forem elaboradas com base no pressuposto de continuidade; ou CPC_24 (b) a administração estiver ciente de incertezas relacionadas a eventos ou condições que possam gerar dúvidas significativas sobre a capacidade de a sociedade continuar em operação. Os eventos e as condições que requerem divulgação podem surgir após o período contábil a que se referem as demonstrações contábeis."
+   "texto": "O Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis especifica as divulgações exigidas se: (a) as demonstrações contábeis não forem elaboradas com base no pressuposto de continuidade; ou CPC_24 (b) a administração estiver ciente de incertezas relacionadas a eventos ou condições que possam gerar dúvidas significativas sobre a capacidade de a sociedade continuar em operação. Os eventos e as condições que requerem divulgação podem surgir após o período contábil a que se referem as demonstrações contábeis.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "O CPC 23 – Base de Preparação das Demonstrações Contábeis especifica as divulgações exigidas se:\n(a) as demonstrações contábeis não forem elaboradas com base no pressuposto de continuidade; ou\n(b) a administração estiver ciente de incertezas relacionadas a eventos ou condições que possam gerar dúvidas significativas sobre a capacidade de a sociedade continuar em operação. Os eventos e as condições que requerem divulgação podem surgir após o período contábil a que se referem as demonstrações contábeis.\n... Data de vigência\n..."
+    }
+   ]
   },
   {
    "numero": "17",
@@ -129,6 +157,12 @@
    "numero": "22",
    "secao": "CPC_24",
    "texto": "A seguir, estão relacionados exemplos de eventos subsequentes ao período contábil a que se referem as demonstrações contábeis que não originam ajustes, os quais normalmente resultam em divulgação: (a) combinação de negócios importante após o período contábil a que se referem as demonstrações contábeis (o Pronunciamento Técnico CPC 15 – Combinação de Negócios exige divulgação específica em tais casos) ou a alienação de uma subsidiária importante; (b) anúncio de plano para descontinuar uma operação; (c) compras importantes de ativos, classificação de ativos como mantidos para venda de acordo com o Pronunciamento Técnico CPC 31 – Ativo Não Circulante Mantido para Venda e Operação Descontinuada, outras alienações de ativos ou desapropriações de ativos importantes pelo governo; (d) destruição por incêndio de instalação de produção importante após o período contábil a que se referem as demonstrações contábeis; (e) anúncio ou início da implementação de reestruturação importante (ver Pronunciamento Técnico CPC 25 - Provisões, Passivos Contingentes e Ativos Contingentes); (f) transações importantes, efetivas e potenciais, envolvendo ações ordinárias subsequentes ao período contábil a que se referem as demonstrações contábeis; (g) alterações extraordinariamente grandes nos preços dos ativos ou nas taxas de câmbio após o período contábil a que se referem as demonstrações contábeis; (h) alterações nas alíquotas de impostos ou na legislação tributária, promulgadas ou anunciadas após o período contábil a que se referem as demonstrações contábeis que tenham efeito significativo sobre os ativos e passivos fiscais correntes e diferidos (ver Pronunciamento Técnico CPC 32 – Tributos sobre o Lucro); (i) assunção de compromissos ou de contingência passiva significativa, por exemplo, por meio da concessão de garantias significativas; (j) início de litígio importante, proveniente exclusivamente de eventos que aconteceram após o período contábil a que se referem as demonstrações contábeis."
+  },
+  {
+   "numero": "23D",
+   "secao": "CPC_24",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou os itens 13 e 16. A entidade aplicará essas alterações quando aplicar o CPC 51.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   }
  ]
 }

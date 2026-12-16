@@ -10,9 +10,9 @@
   "arquivo": "cpc-25.pdf",
   "sha256": "65cf567bb61564745df0a78aa00a8f4249b1f15d96e3323c710e2c46feb636c3"
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "51386fe041d4",
+ "versao": "3326b9ef3580",
  "itens": [
   {
    "numero": "1",
@@ -494,7 +494,12 @@
   {
    "numero": "94A",
    "secao": "Divulgação",
-   "texto": "A Revisão CPC 19, aprovada pelo CPC em 1º de outubro de 2021, acrescentou o item 68A e alterou o item 69. Uma entidade deve aplicar essas alterações aos contratos para os quais ainda não cumpriu todas as suas obrigações no início do primeiro período em que aplicar as alterações (data da aplicação inicial). A entidade não deve reapresentar informações comparativas. Em vez disso, a entidade deve reconhecer o efeito cumulativo da aplicação inicial das alterações como ajuste ao saldo inicial dos lucros acumulados ou outro componente do patrimônio líquido, conforme apropriado, na data da aplicação inicial. (Incluído pela Revisão CPC 19)\n103 A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de\n2022, alterou o item 5. A entidade deve aplicar essas alterações quando aplicar o CPC 50. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)"
+   "texto": "A Revisão CPC 19, aprovada pelo CPC em 1º de outubro de 2021, acrescentou o item 68A e alterou o item 69. Uma entidade deve aplicar essas alterações aos contratos para os quais ainda não cumpriu todas as suas obrigações no início do primeiro período em que aplicar as alterações (data da aplicação inicial). A entidade não deve reapresentar informações comparativas. Em vez disso, a entidade deve reconhecer o efeito cumulativo da aplicação inicial das alterações como ajuste ao saldo inicial dos lucros acumulados ou outro componente do patrimônio líquido, conforme apropriado, na data da aplicação inicial. (Incluído pela Revisão CPC 19)"
+  },
+  {
+   "numero": "103",
+   "secao": "Divulgação",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de\n2022, alterou o item 5. A entidade deve aplicar essas alterações quando aplicar o CPC 50. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)"
   },
   {
    "numero": "105",

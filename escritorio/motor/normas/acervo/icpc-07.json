@@ -8,11 +8,26 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/84_ICPC_07_rev%2001.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Interpretacoes/Interpretacao?Id=16",
   "arquivo": "icpc-07.pdf",
-  "sha256": "e334b77f88b1e5ca7d91927b45c40ca10dfa471eb613b5404f2d932f923373cc"
+  "sha256": "e334b77f88b1e5ca7d91927b45c40ca10dfa471eb613b5404f2d932f923373cc",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "21"
+    ],
+    "alterados": [
+     "2"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "e247ca8312ed",
+ "versao": "24ba526dfa2c",
  "itens": [
   {
    "numero": "1",
@@ -22,7 +37,13 @@
   {
    "numero": "2",
    "secao": null,
-   "texto": "O Comitê de Pronunciamentos Contábeis (CPC) não oferece orientação acerca de como a entidade deve mensurar distribuições de seus lucros àqueles que façam jus a elas (comumente, e aqui, denominados dividendos). O Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis requer que a entidade apresente os detalhes dos dividendos (entenda-se, para fins deste Pronunciamento, como representativos de distribuições de lucros para as sociedades que não sejam por ações) reconhecidos como distribuições para seus acionistas e demais beneficiados na demonstração das mutações do patrimônio líquido ou nas notas explicativas que acompanham as demonstrações contábeis."
+   "texto": "O Comitê de Pronunciamentos Contábeis (CPC) não oferece orientação acerca de como a entidade deve mensurar distribuições de seus lucros àqueles que façam jus a elas (comumente, e aqui, denominados dividendos). O Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis requer que a entidade apresente os detalhes dos dividendos (entenda-se, para fins deste Pronunciamento, como representativos de distribuições de lucros para as sociedades que não sejam por ações) reconhecidos como distribuições para seus acionistas e demais beneficiados na demonstração das mutações do patrimônio líquido ou nas notas explicativas que acompanham as demonstrações contábeis.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "O Comitê de Pronunciamentos Contábeis (CPC) não oferece orientação acerca de como a entidade deve mensurar distribuições de seus lucros àqueles que façam jus a elas (comumente, e aqui, denominados dividendos). O Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis requer que a entidade apresente os detalhes dos dividendos (entenda-se, para fins deste Pronunciamento, como representativos de distribuições de lucros para as sociedades que não sejam por ações) reconhecidos como distribuições para seus acionistas e demais beneficiados na demonstração das mutações do patrimônio líquido ou divulgue nas notas explicativas .\n... Data efetiva\n..."
+    }
+   ]
   },
   {
    "numero": "3",
@@ -109,6 +130,12 @@
    "numero": "18",
    "secao": "Data efetiva",
    "texto": "A entidade deve aplicar esta Interpretação de forma prospectiva conforme determinado pelos órgãos reguladores. A aplicação retrospectiva não é permitida. Deve ser divulgada a data a partir da qual esta Interpretação passará a ser aplicada.\nExemplos ilustrativos Estes Exemplos acompanham, mas não são parte integrante desta Interpretação.\nAlcance da Interpretação (itens 3 a 8) EI1. Admita que a Companhia “A” seja aberta. O seu controle é negociado no mercado, não havendo um acionista que a controle individualmente, nem tampouco grupo de acionista que exerça esse poder mediante acordo nesse sentido. A Companhia “A” distribui certos ativos (por exemplo: valores mobiliários disponíveis para venda) de modo rateado entre seus acionistas. Essa transação enquadra-se no alcance desta Interpretação.\nEI2. Entretanto, se um de seus acionistas (ou grupo de acionistas agindo em conjunto conforme acordo contratual firmado nesse sentido) controla a Companhia “A” antes e após a transação, a transação como um todo (incluindo a distribuição para acionistas não controladores) não se enquadra no alcance desta Interpretação. Isso porque na distribuição pro rata para todos os acionistas da mesma classe de instrumentos patrimoniais, o acionista controlador (ou grupo de acionistas controladores) continuará a controlar os ativos “não caixa” após a distribuição.\nEI3. Admita que a Companhia “A” seja aberta. O seu controle é negociado no mercado, não havendo um acionista que a controle individualmente, nem tampouco um grupo de acionistas que exerça esse poder mediante acordo nesse sentido. A Companhia “A” possui sozinha todas as ações da sua controlada “B” (subsidiária integral). A Companhia “A” distribui todas as ações de sua controlada “B” na base pro rata aos seus acionistas, tendo por implicação a perda do controle de “B”. Esta transação está dentro do alcance desta Interpretação.\nEI4. Entretanto, se a Companhia “A” distribui aos seus acionistas tão só ações da sua controlada “B” que se qualifiquem como participação de não controladores, retendo por consequência o controle de “B”, essa transação está fora do alcance desta Interpretação. A Companhia “A” ICPC_07 deve contabilizar a distribuição de acordo com os Pronunciamentos Técnicos CPC 35 - Demonstrações Separadas e CPC 36 - Demonstrações Consolidadas. A Companhia “A” controla a Companhia “B”, tanto antes quanto depois da transação."
+  },
+  {
+   "numero": "21",
+   "secao": "Data efetiva",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou o item 2. A entidade aplicará essas alterações quando aplicar o CPC 51.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   }
  ]
 }

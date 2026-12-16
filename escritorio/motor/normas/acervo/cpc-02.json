@@ -8,11 +8,26 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/62_CPC_02_R2_rev%2027_ComAVISO.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=9",
   "arquivo": "cpc-02.pdf",
-  "sha256": "7beebab551d2225d375a288f58cc5cd56105f654d74428109e1dc48a0310d1a1"
+  "sha256": "7beebab551d2225d375a288f58cc5cd56105f654d74428109e1dc48a0310d1a1",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "60N"
+    ],
+    "alterados": [
+     "48"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "b0c8fc32efd2",
+ "versao": "f8a774ea2dbb",
  "itens": [
   {
    "numero": "1",
@@ -337,7 +352,13 @@
   {
    "numero": "48",
    "secao": "Baixa total ou parcial de entidade no exterior",
-   "texto": "Na baixa de entidade no exterior, o montante acumulado de variações cambiais relacionadas a essa entidade no exterior, reconhecido em outros resultados abrangentes e registrado em conta específica do patrimônio líquido, deve ser transferido do patrimônio líquido para a demonstração do resultado (como ajuste de reclassificação) quando o ganho ou a perda na baixa for reconhecido (a esse respeito ver Pronunciamento Técnico CPC 26 − Apresentação das Demonstrações Contábeis)."
+   "texto": "Na baixa de entidade no exterior, o montante acumulado de variações cambiais relacionadas a essa entidade no exterior, reconhecido em outros resultados abrangentes e registrado em conta específica do patrimônio líquido, deve ser transferido do patrimônio líquido para a demonstração do resultado (como ajuste de reclassificação) quando o ganho ou a perda na baixa for reconhecido (a esse respeito ver Pronunciamento Técnico CPC 26 − Apresentação das Demonstrações Contábeis).",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Na baixa de entidade no exterior, o montante acumulado de variações cambiais relacionadas a essa entidade no exterior, reconhecido em outros resultados abrangentes e registrado em conta específica do patrimônio líquido, deve ser transferido do patrimônio líquido para a demonstração do resultado (como ajuste de reclassificação) quando o ganho ou a perda na baixa for reconhecido (a esse respeito ver o Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis ).\n... Disposições transitórias\n..."
+    }
+   ]
   },
   {
    "numero": "48A",
@@ -432,7 +453,17 @@
   {
    "numero": "60",
    "secao": "Disposições transitórias",
-   "texto": "Todas as outras alterações resultantes da aplicação deste Pronunciamento Técnico devem ser contabilizadas de acordo com as exigências do Pronunciamento Técnico CPC 23 − Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.\n60A a 60H. Eliminados.\n60L A Revisão de Pronunciamentos Técnicos nº 27, aprovada pelo CPC em 5 de julho de 2024, alterou os itens 8 e 26, e incluiu os itens 8A e 8B, 19A, 57A e 57B e o Apêndice A ao Pronunciamento Técnico CPC 02 - Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis. A entidade deverá aplicar essas alterações na forma como aprovada pelos orgãos reguladores. Não obstante para atendimento as normas internacionais de contabilidade, a entidade deverá aplicar essas alterações para os períodos anuais de reporte iniciados em ou após 1º de janeiro de 2025. A data de aplicação inicial é o início do período anual de reporte em que a entidade aplica estas alterações pela primeira vez. (Incluído pela Revisão de Pronunciamentos Técnicos 27)\n60M Ao aplicar a Revisão de Pronunciamentos Técnicos nº 27, a entidade não deverá reapresentar informações comparativas. Em vez disso: (a) quando a entidade apresenta transações em moeda estrangeira em sua moeda funcional e, na data da aplicação inicial, conclui que sua moeda funcional não é conversível em moeda estrangeira ou, se aplicável, conclui que a moeda estrangeira não é conversível em sua moeda funcional, a entidade deverá, na data da aplicação inicial:\n(i) converter os itens monetários em moeda estrangeira afetados e os itens não monetários mensurados ao valor justo em moeda estrangeira, utilizando a taxa de câmbio à vista estimada naquela data; e (ii) reconhecer qualquer efeito da aplicação inicial das alterações como um ajuste no saldo inicial de lucros acumulados. (Incluído pela Revisão de Pronunciamentos Técnicos 27) (b) quando a entidade utiliza uma moeda de apresentação diferente de sua moeda funcional, ou converte os resultados e a posição financeira de uma operação no exterior e, na data da aplicação inicial, conclui que sua moeda funcional (ou a moeda funcional da operação no exterior) não é conversível em sua moeda de apresentação ou, se aplicável, conclui que sua moeda de apresentação não é conversível em sua moeda funcional (ou na moeda funcional da operação no exterior), a entidade deverá, na data da aplicação inicial: (i) converter os ativos e passivos afetados utilizando a taxa de câmbio à vista estimada naquela data; (ii) converter os itens de patrimônio líquido afetados utilizando a taxa de câmbio à vista estimada nessa data se a moeda funcional da entidade for hiperinflacionária; e (iii) reconhecer qualquer efeito da aplicação inicial das alterações como um ajuste ao valor acumulado das diferenças de conversão – acumulados em um componente separado do patrimônio líquido. (Incluído pela Revisão de Pronunciamentos Técnicos 27)"
+   "texto": "Todas as outras alterações resultantes da aplicação deste Pronunciamento Técnico devem ser contabilizadas de acordo com as exigências do Pronunciamento Técnico CPC 23 − Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.\n60A a 60H. Eliminados."
+  },
+  {
+   "numero": "60L",
+   "secao": "Disposições transitórias",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 27, aprovada pelo CPC em 5 de julho de 2024, alterou os itens 8 e 26, e incluiu os itens 8A e 8B, 19A, 57A e 57B e o Apêndice A ao Pronunciamento Técnico CPC 02 - Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis. A entidade deverá aplicar essas alterações na forma como aprovada pelos orgãos reguladores. Não obstante para atendimento as normas internacionais de contabilidade, a entidade deverá aplicar essas alterações para os períodos anuais de reporte iniciados em ou após 1º de janeiro de 2025. A data de aplicação inicial é o início do período anual de reporte em que a entidade aplica estas alterações pela primeira vez. (Incluído pela Revisão de Pronunciamentos Técnicos 27)"
+  },
+  {
+   "numero": "60M",
+   "secao": "Disposições transitórias",
+   "texto": "Ao aplicar a Revisão de Pronunciamentos Técnicos nº 27, a entidade não deverá reapresentar informações comparativas. Em vez disso: (a) quando a entidade apresenta transações em moeda estrangeira em sua moeda funcional e, na data da aplicação inicial, conclui que sua moeda funcional não é conversível em moeda estrangeira ou, se aplicável, conclui que a moeda estrangeira não é conversível em sua moeda funcional, a entidade deverá, na data da aplicação inicial:\n(i) converter os itens monetários em moeda estrangeira afetados e os itens não monetários mensurados ao valor justo em moeda estrangeira, utilizando a taxa de câmbio à vista estimada naquela data; e (ii) reconhecer qualquer efeito da aplicação inicial das alterações como um ajuste no saldo inicial de lucros acumulados. (Incluído pela Revisão de Pronunciamentos Técnicos 27) (b) quando a entidade utiliza uma moeda de apresentação diferente de sua moeda funcional, ou converte os resultados e a posição financeira de uma operação no exterior e, na data da aplicação inicial, conclui que sua moeda funcional (ou a moeda funcional da operação no exterior) não é conversível em sua moeda de apresentação ou, se aplicável, conclui que sua moeda de apresentação não é conversível em sua moeda funcional (ou na moeda funcional da operação no exterior), a entidade deverá, na data da aplicação inicial: (i) converter os ativos e passivos afetados utilizando a taxa de câmbio à vista estimada naquela data; (ii) converter os itens de patrimônio líquido afetados utilizando a taxa de câmbio à vista estimada nessa data se a moeda funcional da entidade for hiperinflacionária; e (iii) reconhecer qualquer efeito da aplicação inicial das alterações como um ajuste ao valor acumulado das diferenças de conversão – acumulados em um componente separado do patrimônio líquido. (Incluído pela Revisão de Pronunciamentos Técnicos 27)"
   },
   {
    "numero": "61",
@@ -493,6 +524,12 @@
    "numero": "57A#2",
    "secao": "Finalidade de obtenção da outra moeda",
    "texto": "A19 Ao aplicar o item 57A, a entidade deverá divulgar: (a) a moeda e uma descrição das restrições que resultam na impossibilidade de conversão dessa moeda em outra moeda; (b) uma descrição das transações afetadas; (c) o valor contábil dos ativos e passivos afetados; (d) as taxas de câmbio à vista utilizadas e se essas taxas são: (i) taxas de câmbio observáveis sem ajuste (ver itens A12 a A16); ou\n(ii) taxas de câmbio à vista estimadas com o uso de outra técnica de estimativa (ver item A17);\n(e) uma descrição de qualquer técnica de estimativa que a entidade tenha usado e informações qualitativas e quantitativas sobre os dados e premissas usados nessa técnica de estimativa; e (f) informações qualitativas sobre cada tipo de risco ao qual a entidade está exposta pelo fato de a moeda não ser conversível em outra moeda, e a natureza e o valor contábil dos ativos e passivos expostos a cada tipo de risco. A20 Quando a moeda funcional de uma operação no exterior não for conversível na moeda de apresentação ou, se aplicável, a moeda de apresentação não for conversível na moeda funcional de uma operação no exterior, a entidade também deverá divulgar: (a) o nome da operação no exterior; se a operação no exterior é uma subsidiária, operação conjunta, joint venture, coligada ou filial; e sua sede; (b) informações financeiras resumidas sobre a operação no exterior; e (c) a natureza e os termos de quaisquer acordos contratuais que possam exigir que a entidade forneça apoio financeiro à operação no exterior, incluindo eventos ou circunstâncias que possam expor a entidade a uma perda."
+  },
+  {
+   "numero": "60N",
+   "secao": "Finalidade de obtenção da outra moeda",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou o item 48. A entidade aplicará essas alterações quando aplicar o CPC 51. Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro” no item 60. O novo texto está sublinhado. * Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   }
  ]
 }

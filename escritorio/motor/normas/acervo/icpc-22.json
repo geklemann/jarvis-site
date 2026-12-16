@@ -8,11 +8,27 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/562_ICPC_22.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Interpretacoes/Interpretacao?Id=114",
   "arquivo": "icpc-22.pdf",
-  "sha256": "8a1379935d0677add844e8c61d32753b637b19badb4e5b57a5c653feb6eccd1b"
+  "sha256": "8a1379935d0677add844e8c61d32753b637b19badb4e5b57a5c653feb6eccd1b",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "B1A"
+    ],
+    "alterados": [
+     "14",
+     "A4"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "b7952e41a202",
+ "versao": "92b66001a90a",
  "itens": [
   {
    "numero": "1",
@@ -82,7 +98,13 @@
   {
    "numero": "14",
    "secao": "Mudanças em fatos e circunstâncias",
-   "texto": "A entidade deve refletir o efeito da mudança em fatos e circunstâncias ou de novas informações como uma mudança na estimativa contábil, aplicando o CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro. A entidade deve aplicar o CPC 24 – Evento Subsequente para determinar se a mudança ocorrida após o encerramento do período contábil é evento que requer ajustes ou não.\nApêndice A – Orientação de aplicação\nEste Apêndice faz parte integrante desta Interpretação e tem a mesma importância que as outras partes desta Interpretação."
+   "texto": "A entidade deve refletir o efeito da mudança em fatos e circunstâncias ou de novas informações como uma mudança na estimativa contábil, aplicando o CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro. A entidade deve aplicar o CPC 24 – Evento Subsequente para determinar se a mudança ocorrida após o encerramento do período contábil é evento que requer ajustes ou não.\nApêndice A – Orientação de aplicação\nEste Apêndice faz parte integrante desta Interpretação e tem a mesma importância que as outras partes desta Interpretação.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A entidade deve refletir o efeito da mudança em fatos e circunstâncias ou de novas informações como uma mudança na estimativa contábil, aplicando o CPC 23 – Base de Preparação das Demonstrações Contábeis . A entidade deve aplicar o CPC 24 – Evento Subsequente para determinar se a mudança ocorrida após o encerramento do período contábil é evento que requer ajustes ou não.\n... Apêndice A – Orientação de Aplicação Divulgação"
+    }
+   ]
   },
   {
    "numero": "A1",
@@ -102,7 +124,13 @@
   {
    "numero": "A4",
    "secao": "Divulgação",
-   "texto": "Quando há incerteza sobre tratamentos de tributos sobre o lucro, a entidade deve determinar se deve divulgar: (a) julgamentos feitos ao determinar lucro tributável (prejuízo fiscal), base fiscal, prejuízos fiscais não utilizados, créditos fiscais não utilizados e alíquotas fiscais, aplicando o item 122 do CPC 26; e (b) informações sobre as premissas e informações feitas ao determinar lucro tributável (prejuízo fiscal), base fiscal, prejuízos fiscais não utilizados, créditos fiscais não utilizados e alíquotas fiscais, aplicando os itens 125 a 129 do CPC 26."
+   "texto": "Quando há incerteza sobre tratamentos de tributos sobre o lucro, a entidade deve determinar se deve divulgar: (a) julgamentos feitos ao determinar lucro tributável (prejuízo fiscal), base fiscal, prejuízos fiscais não utilizados, créditos fiscais não utilizados e alíquotas fiscais, aplicando o item 122 do CPC 26; e (b) informações sobre as premissas e informações feitas ao determinar lucro tributável (prejuízo fiscal), base fiscal, prejuízos fiscais não utilizados, créditos fiscais não utilizados e alíquotas fiscais, aplicando os itens 125 a 129 do CPC 26.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Quando há incerteza sobre tratamentos de tributos sobre o lucro, a entidade deve determinar se deve divulgar:\n(a) julgamentos feitos ao determinar lucro tributável (prejuízo fiscal), base fiscal, prejuízos fiscais não utilizados, créditos fiscais não utilizados e alíquotas fiscais, aplicando o item 27G do CPC 23 ; e\n(b) informações sobre as premissas e informações feitas ao determinar lucro tributável (prejuízo fiscal), base fiscal, prejuízos fiscais não utilizados, créditos fiscais não utilizados e alíquotas fiscais, aplicando o os itens de 31A a 31E do CPC 23 .\n... Apêndice B Data de vigência e transição Data de vigência\n..."
+    }
+   ]
   },
   {
    "numero": "A5",
@@ -113,6 +141,12 @@
    "numero": "B1",
    "secao": "Data de vigência",
    "texto": "A vigência da presente Interpretação será dada pelos órgãos reguladores que a aprovarem, não obstante para atendimento às normas internacionais de contabilidade a entidade deve aplicar esta Interpretação para períodos de relatórios anuais com início em, ou após, 1º de janeiro de 2019."
+  },
+  {
+   "numero": "B1A",
+   "secao": "Data de vigência",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou os itens 14 e A4. A entidade aplicará essas alterações quando aplicar o CPC 51.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   },
   {
    "numero": "B2",

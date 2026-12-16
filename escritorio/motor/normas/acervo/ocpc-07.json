@@ -10,9 +10,9 @@
   "arquivo": "ocpc-07.pdf",
   "sha256": "2ceaf375a2c78c4350a61403c62915b71d4f6322a37bc0b0be2e7903d2a570bc"
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "554a1db5a6bb",
+ "versao": "68c101438bb6",
  "itens": [
   {
    "numero": "1",
@@ -122,7 +122,12 @@
   {
    "numero": "22",
    "secao": "Principais diretrizes gerais contidas na Estrutura Conceitual para Relatório Financeiro",
-   "texto": "E outra conclusão fundamental: qualquer informação específica requisitada por qualquer Pronunciamento, Interpretação ou Orientação que não seja material não deve ser divulgada, inclusive para não desviar a atenção do usuário, com exceção da que for requerida expressamente por órgão regulador.\n22A É fundamental que não se reduza a compreensibilidade das informações divulgando-se informações irrelevantes que atrapalhem a leitura e a compreensão das relevantes e nem agregando-se itens materiais com naturezas ou funções diferentes."
+   "texto": "E outra conclusão fundamental: qualquer informação específica requisitada por qualquer Pronunciamento, Interpretação ou Orientação que não seja material não deve ser divulgada, inclusive para não desviar a atenção do usuário, com exceção da que for requerida expressamente por órgão regulador."
+  },
+  {
+   "numero": "22A",
+   "secao": "Principais diretrizes gerais contidas na Estrutura Conceitual para Relatório Financeiro",
+   "texto": "É fundamental que não se reduza a compreensibilidade das informações divulgando-se informações irrelevantes que atrapalhem a leitura e a compreensão das relevantes e nem agregando-se itens materiais com naturezas ou funções diferentes."
   },
   {
    "numero": "23",
@@ -142,7 +147,22 @@
   {
    "numero": "26",
    "secao": "Principais diretrizes gerais contidas na Estrutura Conceitual para Relatório Financeiro",
-   "texto": "O item 117 do mesmo Pronunciamento determina que “A entidade deve divulgar informações materiais da política contábil (ver item 7). As informações de política contábil são materiais se, quando consideradas em conjunto com outras informações incluídas nas demonstrações contábeis da entidade, pode-se razoavelmente esperar que influenciem as decisões que os principais usuários das demonstrações contábeis para fins gerais tomam com base nessas demonstrações contábeis.” Os itens 117A a 117E detalham demais aspectos de materialidade na divulgação de políticas contábeis (vejam-se os itens 40 a 46 desta Orientação que também cuidam disso).\n26A O item 117A define claramente: “As informações de política contábil que se relacionam com transações, outros eventos ou condições imateriais e não precisam ser divulgadas. As informações de política contábil podem, no entanto, ser materiais devido à natureza das transações relacionadas, outros eventos ou condições, mesmo que os valores sejam imateriais. No entanto, nem todas as informações de política contábil relacionadas a transações materiais, outros eventos ou condições são em si materiais.” Ou seja, à divulgação da política contábil aplica-se o mesmo que aos valores nas demonstrações e nas notas no que diz respeito à materialidade, o que inclui a natureza das transações ou outros aspectos. E deixa claro que às vezes os valores são materiais, mas a política contábil de como tratá-los pode não ser.\n26B O 117B fornece diversos exemplos em que se pode, pela sua natureza, determinar que é material determinada política contábil, como quando de alteração material de informação, escolha entre opções, exigência de julgamentos ou pressupostos significativos, situações complexas que exigem facilitar o entendimento do usuário.\n26C Os itens 117C a 117E mencionam que o detalhamento de como a entidade aplicou determinada política em função de sua própria circunstância específica é mais útil do que informação padronizada; ainda chamam a atenção para o caso de informações de política contábil imaterial que atrapalham o entendimento de política relevante etc."
+   "texto": "O item 117 do mesmo Pronunciamento determina que “A entidade deve divulgar informações materiais da política contábil (ver item 7). As informações de política contábil são materiais se, quando consideradas em conjunto com outras informações incluídas nas demonstrações contábeis da entidade, pode-se razoavelmente esperar que influenciem as decisões que os principais usuários das demonstrações contábeis para fins gerais tomam com base nessas demonstrações contábeis.” Os itens 117A a 117E detalham demais aspectos de materialidade na divulgação de políticas contábeis (vejam-se os itens 40 a 46 desta Orientação que também cuidam disso)."
+  },
+  {
+   "numero": "26A",
+   "secao": "Principais diretrizes gerais contidas na Estrutura Conceitual para Relatório Financeiro",
+   "texto": "O item 117A define claramente: “As informações de política contábil que se relacionam com transações, outros eventos ou condições imateriais e não precisam ser divulgadas. As informações de política contábil podem, no entanto, ser materiais devido à natureza das transações relacionadas, outros eventos ou condições, mesmo que os valores sejam imateriais. No entanto, nem todas as informações de política contábil relacionadas a transações materiais, outros eventos ou condições são em si materiais.” Ou seja, à divulgação da política contábil aplica-se o mesmo que aos valores nas demonstrações e nas notas no que diz respeito à materialidade, o que inclui a natureza das transações ou outros aspectos. E deixa claro que às vezes os valores são materiais, mas a política contábil de como tratá-los pode não ser."
+  },
+  {
+   "numero": "26B",
+   "secao": "Principais diretrizes gerais contidas na Estrutura Conceitual para Relatório Financeiro",
+   "texto": "O 117B fornece diversos exemplos em que se pode, pela sua natureza, determinar que é material determinada política contábil, como quando de alteração material de informação, escolha entre opções, exigência de julgamentos ou pressupostos significativos, situações complexas que exigem facilitar o entendimento do usuário."
+  },
+  {
+   "numero": "26C",
+   "secao": "Principais diretrizes gerais contidas na Estrutura Conceitual para Relatório Financeiro",
+   "texto": "Os itens 117C a 117E mencionam que o detalhamento de como a entidade aplicou determinada política em função de sua própria circunstância específica é mais útil do que informação padronizada; ainda chamam a atenção para o caso de informações de política contábil imaterial que atrapalham o entendimento de política relevante etc."
   },
   {
    "numero": "27",

@@ -8,11 +8,84 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/650_CPC_18R3.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=49",
   "arquivo": "cpc-18.pdf",
-  "sha256": "fdc0f3dbb89b21549490aeffe4cadd3a5b2af9bcd3ac0771c6b793b42107adc7"
+  "sha256": "fdc0f3dbb89b21549490aeffe4cadd3a5b2af9bcd3ac0771c6b793b42107adc7",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 07",
+    "aprovacao": "2014-12-22",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/505_Revisa~o%20CPC%2007.pdf",
+    "sha256": "efa4116f644c5a3a7a9ea819835ccdf61ee954bb0b7443ae276c28ef9cfd56a4",
+    "incluidos": [],
+    "alterados": [
+     "25"
+    ],
+    "eliminados": []
+   },
+   {
+    "revisao": "Revisão CPC 08",
+    "aprovacao": "2015-08-07",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/509_Revis%C3%A3o_CPC_08_final.pdf",
+    "sha256": "f05fe961c4feb3f18403ce8328049d8c9ed61951eb062e75333b10cb095d89c5",
+    "incluidos": [],
+    "alterados": [
+     "27",
+     "28",
+     "30"
+    ],
+    "eliminados": []
+   },
+   {
+    "revisao": "Revisão CPC 12",
+    "aprovacao": "2017-12-01",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/538_Revisao_CPC_12.pdf",
+    "sha256": "209b98e01fb2e1f1406ac78a3130f8e5c17b5613ac2758a08c93ccacf319d01a",
+    "incluidos": [
+     "45E"
+    ],
+    "alterados": [
+     "18",
+     "36A",
+     "40",
+     "41",
+     "42",
+     "14",
+     "19",
+     "20",
+     "22"
+    ],
+    "eliminados": []
+   },
+   {
+    "revisao": "Revisão CPC 21",
+    "aprovacao": "2022-11-04",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/637_Revis%C3%A3o%20Pronunciamentos21.pdf",
+    "sha256": "37272a6487545b4c86596394c2d6e06e787aa7d6ee62dca51e51ebc57c0b59ef",
+    "incluidos": [
+     "45F"
+    ],
+    "alterados": [
+     "18"
+    ],
+    "eliminados": []
+   },
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "45L"
+    ],
+    "alterados": [
+     "10"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "b8508e099c5e",
+ "versao": "144f1ed2424c",
  "itens": [
   {
    "numero": "1",
@@ -67,7 +140,13 @@
   {
    "numero": "10",
    "secao": "Método da equivalência patrimonial",
-   "texto": "Pelo método da equivalência patrimonial, o investimento em coligada ou em empreendimento controlado em conjunto deve ser inicialmente reconhecido pelo custo e o seu valor contábil será aumentado ou diminuído pelo reconhecimento da participação do investidor nos lucros ou\nCPC 18(R3) prejuízos do período, gerados pela investida após a aquisição. A participação do investidor no lucro ou prejuízo do período da investida deve ser reconhecida no resultado do investidor. As distribuições recebidas da investida reduzem o valor contábil do investimento. Ajustes no valor contábil do investimento também são necessários pelo reconhecimento da participação proporcional do investidor nas variações de saldo dos componentes dos outros resultados abrangentes da investida. Tais variações incluem aquelas decorrentes da reavaliação de ativos imobilizados, e das diferenças de conversão em moeda estrangeira, quando aplicável. A participação do investidor nessas mudanças deve ser reconhecida em outros resultados abrangentes do investidor (ver Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis)."
+   "texto": "Pelo método da equivalência patrimonial, o investimento em coligada ou em empreendimento controlado em conjunto deve ser inicialmente reconhecido pelo custo e o seu valor contábil será aumentado ou diminuído pelo reconhecimento da participação do investidor nos lucros ou\nCPC 18(R3) prejuízos do período, gerados pela investida após a aquisição. A participação do investidor no lucro ou prejuízo do período da investida deve ser reconhecida no resultado do investidor. As distribuições recebidas da investida reduzem o valor contábil do investimento. Ajustes no valor contábil do investimento também são necessários pelo reconhecimento da participação proporcional do investidor nas variações de saldo dos componentes dos outros resultados abrangentes da investida. Tais variações incluem aquelas decorrentes da reavaliação de ativos imobilizados, e das diferenças de conversão em moeda estrangeira, quando aplicável. A participação do investidor nessas mudanças deve ser reconhecida em outros resultados abrangentes do investidor (ver Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis).",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Pelo método da equivalência patrimonial, o investimento em coligada ou em empreendimento controlado em conjunto deve ser inicialmente reconhecido pelo custo e o seu valor contábil será aumentado ou diminuído pelo reconhecimento da participação do investidor nos lucros ou prejuízos do período, gerados pela investida após a aquisição. A participação do investidor no lucro ou prejuízo do período da investida deve ser reconhecida no resultado do investidor. As distribuições recebidas da investida reduzem o valor contábil do investimento. Ajustes no valor contábil do investimento também são necessários pelo reconhecimento da participação proporcional do investidor nas variações de saldo dos componentes dos outros resultados abrangentes da investida. Tais variações incluem aquelas decorrentes da reavaliação de ativos imobilizados, e das diferenças de conversão em moeda estrangeira, quando aplicável. A participação do investidor nessas mudanças deve ser reconhecida em outros resultados abrangentes do investidor (ver Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis ).\n... Disposições transitórias\n..."
+    }
+   ]
   },
   {
    "numero": "11",
@@ -87,7 +166,13 @@
   {
    "numero": "14",
    "secao": "Método da equivalência patrimonial",
-   "texto": "O CPC 48 – Instrumentos Financeiros não deve ser aplicado às participações na investida que sejam contabilizadas por meio do método da equivalência patrimonial. Quando houver instrumentos contendo potenciais direitos de voto que, na essência, possibilitam, no momento corrente, acesso aos retornos associados à participação detida na investida, tais instrumentos não estão sujeitos ao CPC 48. Em todos os demais casos, instrumentos contendo potenciais direitos de voto em investida devem ser contabilizados em consonância com o CPC 48."
+   "texto": "O CPC 48 – Instrumentos Financeiros não deve ser aplicado às participações na investida que sejam contabilizadas por meio do método da equivalência patrimonial. Quando houver instrumentos contendo potenciais direitos de voto que, na essência, possibilitam, no momento corrente, acesso aos retornos associados à participação detida na investida, tais instrumentos não estão sujeitos ao CPC 48. Em todos os demais casos, instrumentos contendo potenciais direitos de voto em investida devem ser contabilizados em consonância com o CPC 48.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 12",
+     "texto": null
+    }
+   ]
   },
   {
    "numero": "14A",
@@ -112,17 +197,39 @@
   {
    "numero": "18",
    "secao": "Exceções à aplicação do método da equivalência patrimonial",
-   "texto": "Quando o investimento em coligada ou em empreendimento controlado em conjunto for mantido, direta ou indiretamente, pela entidade que seja organização de capital de risco, ou fundo mútuo, entidade fiduciária e entidades similares, incluindo investimentos em fundo de investimento ligado a um contrato de seguro, essa entidade pode adotar a mensuração ao valor justo por meio do resultado para esses investimentos, em consonância com o CPC 48. Um exemplo de um fundo de investimento ligado a um contrato de seguro é um fundo mantido por uma entidade como os itens subjacentes de um grupo de contratos de seguro com características de participação direta. Para as finalidades dessa opção, os contratos de seguro incluem contratos de investimento com cláusulas de participação discricionária. A entidade deve fazer essa escolha separadamente para cada coligada ou empreendimento controlado em conjunto em seu reconhecimento inicial (Ver CPC 50 – Contratos de Seguro para os termos utilizados neste item que são definidos nesse Pronunciamento)."
+   "texto": "Quando o investimento em coligada ou em empreendimento controlado em conjunto for mantido, direta ou indiretamente, pela entidade que seja organização de capital de risco, ou fundo mútuo, entidade fiduciária e entidades similares, incluindo investimentos em fundo de investimento ligado a um contrato de seguro, essa entidade pode adotar a mensuração ao valor justo por meio do resultado para esses investimentos, em consonância com o CPC 48. Um exemplo de um fundo de investimento ligado a um contrato de seguro é um fundo mantido por uma entidade como os itens subjacentes de um grupo de contratos de seguro com características de participação direta. Para as finalidades dessa opção, os contratos de seguro incluem contratos de investimento com cláusulas de participação discricionária. A entidade deve fazer essa escolha separadamente para cada coligada ou empreendimento controlado em conjunto em seu reconhecimento inicial (Ver CPC 50 – Contratos de Seguro para os termos utilizados neste item que são definidos nesse Pronunciamento).",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 12",
+     "texto": "Quando o investimento em coligada, em controlada ou em empreendimento controlado em conjunto for mantido, direta ou indiretamente, pela entidade que seja organização de capital de risco, essa entidade pode adotar a mensuração ao valor justo por meio do resultado para esses investimentos, em consonância com o CPC 48. A entidade deve fazer essa escolha separadamente para cada coligada, controlada ou empreendimento controlado em conjunto em seu reconhecimento inicial."
+    },
+    {
+     "revisao": "Revisão CPC 21",
+     "texto": "Quando o investimento em coligada, em controlada ou em empreendimento controlado em conjunto for mantido, direta ou indiretamente, pela entidade que seja organização de capital de risco, essa entidade pode adotar a mensuração ao valor justo por meio do resultado para esses investimentos, em consonância com o CPC 48. Um exemplo de um fundo de investimento ligado a um contrato de seguro é um fundo mantido por uma entidade como os itens subjacentes de um grupo de contratos de seguro com características de participação direta. Para as finalidades dessa opção, os contratos de seguro incluem contratos de investimento com cláusulas de participação discricionária. A entidade deve fazer essa escolha separadamente para cada coligada, controlada ou empreendimento controlado em conjunto em seu reconhecimento inicial. (Ver CPC 50 – Contratos de Seguro para os termos utilizados neste item que são definidos nesse Pronunciamento).\n... Data de vigência e transição (…)"
+    }
+   ]
   },
   {
    "numero": "19",
    "secao": "Exceções à aplicação do método da equivalência patrimonial",
-   "texto": "Quando a entidade possuir investimento em coligada ou em empreendimento controlado em conjunto, cuja parcela da participação seja detida indiretamente por meio de organização de\nCPC 18(R3) capital de risco ou fundo mútuo, entidade fiduciária e entidades similares, investimentos em seguros detidos por um fundo, a entidade pode adotar a mensuração ao valor justo por meio do resultado para essa parcela da participação no investimento, em consonância com o CPC 48, independentemente de a organização de capital de risco ou fundo mútuo, entidade fiduciária e entidades similares, investimentos em seguros detidos por um fundo, incluindo fundos de seguro vinculados a investimentos, exercer influência significativa sobre essa parcela da participação. Se a entidade fizer essa escolha contábil, deve adotar o método da equivalência patrimonial para a parcela remanescente da participação que detiver no investimento em coligada, ou em empreendimento controlado em conjunto que não seja detida indiretamente por meio de organização de capital de risco ou fundo mútuo, entidade fiduciária e entidades similares, incluindo investimentos em seguros detidos por um fundo."
+   "texto": "Quando a entidade possuir investimento em coligada ou em empreendimento controlado em conjunto, cuja parcela da participação seja detida indiretamente por meio de organização de\nCPC 18(R3) capital de risco ou fundo mútuo, entidade fiduciária e entidades similares, investimentos em seguros detidos por um fundo, a entidade pode adotar a mensuração ao valor justo por meio do resultado para essa parcela da participação no investimento, em consonância com o CPC 48, independentemente de a organização de capital de risco ou fundo mútuo, entidade fiduciária e entidades similares, investimentos em seguros detidos por um fundo, incluindo fundos de seguro vinculados a investimentos, exercer influência significativa sobre essa parcela da participação. Se a entidade fizer essa escolha contábil, deve adotar o método da equivalência patrimonial para a parcela remanescente da participação que detiver no investimento em coligada, ou em empreendimento controlado em conjunto que não seja detida indiretamente por meio de organização de capital de risco ou fundo mútuo, entidade fiduciária e entidades similares, incluindo investimentos em seguros detidos por um fundo.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 12",
+     "texto": null
+    }
+   ]
   },
   {
    "numero": "20",
    "secao": "Classificação como mantido para venda",
-   "texto": "A entidade deve aplicar o CPC 31 em investimento, ou parcela de investimento, em coligada, ou em empreendimento controlado em conjunto que se enquadre nos critérios requeridos para sua classificação como “mantido para venda”. Qualquer parcela retida de investimento em coligada ou em empreendimento controlado em conjunto, que não tenha sido classificada como “mantido para venda”, deve ser contabilizada por meio do uso do método da equivalência patrimonial até o momento da baixa efetiva da parcela classificada como mantido para venda. Após a baixa efetiva, a entidade deve contabilizar qualquer participação remanescente no investimento em coligada ou em empreendimento controlado em conjunto, em consonância com o CPC 48, a menos que a participação remanescente continue a ser uma coligada ou empreendimento controlado em conjunto, caso em que o método da equivalência patrimonial deverá ser usado."
+   "texto": "A entidade deve aplicar o CPC 31 em investimento, ou parcela de investimento, em coligada, ou em empreendimento controlado em conjunto que se enquadre nos critérios requeridos para sua classificação como “mantido para venda”. Qualquer parcela retida de investimento em coligada ou em empreendimento controlado em conjunto, que não tenha sido classificada como “mantido para venda”, deve ser contabilizada por meio do uso do método da equivalência patrimonial até o momento da baixa efetiva da parcela classificada como mantido para venda. Após a baixa efetiva, a entidade deve contabilizar qualquer participação remanescente no investimento em coligada ou em empreendimento controlado em conjunto, em consonância com o CPC 48, a menos que a participação remanescente continue a ser uma coligada ou empreendimento controlado em conjunto, caso em que o método da equivalência patrimonial deverá ser usado.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 12",
+     "texto": null
+    }
+   ]
   },
   {
    "numero": "21",
@@ -132,7 +239,13 @@
   {
    "numero": "22",
    "secao": "Descontinuidade do uso do método da equivalência patrimonial",
-   "texto": "A entidade deve descontinuar o uso do método da equivalência patrimonial a partir da data em que o investimento deixar de se qualificar como coligada ou como empreendimento controlado em conjunto, conforme a seguir orientado: (a) Se um investimento se torna uma controlada, a entidade deve registrar esse investimento de acordo com o CPC 15 – Combinação de negócios e CPC 36 – Demonstrações consolidadas. (b) se a participação remanescente no investimento, antes qualificado como coligada, ou empreendimento controlado em conjunto, for um ativo financeiro, a entidade deve mensurá-la ao valor justo. O valor justo da participação remanescente deve ser considerado como seu valor justo no reconhecimento inicial tal qual um ativo financeiro, em consonância com o CPC 48. A entidade deve reconhecer na demonstração do resultado do período qualquer diferença entre: (i) o valor justo de qualquer participação remanescente e qualquer contraprestação advinda da alienação de parte da participação no investimento; e (ii) o valor contábil de todo o investimento na data em que houve a descontinuidade\nCPC 18(R3) do uso do método da equivalência patrimonial; (c) quando a entidade descontinuar o uso do método da equivalência patrimonial, deve contabilizar todos os montantes previamente reconhecidos em outros resultados abrangentes, e que estejam relacionados com o investimento objeto da mudança de mensuração contábil, na mesma base que seria requerido caso a investida tivesse diretamente se desfeito dos ativos e passivos relacionados."
+   "texto": "A entidade deve descontinuar o uso do método da equivalência patrimonial a partir da data em que o investimento deixar de se qualificar como coligada ou como empreendimento controlado em conjunto, conforme a seguir orientado: (a) Se um investimento se torna uma controlada, a entidade deve registrar esse investimento de acordo com o CPC 15 – Combinação de negócios e CPC 36 – Demonstrações consolidadas. (b) se a participação remanescente no investimento, antes qualificado como coligada, ou empreendimento controlado em conjunto, for um ativo financeiro, a entidade deve mensurá-la ao valor justo. O valor justo da participação remanescente deve ser considerado como seu valor justo no reconhecimento inicial tal qual um ativo financeiro, em consonância com o CPC 48. A entidade deve reconhecer na demonstração do resultado do período qualquer diferença entre: (i) o valor justo de qualquer participação remanescente e qualquer contraprestação advinda da alienação de parte da participação no investimento; e (ii) o valor contábil de todo o investimento na data em que houve a descontinuidade\nCPC 18(R3) do uso do método da equivalência patrimonial; (c) quando a entidade descontinuar o uso do método da equivalência patrimonial, deve contabilizar todos os montantes previamente reconhecidos em outros resultados abrangentes, e que estejam relacionados com o investimento objeto da mudança de mensuração contábil, na mesma base que seria requerido caso a investida tivesse diretamente se desfeito dos ativos e passivos relacionados.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 12",
+     "texto": null
+    }
+   ]
   },
   {
    "numero": "23",
@@ -147,7 +260,13 @@
   {
    "numero": "25",
    "secao": "Mudanças na participação societária",
-   "texto": "Se a participação societária da entidade em coligada ou em empreendimento controlado em conjunto for reduzida, porém o investimento continuar a ser classificado, respectivamente, como em coligada ou em empreendimento controlado em conjunto, a investidora deve reclassificar para a demonstração do resultado a proporção da receita ou despesa previamente reconhecida em outros resultados abrangentes que esteja relacionada com a redução na participação societária, caso referido ganho ou perda tivesse que ser reclassificado para a demonstração do resultado, na eventual baixa ou liquidação dos ativos ou passivos relacionados."
+   "texto": "Se a participação societária da entidade em coligada ou em empreendimento controlado em conjunto for reduzida, porém o investimento continuar a ser classificado, respectivamente, como em coligada ou em empreendimento controlado em conjunto, a investidora deve reclassificar para a demonstração do resultado a proporção da receita ou despesa previamente reconhecida em outros resultados abrangentes que esteja relacionada com a redução na participação societária, caso referido ganho ou perda tivesse que ser reclassificado para a demonstração do resultado, na eventual baixa ou liquidação dos ativos ou passivos relacionados.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 07",
+     "texto": "Se a participação societária de entidade em coligada ou em empreendimento controlado em conjunto for reduzida, porém o investimento continuar a ser classificado como em coligada ou em empreendimento controlado em conjunto, respectivamente, a investidora deve reclassificar para a demonstração do resultado, como receita ou despesa, a proporção da receita ou despesa previamente reconhecida em outros resultados abrangentes que esteja relacionada com a redução na participação societária, caso referido ganho ou perda tivesse que ser reclassificado para a demonstração do resultado, como receita ou despesa, na eventual baixa e liquidação dos ativos e passivos relacionados."
+    }
+   ]
   },
   {
    "numero": "26",
@@ -157,12 +276,24 @@
   {
    "numero": "27",
    "secao": "Procedimentos para o método da equivalência patrimonial",
-   "texto": "A participação de grupo econômico em coligada ou em empreendimento controlado em conjunto é dada pela soma das participações mantidas pela controladora e suas outras controladas no investimento. As participações mantidas por outras coligadas ou empreendimentos controlados em conjunto do grupo devem ser ignoradas para essa finalidade. Quando a coligada ou o empreendimento controlado em conjunto tiver investimentos em controladas, em coligadas ou em empreendimentos controlados em conjunto, o resultado, os outros resultados abrangentes e os ativos líquidos considerados para aplicação do método da\nCPC 18(R3) equivalência patrimonial devem ser aqueles reconhecidos nas demonstrações contábeis da coligada ou do empreendimento controlado em conjunto (incluindo a participação detida pela coligada ou pelo empreendimento controlado em conjunto no resultado, nos outros resultados abrangentes e nos ativos líquidos de suas coligadas e de seus empreendimentos controlados em conjunto), após a realização dos ajustes necessários para uniformizar as práticas contábeis (ver itens 35 a 36A)."
+   "texto": "A participação de grupo econômico em coligada ou em empreendimento controlado em conjunto é dada pela soma das participações mantidas pela controladora e suas outras controladas no investimento. As participações mantidas por outras coligadas ou empreendimentos controlados em conjunto do grupo devem ser ignoradas para essa finalidade. Quando a coligada ou o empreendimento controlado em conjunto tiver investimentos em controladas, em coligadas ou em empreendimentos controlados em conjunto, o resultado, os outros resultados abrangentes e os ativos líquidos considerados para aplicação do método da\nCPC 18(R3) equivalência patrimonial devem ser aqueles reconhecidos nas demonstrações contábeis da coligada ou do empreendimento controlado em conjunto (incluindo a participação detida pela coligada ou pelo empreendimento controlado em conjunto no resultado, nos outros resultados abrangentes e nos ativos líquidos de suas coligadas e de seus empreendimentos controlados em conjunto), após a realização dos ajustes necessários para uniformizar as práticas contábeis (ver itens 35 a 36A).",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 08",
+     "texto": "A participação de grupo econômico em coligada ou em empreendimento controlado em conjunto é dada pela soma das participações mantidas pela controladora e suas outras controladas no investimento. As participações mantidas por outras coligadas ou empreendimentos controlados em conjunto do grupo devem ser ignoradas para essa finalidade. Quando a coligada ou o empreendimento controlado em conjunto tiver investimentos em controladas, em coligadas ou em empreendimentos controlados em conjunto (joint ventures), o resultado, os outros resultados abrangentes e os ativos líquidos considerados para aplicação do método da equivalência patrimonial devem ser aqueles reconhecidos nas demonstrações contábeis da coligada ou do empreendimento controlado em conjunto (incluindo a participação detida pela coligada ou pelo empreendimento controlado em conjunto no resultado, nos outros resultados abrangentes e nos ativos líquidos de suas coligadas e de seus empreendimentos controlados em conjunto), após a realização dos ajustes necessários para uniformizar as práticas contábeis (ver itens 35 a 36A). Esse mesmo procedimento deve ser aplicado à figura da controlada no caso das demonstrações contábeis individuais."
+    }
+   ]
   },
   {
    "numero": "28",
    "secao": "Procedimentos para o método da equivalência patrimonial",
-   "texto": "Os resultados decorrentes de transações ascendentes (upstream) e descendentes(downstream) envolvendo ativos que não constituam um negócio, conforme definido pelo Pronunciamento Técnico CPC 15, entre o investidor (incluindo suas controladas consolidadas) e a coligada ou o empreendimento controlado em conjunto devem ser reconhecidos nas demonstrações contábeis do investidor somente na extensão da participação de outros investidores sobre essa coligada ou empreendimento controlado em conjunto, desde que esses outros investidores sejam partes independentes do grupo econômico ao qual pertence a investidora. As transações ascendentes são, por exemplo, vendas de ativos da coligada ou do empreendimento controlado em conjunto para o investidor. As transações descendentes são, por exemplo, vendas de ativos do investidor para a coligada ou para o empreendimento controlado em conjunto. A participação do investidor no resultado de coligada ou empreendimento controlado em conjunto resultante dessas transações deve ser eliminada."
+   "texto": "Os resultados decorrentes de transações ascendentes (upstream) e descendentes(downstream) envolvendo ativos que não constituam um negócio, conforme definido pelo Pronunciamento Técnico CPC 15, entre o investidor (incluindo suas controladas consolidadas) e a coligada ou o empreendimento controlado em conjunto devem ser reconhecidos nas demonstrações contábeis do investidor somente na extensão da participação de outros investidores sobre essa coligada ou empreendimento controlado em conjunto, desde que esses outros investidores sejam partes independentes do grupo econômico ao qual pertence a investidora. As transações ascendentes são, por exemplo, vendas de ativos da coligada ou do empreendimento controlado em conjunto para o investidor. As transações descendentes são, por exemplo, vendas de ativos do investidor para a coligada ou para o empreendimento controlado em conjunto. A participação do investidor no resultado de coligada ou empreendimento controlado em conjunto resultante dessas transações deve ser eliminada.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 08",
+     "texto": "Os resultados decorrentes de transações ascendentes (upstream) e descendentes (downstream), envolvendo ativos que não constituam um negócio, conforme definido pelo Pronunciamento Técnico CPC 15, entre o investidor (incluindo suas controladas consolidadas) e a coligada ou o empreendimento controlado em conjunto devem ser reconhecidos nas demonstrações contábeis do investidor somente na extensão da participação de outros investidores sobre essa coligada ou empreendimento controlado em conjunto, desde que esses outros investidores sejam partes independentes do grupo econômico ao qual pertence a investidora. As transações ascendentes são, por exemplo, vendas de ativos da coligada ou do empreendimento controlado em conjunto para o investidor. A participação da entidade no resultado de coligada ou empreendimento controlado em conjunto resultante dessas transações deve ser eliminada. As transações descendentes são, por exemplo, vendas de ativos do investidor para a coligada ou para o empreendimento controlado em conjunto."
+    }
+   ]
   },
   {
    "numero": "29",
@@ -172,7 +303,13 @@
   {
    "numero": "30",
    "secao": "Procedimentos para o método da equivalência patrimonial",
-   "texto": "O ganho ou a perda resultante da integralização por meio de ativo não monetário, que não constitui um negócio, tal como definido no Pronunciamento Técnico CPC 15, de participação patrimonial subscrita em coligada ou em empreendimento controlado em conjunto deve ser contabilizada em consonância com o previsto no item 28, exceto se a transação não tiver natureza comercial, conforme aplicação dada ao termo pelo Pronunciamento Técnico CPC 27 - Ativo Imobilizado. Se tal transação não tiver natureza comercial, o ganho ou a perda deve ser considerado como não realizado e não deve ser reconhecido, a menos que o item 31 também seja aplicável. O ganho ou a perda não realizado deve ser eliminado contra o investimento contabilizado de acordo com o método da equivalência patrimonial e não deve ser apresentado como ganho ou perda diferido no balanço patrimonial consolidado ou no balanço patrimonial da entidade em que os investimentos são contabilizados com base no método da equivalência patrimonial."
+   "texto": "O ganho ou a perda resultante da integralização por meio de ativo não monetário, que não constitui um negócio, tal como definido no Pronunciamento Técnico CPC 15, de participação patrimonial subscrita em coligada ou em empreendimento controlado em conjunto deve ser contabilizada em consonância com o previsto no item 28, exceto se a transação não tiver natureza comercial, conforme aplicação dada ao termo pelo Pronunciamento Técnico CPC 27 - Ativo Imobilizado. Se tal transação não tiver natureza comercial, o ganho ou a perda deve ser considerado como não realizado e não deve ser reconhecido, a menos que o item 31 também seja aplicável. O ganho ou a perda não realizado deve ser eliminado contra o investimento contabilizado de acordo com o método da equivalência patrimonial e não deve ser apresentado como ganho ou perda diferido no balanço patrimonial consolidado ou no balanço patrimonial da entidade em que os investimentos são contabilizados com base no método da equivalência patrimonial.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 08",
+     "texto": "O ganho ou a perda resultante da integralização por meio de ativo não monetário, que não constitui um negócio, tal como definido no Pronunciamento Técnico CPC 15, de participação patrimonial subscrita em coligada ou em empreendimento controlado em conjunto deve ser contabilizada em consonância com o previsto no item 28, exceto se a transação não tiver natureza comercial, conforme aplicação dada ao termo pelo Pronunciamento Técnico CPC 27 – Ativo Imobilizado. Se tal transação não tiver natureza comercial, o ganho ou a perda deve ser considerado como não realizado e não deve ser reconhecido, a menos que o item 31 também seja aplicável. O ganho ou a perda não realizado deve ser eliminado contra o investimento contabilizado de acordo com o método da equivalência patrimonial e não deve ser apresentado como ganho ou perda diferido no balanço patrimonial consolidado ou no balanço patrimonial individual da entidade em que os investimentos são contabilizados com base no método da equivalência patrimonial. Tratamento análogo deve ser dispensado à participação patrimonial subscrita em controlada, em linha com o previsto nos itens 28A e 28C."
+    }
+   ]
   },
   {
    "numero": "31",
@@ -217,7 +354,13 @@
   {
    "numero": "36A",
    "secao": "CPC 18(R3)",
-   "texto": "Sem prejuízo do disposto no item 36, se a entidade, que não é por si mesma entidade de investimento, tem participação em coligada ou em empreendimento controlado em conjunto que é entidade de investimento, a entidade pode, na aplicação do método da equivalência patrimonial, eleger manter a mensuração ao valor justo, aplicada pela coligada ou pelo empreendimento controlado em conjunto, em suas controladas. Essa escolha deve ser feita separadamente para cada coligada ou empreendimento controlado em conjunto que seja entidade de investimento, para a data mais antiga em que:\n(a) a coligada ou empreendimento controlado em conjunto que é entidade de investimento foi inicialmente reconhecido;\n(b) a coligada ou empreendimento controlado em conjunto torna-se entidade de investimento; e (c) a coligada ou empreendimento controlado em conjunto que é entidade de investimento torna-se controladora pela primeira vez."
+   "texto": "Sem prejuízo do disposto no item 36, se a entidade, que não é por si mesma entidade de investimento, tem participação em coligada ou em empreendimento controlado em conjunto que é entidade de investimento, a entidade pode, na aplicação do método da equivalência patrimonial, eleger manter a mensuração ao valor justo, aplicada pela coligada ou pelo empreendimento controlado em conjunto, em suas controladas. Essa escolha deve ser feita separadamente para cada coligada ou empreendimento controlado em conjunto que seja entidade de investimento, para a data mais antiga em que:\n(a) a coligada ou empreendimento controlado em conjunto que é entidade de investimento foi inicialmente reconhecido;\n(b) a coligada ou empreendimento controlado em conjunto torna-se entidade de investimento; e (c) a coligada ou empreendimento controlado em conjunto que é entidade de investimento torna-se controladora pela primeira vez.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 12",
+     "texto": "Sem prejuízo do disposto no item 36, se a entidade, que não é por si mesma entidade de investimento, tem participação em coligada, em controlada ou em empreendimento controlado em conjunto, que é entidade de investimento, a entidade pode, na aplicação do método da equivalência patrimonial, eleger manter a mensuração ao valor justo, aplicada pela coligada, pela controlada ou pelo empreendimento controlado em conjunto, em suas controladas. Essa escolha deve ser feita separadamente para cada investimento em coligada, em controlada ou em empreendimento controlado em conjunto, para a data mais antiga em que o investimento em coligada, em controlada ou em empreendimento controlado em conjunto:\n(a) foi inicialmente reconhecido;\n(b) tornou-se entidade de investimento; e\n(c) tornou-se primeiramente controladora."
+    }
+   ]
   },
   {
    "numero": "37",
@@ -237,12 +380,24 @@
   {
    "numero": "40",
    "secao": "Perdas por redução ao valor recuperável",
-   "texto": "Após a aplicação do método da equivalência patrimonial, incluindo o reconhecimento dos prejuízos da coligada ou do empreendimento controlado em conjunto em conformidade com o\nCPC 18(R3) disposto no item 38, a entidade deve aplicar os itens 41A a 41C para determinar se há qualquer evidência objetiva de que seu investimento líquido em coligada ou em empreendimento controlado em conjunto não é recuperável (impaired)."
+   "texto": "Após a aplicação do método da equivalência patrimonial, incluindo o reconhecimento dos prejuízos da coligada ou do empreendimento controlado em conjunto em conformidade com o\nCPC 18(R3) disposto no item 38, a entidade deve aplicar os itens 41A a 41C para determinar se há qualquer evidência objetiva de que seu investimento líquido em coligada ou em empreendimento controlado em conjunto não é recuperável (impaired).",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 12",
+     "texto": "Após a aplicação do método da equivalência patrimonial, incluindo o reconhecimento dos prejuízos da coligada ou do empreendimento controlado em conjunto em conformidade com o disposto no item 38, a entidade deve aplicar os itens 41A a 41C para determinar se há qualquer evidência objetiva de que seu investimento líquido em coligada, em controlada ou em empreendimento controlado em conjunto não tem recuperação."
+    }
+   ]
   },
   {
    "numero": "41",
    "secao": "Perdas por redução ao valor recuperável",
-   "texto": "(Eliminado)"
+   "texto": "(Eliminado)",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 12",
+     "texto": "A entidade deve aplicar os requisitos de redução ao valor recuperável, descritos no CPC 48, as suas outras participações em coligada, em controlada ou em empreendimento controlado em conjunto que estiverem ao alcance do CPC 48 e que não constituam parte do investimento líquido."
+    }
+   ]
   },
   {
    "numero": "41A",
@@ -262,7 +417,13 @@
   {
    "numero": "42",
    "secao": "CPC 18(R3)",
-   "texto": "Em função de o ágio por expectativa de rentabilidade futura (goodwill) integrar o valor contábil do investimento líquido na investida, não sendo reconhecido separadamente, ele não deve ser testado separadamente com relação ao seu valor recuperável. Em vez disso, o valor contábil total do investimento é que deve ser testado como um único ativo, em conformidade com o disposto no CPC 01 – Redução ao Valor Recuperável de Ativos, pela comparação de seu valor contábil com seu valor recuperável (valor justo líquido de despesa de venda ou valor em uso, dos dois, o maior), sempre que a aplicação dos itens 41A a 41C indicar que o investimento líquido possa não ser recuperado (impaired). A perda por redução ao valor recuperável, reconhecida nessas circunstâncias, não deve ser alocada a qualquer ativo que constitui parte do valor contábil do investimento líquido na investida, incluindo o ágio por expectativa de rentabilidade futura (goodwill). Consequentemente, a reversão dessas perdas deve ser reconhecida de acordo com o CPC 01, na extensão do aumento subsequente no valor recuperável do investimento líquido. Na determinação do valor em uso do investimento líquido, a entidade deve estimar: (a) sua participação no valor presente dos fluxos de caixa futuros que se espera sejam gerados pela investida, incluindo os fluxos de caixa das operações da investida e o valor residual esperado com a alienação do investimento; ou (b) o valor presente dos fluxos de caixa futuros esperados em função do recebimento de dividendos provenientes do investimento e o valor residual esperado com a alienação do investimento. Sob as premissas adequadas, os métodos acima devem produzir o mesmo resultado."
+   "texto": "Em função de o ágio por expectativa de rentabilidade futura (goodwill) integrar o valor contábil do investimento líquido na investida, não sendo reconhecido separadamente, ele não deve ser testado separadamente com relação ao seu valor recuperável. Em vez disso, o valor contábil total do investimento é que deve ser testado como um único ativo, em conformidade com o disposto no CPC 01 – Redução ao Valor Recuperável de Ativos, pela comparação de seu valor contábil com seu valor recuperável (valor justo líquido de despesa de venda ou valor em uso, dos dois, o maior), sempre que a aplicação dos itens 41A a 41C indicar que o investimento líquido possa não ser recuperado (impaired). A perda por redução ao valor recuperável, reconhecida nessas circunstâncias, não deve ser alocada a qualquer ativo que constitui parte do valor contábil do investimento líquido na investida, incluindo o ágio por expectativa de rentabilidade futura (goodwill). Consequentemente, a reversão dessas perdas deve ser reconhecida de acordo com o CPC 01, na extensão do aumento subsequente no valor recuperável do investimento líquido. Na determinação do valor em uso do investimento líquido, a entidade deve estimar: (a) sua participação no valor presente dos fluxos de caixa futuros que se espera sejam gerados pela investida, incluindo os fluxos de caixa das operações da investida e o valor residual esperado com a alienação do investimento; ou (b) o valor presente dos fluxos de caixa futuros esperados em função do recebimento de dividendos provenientes do investimento e o valor residual esperado com a alienação do investimento. Sob as premissas adequadas, os métodos acima devem produzir o mesmo resultado.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 12",
+     "texto": "Em função de o ágio por expectativa de rentabilidade futura (goodwill) integrar o valor contábil do investimento líquido na investida (não deve ser reconhecido separadamente), ele não deve ser testado separadamente com relação ao seu valor recuperável, observado o contido no item 43A. Em vez disso, o valor contábil total do investimento é que deve ser testado como um único ativo, em conformidade com o disposto no CPC 01 – Redução ao Valor Recuperável de Ativos, pela comparação de seu valor contábil com seu valor recuperável (valor justo líquido de despesa de venda ou valor em uso, dos dois, o maior), sempre que a aplicação dos itens 41A a 41C indicar que o investimento líquido possa estar afetado, ou seja, que indicar alguma perda por redução ao seu valor recuperável. A perda por redução ao valor recuperável, reconhecida nessas circunstâncias, não deve ser alocada a qualquer ativo que constitui parte do valor contábil do investimento líquido na investida, incluindo o ágio por expectativa de rentabilidade futura (goodwill). Consequentemente, a reversão dessas perdas deve ser reconhecida de acordo com o CPC 01, na extensão do aumento subsequente no valor recuperável do investimento líquido. Na determinação do valor em uso do investimento líquido, a entidade deve estimar:\n(a) (...)"
+    }
+   ]
   },
   {
    "numero": "43",
@@ -273,6 +434,18 @@
    "numero": "44",
    "secao": "Demonstrações separadas",
    "texto": "O investimento em coligada ou em empreendimento controlado em conjunto deve ser contabilizado nas demonstrações contábeis separadas do investidor em conformidade com o disposto no item 10 do Pronunciamento Técnico CPC 35 – Demonstrações Separadas.\nDisposições transitórias\n45 a 45F. (Eliminados)."
+  },
+  {
+   "numero": "45E",
+   "secao": "Demonstrações separadas",
+   "texto": "A entidade deve aplicar as alterações descritas nos itens 18 e 36A, retrospectivamente, de acordo com o CPC 23 para períodos anuais que se iniciam em, ou após, 1º de janeiro de 2018.\n(Incluído pela Revisão CPC 12)",
+   "revisao": "Revisão CPC 12"
+  },
+  {
+   "numero": "45F",
+   "secao": "Demonstrações separadas",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou o item 18. A entidade deve aplicar essas alterações quando aplicar o CPC 50.\n(Incluído pela Revisão CPC 21)",
+   "revisao": "Revisão CPC 21"
   },
   {
    "numero": "45G",
@@ -298,6 +471,12 @@
    "numero": "45K",
    "secao": "Demonstrações separadas",
    "texto": "Se a entidade não reapresentar os períodos anteriores, aplicando o item 45I ou o item 45J, na data da aplicação inicial das alterações, deve reconhecer em lucros acumulados (ou outro componente do patrimônio líquido, conforme apropriado) qualquer diferença entre: (a) o valor contábil anterior das participações em longo prazo descritas no item 14A nessa data; e (b) o valor contábil dessas participações em longo prazo nessa data."
+  },
+  {
+   "numero": "45L",
+   "secao": "Demonstrações separadas",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou o item 10. A entidade aplicará essas alterações quando aplicar o CPC 51.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   },
   {
    "numero": "46",

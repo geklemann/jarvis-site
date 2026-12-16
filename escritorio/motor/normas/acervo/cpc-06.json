@@ -8,11 +8,26 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/533_CPC_06_R2_rev%2023.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=37",
   "arquivo": "cpc-06.pdf",
-  "sha256": "ecbb32461fc09034dfab902226816851723cac6e7066a1e46210d4e321c1f25a"
+  "sha256": "ecbb32461fc09034dfab902226816851723cac6e7066a1e46210d4e321c1f25a",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "C1E"
+    ],
+    "alterados": [
+     "49"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "5fbfd9e6c7c0",
+ "versao": "4047805f0ec4",
  "itens": [
   {
    "numero": "1",
@@ -267,7 +282,13 @@
   {
    "numero": "49",
    "secao": "Apresentação",
-   "texto": "Na demonstração do resultado e de outros resultados abrangentes, o arrendatário deve apresentar despesas de juros sobre o passivo de arrendamento separadamente do encargo de depreciação para o ativo de direito de uso. Despesas de juros sobre o passivo de arrendamento são um componente de despesas financeiras, em que o item 82(b) do CPC 26 – Apresentação de Demonstrações Contábeis requer que seja apresentado separadamente na demonstração do resultado e de outros resultados abrangentes."
+   "texto": "Na demonstração do resultado e de outros resultados abrangentes, o arrendatário deve apresentar despesas de juros sobre o passivo de arrendamento separadamente do encargo de depreciação para o ativo de direito de uso. Despesas de juros sobre o passivo de arrendamento são um componente de despesas financeiras, em que o item 82(b) do CPC 26 – Apresentação de Demonstrações Contábeis requer que seja apresentado separadamente na demonstração do resultado e de outros resultados abrangentes.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Na demonstração do resultado e de outros resultados abrangentes, o arrendatário deve apresentar despesas de juros sobre o passivo de arrendamento separadamente do encargo de depreciação para o ativo de direito de uso. O item 61 do CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis exige que uma entidade classifique na categoria de financiamento da demonstração do resultado as despesas de juros sobre o passivo de arrendamento, identificado pela entidade que aplica o item 36(a) .\n... Apêndice C Data de vigência e transição Data de vigência\n..."
+    }
+   ]
   },
   {
    "numero": "50",
@@ -883,6 +904,12 @@
    "numero": "C1D",
    "secao": "Data de vigência",
    "texto": "A Revisão de Pronunciamentos Técnicos nº 23, aprovada pelo CPC em 04 de agosto de 2023, alterou o item C2 e incluiu os itens 102A e C20E. A vigência desta Revisão será estabelecida pelos órgãos reguladores que a aprovarem, sendo que para o pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar esta revisão para períodos anuais com início em ou após 1º de janeiro de 2024. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 23)"
+  },
+  {
+   "numero": "C1E",
+   "secao": "Data de vigência",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou o item 49. A entidade aplicará essas alterações quando aplicar o CPC 51. Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro” no item C5(a). O novo texto está sublinhado. * Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   },
   {
    "numero": "C2#anterior",

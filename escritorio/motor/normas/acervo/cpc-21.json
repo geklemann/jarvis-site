@@ -8,11 +8,36 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/288_CPC_21_R1_rev%2020.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=52",
   "arquivo": "cpc-21.pdf",
-  "sha256": "8a8bb7c6f69e27070372509e40637f741fc017696bf393682cb47e30fcc376f2"
+  "sha256": "8a8bb7c6f69e27070372509e40637f741fc017696bf393682cb47e30fcc376f2",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "61"
+    ],
+    "alterados": [
+     "4",
+     "5",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11A",
+     "12",
+     "20",
+     "24",
+     "43"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "9120b8c9f917",
+ "versao": "0d9b1ab93780",
  "itens": [
   {
    "numero": "1",
@@ -32,12 +57,24 @@
   {
    "numero": "4",
    "secao": "Definições",
-   "texto": "Os termos a seguir são usados neste Pronunciamento com os significados especificados:\nPeríodo intermediário é um período inferior àquele do exercício social completo.\nDemonstração contábil intermediária significa uma demonstração contábil contendo um conjunto completo de demonstrações contábeis (assim como descrito no Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis) ou um conjunto de demonstrações contábeis condensadas (assim como descrito neste Pronunciamento) de período intermediário."
+   "texto": "Os termos a seguir são usados neste Pronunciamento com os significados especificados:\nPeríodo intermediário é um período inferior àquele do exercício social completo.\nDemonstração contábil intermediária significa uma demonstração contábil contendo um conjunto completo de demonstrações contábeis (assim como descrito no Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis) ou um conjunto de demonstrações contábeis condensadas (assim como descrito neste Pronunciamento) de período intermediário.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Os termos a seguir são usados neste Pronunciamento com os significados especificados: … Demonstração contábil intermediária significa uma demonstração contábil contendo um conjunto completo de demonstrações contábeis (assim como descrito no Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis ou um conjunto de demonstrações contábeis condensadas (assim como descrito neste Pronunciamento) de período intermediário. Conteúdo da demonstração contábil intermediária"
+    }
+   ]
   },
   {
    "numero": "5",
    "secao": "Conteúdo da demonstração contábil intermediária",
-   "texto": "O Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis define um conjunto completo de demonstrações contábeis como incluindo os seguintes componentes: (a) balanço patrimonial ao final do período; (b) demonstrações do resultado: (i) do período; (ii) abrangente do período; (c) demonstração das mutações do patrimônio líquido do período; (d) demonstração dos fluxos de caixa do período; (e) notas explicativas, compreendendo um resumo das políticas contábeis significativas e outras informações explicativas; (e) notas explicativas, compreendendo as políticas contábeis significativas e outras informações explicativas; (Alterada pela Revisão CPC 08) (e) notas explicativas, informação de política contábil material e outras informações explicativas; (Alterada pela Revisão de Pronunciamentos Técnicos n.º 20) (ea) informações comparativas com o período anterior, conforme especificado nos itens 38 e 38A do Pronunciamento Técnico CPC 26; (Incluída pela Revisão CPC 03) (f) o balanço patrimonial do início do período mais antigo, comparativamente apresentado, quando a entidade aplica uma política contábil retrospectivamente ou procede à republicação ou à reapresentação retrospectiva de itens das demonstrações contábeis, ou ainda quando procede à reclassificação de itens de suas demonstrações contábeis; e (g) demonstração do valor adicionado do período, conforme Pronunciamento Técnico CPC 09, se exigido legalmente ou por algum órgão regulador ou mesmo se apresentada voluntariamente."
+   "texto": "O Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis define um conjunto completo de demonstrações contábeis como incluindo os seguintes componentes: (a) balanço patrimonial ao final do período; (b) demonstrações do resultado: (i) do período; (ii) abrangente do período; (c) demonstração das mutações do patrimônio líquido do período; (d) demonstração dos fluxos de caixa do período; (e) notas explicativas, compreendendo um resumo das políticas contábeis significativas e outras informações explicativas; (e) notas explicativas, compreendendo as políticas contábeis significativas e outras informações explicativas; (Alterada pela Revisão CPC 08) (e) notas explicativas, informação de política contábil material e outras informações explicativas; (Alterada pela Revisão de Pronunciamentos Técnicos n.º 20) (ea) informações comparativas com o período anterior, conforme especificado nos itens 38 e 38A do Pronunciamento Técnico CPC 26; (Incluída pela Revisão CPC 03) (f) o balanço patrimonial do início do período mais antigo, comparativamente apresentado, quando a entidade aplica uma política contábil retrospectivamente ou procede à republicação ou à reapresentação retrospectiva de itens das demonstrações contábeis, ou ainda quando procede à reclassificação de itens de suas demonstrações contábeis; e (g) demonstração do valor adicionado do período, conforme Pronunciamento Técnico CPC 09, se exigido legalmente ou por algum órgão regulador ou mesmo se apresentada voluntariamente.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "O CPC 51 define um conjunto completo de demonstrações contábeis como incluindo os seguintes componentes:\n(a) demonstração (ou demonstrações) de desempenho financeiro do período ;\n(b) balanço patrimonial ao final do período;\n(c) demonstração das mutações do patrimônio líquido do período;\n(d) demonstração dos fluxos de caixa do período;\n(e) notas explicativas referentes ao período de reporte\n(ea) informações comparativas relativas ao período anterior, conforme especificado nos itens 31 e 32 do CPC 51 ;\n(f) balanço patrimonial no início do período anterior, se exigido pelo item 37 do CPC 51; e\n(g) demonstração do valor adicionado do período, conforme Pronunciamento Técnico CPC 09 – Demonstração do Valor Adicionado, se exigido legalmente ou por algum órgão regulador ou mesmo se apresentada voluntariamente.\n... A entidade pode usar títulos para as demonstrações diferentes daqueles usados neste Pronunciamento. Por exemplo, uma entidade pode utilizar o título “demonstração da posição financeira” em vez de “balanço patrimonial”."
+    }
+   ]
   },
   {
    "numero": "6",
@@ -47,12 +84,24 @@
   {
    "numero": "7",
    "secao": "Conteúdo da demonstração contábil intermediária",
-   "texto": "Este Pronunciamento não proíbe ou desencoraja as entidades de divulgarem ou publicarem o conjunto completo de demonstrações contábeis (como descrito no Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis) nos seus relatórios intermediários, em vez das demonstrações contábeis condensadas e das notas explicativas selecionadas. Este Pronunciamento também não proíbe ou desencoraja as entidades de incluírem nas demonstrações contábeis condensadas mais do que os itens mínimos ou notas explicativas selecionadas de acordo com este Pronunciamento. As orientações de reconhecimento e mensuração deste Pronunciamento também se aplicam às demonstrações contábeis completas que sejam apresentadas para os períodos intermediários, e tais demonstrações devem incluir todas as divulgações requeridas por este Pronunciamento (particularmente as notas explicativas selecionadas do item 16A), assim como também aquelas requeridas por outros pronunciamentos."
+   "texto": "Este Pronunciamento não proíbe ou desencoraja as entidades de divulgarem ou publicarem o conjunto completo de demonstrações contábeis (como descrito no Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis) nos seus relatórios intermediários, em vez das demonstrações contábeis condensadas e das notas explicativas selecionadas. Este Pronunciamento também não proíbe ou desencoraja as entidades de incluírem nas demonstrações contábeis condensadas mais do que os itens mínimos ou notas explicativas selecionadas de acordo com este Pronunciamento. As orientações de reconhecimento e mensuração deste Pronunciamento também se aplicam às demonstrações contábeis completas que sejam apresentadas para os períodos intermediários, e tais demonstrações devem incluir todas as divulgações requeridas por este Pronunciamento (particularmente as notas explicativas selecionadas do item 16A), assim como também aquelas requeridas por outros pronunciamentos.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Este Pronunciamento não proíbe ou desencoraja as entidades de divulgarem ou publicarem o conjunto completo de demonstrações contábeis (como descrito no CPC 51 ) nos seus relatórios intermediários, em vez das demonstrações contábeis condensadas e das notas explicativas selecionadas. Este Pronunciamento também não proíbe ou desencoraja as entidades de incluírem nas demonstrações contábeis condensadas mais do que os itens mínimos ou notas explicativas selecionadas de acordo com este Pronunciamento. As orientações de reconhecimento e mensuração deste Pronunciamento também se aplicam às demonstrações contábeis completas que sejam apresentadas para os períodos intermediários, e tais demonstrações devem incluir todas as divulgações requeridas por este Pronunciamento (particularmente as notas explicativas selecionadas do item 16A), assim como também aquelas requeridas por outros pronunciamentos. Componentes mínimos da demonstração contábil intermediária"
+    }
+   ]
   },
   {
    "numero": "8",
    "secao": "Componentes mínimos da demonstração contábil intermediária",
-   "texto": "A demonstração contábil intermediária deve incluir, pelo menos, os seguintes componentes: (a) balanço patrimonial condensado; (b1) demonstração condensada do resultado do exercício; (b2) demonstração condensada do resultado abrangente; (c) demonstração condensada das mutações do patrimônio líquido; (d) demonstração condensada dos fluxos de caixa; e (e) notas explicativas selecionadas."
+   "texto": "A demonstração contábil intermediária deve incluir, pelo menos, os seguintes componentes: (a) balanço patrimonial condensado; (b1) demonstração condensada do resultado do exercício; (b2) demonstração condensada do resultado abrangente; (c) demonstração condensada das mutações do patrimônio líquido; (d) demonstração condensada dos fluxos de caixa; e (e) notas explicativas selecionadas.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A demonstração contábil intermediária deve incluir, pelo menos, os seguintes componentes:\n(a) demonstração condensada (ou demonstrações condensadas) de desempenho financeiro ;\n(b) balanço patrimonial condensado ;\n(c) demonstração condensada das mutações do patrimônio líquido;\n(d) demonstração condensada dos fluxos de caixa; e\n(e) notas explicativas selecionadas. 8A Se a entidade apresentar itens de resultado em uma demonstração do resultado separada de uma demonstração do resultado abrangente, conforme descrito no item 12(b) do CPC 51, ela deve apresentar as informações condensadas intermediárias a partir da demonstração do resultado. Forma e conteúdo da demonstração contábil intermediária"
+    }
+   ]
   },
   {
    "numero": "8A",
@@ -62,12 +111,24 @@
   {
    "numero": "9",
    "secao": "Forma e conteúdo da demonstração contábil intermediária",
-   "texto": "Caso a entidade divulgue ou publique o conjunto completo de demonstrações contábeis no seu relatório intermediário, a forma e o conteúdo dessas demonstrações devem estar em conformidade com os requisitos do Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, para o conjunto completo de demonstrações contábeis."
+   "texto": "Caso a entidade divulgue ou publique o conjunto completo de demonstrações contábeis no seu relatório intermediário, a forma e o conteúdo dessas demonstrações devem estar em conformidade com os requisitos do Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, para o conjunto completo de demonstrações contábeis.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Caso a entidade divulgue ou publique o conjunto completo de demonstrações contábeis no seu relatório intermediário, a forma e o conteúdo dessas demonstrações devem estar em conformidade com os requisitos do CPC 51 para o conjunto completo de demonstrações contábeis."
+    }
+   ]
   },
   {
    "numero": "10",
    "secao": "Forma e conteúdo da demonstração contábil intermediária",
-   "texto": "Se a entidade divulga ou publica o conjunto de demonstrações contábeis condensadas nos seus relatórios intermediários, tais demonstrações condensadas devem incluir, no mínimo, cada um dos grupos ou subgrupos de contas e seus totais que foram apresentados nas demonstrações contábeis anuais mais recentes e as notas explicativas selecionadas como requeridas por este Pronunciamento. Linhas de itens adicionais devem ser incluídas caso suas omissões façam com que a demonstração contábil intermediária fique enganosa."
+   "texto": "Se a entidade divulga ou publica o conjunto de demonstrações contábeis condensadas nos seus relatórios intermediários, tais demonstrações condensadas devem incluir, no mínimo, cada um dos grupos ou subgrupos de contas e seus totais que foram apresentados nas demonstrações contábeis anuais mais recentes e as notas explicativas selecionadas como requeridas por este Pronunciamento. Linhas de itens adicionais devem ser incluídas caso suas omissões façam com que a demonstração contábil intermediária fique enganosa.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Se a entidade divulga ou publica o conjunto de demonstrações contábeis condensadas nos seus relatórios intermediários, tais demonstrações condensadas devem incluir, no mínimo, cada um dos grupos ou subgrupos de contas e seus totais que foram apresentados nas demonstrações contábeis anuais mais recentes e as notas explicativas selecionadas como requeridas por este Pronunciamento. Ao elaborar demonstrações contábeis condensadas, a entidade deverá aplicar este Pronunciamento e também os requisitos dos itens 41 a 45 do CPC 51 e dos itens 6A a 6N do CPC 23 – Base de Preparação das Demonstrações Contábeis. Linhas de itens adicionais devem ser incluídas caso suas omissões façam com que a demonstração contábil intermediária fique enganosa.\n..."
+    }
+   ]
   },
   {
    "numero": "11",
@@ -77,12 +138,24 @@
   {
    "numero": "11A",
    "secao": "Forma e conteúdo da demonstração contábil intermediária",
-   "texto": "(Eliminado)."
+   "texto": "(Eliminado).",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Se a entidade apresentar itens de resultado em uma demonstração do resultado separada de uma demonstração do resultado abrangente, conforme descrito no item 12(b) do CPC 51, ela apresentará o lucro básico por ação e o lucro diluído por ação na demonstração do resultado."
+    }
+   ]
   },
   {
    "numero": "12",
    "secao": "Forma e conteúdo da demonstração contábil intermediária",
-   "texto": "O Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis proporciona orientação para a estrutura das demonstrações contábeis. O Guia de Implementação do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis ilustra modos pelos quais o balanço patrimonial, a demonstração do resultado abrangente e a demonstração das mutações do patrimônio líquido devem ser apresentadas."
+   "texto": "O Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis proporciona orientação para a estrutura das demonstrações contábeis. O Guia de Implementação do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis ilustra modos pelos quais o balanço patrimonial, a demonstração do resultado abrangente e a demonstração das mutações do patrimônio líquido devem ser apresentadas.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "O CPC 51 proporciona orientação para a estrutura das demonstrações contábeis.\n... Outras divulgações"
+    }
+   ]
   },
   {
    "numero": "13",
@@ -138,7 +211,13 @@
   {
    "numero": "20",
    "secao": "Períodos para os quais demonstrações contábeis intermediárias devem ser apresentadas",
-   "texto": "Demonstrações contábeis intermediárias devem incluir as demonstrações contábeis (condensadas ou completas) para os seguintes períodos: (a) balanço patrimonial ao fim do período intermediário corrente e o balanço patrimonial comparativo do final do exercício social imediatamente anterior; (b) demonstração do resultado e demonstração do resultado abrangente do período intermediário corrente e acumulado no exercício social corrente, comparadas com as dos períodos intermediários do exercício social anterior (corrente e acumulado no ano). Conforme permitido no Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, a demonstração do resultado abrangente pode ser apresentada em quadro demonstrativo próprio ou incluída dentro das mutações do patrimônio líquido; (c) demonstração das mutações do patrimônio líquido acumuladas no ano, com demonstração comparativa também acumulada do exercício social anterior; (d) demonstração dos fluxos de caixa acumulados no ano, com demonstração comparativa também acumulada do exercício social anterior."
+   "texto": "Demonstrações contábeis intermediárias devem incluir as demonstrações contábeis (condensadas ou completas) para os seguintes períodos: (a) balanço patrimonial ao fim do período intermediário corrente e o balanço patrimonial comparativo do final do exercício social imediatamente anterior; (b) demonstração do resultado e demonstração do resultado abrangente do período intermediário corrente e acumulado no exercício social corrente, comparadas com as dos períodos intermediários do exercício social anterior (corrente e acumulado no ano). Conforme permitido no Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, a demonstração do resultado abrangente pode ser apresentada em quadro demonstrativo próprio ou incluída dentro das mutações do patrimônio líquido; (c) demonstração das mutações do patrimônio líquido acumuladas no ano, com demonstração comparativa também acumulada do exercício social anterior; (d) demonstração dos fluxos de caixa acumulados no ano, com demonstração comparativa também acumulada do exercício social anterior.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Demonstrações contábeis intermediárias devem incluir as demonstrações contábeis (condensadas ou completas) para os seguintes períodos: …\n(b) demonstração (ou demonstrações) de desempenho financeiro do período intermediário corrente e acumulado no exercício social corrente, comparadas com as dos períodos intermediários do exercício social anterior (corrente e acumulado no ano). Conforme permitido no CPC 51 , o relatório intermediário pode apresentar para cada período a demonstração (ou demonstrações) de desempenho financeiro ;\n... Materialidade\n..."
+    }
+   ]
   },
   {
    "numero": "21",
@@ -158,7 +237,13 @@
   {
    "numero": "24",
    "secao": "Materialidade",
-   "texto": "O Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis e o Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro definem como material um item se a sua omissão ou incorreção puder influenciar decisões econômicas dos usuários das demonstrações contábeis. O Pronunciamento Técnico CPC 26 requer divulgações separadas de itens materiais, incluindo (por exemplo) operações descontinuadas, e o Pronunciamento Técnico CPC 23 requer divulgação de alterações de estimativas contábeis, erros e alterações de políticas contábeis. Os dois Pronunciamentos não contêm orientações quantitativas com relação à materialidade."
+   "texto": "O Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis e o Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro definem como material um item se a sua omissão ou incorreção puder influenciar decisões econômicas dos usuários das demonstrações contábeis. O Pronunciamento Técnico CPC 26 requer divulgações separadas de itens materiais, incluindo (por exemplo) operações descontinuadas, e o Pronunciamento Técnico CPC 23 requer divulgação de alterações de estimativas contábeis, erros e alterações de políticas contábeis. Os dois Pronunciamentos não contêm orientações quantitativas com relação à materialidade.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "O Pronunciamento Técnico CPC 51 define informações materiais e exige divulgação separada de itens materiais, inclusive (por exemplo) operações descontinuadas, e o CPC 23 requer divulgações separadas de itens materiais, erros e alterações de políticas contábeis. Os dois Pronunciamentos não contêm orientações quantitativas com relação à materialidade."
+    }
+   ]
   },
   {
    "numero": "25",
@@ -265,7 +350,13 @@
   {
    "numero": "43",
    "secao": "Reapresentação de demonstrações de períodos intermediários anteriores",
-   "texto": "A alteração de política contábil, que não seja por especificação de novo Pronunciamento Técnico do CPC, deve ser refletida:\n(a) por reapresentação das demonstrações contábeis de períodos intermediários anteriores do exercício social corrente e das demonstrações contábeis comparáveis de períodos intermediários de qualquer exercício social anterior que serão reapresentadas nas demonstrações contábeis anuais de acordo com o Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro; ou (b) quando for impraticável determinar os efeitos cumulativos no início do exercício social da aplicação da nova política contábil a todos os períodos anteriores, mediante ajuste das demonstrações contábeis de períodos intermediários anteriores do exercício social corrente e das demonstrações intermediárias comparáveis dos exercícios sociais anteriores, por aplicação da nova política contábil prospectivamente a partir da data mais antiga que for praticável."
+   "texto": "A alteração de política contábil, que não seja por especificação de novo Pronunciamento Técnico do CPC, deve ser refletida:\n(a) por reapresentação das demonstrações contábeis de períodos intermediários anteriores do exercício social corrente e das demonstrações contábeis comparáveis de períodos intermediários de qualquer exercício social anterior que serão reapresentadas nas demonstrações contábeis anuais de acordo com o Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro; ou (b) quando for impraticável determinar os efeitos cumulativos no início do exercício social da aplicação da nova política contábil a todos os períodos anteriores, mediante ajuste das demonstrações contábeis de períodos intermediários anteriores do exercício social corrente e das demonstrações intermediárias comparáveis dos exercícios sociais anteriores, por aplicação da nova política contábil prospectivamente a partir da data mais antiga que for praticável.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A alteração de política contábil, que não seja por especificação de novo Pronunciamento Técnico do CPC, deve ser refletida:\n(a) por reapresentação das demonstrações contábeis de períodos intermediários anteriores do exercício social corrente e das demonstrações contábeis comparáveis de períodos intermediários de qualquer exercício social anterior que serão reapresentadas nas demonstrações contábeis anuais de acordo com o Pronunciamento Técnico CPC 23 ; ou\n(b) quando for impraticável determinar os efeitos cumulativos no início do exercício social da aplicação da nova política contábil a todos os períodos anteriores, mediante ajuste das demonstrações contábeis de períodos intermediários anteriores do exercício social corrente e das demonstrações intermediárias comparáveis dos exercícios sociais anteriores, por aplicação da nova política contábil prospectivamente a partir da data mais antiga que for praticável. Data de vigência\n..."
+    }
+   ]
   },
   {
    "numero": "44",
@@ -286,6 +377,12 @@
    "numero": "60",
    "secao": "Disposições transitórias",
    "texto": "A Revisão de Pronunciamentos Técnicos n.º 20, aprovada pelo CPC em 11 de março de 2022, alterou a letra e do item 5. A vigência desta Revisão será estabelecida pelos órgãos reguladores que a aprovarem, sendo que para o pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar esta revisão para períodos anuais com início em ou após 1º de janeiro de 2023. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 20)\nApêndice A – Ilustração de períodos requeridos a serem apresentados\n(Este Apêndice, que acompanha, mas não é parte deste Pronunciamento, proporciona exemplos para ilustrar a aplicação do princípio do item 20)."
+  },
+  {
+   "numero": "61",
+   "secao": "Disposições transitórias",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou os itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 20, 24 e 43 e acrescentou o item 16A(m). A entidade aplicará essas alterações quando aplicar o CPC 51. Nas demonstrações contábeis intermediárias no primeiro ano de aplicação do CPC 51, uma entidade aplicará os itens C4 a C6 do Apêndice C do CPC 51.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   },
   {
    "numero": "A1",
@@ -520,7 +617,81 @@
   {
    "numero": "C9",
    "secao": "Redução ao valor recuperável de ativos (impairment)",
-   "texto": "Setores especializados: por motivos de complexidade, custo e tempo, mensurações de períodos intermediários de setores especializados podem ser menos precisas do que as do final do exercício social. Um exemplo pode ser o cálculo de provisões técnicas para as companhias de seguro.\nApêndice D – Demonstração contábil intermediária e perda por irrecuperabilidade (impairment) (IFRIC 10)\n(Este Apêndice, que faz parte do CPC 21, corresponde à Interpretação IFRIC 10 Interim Financial Reporting and Impairment, emitida pelo IASB – International Accounting Standards Board)\nReferências\nCPC 01 – Redução ao Valor Recuperável de Ativos; CPC 21 – Demonstração Intermediária; CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração (Eliminado pela Revisão CPC 12) CPC 48 – Instrumentos Financeiros (Incluído pela Revisão CPC 12)\nAntecedentes\nD1. A entidade é requerida a proceder ao teste de redução ao valor recuperável de ativos (impairment test) para o ágio por expectativa de rentabilidade futura (goodwill) ao término de cada período de reporte, para investimentos em instrumentos patrimoniais e para ativos financeiros avaliados ao custo ao término de cada período de reporte e, se requerido, deve reconhecer perdas por desvalorização nessa data, de acordo com o Pronunciamento Técnico CPC 01 – Redução ao Valor Recuperável de Ativos e o Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração. Entretanto, ao término do período de reporte subsequente, pode ter havido alterações em condições de tal forma que as perdas por desvalorização poderiam ter sido reduzidas ou evitadas, caso o teste de redução ao valor recuperável de ativos tivesse sido feito somente nessa data. Este Apêndice proporciona orientação sobre se tais perdas por desvalorização devem, ou não, ser revertidas.\nD1. A entidade é requerida a proceder ao teste de redução ao valor recuperável de ativos (impairment test) para o ágio por expectativa de rentabilidade futura (goodwill) ao término de cada período de reporte e, se requerido, deve reconhecer perdas por desvalorização nessa data, de acordo com o CPC 01 – Redução ao Valor Recuperável de Ativos. Entretanto, ao término do período de reporte subsequente, pode ter havido alterações em condições de tal forma que as perdas por desvalorização poderiam ter sido reduzidas ou evitadas, caso o teste de redução ao valor recuperável de ativos tivesse sido feito somente nessa data. Este apêndice proporciona orientação sobre se tais perdas por desvalorização devem, ou não, ser revertidas. (Alterado pela Revisão CPC 12)\nD2. Este Apêndice trata da interação entre os requerimentos do Pronunciamento Técnico CPC 21 – Demonstração Intermediária e o reconhecimento de perdas por desvalorização do ágio por expectativa de rentabilidade futura (goodwill), no Pronunciamento Técnico CPC 01 – Redução ao Valor Recuperável de Ativos, e certos instrumentos financeiros no Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração, e trata dos efeitos dessas interações nas demonstrações contábeis intermediárias subsequentes.\nD2. Este apêndice trata da interação entre os requerimentos do CPC 21 – Demonstração Intermediária e o reconhecimento de perdas por desvalorização do ágio por expectativa de rentabilidade futura (goodwill), no CPC 01, e trata dos efeitos dessas interações nas demonstrações contábeis intermediárias e anuais subsequentes. (Alterado pela Revisão CPC 12)\nAssunto\nD3. O item 28 do Pronunciamento Técnico CPC 21 – Demonstração Intermediária requer que a entidade aplique as mesmas políticas contábeis nas suas demonstrações contábeis intermediárias que são aplicadas nas suas demonstrações contábeis anuais. Também diz que “a frequência de reporte da entidade (anual, semestral ou trimestral) não deve afetar a mensuração de seus resultados anuais. Para atingir esse objetivo, as mensurações dos períodos intermediários devem ser feitas com base no acumulado do ano até a data (year-to-date basis).”\nD4. O item 124 do Pronunciamento Técnico CPC 01 diz que “A desvalorização reconhecida para o ágio por expectativa de rentabilidade futura (goodwill) não deve ser revertida em período subsequente.”\nD5. O item 69 do Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração diz que as perdas por impairment reconhecidas de investimentos em instrumentos patrimoniais classificados como disponíveis para venda não podem ser revertidas por meio da demonstração do resultado. (Eliminado pela Revisão CPC 12)\nD6. O item 66 do Pronunciamento Técnico CPC 38 requer que perdas por impairment de ativos financeiros avaliados pelo custo (tais como perdas por impairment de instrumentos patrimoniais não cotados que não são avaliados pelo valor justo porque seu valor justo não pode ser mensurado confiavelmente) não devem ser revertidas. (Eliminado pela Revisão CPC 12)\nD7. Este Apêndice discute o seguinte assunto: A entidade deve reverter perdas por impairment de ágio por expectativa de rentabilidade futura (goodwill) de investimentos em instrumentos patrimoniais e em ativos financeiros avaliados pelo custo, reconhecidas em período intermediário, se a perda não fosse ser reconhecida, ou fosse ser reconhecida por valor menor, caso o teste de impairment ocorresse somente no término do período de reporte subsequente?\nD7. Este Apêndice discute o seguinte assunto: A entidade deve reverter perdas por impairment de ágio por expectativa de rentabilidade futura (goodwill) reconhecidas em período intermediário, se a perda não fosse ser reconhecida, ou fosse ser reconhecida por valor menor, caso o teste de impairment ocorresse somente no término do período de reporte subsequente? (Alterado pela Revisão CPC 12)\nConsenso\nD8. A entidade não deve reverter perda de impairment reconhecida em período intermediário anterior com relação ao goodwill, a instrumentos patrimoniais e a ativos financeiros avaliados pelo custo.\nD8. A entidade não deve reverter perda de impairment reconhecida em período intermediário anterior com relação ao goodwill. (Alterado pela Revisão CPC 12)\nD9. A entidade não pode estender este consenso por analogia a outras áreas de potencial conflito entre este CPC 21 – Demonstração Intermediária e outros pronunciamentos do CPC.\nD10. (Eliminado)."
+   "texto": "Setores especializados: por motivos de complexidade, custo e tempo, mensurações de períodos intermediários de setores especializados podem ser menos precisas do que as do final do exercício social. Um exemplo pode ser o cálculo de provisões técnicas para as companhias de seguro.\nApêndice D – Demonstração contábil intermediária e perda por irrecuperabilidade (impairment) (IFRIC 10)\n(Este Apêndice, que faz parte do CPC 21, corresponde à Interpretação IFRIC 10 Interim Financial Reporting and Impairment, emitida pelo IASB – International Accounting Standards Board)\nReferências\nCPC 01 – Redução ao Valor Recuperável de Ativos; CPC 21 – Demonstração Intermediária; CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração (Eliminado pela Revisão CPC 12) CPC 48 – Instrumentos Financeiros (Incluído pela Revisão CPC 12)"
+  },
+  {
+   "numero": "D1#anterior",
+   "secao": "Antecedentes",
+   "texto": "A entidade é requerida a proceder ao teste de redução ao valor recuperável de ativos (impairment test) para o ágio por expectativa de rentabilidade futura (goodwill) ao término de cada período de reporte, para investimentos em instrumentos patrimoniais e para ativos financeiros avaliados ao custo ao término de cada período de reporte e, se requerido, deve reconhecer perdas por desvalorização nessa data, de acordo com o Pronunciamento Técnico CPC 01 – Redução ao Valor Recuperável de Ativos e o Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração. Entretanto, ao término do período de reporte subsequente, pode ter havido alterações em condições de tal forma que as perdas por desvalorização poderiam ter sido reduzidas ou evitadas, caso o teste de redução ao valor recuperável de ativos tivesse sido feito somente nessa data. Este Apêndice proporciona orientação sobre se tais perdas por desvalorização devem, ou não, ser revertidas.",
+   "anterior": true
+  },
+  {
+   "numero": "D1",
+   "secao": "Antecedentes",
+   "texto": "A entidade é requerida a proceder ao teste de redução ao valor recuperável de ativos (impairment test) para o ágio por expectativa de rentabilidade futura (goodwill) ao término de cada período de reporte e, se requerido, deve reconhecer perdas por desvalorização nessa data, de acordo com o CPC 01 – Redução ao Valor Recuperável de Ativos. Entretanto, ao término do período de reporte subsequente, pode ter havido alterações em condições de tal forma que as perdas por desvalorização poderiam ter sido reduzidas ou evitadas, caso o teste de redução ao valor recuperável de ativos tivesse sido feito somente nessa data. Este apêndice proporciona orientação sobre se tais perdas por desvalorização devem, ou não, ser revertidas. (Alterado pela Revisão CPC 12)"
+  },
+  {
+   "numero": "D2#anterior",
+   "secao": "Antecedentes",
+   "texto": "Este Apêndice trata da interação entre os requerimentos do Pronunciamento Técnico CPC 21 – Demonstração Intermediária e o reconhecimento de perdas por desvalorização do ágio por expectativa de rentabilidade futura (goodwill), no Pronunciamento Técnico CPC 01 – Redução ao Valor Recuperável de Ativos, e certos instrumentos financeiros no Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração, e trata dos efeitos dessas interações nas demonstrações contábeis intermediárias subsequentes.",
+   "anterior": true
+  },
+  {
+   "numero": "D2",
+   "secao": "Antecedentes",
+   "texto": "Este apêndice trata da interação entre os requerimentos do CPC 21 – Demonstração Intermediária e o reconhecimento de perdas por desvalorização do ágio por expectativa de rentabilidade futura (goodwill), no CPC 01, e trata dos efeitos dessas interações nas demonstrações contábeis intermediárias e anuais subsequentes. (Alterado pela Revisão CPC 12)"
+  },
+  {
+   "numero": "D3",
+   "secao": "Assunto",
+   "texto": "O item 28 do Pronunciamento Técnico CPC 21 – Demonstração Intermediária requer que a entidade aplique as mesmas políticas contábeis nas suas demonstrações contábeis intermediárias que são aplicadas nas suas demonstrações contábeis anuais. Também diz que “a frequência de reporte da entidade (anual, semestral ou trimestral) não deve afetar a mensuração de seus resultados anuais. Para atingir esse objetivo, as mensurações dos períodos intermediários devem ser feitas com base no acumulado do ano até a data (year-to-date basis).”"
+  },
+  {
+   "numero": "D4",
+   "secao": "Assunto",
+   "texto": "O item 124 do Pronunciamento Técnico CPC 01 diz que “A desvalorização reconhecida para o ágio por expectativa de rentabilidade futura (goodwill) não deve ser revertida em período subsequente.”"
+  },
+  {
+   "numero": "D5",
+   "secao": "Assunto",
+   "texto": "O item 69 do Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração diz que as perdas por impairment reconhecidas de investimentos em instrumentos patrimoniais classificados como disponíveis para venda não podem ser revertidas por meio da demonstração do resultado. (Eliminado pela Revisão CPC 12)"
+  },
+  {
+   "numero": "D6",
+   "secao": "Assunto",
+   "texto": "O item 66 do Pronunciamento Técnico CPC 38 requer que perdas por impairment de ativos financeiros avaliados pelo custo (tais como perdas por impairment de instrumentos patrimoniais não cotados que não são avaliados pelo valor justo porque seu valor justo não pode ser mensurado confiavelmente) não devem ser revertidas. (Eliminado pela Revisão CPC 12)"
+  },
+  {
+   "numero": "D7#anterior",
+   "secao": "Assunto",
+   "texto": "Este Apêndice discute o seguinte assunto: A entidade deve reverter perdas por impairment de ágio por expectativa de rentabilidade futura (goodwill) de investimentos em instrumentos patrimoniais e em ativos financeiros avaliados pelo custo, reconhecidas em período intermediário, se a perda não fosse ser reconhecida, ou fosse ser reconhecida por valor menor, caso o teste de impairment ocorresse somente no término do período de reporte subsequente?",
+   "anterior": true
+  },
+  {
+   "numero": "D7",
+   "secao": "Assunto",
+   "texto": "Este Apêndice discute o seguinte assunto: A entidade deve reverter perdas por impairment de ágio por expectativa de rentabilidade futura (goodwill) reconhecidas em período intermediário, se a perda não fosse ser reconhecida, ou fosse ser reconhecida por valor menor, caso o teste de impairment ocorresse somente no término do período de reporte subsequente? (Alterado pela Revisão CPC 12)"
+  },
+  {
+   "numero": "D8#anterior",
+   "secao": "Consenso",
+   "texto": "A entidade não deve reverter perda de impairment reconhecida em período intermediário anterior com relação ao goodwill, a instrumentos patrimoniais e a ativos financeiros avaliados pelo custo.",
+   "anterior": true
+  },
+  {
+   "numero": "D8",
+   "secao": "Consenso",
+   "texto": "A entidade não deve reverter perda de impairment reconhecida em período intermediário anterior com relação ao goodwill. (Alterado pela Revisão CPC 12)"
+  },
+  {
+   "numero": "D9",
+   "secao": "Consenso",
+   "texto": "A entidade não pode estender este consenso por analogia a outras áreas de potencial conflito entre este CPC 21 – Demonstração Intermediária e outros pronunciamentos do CPC."
+  },
+  {
+   "numero": "D10",
+   "secao": "Consenso",
+   "texto": "(Eliminado)."
   }
  ]
 }

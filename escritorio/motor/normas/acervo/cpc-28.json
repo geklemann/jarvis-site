@@ -8,11 +8,24 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/320_CPC_28_rev%2014.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=59",
   "arquivo": "cpc-28.pdf",
-  "sha256": "8a47ce42c5b5245c7e4059c0192a07fe3764d341067d49dc04d8c2051d633891"
+  "sha256": "8a47ce42c5b5245c7e4059c0192a07fe3764d341067d49dc04d8c2051d633891",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [],
+    "alterados": [
+     "31"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "bcdac76f7375",
+ "versao": "38a231ff1824",
  "itens": [
   {
    "numero": "1",
@@ -206,7 +219,13 @@
   {
    "numero": "31",
    "secao": "Política contábil",
-   "texto": "O Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro afirma que uma alteração voluntária na política contábil deve ser feita apenas se a alteração resultar numa apresentação mais apropriada das operações, de outros acontecimentos ou de condições nas demonstrações contábeis da entidade. É altamente improvável que uma alteração do método do valor justo para o método do custo resulte numa apresentação mais apropriada."
+   "texto": "O Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro afirma que uma alteração voluntária na política contábil deve ser feita apenas se a alteração resultar numa apresentação mais apropriada das operações, de outros acontecimentos ou de condições nas demonstrações contábeis da entidade. É altamente improvável que uma alteração do método do valor justo para o método do custo resulte numa apresentação mais apropriada.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "O Pronunciamento Técnico CPC 23 – Base de Preparação das Demonstrações Contábeis afirma que uma alteração voluntária na política contábil deve ser feita apenas se a alteração resultar numa apresentação mais apropriada das operações, de outros acontecimentos ou de condições nas demonstrações contábeis da entidade. É altamente improvável que uma alteração do método do valor justo para o método do custo resulte numa apresentação mais apropriada.\n... Data de vigência\n... 85I A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou o item 31. A entidade aplicará essas alterações quando aplicar o CPC 51."
+    }
+   ]
   },
   {
    "numero": "32#anterior",
@@ -652,11 +671,16 @@
   {
    "numero": "84E",
    "secao": "Transferência de propriedade para investimento",
-   "texto": "Se, de acordo com o item 84C, a entidade reclassificar a propriedade na data da aplicação inicial, a entidade deve: (a) contabilizar a reclassificação aplicando os requisitos dos itens 59 a 64. Ao aplicar os itens 59 a 64, a entidade deve: (i) ler qualquer referência à data de alteração de uso como data da aplicação inicial; e (ii) reconhecer qualquer valor que, de acordo com os itens 59 a 64, teria sido reconhecido no resultado como ajuste ao saldo inicial de lucros acumulados na data da aplicação inicial; (b) divulgar os valores reclassificados para, ou de, propriedade para investimento de acordo com o item 84C. A entidade deve divulgar os montantes reclassificados como parte da conciliação do valor contabilizado como propriedade para investimento no início e no final do período, conforme exigido nos itens 76 e 79. (Incluído pela Revisão CPC 12)\nData de vigência\n85H A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou o item 32B. A entidade deve aplicar essas alterações quando aplicar o CPC"
+   "texto": "Se, de acordo com o item 84C, a entidade reclassificar a propriedade na data da aplicação inicial, a entidade deve: (a) contabilizar a reclassificação aplicando os requisitos dos itens 59 a 64. Ao aplicar os itens 59 a 64, a entidade deve: (i) ler qualquer referência à data de alteração de uso como data da aplicação inicial; e (ii) reconhecer qualquer valor que, de acordo com os itens 59 a 64, teria sido reconhecido no resultado como ajuste ao saldo inicial de lucros acumulados na data da aplicação inicial; (b) divulgar os valores reclassificados para, ou de, propriedade para investimento de acordo com o item 84C. A entidade deve divulgar os montantes reclassificados como parte da conciliação do valor contabilizado como propriedade para investimento no início e no final do período, conforme exigido nos itens 76 e 79. (Incluído pela Revisão CPC 12)"
+  },
+  {
+   "numero": "85H",
+   "secao": "Data de vigência",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou o item 32B. A entidade deve aplicar essas alterações quando aplicar o CPC"
   },
   {
    "numero": "50#2",
-   "secao": "Transferência de propriedade para investimento",
+   "secao": "Data de vigência",
    "texto": "(Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)"
   }
  ]

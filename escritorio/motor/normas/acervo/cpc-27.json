@@ -8,11 +8,26 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/316_CPC_27_rev%2022.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=58",
   "arquivo": "cpc-27.pdf",
-  "sha256": "0fa0400a65a27efaf66f38229d78fafa38a3078e0a5a299d2032a0b12dbbe3e2"
+  "sha256": "0fa0400a65a27efaf66f38229d78fafa38a3078e0a5a299d2032a0b12dbbe3e2",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "81O"
+    ],
+    "alterados": [
+     "51"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "0125b6afd233",
+ "versao": "87abc835c5b4",
  "itens": [
   {
    "numero": "1",
@@ -323,7 +338,13 @@
   {
    "numero": "51",
    "secao": "Valor depreciável e período de depreciação",
-   "texto": "O valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil, segundo o Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro."
+   "texto": "O valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil, segundo o Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "O valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil, segundo o Pronunciamento Técnico 23 – Base de Preparação das Demonstrações Contábeis .\n... Data de vigência\n..."
+    }
+   ]
   },
   {
    "numero": "52",
@@ -542,6 +563,12 @@
    "numero": "81N",
    "secao": "Disposição transitória",
    "texto": "A Revisão CPC 19, aprovada pelo CPC em 1º de outubro de 2021, alterou os itens 17 e 74 e adicionou os itens 20A, 74A e 80D. A vigência desta Revisão deve ser estabelecida pelos órgãos reguladores que a aprovarem, sendo que, para o pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar estas alterações para períodos anuais com início em, ou após, 1º de janeiro de 2022. (Incluído pela Revisão CPC 19)"
+  },
+  {
+   "numero": "81O",
+   "secao": "Disposição transitória",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou o item 51. A entidade aplicará essas alterações quando aplicar o CPC 51.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   }
  ]
 }

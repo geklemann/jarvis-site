@@ -8,11 +8,27 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/187_CPC_04_R1_rev%2021.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=35",
   "arquivo": "cpc-04.pdf",
-  "sha256": "28a8ae024050b630483f9ad182168ffd1abf1825df2450ff48f008f168896c54"
+  "sha256": "28a8ae024050b630483f9ad182168ffd1abf1825df2450ff48f008f168896c54",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "130N"
+    ],
+    "alterados": [
+     "102",
+     "5"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "eeb3818b559c",
+ "versao": "913012a47ec5",
  "itens": [
   {
    "numero": "1",
@@ -37,7 +53,13 @@
   {
    "numero": "5",
    "secao": "Alcance",
-   "texto": "Entre outros, o presente Pronunciamento aplica-se a gastos com propaganda, marcas, patentes, treinamento, início das operações (também denominados pré-operacionais) e atividades de pesquisa e desenvolvimento. As atividades de pesquisa e desenvolvimento destinam-se ao desenvolvimento de conhecimento. Por conseguinte, apesar de poderem gerar um ativo com substância física (por exemplo, um protótipo), o elemento físico do ativo é secundário em relação ao seu componente intangível, isto é, o conhecimento incorporado ao mesmo."
+   "texto": "Entre outros, o presente Pronunciamento aplica-se a gastos com propaganda, marcas, patentes, treinamento, início das operações (também denominados pré-operacionais) e atividades de pesquisa e desenvolvimento. As atividades de pesquisa e desenvolvimento destinam-se ao desenvolvimento de conhecimento. Por conseguinte, apesar de poderem gerar um ativo com substância física (por exemplo, um protótipo), o elemento físico do ativo é secundário em relação ao seu componente intangível, isto é, o conhecimento incorporado ao mesmo.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": null
+    }
+   ]
   },
   {
    "numero": "6",
@@ -601,7 +623,13 @@
   {
    "numero": "102",
    "secao": "Valor residual",
-   "texto": "A estimativa do valor residual baseia-se no valor recuperável pela alienação, utilizando os preços em vigor na data da estimativa para a venda de ativo similar que tenha atingido o final de sua vida útil e que tenha sido operado em condições semelhantes àquelas em que o ativo será utilizado. O valor residual deve ser revisado pelo menos ao final de cada exercício. Uma alteração no valor residual deve ser contabilizada como mudança na estimativa contábil, de acordo com o Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro."
+   "texto": "A estimativa do valor residual baseia-se no valor recuperável pela alienação, utilizando os preços em vigor na data da estimativa para a venda de ativo similar que tenha atingido o final de sua vida útil e que tenha sido operado em condições semelhantes àquelas em que o ativo será utilizado. O valor residual deve ser revisado pelo menos ao final de cada exercício. Uma alteração no valor residual deve ser contabilizada como mudança na estimativa contábil, de acordo com o Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A estimativa do valor residual baseia-se no valor recuperável pela alienação, utilizando os preços em vigor na data da estimativa para a venda de ativo similar que tenha atingido o final de sua vida útil e que tenha sido operado em condições semelhantes àquelas em que o ativo será utilizado. O valor residual deve ser revisado pelo menos ao final de cada exercício. Uma alteração no valor residual deve ser contabilizada como mudança na estimativa contábil, de acordo com o Pronunciamento Técnico CPC 23 – Base de Preparação das Demonstrações Contábeis .\n... Disposições transitórias\n..."
+    }
+   ]
   },
   {
    "numero": "103",
@@ -763,7 +791,12 @@
   {
    "numero": "130",
    "secao": "Disposições transitórias",
-   "texto": "A entidade deve adotar este Pronunciamento: (a) para contabilizar um ativo intangível adquirido em uma combinação de negócios de acordo com o alcance do Pronunciamento CPC 15 – Combinação de Negócios; e (b) para contabilizar todos os outros ativos intangíveis prospectivamente a partir do início do primeiro período anual de aplicação deste Pronunciamento. Desse modo, quando um ativo intangível existe na data da entrada em vigor deste Pronunciamento, tendo sido esse custo anteriormente reconhecido como ativo, a entidade não deve ajustar o valor contábil dos ativos intangíveis reconhecidos nessa data. Entretanto, nessa data, a entidade deve aplicar este Pronunciamento para reavaliar as vidas úteis desses ativos intangíveis. Se, como resultado dessa reavaliação, a entidade mudar sua avaliação da vida útil de um ativo, essa mudança deve ser contabilizada como mudança em uma estimativa contábil de acordo com o Pronunciamento CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erros.\n130A a 130G. (Eliminados).\n130M A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou o item 3. A entidade deve aplicar essas alterações quando aplicar o CPC 50. (Alterada pela Revisão de Pronunciamentos Técnicos n.º 21)"
+   "texto": "A entidade deve adotar este Pronunciamento: (a) para contabilizar um ativo intangível adquirido em uma combinação de negócios de acordo com o alcance do Pronunciamento CPC 15 – Combinação de Negócios; e (b) para contabilizar todos os outros ativos intangíveis prospectivamente a partir do início do primeiro período anual de aplicação deste Pronunciamento. Desse modo, quando um ativo intangível existe na data da entrada em vigor deste Pronunciamento, tendo sido esse custo anteriormente reconhecido como ativo, a entidade não deve ajustar o valor contábil dos ativos intangíveis reconhecidos nessa data. Entretanto, nessa data, a entidade deve aplicar este Pronunciamento para reavaliar as vidas úteis desses ativos intangíveis. Se, como resultado dessa reavaliação, a entidade mudar sua avaliação da vida útil de um ativo, essa mudança deve ser contabilizada como mudança em uma estimativa contábil de acordo com o Pronunciamento CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erros.\n130A a 130G. (Eliminados)."
+  },
+  {
+   "numero": "130M",
+   "secao": "Disposições transitórias",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou o item 3. A entidade deve aplicar essas alterações quando aplicar o CPC 50. (Alterada pela Revisão de Pronunciamentos Técnicos n.º 21)"
   },
   {
    "numero": "131",
@@ -844,6 +877,12 @@
    "numero": "10#2",
    "secao": "Consenso",
    "texto": "Um website que seja reconhecido como ativo intangível nos termos do item 8 desta Interpretação deve ser mensurado após o reconhecimento inicial aplicando-se os requerimentos estipulados nos itens 72 a 87 do Pronunciamento Técnico CPC 04. A melhor estimativa da vida útil de um website deve ser curta.\nApêndice da Interpretação Técnica\nEste Apêndice é apenas ilustrativo e não faz parte da Interpretação. A finalidade do Apêndice é ilustrar exemplos de gastos que ocorrem durante cada uma das fases descritas nos itens 2 e 3 da Interpretação e ilustrar a aplicação da Interpretação para ajudar no esclarecimento do seu sentido. Não se destina a ser uma lista de verificações exaustiva dos gastos que possam ser incorridos.\nEXEMPLOS DE APLICAÇÃO\nFase/Natureza do gasto Tratamento contábil Planejamento • realização de estudos de viabilidade. Reconhecer como despesa quando incorrido de • definição de especificações de hardware e de acordo com o item 54 do Pronunciamento Técnico software. CPC 04. • avaliação de produtos e fornecedores alternativos. • seleção de preferências.\nDesenvolvimento de aplicações e da infraestrutura\n• compra ou desenvolvimento de hardware. Aplicar os requerimentos do Pronunciamento Técnico CPC 27 - Ativo Imobilizado.\n• obtenção de um nome de domínio. Reconhecer como despesa quando incorrido, a • desenvolvimento de software operativo (por menos que o dispêndio possa ser diretamente exemplo, sistema operativo e software de atribuído à preparação do website para funcionar servidor). da forma pretendida pela administração, e que o • desenvolvimento de código para a aplicação. website satisfaça os critérios de reconhecimento • instalação das aplicações desenvolvidas no dos itens 21 e 57 do Pronunciamento Técnico CPC servidor. 04*. • stress teste.\nDesenvolvimento do desenho gráfico\n• desenho da aparência (por exemplo, layout e Reconhecer como despesa quando incorrido, a cor) das páginas web. menos que o gasto possa ser diretamente atribuído à preparação do website para funcionar da forma pretendida pela administração, e que o website satisfaça os critérios de reconhecimento dos itens 21 e 57 do Pronunciamento Técnico CPC 04*.\nDesenvolvimento do conteúdo\n• criação, aquisição, preparação (por exemplo, Reconhecer como despesa quando incorrido de Fase/Natureza do gasto Tratamento contábil criação de ligações e identificação de códigos) e acordo com o item 69(c) do Pronunciamento transferência de informação, seja de natureza Técnico CPC 04 até o ponto em que o conteúdo textual ou gráfica, no website, antes da seja desenvolvido para divulgar e promover os conclusão do desenvolvimento do website. próprios produtos e serviços da entidade (por Exemplos de conteúdo incluem informação exemplo, fotografias digitais dos produtos). De sobre a entidade, produtos ou serviços outro modo, reconhecer como despesa quando disponibilizados para venda, e tópicos para incorrido, a menos que o dispêndio possa ser acesso dos assinantes. diretamente atribuído à preparação do website para funcionar da forma pretendida pela administração, e que o website satisfaça os critérios de reconhecimento dos itens 21 e 57 do Pronunciamento Técnico CPC 04*.\nFuncionamento\n• atualização de gráficos e revisão do conteúdo. Avaliar se satisfaz a definição de ativo intangível e • adição de novas funções, características e os critérios de reconhecimento definidos no item 18 conteúdo. do Pronunciamento Técnico CPC 04, caso em que • registro do website em sistemas de pesquisa. o gasto deve ser reconhecido como valor do ativo • cópia de segurança dos dados. do website. • revisão da segurança do acesso. • análise da utilização do website.\nOutros\n• Custos administrativos, com vendas, e outros Reconhecer como despesa quando incorrido, de gerais, a menos que possam ser diretamente acordo com os itens 65 a 70 do Pronunciamento atribuídos à preparação do website para Técnico CPC 04. funcionar da forma pretendida pela administração. • ineficiências claramente identificadas e perdas operacionais iniciais incorridas antes de o website atingir o desempenho planejado (por exemplo, testes de início de operação). • treinamento de empregados para operar o website.\n* Todo o custo com o desenvolvimento de um website exclusivo ou principalmente para promover e anunciar os próprios produtos e serviços da entidade deve ser reconhecido como despesa quando incorrido, de acordo com o item 68 do Pronunciamento Técnico CPC 04."
+  },
+  {
+   "numero": "130N",
+   "secao": "Consenso",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou o item 102 e o item 5 da Interpretação Técnica. A entidade aplicará essas alterações quando aplicar o CPC 51. INTERPRETAÇÃO TÉCNICA DO CPC 04 Ativo Intangível – Custo com Sítio para Internet (Website Costs) Referências\n• CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis\n• CPC 16 – Estoques\n• CPC 27 – Ativo Imobilizado\n• CPC 06 – Arrendamentos\n• CPC 01 – Redução ao Valor Recuperável de Ativos\n• CPC 04 – Ativo Intangível\n• CPC 15 – Combinação de Negócios\n• CPC 47 – Receita de Contrato com Cliente Questão\n... 6 Se Esta Interpretação não se aplica aos gastos com a aquisição, desenvolvimento e operação de hardware (por exemplo, servidores de sítio na internet, servidores de teste, servidores de produção e conexões à internet) de sítio na internet. Gastos dessa natureza devem ser contabilizados, de acordo com o Pronunciamento Técnico CPC 27 – Ativo Imobilizado. Além disso, quando a entidade incorre em gastos com o fornecedor de serviços da internet, o qual realiza a hospedagem do sítio da entidade, o gasto deve ser reconhecido como despesa, de acordo com o item 46 do Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis e com o CPC 00 – Estrutura Conceitual para Relatório Financeiro do CPC, quando os serviços são recebidos.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   }
  ]
 }

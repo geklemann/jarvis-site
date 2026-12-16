@@ -8,11 +8,26 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/243_CPC_16_R1_rev%2013_ComAVISO.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=47",
   "arquivo": "cpc-16.pdf",
-  "sha256": "b78bd34da5010237dd15a2f5c3477d26aa8c7c0edeb80907fd1c0053d121bde6"
+  "sha256": "b78bd34da5010237dd15a2f5c3477d26aa8c7c0edeb80907fd1c0053d121bde6",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "40H"
+    ],
+    "alterados": [
+     "39"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "c6747f01dfe9",
+ "versao": "7d87a0aad974",
  "itens": [
   {
    "numero": "1",
@@ -255,7 +270,19 @@
   {
    "numero": "39",
    "secao": "Divulgação",
-   "texto": "Algumas entidades adotam um formato para a demonstração de resultados que resulta na divulgação de valores que não sejam os custos dos estoques reconhecidos como despesa durante o período. De acordo com esse formato, a entidade deve apresentar a demonstração do custo das vendas usando uma classificação baseada na natureza desses custos, elemento a elemento. Nesse caso, a entidade deve divulgar os custos reconhecidos como despesas item a item, por natureza: matérias-primas e outros materiais, evidenciando o valor das compras e da alteração líquida nos estoques iniciais e finais do período; mão-de-obra; outros custos de transformação, etc.\n40 a 42. (Eliminados)."
+   "texto": "Algumas entidades adotam um formato para a demonstração de resultados que resulta na divulgação de valores que não sejam os custos dos estoques reconhecidos como despesa durante o período. De acordo com esse formato, a entidade deve apresentar a demonstração do custo das vendas usando uma classificação baseada na natureza desses custos, elemento a elemento. Nesse caso, a entidade deve divulgar os custos reconhecidos como despesas item a item, por natureza: matérias-primas e outros materiais, evidenciando o valor das compras e da alteração líquida nos estoques iniciais e finais do período; mão-de-obra; outros custos de transformação, etc.\n40 a 42. (Eliminados).",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Algumas entidades classificam despesas por natureza na categoria operacional da demonstração do resultado de uma forma que resulta em valores que estão sendo apresentados que não são o custo de estoques reconhecido como despesa durante o período. Nesse caso, a entidade deve apresentar os custos reconhecidos como despesas item a item, por natureza: matérias-primas e outros materiais, benefícios aos empregados e outros custos, juntamente com o valor da diferença líquida entre estoques iniciais e finais do período. Data de vigência\n..."
+    }
+   ]
+  },
+  {
+   "numero": "40H",
+   "secao": "Divulgação",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou o item 39. A entidade aplicará essas alterações quando aplicar o CPC 51.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   }
  ]
 }

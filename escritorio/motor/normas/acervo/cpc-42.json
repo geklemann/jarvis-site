@@ -8,11 +8,27 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/558_CPC_42_ComAVISO.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=73",
   "arquivo": "cpc-42.pdf",
-  "sha256": "d54f40446f6966259372ca2700f94379212af0d93c7e171fcd2bf7adad35b30e"
+  "sha256": "d54f40446f6966259372ca2700f94379212af0d93c7e171fcd2bf7adad35b30e",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "42"
+    ],
+    "alterados": [
+     "8",
+     "25"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "6131ce7f646e",
+ "versao": "9c416b6828de",
  "itens": [
   {
    "numero": "1",
@@ -52,7 +68,13 @@
   {
    "numero": "8",
    "secao": "Atualização monetária das demonstrações contábeis",
-   "texto": "As demonstrações contábeis da entidade cuja moeda funcional é a moeda de uma economia hiperinflacionária, sejam elas baseadas na abordagem de custo histórico ou na abordagem de custo corrente, serão atualizadas em termos de unidade de mensuração corrente no final do período de relatório. Os valores correspondentes para o período anterior exigidos pelo CPC 26 – Apresentação das Demonstrações Contábeis e quaisquer informações referentes aos períodos anteriores também devem ser apresentados em termos da unidade de mensuração corrente no final do período de relatório. Para fins de apresentação de valores comparativos em moeda de apresentação diferente, os itens 42(b) e 43 do CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis são aplicáveis."
+   "texto": "As demonstrações contábeis da entidade cuja moeda funcional é a moeda de uma economia hiperinflacionária, sejam elas baseadas na abordagem de custo histórico ou na abordagem de custo corrente, serão atualizadas em termos de unidade de mensuração corrente no final do período de relatório. Os valores correspondentes para o período anterior exigidos pelo CPC 26 – Apresentação das Demonstrações Contábeis e quaisquer informações referentes aos períodos anteriores também devem ser apresentados em termos da unidade de mensuração corrente no final do período de relatório. Para fins de apresentação de valores comparativos em moeda de apresentação diferente, os itens 42(b) e 43 do CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis são aplicáveis.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "As demonstrações contábeis da entidade cuja moeda funcional é a moeda de uma economia hiperinflacionária, sejam elas baseadas na abordagem de custo histórico ou na abordagem de custo corrente, serão atualizadas em termos de unidade de mensuração corrente no final do período de relatório. Os valores correspondentes para o período anterior exigidos pelo CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis e quaisquer informações referentes aos períodos anteriores também devem ser apresentados em termos da unidade de mensuração corrente no final do período de relatório. Para fins de apresentação de valores comparativos em moeda de apresentação diferente, os itens 42(b) e 43 do CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis são aplicáveis.\n... Demonstrações contábeis pelo custo histórico Balanço patrimonial\n..."
+    }
+   ]
   },
   {
    "numero": "9",
@@ -137,7 +159,13 @@
   {
    "numero": "25",
    "secao": "Balanço patrimonial",
-   "texto": "No final do primeiro período e em períodos subsequentes, todos os componentes do patrimônio líquido devem ser atualizados monetariamente pela aplicação do Índice Geral de Preços, desde o início do período ou da data de contribuição, se posterior. As mutações do patrimônio líquido durante o período devem ser divulgadas de acordo com o CPC 26.\nDemonstração do resultado abrangente\n3 Veja-se a nota de rodapé n.º 1."
+   "texto": "No final do primeiro período e em períodos subsequentes, todos os componentes do patrimônio líquido devem ser atualizados monetariamente pela aplicação do Índice Geral de Preços, desde o início do período ou da data de contribuição, se posterior. As mutações do patrimônio líquido durante o período devem ser divulgadas de acordo com o CPC 26.\nDemonstração do resultado abrangente\n3 Veja-se a nota de rodapé n.º 1.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "No final do primeiro período e em períodos subsequentes, todos os componentes do patrimônio líquido devem ser atualizados monetariamente pela aplicação do Índice Geral de Preços, desde o início do período ou da data de contribuição, se posterior. As mutações do patrimônio líquido durante o período devem ser divulgadas de acordo com o CPC 51 .\n... Vigência\n..."
+    }
+   ]
   },
   {
    "numero": "26",
@@ -218,6 +246,12 @@
    "numero": "41",
    "secao": "Vigência",
    "texto": "A vigência deste Pronunciamento será dada pelos reguladores que o aprovarem."
+  },
+  {
+   "numero": "42",
+   "secao": "Vigência",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou os itens 8 e 25. A entidade aplicará essas alterações quando aplicar o CPC 51.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   }
  ]
 }

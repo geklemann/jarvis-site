@@ -8,11 +8,26 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/120_ICPC_16_rev%2014.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Interpretacoes/Interpretacao?Id=25",
   "arquivo": "icpc-16.pdf",
-  "sha256": "1bdfabc45a2602fd424241827dc47d533c88dee6b8eff2bf1078ca90b5b5506b"
+  "sha256": "1bdfabc45a2602fd424241827dc47d533c88dee6b8eff2bf1078ca90b5b5506b",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "18"
+    ],
+    "alterados": [
+     "11"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "aacdbd486307",
+ "versao": "75fb52549764",
  "itens": [
   {
    "numero": "1",
@@ -91,7 +106,13 @@
   {
    "numero": "11",
    "secao": "Consenso",
-   "texto": "A entidade deve divulgar o ganho ou a perda reconhecido de acordo com os itens 9 e 10 como item separado na demonstração do resultado ou em nota explicativa."
+   "texto": "A entidade deve divulgar o ganho ou a perda reconhecido de acordo com os itens 9 e 10 como item separado na demonstração do resultado ou em nota explicativa.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A entidade deve apresentar o ganho ou a perda reconhecido de acordo com os itens 9 e 10 como item separado na demonstração do resultado ou deve divulgar em nota explicativa. Data de transição\n..."
+    }
+   ]
   },
   {
    "numero": "12",
@@ -102,6 +123,12 @@
    "numero": "13",
    "secao": "Data de transição",
    "texto": "A entidade deve aplicar uma alteração de prática contábil de acordo com o Pronunciamento Técnico CPC 23 a partir do início do primeiro período comparativo apresentado."
+  },
+  {
+   "numero": "18",
+   "secao": "Data de transição",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou o item 11. A entidade aplicará essas alterações quando aplicar o CPC 51.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   }
  ]
 }

@@ -8,11 +8,28 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/167_CPC_07_R1_rev%2012_ComAVISO.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=38",
   "arquivo": "cpc-07.pdf",
-  "sha256": "11df55a6da361fc96d5a334253187cc3571131068de50a9e78eff1e33fb7ec8e"
+  "sha256": "11df55a6da361fc96d5a334253187cc3571131068de50a9e78eff1e33fb7ec8e",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "49"
+    ],
+    "alterados": [
+     "16",
+     "29",
+     "32"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "f2514b3b6291",
+ "versao": "0fa6bfa1bf8c",
  "itens": [
   {
    "numero": "1",
@@ -113,7 +130,13 @@
   {
    "numero": "16",
    "secao": "Definições",
-   "texto": "É fundamental, pelo regime de competência, que a receita de subvenção governamental seja reconhecida em bases sistemáticas e racionais, ao longo do período necessário e confrontada com as despesas correspondentes. Assim, o reconhecimento da receita de subvenção\n5 CPC_07(R1) governamental no momento de seu recebimento somente é admitido nos casos em que não há base de alocação da subvenção ao longo dos períodos beneficiados."
+   "texto": "É fundamental, pelo regime de competência, que a receita de subvenção governamental seja reconhecida em bases sistemáticas e racionais, ao longo do período necessário e confrontada com as despesas correspondentes. Assim, o reconhecimento da receita de subvenção\n5 CPC_07(R1) governamental no momento de seu recebimento somente é admitido nos casos em que não há base de alocação da subvenção ao longo dos períodos beneficiados.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "É fundamental pelo regime de competência que as subvenções governamentais sejam reconhecidas no resultado de forma sistemática, ao longo dos períodos nos quais a entidade reconhece como despesas os respectivos custos que as subvenções pretendem compensar. O reconhecimento de subvenções governamentais no resultado com base no seu recebimento não está de acordo com a premissa do regime de competência (ver CPC 23 – Base de Preparação das Demonstrações Contábeis) e somente seria aceitável se não existisse outra base para alocar uma subvenção a períodos que não fossem aqueles em que ela foi recebida. reconhecimento da receita de subvenção governamental no resultado\n... Apresentação da subvenção relacionada a resultado"
+    }
+   ]
   },
   {
    "numero": "17",
@@ -178,7 +201,13 @@
   {
    "numero": "29",
    "secao": "Apresentação da subvenção na demonstração do resultado",
-   "texto": "A subvenção é algumas vezes apresentada como crédito na demonstração do resultado, quer separadamente sob um título geral tal como ”outras receitas“, quer, alternativamente, como dedução da despesa relacionada. A subvenção, seja por acréscimo de rendimento proporcionado ao empreendimento, ou por meio de redução de tributos ou outras despesas, deve ser registrada na demonstração do resultado no grupo de contas de acordo com a sua natureza."
+   "texto": "A subvenção é algumas vezes apresentada como crédito na demonstração do resultado, quer separadamente sob um título geral tal como ”outras receitas“, quer, alternativamente, como dedução da despesa relacionada. A subvenção, seja por acréscimo de rendimento proporcionado ao empreendimento, ou por meio de redução de tributos ou outras despesas, deve ser registrada na demonstração do resultado no grupo de contas de acordo com a sua natureza.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A subvenção relacionada a resultado é classificada e apresentada na demonstração do resultado de acordo com o Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis, quer separadamente sob um título geral tal como receita, quer, alternativamente, como dedução da despesa relacionada.\n... Perda da subvenção governamental"
+    }
+   ]
   },
   {
    "numero": "29A",
@@ -198,7 +227,13 @@
   {
    "numero": "32",
    "secao": "Perda da subvenção governamental",
-   "texto": "Uma subvenção governamental que tenha que ser devolvida deve ser contabilizada como revisão de estimativa contábil (ver Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro). O reembolso deve ser aplicado em primeiro lugar contra qualquer crédito diferido não amortizado relacionado à subvenção. Na medida em que o reembolso exceda tal crédito diferido, ou quando não exista crédito diferido, o reembolso deve ser reconhecido imediatamente como despesa. O reembolso de subvenção relacionada a ativo deve ser registrado aumentando o valor escriturado do ativo ou reduzindo o saldo da receita diferida pelo montante reembolsável. A depreciação adicional acumulada que deveria ter sido reconhecida até a data como despesa na ausência da subvenção deve ser imediatamente reconhecida como despesa."
+   "texto": "Uma subvenção governamental que tenha que ser devolvida deve ser contabilizada como revisão de estimativa contábil (ver Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro). O reembolso deve ser aplicado em primeiro lugar contra qualquer crédito diferido não amortizado relacionado à subvenção. Na medida em que o reembolso exceda tal crédito diferido, ou quando não exista crédito diferido, o reembolso deve ser reconhecido imediatamente como despesa. O reembolso de subvenção relacionada a ativo deve ser registrado aumentando o valor escriturado do ativo ou reduzindo o saldo da receita diferida pelo montante reembolsável. A depreciação adicional acumulada que deveria ter sido reconhecida até a data como despesa na ausência da subvenção deve ser imediatamente reconhecida como despesa.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Uma subvenção governamental que tenha que ser devolvida deve ser contabilizada como revisão de estimativa contábil (ver Pronunciamento Técnico CPC 23 – Base de Preparação das Demonstrações Contábeis). O reembolso deve ser aplicado em primeiro lugar contra qualquer crédito diferido não amortizado relacionado à subvenção. Na medida em que o reembolso exceda tal crédito diferido, ou quando não exista crédito diferido, o reembolso deve ser reconhecido imediatamente como despesa. O reembolso de subvenção relacionada a ativo deve ser registrado aumentando o valor escriturado do ativo ou reduzindo o saldo da receita diferida pelo montante reembolsável. A depreciação adicional acumulada que deveria ter sido reconhecida até a data como despesa na ausência da subvenção deve ser imediatamente reconhecida como despesa.\n... Data de vigência\n..."
+    }
+   ]
   },
   {
    "numero": "33",
@@ -289,6 +324,12 @@
    "numero": "4#2",
    "secao": "Bases para conclusões",
    "texto": "O item 3 do Pronunciamento Técnico CPC 07 define subvenção governamental como\n10 CPC_07(R1) assistência pelo governo na forma de transferência de recursos a uma entidade em troca do cumprimento, passado ou futuro, de determinadas condições relacionadas às atividades operacionais da entidade. O requisito geral de operar em determinadas regiões ou setores industriais para ter direito à assistência governamental constitui essa condição, de acordo com o citado item 3. Portanto, essa assistência se enquadra na definição de subvenções governamentais e os requisitos do Pronunciamento se aplicam, especialmente os itens 12 e 20 que tratam da época de reconhecimento como receita.\nNOTA EXPLICATIVA AO PRONUNCIAMENTO\nNE1. Esta nota explicativa acompanha, mas não é parte integrante do Pronunciamento. Destina-se esta nota a evidenciar situações em que o Pronunciamento possui certas diferenças com relação às Normas Internacionais de Contabilidade emitidas pelo IASB e, após isso, comentá-las.\nNE2. No item 3 do Pronunciamento, foram incluídas definições de termos que estão citados (isenção e redução tributárias, atualização monetária e juro), mas não constam suas definições no texto do IASB. Já para empréstimo subsidiado, sua definição foi complementada. As inclusões foram feitas no sentido de facilitar seu entendimento, sem, todavia, alterar o entendimento do Pronunciamento em relação a IAS 20.\nNE3. Os itens 13 e 14 foram eliminados. A opção de registro da subvenção governamental como capital está vetada no Brasil, mas não necessariamente em outras jurisdições.\nNE4. Os itens 15A e 15B foram incluídos e referem-se à subvenção governamental quanto ao seu reconhecimento como receita na demonstração do resultado e a sua não distribuição aos sócios em função da legislação brasileira; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições.\nNE5. O item 29A foi eliminado porque o item 81 do CPC 26 veda a utilização da alternativa de apresentação de uma única demonstração do resultado abrangente, conforme previsto na versão do IASB. A entidade deve apresentar duas demonstrações: demonstração do resultado do período e demonstração do resultado abrangente do período.\nNE6. Os itens 38A a 38E não existem na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições.\nNE7. O IASB, por meio do seu documento denominado Statement of Best Practice: Working Relationships between the IASB and other Accounting Standard-Setters, admite que as jurisdições limitem as opções por ele dadas, bem como que as jurisdições façam exigências de informações adicionais às requeridas por ele e declara que isso não impede que as demonstrações contábeis assim elaboradas possam ser declaradas como estando conformes com as Normas Internacionais de Contabilidade por ele emitidas. 11 CPC_07(R1) NE8. Assim, a existência das diferenças comentadas nos itens NE2 a NE6 não faz com que a subvenção e a assistência governamentais conforme definidas neste Pronunciamento não estejam em conformidade com as normas do IASB.\n12 CPC_07(R1)"
+  },
+  {
+   "numero": "49",
+   "secao": "Bases para conclusões",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou os itens 16, 29 e 32. A entidade aplicará essas alterações quando aplicar o CPC 51.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   }
  ]
 }

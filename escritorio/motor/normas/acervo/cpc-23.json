@@ -8,26 +8,98 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/296_CPC_23_rev%2020.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=54",
   "arquivo": "cpc-23.pdf",
-  "sha256": "d76e50342da47bb3a284b235adc6e3d5fb3a4c0b54d5b76802c2e9f0f67b6634"
+  "sha256": "d76e50342da47bb3a284b235adc6e3d5fb3a4c0b54d5b76802c2e9f0f67b6634",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "3A",
+     "6A",
+     "6B",
+     "6C",
+     "6D",
+     "6E",
+     "6F",
+     "6G",
+     "6H",
+     "6J",
+     "6K",
+     "6L",
+     "6M",
+     "6N",
+     "27A",
+     "27B",
+     "27C",
+     "27D",
+     "27E",
+     "27F",
+     "27G",
+     "27H",
+     "27I",
+     "31A",
+     "31B",
+     "31C",
+     "31D",
+     "31E",
+     "31F",
+     "31G",
+     "31H",
+     "31I",
+     "54J"
+    ],
+    "alterados": [
+     "28",
+     "1",
+     "3",
+     "5",
+     "11"
+    ],
+    "eliminados": [
+     "2"
+    ]
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "771dbe9dee14",
+ "versao": "566b2cfad601",
  "itens": [
   {
    "numero": "1",
    "secao": null,
-   "texto": "O objetivo deste Pronunciamento é definir critérios para a seleção e a mudança de políticas contábeis, juntamente com o tratamento contábil e divulgação de mudança nas políticas contábeis, a mudança nas estimativas contábeis e a retificação de erro. O Pronunciamento tem como objetivo melhorar a relevância e a confiabilidade das demonstrações contábeis da entidade, bem como permitir sua comparabilidade ao longo do tempo com as demonstrações contábeis de outras entidades."
+   "texto": "O objetivo deste Pronunciamento é definir critérios para a seleção e a mudança de políticas contábeis, juntamente com o tratamento contábil e divulgação de mudança nas políticas contábeis, a mudança nas estimativas contábeis e a retificação de erro. O Pronunciamento tem como objetivo melhorar a relevância e a confiabilidade das demonstrações contábeis da entidade, bem como permitir sua comparabilidade ao longo do tempo com as demonstrações contábeis de outras entidades.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "O objetivo deste Pronunciamento é melhorar a relevância e confiabilidade das demonstrações contábeis da entidade, e a comparabilidade dessas demonstrações contábeis ao longo do tempo e com demonstrações contábeis de outras entidades, prescrevendo a base de elaboração das demonstrações contábeis que inclui:\n(a) assuntos gerais;\n(b) os critérios para seleção, mudança e divulgação das políticas contábeis; e\n(c) o tratamento contábil e divulgação de mudanças nas políticas contábeis, mudanças nas estimativas contábeis e a retificação de erro. 2 [Excluído] Alcance"
+    }
+   ]
   },
   {
    "numero": "2",
    "secao": null,
-   "texto": "Os requisitos de divulgação relativos a políticas contábeis, exceto aqueles que digam respeito a mudança nas políticas contábeis, são estabelecidos no Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis."
+   "texto": "Os requisitos de divulgação relativos a políticas contábeis, exceto aqueles que digam respeito a mudança nas políticas contábeis, são estabelecidos no Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis.",
+   "eliminadoPor": "Revisão CPC 28"
   },
   {
    "numero": "3",
    "secao": "Alcance",
-   "texto": "Este Pronunciamento deve ser aplicado na seleção e na aplicação de políticas contábeis, bem como na contabilização de mudança nas políticas contábeis, de mudança nas estimativas contábeis e de retificação de erros de períodos anteriores."
+   "texto": "Este Pronunciamento deve ser aplicado na seleção e na aplicação de políticas contábeis, bem como na contabilização de mudança nas políticas contábeis, de mudança nas estimativas contábeis e de retificação de erros de períodos anteriores.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Este Pronunciamento deve ser aplicado na determinação da base de preparação das demonstrações Contábeis, incluindo seleção e na aplicação de políticas contábeis, bem como na contabilização de mudança nas políticas contábeis, de mudança nas estimativas contábeis e de retificação de erros de períodos anteriores."
+    }
+   ]
+  },
+  {
+   "numero": "3A",
+   "secao": "Alcance",
+   "texto": "O CPC 21 – Demonstração Intermediária estabelece os requisitos para a apresentação e divulgação das demonstrações contábeis intermediárias condensadas. Os itens de 6A a 6N deste Pronunciamento também se aplicam a essas demonstrações contábeis intermediárias.\n... Definições\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   },
   {
    "numero": "4",
@@ -37,12 +109,96 @@
   {
    "numero": "5",
    "secao": "Definições",
-   "texto": "Os termos que se seguem são usados neste Pronunciamento com os seguintes significados:\nPolíticas contábeis são os princípios, as bases, as convenções, as regras e as práticas específicas aplicados pela entidade na elaboração e na apresentação de demonstrações contábeis.\nAs estimativas contábeis são montantes monetários nas demonstrações contábeis que estão sujeitas a incerteza de mensuração. (Incluida pela Revisão de Pronunciamentos Técnicos n.º20)\nMudança na estimativa contábil é um ajuste nos saldos contábeis de ativo ou de passivo, ou nos montantes relativos ao consumo periódico de ativo, que decorre da avaliação da situação atual e das obrigações e dos benefícios futuros esperados associados aos ativos e passivos. As alterações nas estimativas contábeis decorrem de nova informação ou inovações e, portanto, não são retificações de erros. (Excluído pela Revisão de Pronunciamentos Técnicos n.º20)\nOmissão material ou incorreção material é a omissão ou a informação incorreta que puder, individual ou coletivamente, influenciar as decisões econômicas que os usuários das demonstrações contábeis tomam com base nessas demonstrações. A materialidade depende da dimensão e da natureza da omissão ou da informação incorreta julgada à luz das circunstâncias às quais está sujeita. A dimensão ou a natureza do item, ou a combinação de ambas, pode ser o fator determinante.\nMaterial é definido no item 7 do CPC 26 e é utilizado neste Pronunciamento com o mesmo significado. (Definição alterada pela Revisão CPC 14)\nErros de períodos anteriores são omissões e incorreções nas demonstrações contábeis da entidade de um ou mais períodos anteriores decorrentes da falta de uso, ou uso incorreto, de informação confiável que: (a) estava disponível quando da autorização para divulgação das demonstrações contábeis desses períodos; e (b) pudesse ter sido razoavelmente obtida e levada em consideração na elaboração e na apresentação dessas demonstrações contábeis.\nTais erros incluem os efeitos de erros matemáticos, erros na aplicação de políticas contábeis, descuidos ou interpretações incorretas de fatos e fraudes.\nAplicação retrospectiva é a aplicação de nova política contábil a transações, a outros eventos e a condições, como se essa política tivesse sido sempre aplicada.\nReapresentação retrospectiva é a correção do reconhecimento, da mensuração e da divulgação de valores de elementos das demonstrações contábeis, como se um erro de períodos anteriores nunca tivesse ocorrido.\nAplicação impraticável de requisito ocorre quando a entidade não pode aplicá-lo depois de ter feito todos os esforços razoáveis nesse sentido. Para um período anterior em particular, é impraticável aplicar retrospectivamente a mudança em política contábil ou fazer a reapresentação retrospectiva para corrigir um erro se: (a) os efeitos da aplicação retrospectiva ou da reapresentação retrospectiva não puderem ser determinados; (b) a aplicação retrospectiva ou a reapresentação retrospectiva exigir premissas baseadas no que teria sido a intenção da Administração naquele momento passado; ou (c) a aplicação retrospectiva ou a reapresentação retrospectiva exigir estimativas significativas de valores e se for impossível identificar objetivamente a informação sobre essas estimativas que: (i) proporciona evidências das circunstâncias que existiam à data em que esses valores deviam ser reconhecidos, mensurados ou divulgados; e (ii) estaria disponível quando as demonstrações contábeis desse período anterior tiveram autorização para divulgação.\nAplicação prospectiva de mudança em política contábil e de reconhecimento do efeito de mudança em estimativa contábil representa, respectivamente: (a) a aplicação da nova política contábil a transações, a outros eventos e a condições que ocorram após a data em que a política é alterada; e (b) o reconhecimento do efeito da mudança na estimativa contábil nos períodos corrente e futuro afetados pela mudança."
+   "texto": "Os termos que se seguem são usados neste Pronunciamento com os seguintes significados:\nPolíticas contábeis são os princípios, as bases, as convenções, as regras e as práticas específicas aplicados pela entidade na elaboração e na apresentação de demonstrações contábeis.\nAs estimativas contábeis são montantes monetários nas demonstrações contábeis que estão sujeitas a incerteza de mensuração. (Incluida pela Revisão de Pronunciamentos Técnicos n.º20)\nMudança na estimativa contábil é um ajuste nos saldos contábeis de ativo ou de passivo, ou nos montantes relativos ao consumo periódico de ativo, que decorre da avaliação da situação atual e das obrigações e dos benefícios futuros esperados associados aos ativos e passivos. As alterações nas estimativas contábeis decorrem de nova informação ou inovações e, portanto, não são retificações de erros. (Excluído pela Revisão de Pronunciamentos Técnicos n.º20)\nOmissão material ou incorreção material é a omissão ou a informação incorreta que puder, individual ou coletivamente, influenciar as decisões econômicas que os usuários das demonstrações contábeis tomam com base nessas demonstrações. A materialidade depende da dimensão e da natureza da omissão ou da informação incorreta julgada à luz das circunstâncias às quais está sujeita. A dimensão ou a natureza do item, ou a combinação de ambas, pode ser o fator determinante.\nMaterial é definido no item 7 do CPC 26 e é utilizado neste Pronunciamento com o mesmo significado. (Definição alterada pela Revisão CPC 14)\nErros de períodos anteriores são omissões e incorreções nas demonstrações contábeis da entidade de um ou mais períodos anteriores decorrentes da falta de uso, ou uso incorreto, de informação confiável que: (a) estava disponível quando da autorização para divulgação das demonstrações contábeis desses períodos; e (b) pudesse ter sido razoavelmente obtida e levada em consideração na elaboração e na apresentação dessas demonstrações contábeis.\nTais erros incluem os efeitos de erros matemáticos, erros na aplicação de políticas contábeis, descuidos ou interpretações incorretas de fatos e fraudes.\nAplicação retrospectiva é a aplicação de nova política contábil a transações, a outros eventos e a condições, como se essa política tivesse sido sempre aplicada.\nReapresentação retrospectiva é a correção do reconhecimento, da mensuração e da divulgação de valores de elementos das demonstrações contábeis, como se um erro de períodos anteriores nunca tivesse ocorrido.\nAplicação impraticável de requisito ocorre quando a entidade não pode aplicá-lo depois de ter feito todos os esforços razoáveis nesse sentido. Para um período anterior em particular, é impraticável aplicar retrospectivamente a mudança em política contábil ou fazer a reapresentação retrospectiva para corrigir um erro se: (a) os efeitos da aplicação retrospectiva ou da reapresentação retrospectiva não puderem ser determinados; (b) a aplicação retrospectiva ou a reapresentação retrospectiva exigir premissas baseadas no que teria sido a intenção da Administração naquele momento passado; ou (c) a aplicação retrospectiva ou a reapresentação retrospectiva exigir estimativas significativas de valores e se for impossível identificar objetivamente a informação sobre essas estimativas que: (i) proporciona evidências das circunstâncias que existiam à data em que esses valores deviam ser reconhecidos, mensurados ou divulgados; e (ii) estaria disponível quando as demonstrações contábeis desse período anterior tiveram autorização para divulgação.\nAplicação prospectiva de mudança em política contábil e de reconhecimento do efeito de mudança em estimativa contábil representa, respectivamente: (a) a aplicação da nova política contábil a transações, a outros eventos e a condições que ocorram após a data em que a política é alterada; e (b) o reconhecimento do efeito da mudança na estimativa contábil nos períodos corrente e futuro afetados pela mudança.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Os termos que se seguem são usados neste Pronunciamento com os seguintes significados:\n... Informação Material é definida no Apêndice A do CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis . Material é utilizado neste Pronunciamento com o mesmo significado.\n... Base de preparação – assuntos gerais Apresentação apropriada e conformidade com os Pronunciamentos, Interpretações e Orientações do CPC"
+    }
+   ]
   },
   {
    "numero": "6",
    "secao": "Definições",
    "texto": "Avaliar se a omissão ou o erro pode influenciar a decisão econômica do usuário das demonstrações contábeis requer análise das características dos usuários das demonstrações contábeis. A Estrutura Conceitual para a Elaboração e a Apresentação das Demonstrações Contábeis contida no Pronunciamento Conceitual Básico deste Comitê de Pronunciamentos Contábeis (Estrutura Conceitual) estabelece, em seu item 25, que “presume-se que os usuários tenham um conhecimento razoável dos negócios, atividades econômicas e contabilidade e a disposição de estudar as informações com razoável\ndiligência”. Dessa forma, a avaliação deve levar em conta a maneira como os usuários, com seus respectivos atributos, poderiam ser razoavelmente influenciados na tomada de decisão econômica. (Eliminado pela Revisão CPC 14)"
+  },
+  {
+   "numero": "6A",
+   "secao": "Definições",
+   "texto": "As demonstrações contábeis devem apresentar adequadamente a posição financeira e patrimonial, o desempenho e os fluxos de caixa da entidade. Para apresentação adequada, é necessária a representação fidedigna dos efeitos das transações, outros eventos e condições de acordo com as definições e critérios de reconhecimento para ativos, passivos, receitas e despesas como estabelecidos no CPC 00 – Estrutura Conceitual para Relatório Financeiro. Presume-se que a aplicação dos pronunciamentos técnicos, interpretações e orientações do CPC, com divulgação adicional quando necessária, resulta em demonstrações contábeis que se enquadram como representação apropriada.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "6B",
+   "secao": "Definições",
+   "texto": "A entidade cujas demonstrações contábeis estão em conformidade com os Pronunciamentos Técnicos, Interpretações e Orientações do CPC deve declarar de forma explícita e sem reservas essa conformidade nas notas explicativas. A entidade não deve afirmar que suas demonstrações contábeis estão de acordo com esses Pronunciamentos Técnicos, Interpretações e Orientações a menos que cumpra todos os seus requisitos.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "6C",
+   "secao": "Definições",
+   "texto": "Em praticamente todas as circunstâncias, a representação apropriada é obtida pela conformidade com os Pronunciamentos Técnicos, Interpretações e Orientações do CPC aplicáveis. A representação apropriada também exige que a entidade:\n(a) escolha e aplique políticas contábeis de acordo com este Pronunciamento. Este Pronunciamento estabelece uma hierarquia na orientação que a administração deve seguir na ausência de Pronunciamento Técnico, Interpretação e Orientação que se aplique especificamente a um item.\n(b) apresente informação, incluindo suas políticas contábeis, de forma que proporcione informação relevante, confiável, comparável e compreensível.\n(c) proporcione divulgações adicionais quando o cumprimento dos requisitos específicos contidos nos Pronunciamentos Técnicos, Interpretações e Orientações do CPC for insuficiente para permitir que os usuários compreendam o impacto de determinadas transações, outros eventos e condições sobre a posição financeira e patrimonial e o desempenho da entidade.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "6D",
+   "secao": "Definições",
+   "texto": "A entidade não pode retificar políticas contábeis inadequadas por meio da divulgação das políticas contábeis utilizadas ou por meio de notas explicativas ou qualquer outra divulgação explicativa.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "6E",
+   "secao": "Definições",
+   "texto": "Em circunstâncias extremamente raras, nas quais a administração vier a concluir que a conformidade com um requisito de pronunciamento técnico, interpretação ou orientação do CPC conduziria a uma apresentação tão enganosa que entraria em conflito com o objetivo das demonstrações contábeis estabelecido no CPC 00, a entidade não deve aplicar esse requisito e deve seguir o disposto no item 6F, a não ser que esse procedimento seja terminantemente vedado do ponto de vista legal e regulatório.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "6F",
+   "secao": "Definições",
+   "texto": "Quando a entidade não aplicar um requisito de pronunciamento técnico, interpretação ou orientação do CPC de acordo com o item 6E, deve divulgar:\n(a) que a administração concluiu que as demonstrações contábeis apresentam de forma apropriada a posição financeira e patrimonial, o desempenho e os fluxos de caixa da entidade;\n(b) que aplicou os pronunciamentos técnicos, interpretações e orientações do CPC, exceto pela não aplicação de um requisito específico com o propósito de obter representação adequada;\n(c) o título do pronunciamento técnico, interpretação ou orientação do CPC que a entidade não aplicou, a natureza dessa exceção, incluindo o tratamento que o Pronunciamento Técnico, Interpretação e Orientação do CPC exigiria, a razão pela qual esse tratamento seria tão enganoso que entraria em conflito com o objetivo das demonstrações Contábeis, estabelecido no CPC 00, e o tratamento efetivamente adotado; e\n(d) para cada período apresentado, o impacto financeiro da não aplicação do pronunciamento técnico, interpretação ou orientação do CPC vigente em cada item nas demonstrações contábeis que teria sido informado, caso tivesse sido cumprido o requisito não aplicado.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "6G",
+   "secao": "Definições",
+   "texto": "Quando a entidade não aplicar um requisito de um Pronunciamento Técnico, Interpretação ou Orientação do CPC em período anterior, e esse procedimento afetar os montantes reconhecidos nas demonstrações contábeis do período corrente, ela deve proceder à divulgação estabelecida nos itens 6F(c) e 6F(d).\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "6H",
+   "secao": "Definições",
+   "texto": "O item 6G se aplica, por exemplo, quando a entidade deixa de adotar em um período anterior determinado requisito para a mensuração de ativos ou passivos, contido em um Pronunciamento Técnico, Interpretação ou Orientação do CPC, e esse procedimento tem impactos na mensuração de alterações de ativos e passivos reconhecidos nas demonstrações contábeis do período corrente. 6I Em circunstâncias extremamente raras, nas quais a administração vier a concluir que a conformidade com requisito de pronunciamento técnico, interpretação ou orientação do CPC conduziria a uma apresentação tão enganosa que entraria em conflito com o objetivo das demonstrações contábeis estabelecido no CPC 00, mas a estrutura regulatória vigente proibir a não aplicação do requisito, a entidade deve, na maior extensão possível, reduzir os aspectos inadequados identificados no cumprimento estrito do pronunciamento técnico, interpretação ou orientação do CPC divulgando:\n(a) o título do pronunciamento técnico, interpretação ou orientação do CPC em questão, a natureza do requisito e as razões que levaram a administração a concluir que o cumprimento desse requisito tornaria as demonstrações contábeis tão enganosas que entraria em conflito com o objetivo das demonstrações contábeis estabelecido no CPC 00; e\n(b) para cada período apresentado, os ajustes de cada item nas demonstrações contábeis que a administração concluiu serem necessários para se obter uma representação apropriada.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "6J",
+   "secao": "Definições",
+   "texto": "Para a finalidade dos itens de 6E a 6I, um item de informação entra em conflito com o objetivo das demonstrações contábeis quando não representa fidedignamente as transações, outros eventos e condições a que se propõe representar, ou que se poderia esperar razoavelmente que representasse e, consequentemente, seria provável que influenciasse as decisões econômicas tomadas pelos usuários das demonstrações contábeis. Ao avaliar se o cumprimento de requisito específico de pronunciamento técnico, interpretação ou orientação do CPC resultaria em divulgação tão distorcida a ponto de entrar em conflito com o objetivo das demonstrações contábeis, estabelecido no CPC 00, a administração deve considerar:\n(a) a razão pela qual o objetivo das demonstrações contábeis não é alcançado nessa circunstância particular; e\n(b) como as circunstâncias da entidade diferem das circunstâncias de outras entidades que cumprem o requisito. Se outras entidades em circunstâncias similares cumprem o requisito, há um pressuposto refutável de que o cumprimento do requisito por parte da entidade não resultaria em divulgação tão enganosa e, portanto, não entraria em conflito com o objetivo das demonstrações contábeis, estabelecido no CPC 00. Continuidade\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "6K",
+   "secao": "Definições",
+   "texto": "Quando da elaboração das demonstrações contábeis, a administração deve fazer a avaliação da capacidade da entidade continuar em operação no futuro previsível. As demonstrações contábeis devem ser elaboradas no pressuposto da continuidade, a menos que a administração tenha intenção de liquidar a entidade ou cessar seus negócios, ou ainda não possua uma alternativa realista senão a descontinuidade de suas atividades. Quando a administração tiver ciência, ao fazer a sua avaliação, de incertezas relevantes relacionadas com eventos ou condições que possam lançar dúvidas significativas acerca da capacidade da entidade continuar em operação no futuro previsível, essas incertezas devem ser divulgadas. Quando as demonstrações contábeis não forem elaboradas no pressuposto da continuidade, esse fato deve ser divulgado, juntamente com as bases sobre as quais as demonstrações contábeis foram elaboradas e a razão pela qual não se pressupõe a continuidade da entidade.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "6L",
+   "secao": "Definições",
+   "texto": "Ao avaliar se o pressuposto de continuidade é apropriado, a administração deve levar em consideração toda a informação disponível sobre o futuro, que é o período mínimo (mas não limitado a esse período) de doze meses a partir da data do balanço. O grau de consideração depende dos fatos de cada caso. Quando a entidade tiver histórico de operações lucrativas e pronto acesso a recursos financeiros, a conclusão acerca da adequação do pressuposto da continuidade pode ser atingida sem análise pormenorizada. Em outros casos, a administração pode necessitar da análise de vasto conjunto de fatores relacionados com a rentabilidade corrente e esperada, cronogramas de liquidação de dívidas e potenciais fontes alternativas de financiamentos para que possa suportar sua conclusão de que o pressuposto de continuidade no futuro previsível é adequado para essa entidade. Regime de competência\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "6M",
+   "secao": "Definições",
+   "texto": "A entidade deve elaborar as suas demonstrações contábeis, exceto para as informações de fluxos de caixa, utilizando-se do regime de competência.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "6N",
+   "secao": "Definições",
+   "texto": "Quando o regime de competência é utilizado, os itens devem ser reconhecidos como ativos, passivos, patrimônio líquido, receitas e despesas (elementos das demonstrações contábeis) quando satisfazem às definições e aos critérios de reconhecimento para esses elementos contidos no CPC 00. Políticas contábeis Seleção e aplicação de políticas contábeis\n...\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   },
   {
    "numero": "7",
@@ -73,7 +229,13 @@
   {
    "numero": "11",
    "secao": "Seleção e aplicação de políticas contábeis",
-   "texto": "Ao exercer os julgamentos descritos no item 10, a administração deve consultar e considerar a aplicabilidade das seguintes fontes por ordem decrescente: (a) os requisitos e a orientação de pronunciamentos, interpretações e orientações que\ntratem de assuntos semelhantes e relacionados; e (b) as definições, os critérios de reconhecimento e os conceitos de mensuração para ativos, passivos, receitas e despesas contidos no CPC 00 – Estrutura Conceitual para Relatório Financeiro. (Alterado pela Revisão CPC 14)"
+   "texto": "Ao exercer os julgamentos descritos no item 10, a administração deve consultar e considerar a aplicabilidade das seguintes fontes por ordem decrescente: (a) os requisitos e a orientação de pronunciamentos, interpretações e orientações que\ntratem de assuntos semelhantes e relacionados; e (b) as definições, os critérios de reconhecimento e os conceitos de mensuração para ativos, passivos, receitas e despesas contidos no CPC 00 – Estrutura Conceitual para Relatório Financeiro. (Alterado pela Revisão CPC 14)",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Ao exercer os julgamentos descritos no item 10, a administração deve consultar e considerar a aplicabilidade das seguintes fontes por ordem decrescente:\n...\n(b) as definições, os critérios de reconhecimento e os conceitos de mensuração para ativos, passivos, receitas e despesas contidos na Estrutura Conceitual .\n... Divulgação Divulgação de seleção e aplicação de política contábil"
+    }
+   ]
   },
   {
    "numero": "12",
@@ -156,9 +318,69 @@
    "texto": "Quando for impraticável à entidade aplicar a nova política contábil retrospectivamente, porque não pode determinar o efeito cumulativo da aplicação da política a todos os períodos anteriores, a entidade, de acordo com o item 25, deve aplicar a nova política prospectivamente desde o início do período mais antigo praticável. Portanto, ignora-se a parcela do ajuste cumulativo em ativos, passivos e patrimônio líquido correspondente a períodos anteriores. A mudança na política contábil é permitida mesmo que seja impraticável aplicar a nova política a qualquer período anterior. Os itens 50 a 53 oferecem orientação sobre quando é impraticável aplicar a nova política contábil a um ou mais períodos anteriores."
   },
   {
+   "numero": "27A",
+   "secao": "Limitação à aplicação retrospectiva",
+   "texto": "A entidade deve divulgar informações materiais da política contábil (ver item 7). As informações de política contábil são materiais se, quando consideradas em conjunto com outras informações incluídas nas demonstrações contábeis da entidade, pode-se razoavelmente esperar que influenciem as decisões que os principais usuários das demonstrações contábeis para fins gerais tomam com base nessas demonstrações contábeis.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "27B",
+   "secao": "Limitação à aplicação retrospectiva",
+   "texto": "As informações de política contábil que se relacionam com transações, outros eventos ou condições imateriais e não precisam ser divulgadas. As informações de política contábil podem, no entanto, ser materiais devido à natureza das transações relacionadas, outros eventos ou condições, mesmo que os valores sejam imateriais. No entanto, nem todas as informações de política contábil relacionadas a transações materiais, outros eventos ou condições são em si materiais.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "27C",
+   "secao": "Limitação à aplicação retrospectiva",
+   "texto": "Espera-se que as informações de política contábil sejam materiais se os usuários das demonstrações contábeis da entidade precisarem delas para compreender outras informações relevantes nas demonstrações contábeis. Por exemplo, é provável que a entidade considere as informações da política contábil como materiais para suas demonstrações contábeis se essas informações se relacionarem as transações, outros eventos ou condições materiais e:\n(a) a entidade alterou a sua política contábil durante o período das demonstrações contábeis e esta mudança resultou numa alteração material da informação nas demonstrações contábeis;\n(b) a entidade escolheu a política contábil de uma ou mais opções permitidas pelos Pronunciamentos, Interpretações e Orientações do CPC – tal situação poderia surgir se a entidade optasse por mensurar a propriedade para investimento pelo custo histórico em vez do valor justo;\n(c) a política contábil foi desenvolvida de acordo com este Pronunciamento na ausência de Pronunciamento, Interpretação ou Orientação do CPC que se aplique especificamente;\n(d) a política contábil refere-se a uma área para a qual a entidade deve fazer julgamentos ou pressupostos significativos ao aplicar uma política contábil, e a entidade divulga esses julgamentos ou pressupostos de acordo com os itens 27G e 31A; ou\n(e) a o reconhecimento contábil requerido para eles é complexo e os usuários das demonstrações contábeis da entidade não entenderiam essas transações materiais, outros eventos ou condições - tal situação poderia surgir se a entidade aplicar mais de um CPC a uma classe de transações materiais.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "27D",
+   "secao": "Limitação à aplicação retrospectiva",
+   "texto": "As informações de política contábil que se concentram em como a entidade aplicou os requisitos de outros Pronunciamentos Técnicos do CPC às suas próprias circunstâncias fornecem informações específicas da entidade que são mais úteis para os usuários das demonstrações contábeis do que as informações padronizadas, ou informações que apenas duplicam ou resumem os requisitos dos Pronunciamentos Técnicos do CPC.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "27E",
+   "secao": "Limitação à aplicação retrospectiva",
+   "texto": "Se a entidade divulgar informações de política contábil imateriais, tais informações não devem obscurecer informações de política contábil materiais.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "27F",
+   "secao": "Limitação à aplicação retrospectiva",
+   "texto": "A conclusão da entidade de que as informações de política contábil são imateriais não afeta os requisitos de divulgação relacionados estabelecidos em outros pronunciamentos, interpretações e orientações do CPC.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "27G",
+   "secao": "Limitação à aplicação retrospectiva",
+   "texto": "A entidade deve divulgar, juntamente com sua informação de política contábil material ou em outras notas explicativas, os julgamentos realizados, com a exceção dos que envolvem estimativas (ver item 31A), que a administração fez no processo de aplicação das políticas contábeis da entidade e que têm efeito mais significativo nos montantes reconhecidos nas demonstrações contábeis.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "27H",
+   "secao": "Limitação à aplicação retrospectiva",
+   "texto": "No processo de aplicação das políticas contábeis da entidade, a administração exerce diversos julgamentos, além dos que envolvem estimativas, que podem afetar, significativamente, os montantes reconhecidos nas demonstrações contábeis. Por exemplo, a administração exerce julgamento ao definir:\n(a) quando substancialmente todos os riscos e benefícios significativos da propriedade de ativos financeiros e, para arrendadores, os ativos sujeitos a arrendamento são transferidos para outras entidades;\n(b) se, em essência, determinadas vendas de bens decorrem de acordos de financiamento e, portanto, não dão origem a receitas de venda; e\n(c) se os termos contratuais de ativo financeiro derem origem, em datas especificadas, a fluxos de caixa que constituam exclusivamente pagamentos de principal e juros sobre o valor do principal em aberto.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "27I",
+   "secao": "Limitação à aplicação retrospectiva",
+   "texto": "Algumas divulgações feitas de acordo com o item 27G são requeridas por outros Pronunciamentos, Interpretações ou Orientações emitidas pelo CPC. Por exemplo, o Pronunciamento Técnico CPC 45 – Divulgação de Participações em Outras Entidades requer que a entidade divulgue os julgamentos que foram feitos ao determinar se a entidade controla outra entidade. O Pronunciamento Técnico CPC 28 – Propriedade para Investimento requer a divulgação dos critérios utilizados pela entidade para distinguir a propriedade de investimento da propriedade ocupada pelo proprietário e da propriedade mantida para venda no curso ordinário dos negócios, nas situações em que a classificação das propriedades é difícil. Divulgação de mudanças na política contábil\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
    "numero": "28",
    "secao": "Divulgação",
-   "texto": "Quando a adoção inicial de Pronunciamento, Interpretação ou Orientação tiver efeitos no período corrente ou em qualquer período anterior, exceto se for impraticável determinar o montante a ser ajustado, ou puder ter efeitos em períodos futuros, a entidade deve divulgar: (a) o título do Pronunciamento, Interpretação ou Orientação; (b) quando aplicável, que a mudança na política contábil é feita de acordo com as disposições da aplicação inicial do Pronunciamento, Interpretação ou Orientação; (c) a natureza da mudança na política contábil; (d) quando aplicável, uma descrição das disposições transitórias na adoção inicial; (e) quando aplicável, as disposições transitórias que possam ter efeito em futuros períodos; (f) o montante dos ajustes para o período corrente e para cada período anterior apresentado, até ao ponto em que seja praticável: (i) para cada item afetado da demonstração contábil; e (ii) se o Pronunciamento Técnico CPC 41- Resultado por Ação se aplicar à entidade, para resultados por ação básicos e diluídos. (g) o montante do ajuste relacionado com períodos anteriores aos apresentados, até ao ponto em que seja praticável; e (h) se a aplicação retrospectiva exigida pelos itens 19(a) ou (b) for impraticável para um período anterior em particular, ou para períodos anteriores aos apresentados, as circunstâncias que levaram à existência dessa condição e uma descrição de como e desde quando a política contábil tem sido aplicada. As demonstrações contábeis de períodos subsequentes não precisam repetir essas divulgações."
+   "texto": "Quando a adoção inicial de Pronunciamento, Interpretação ou Orientação tiver efeitos no período corrente ou em qualquer período anterior, exceto se for impraticável determinar o montante a ser ajustado, ou puder ter efeitos em períodos futuros, a entidade deve divulgar: (a) o título do Pronunciamento, Interpretação ou Orientação; (b) quando aplicável, que a mudança na política contábil é feita de acordo com as disposições da aplicação inicial do Pronunciamento, Interpretação ou Orientação; (c) a natureza da mudança na política contábil; (d) quando aplicável, uma descrição das disposições transitórias na adoção inicial; (e) quando aplicável, as disposições transitórias que possam ter efeito em futuros períodos; (f) o montante dos ajustes para o período corrente e para cada período anterior apresentado, até ao ponto em que seja praticável: (i) para cada item afetado da demonstração contábil; e (ii) se o Pronunciamento Técnico CPC 41- Resultado por Ação se aplicar à entidade, para resultados por ação básicos e diluídos. (g) o montante do ajuste relacionado com períodos anteriores aos apresentados, até ao ponto em que seja praticável; e (h) se a aplicação retrospectiva exigida pelos itens 19(a) ou (b) for impraticável para um período anterior em particular, ou para períodos anteriores aos apresentados, as circunstâncias que levaram à existência dessa condição e uma descrição de como e desde quando a política contábil tem sido aplicada. As demonstrações contábeis de períodos subsequentes não precisam repetir essas divulgações.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Quando a adoção inicial de Pronunciamento, Interpretação ou Orientação tiver efeitos no período corrente ou em qualquer período anterior, exceto se for impraticável determinar o montante a ser ajustado, ou puder ter efeitos em períodos futuros, a entidade deve divulgar:\n... Divulgação de fontes de incerteza na estimativa"
+    }
+   ]
   },
   {
    "numero": "29",
@@ -174,6 +396,60 @@
    "numero": "31",
    "secao": "Divulgação",
    "texto": "Ao cumprir o item 30, a entidade deve proceder à divulgação: (a) do título do novo Pronunciamento, Interpretação ou Orientação; (b) da natureza da mudança ou das mudanças iminentes na política contábil; (c) da data em que é exigida a aplicação do Pronunciamento, Interpretação ou Orientação; (d) da data em que ela planeja aplicar inicialmente o Pronunciamento, Interpretação ou Orientação; e (e) da avaliação do impacto que se espera que a aplicação inicial do Pronunciamento, Interpretação ou Orientação tenha nas demonstrações contábeis da entidade ou, se esse impacto não for conhecido ou razoavelmente estimável, da explicação acerca dessa impossibilidade."
+  },
+  {
+   "numero": "31A",
+   "secao": "Divulgação",
+   "texto": "A entidade deve divulgar, nas notas explicativas, informação acerca dos pressupostos relativos ao futuro e outras fontes principais de incerteza nas estimativas ao término do período de reporte que possuam risco significativo de provocar ajuste material nos valores contábeis de ativos e passivos ao longo do próximo exercício social. Com respeito a esses ativos e passivos, as notas explicativas devem incluir detalhes elucidativos acerca:\n(a) da sua natureza; e\n(b) do seu valor contábil ao término do período de reporte.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "31B",
+   "secao": "Divulgação",
+   "texto": "Definir os montantes de alguns ativos e passivos exige a estimativa dos efeitos de eventos futuros incertos sobre esses ativos e passivos ao término do período de reporte. Por exemplo, na ausência de preços de mercado recentemente observados, passam a ser necessárias estimativas orientadas para o futuro para mensurar o valor recuperável de ativos do imobilizado, o efeito da obsolescência tecnológica nos estoques, provisões sujeitas ao futuro resultado de litígio em curso e passivos de longo prazo de benefícios a empregados, tais como obrigações de pensão. Essas estimativas envolvem pressupostos sobre esses assuntos, como o risco associado aos fluxos de caixa ou taxas de desconto, futuras alterações em salários e futuras alterações nos preços que afetam outros custos.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "31C",
+   "secao": "Divulgação",
+   "texto": "Os pressupostos e outras fontes da incerteza das estimativas divulgados de acordo com o item 31A relacionam-se com as estimativas que exigem os julgamentos mais difíceis, subjetivos ou complexos da administração. À medida em que o número de variáveis e pressupostos que afetam a possível futura solução das incertezas aumenta, esses julgamentos tornam-se mais subjetivos e complexos, aumentando, por consequência, a probabilidade de ajuste material nos valores contábeis de ativos e passivos.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "31D",
+   "secao": "Divulgação",
+   "texto": "As divulgações descritas no item 31A não são requeridas para ativos e passivos que tenham risco significativo de que seus valores contábeis possam sofrer alteração significativa ao longo do próximo exercício social se, ao término do período das demonstrações contábeis, forem mensurados pelo valor justo com base em preço cotado em mercado ativo para ativo ou passivo idêntico. Nesse caso, os valores justos podem alterar-se materialmente ao longo do próximo exercício social, mas essas alterações não serão fruto de pressupostos ou de outras fontes da incerteza das estimativas ao término do período das demonstrações contábeis.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "31E",
+   "secao": "Divulgação",
+   "texto": "As divulgações descritas no item 31A devem ser apresentadas de forma a ajudar os usuários das demonstrações contábeis a compreender os julgamentos que a administração fez acerca do futuro e sobre outras principais fontes de incerteza das estimativas. A natureza e a extensão da informação a ser divulgada variam de acordo com a natureza dos pressupostos e outras circunstâncias. Exemplos desses tipos de divulgação são os que seguem:\n(a) a natureza dos pressupostos ou de outras incertezas nas estimativas;\n(b) a sensibilidade dos valores contábeis aos métodos, pressupostos e estimativas subjacentes ao respectivo cálculo, incluindo as razões para essa sensibilidade;\n(c) a solução esperada de incerteza e a variedade de desfechos razoavelmente possíveis ao longo do próximo exercício social em relação aos valores contábeis dos ativos e passivos impactados; e\n(d) uma explicação de alterações feitas nos pressupostos adotados no passado no tocante a esses ativos e passivos, caso a incerteza permaneça sem solução.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "31F",
+   "secao": "Divulgação",
+   "texto": "Este Pronunciamento não requer a divulgação de projeções ou orçamentos ao fazer as divulgações descritas no item 31A.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "31G",
+   "secao": "Divulgação",
+   "texto": "Por vezes, é impraticável divulgar a extensão dos possíveis efeitos de um pressuposto ou de outra fonte principal de incerteza das estimativas ao término do período de reporte. Nessas circunstâncias, a entidade deve divulgar que é razoavelmente possível, com base no conhecimento existente, que os valores dos respectivos ativos ou passivos ao longo do próximo exercício social tenham que sofrer ajustes materiais em função da observação de uma realidade distinta em relação àqueles pressupostos assumidos. Em todos os casos, a entidade deve divulgar a natureza e o valor contábil do ativo ou passivo específico (ou classe de ativos ou passivos) afetado por esses pressupostos.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "31H",
+   "secao": "Divulgação",
+   "texto": "As divulgações descritas no item 27G acerca de julgamentos específicos feitos pela administração no processo de aplicação das políticas contábeis da entidade não se relacionam com as divulgações das principais fontes da incerteza das estimativas descritas no item 31A.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "31I",
+   "secao": "Divulgação",
+   "texto": "A divulgação de alguns dos pressupostos do item 31A é requerida por outros Pronunciamentos Técnicos, Interpretações ou Orientações Técnicas emitidos pelo CPC. Por exemplo, o Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes requer a divulgação, em circunstâncias específicas, de pressupostos importantes relativos a futuros eventos que afetem determinadas provisões. O Pronunciamento Técnico CPC 46 – Mensuração do Valor Justo requer a divulgação de pressupostos significativos (incluindo as técnicas de avaliação e as informações) que a entidade aplica na mensuração do valor justo de ativos e de passivos que sejam avaliados pelo valor justo. Data de vigência e transição\n...\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   },
   {
    "numero": "32#anterior",
@@ -334,6 +610,12 @@
    "numero": "54I",
    "secao": "Impraticabilidade da aplicação e da reapresentação retrospectivas",
    "texto": "A Revisão de Pronunciamentos Técnicos n.º 20, aprovada pelo CPC em 11 de março de 2022, alterou o conceito de “estimativas contábeis” do item 5, os itens 32, 34, 38 e 48 e o subtítulo do item 32 e incluiu os itens 32A, 32B e 34A. A entidade deve aplicar as alterações desta esta revisão de acordo com o estabelecido pelos órgãos reguladores que a aprovarem, sendo que para o pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar esta revisão para períodos anuais com início em ou após 1º de janeiro de 2023. A entidade deverá aplicar as alterações às alterações nas estimativas contábeis e das alterações nas políticas contábeis que ocorrem em ou após o início do primeiro período anual de relatórios em que se aplica as alterações.(Incluído pela Revisão de Pronunciamentos Técnicos n.º 20)."
+  },
+  {
+   "numero": "54J",
+   "secao": "Impraticabilidade da aplicação e da reapresentação retrospectivas",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou os itens 1, 3, 5 e 11, acrescentou os itens 3A, 6A–6N, 27A–27I e 31A–31I e títulos e subtítulos relacionados, acrescentou um subtítulo acima do item 28 e excluiu o item 2. A entidade aplicará essas alterações quando aplicar o CPC 51.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   }
  ]
 }

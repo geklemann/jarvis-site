@@ -10,9 +10,9 @@
   "arquivo": "cpc-01.pdf",
   "sha256": "0e102dd9d30251a7711ad32dfe7e78edf61fc60fff6ed1f6fcd42a2d39ad2eb1"
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "4adad9004cb9",
+ "versao": "0f80fc1a0ebf",
  "itens": [
   {
    "numero": "1",
@@ -708,7 +708,12 @@
   {
    "numero": "136",
    "secao": "Divulgação",
-   "texto": "O mais recente cálculo detalhado, efetuado em período anterior, do valor recuperável de uma unidade geradora de caixa (grupo de unidades) pode, de acordo com os itens 24 ou 99, ser considerado e utilizado no teste da perda por desvalorização dessa unidade (grupo de unidades) no período corrente, desde que sejam atendidos critérios específicos. Quando esse for o caso, a informação para aquela unidade (grupo de unidades) deve ser incorporada nas divulgações exigidas pelos itens 134 e 135, com relação aos procedimentos utilizados para cálculo do valor recuperável.\n137 a 140I. (Eliminados).\n140N A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou o item 2. A entidade deve aplicar essas alterações quando aplicar o CPC 50 . (Incluída pela Revisão de Pronunciamentos Técnicos n.º 21)"
+   "texto": "O mais recente cálculo detalhado, efetuado em período anterior, do valor recuperável de uma unidade geradora de caixa (grupo de unidades) pode, de acordo com os itens 24 ou 99, ser considerado e utilizado no teste da perda por desvalorização dessa unidade (grupo de unidades) no período corrente, desde que sejam atendidos critérios específicos. Quando esse for o caso, a informação para aquela unidade (grupo de unidades) deve ser incorporada nas divulgações exigidas pelos itens 134 e 135, com relação aos procedimentos utilizados para cálculo do valor recuperável.\n137 a 140I. (Eliminados)."
+  },
+  {
+   "numero": "140N",
+   "secao": "Divulgação",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou o item 2. A entidade deve aplicar essas alterações quando aplicar o CPC 50 . (Incluída pela Revisão de Pronunciamentos Técnicos n.º 21)"
   },
   {
    "numero": "141",

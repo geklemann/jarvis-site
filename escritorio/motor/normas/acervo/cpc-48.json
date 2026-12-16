@@ -8,11 +8,76 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/530_CPC_48_rev_19.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=106",
   "arquivo": "cpc-48.pdf",
-  "sha256": "22fd4e8df8ff2c93506b80720f921c139d4c972e51617e8979addcdff1cd5be6"
+  "sha256": "22fd4e8df8ff2c93506b80720f921c139d4c972e51617e8979addcdff1cd5be6",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 17",
+    "aprovacao": "2021-02-11",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/593_Revis%C3%A3oCPC17limpa.pdf",
+    "sha256": "f585e6068a17e538e72261ac681dfb78b048e6df2dba1c3a319b4c3d08042491",
+    "incluidos": [
+     "5.4.5",
+     "5.4.6",
+     "5.4.7",
+     "5.4.8",
+     "6.8.13",
+     "6.9.1",
+     "6.9.2",
+     "6.9.3",
+     "6.9.4",
+     "6.9.5",
+     "6.9.6",
+     "6.9.7",
+     "6.9.8",
+     "6.9.9",
+     "6.9.10",
+     "6.9.11",
+     "6.9.12",
+     "6.9.13",
+     "7.2.43",
+     "7.2.44",
+     "7.2.45"
+    ],
+    "alterados": [],
+    "eliminados": []
+   },
+   {
+    "revisao": "Revisão CPC 26",
+    "aprovacao": "2024-04-05",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/642_Revisao26_CPC.pdf",
+    "sha256": "73f84a6c0f9dc37740f306da2987f02b7192a943d0377cca1a37e45afcf665d2",
+    "incluidos": [],
+    "alterados": [
+     "5.7.2"
+    ],
+    "eliminados": []
+   },
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "7.1.11"
+    ],
+    "alterados": [
+     "5.6.5",
+     "5.6.7",
+     "5.7.10",
+     "6.5.11",
+     "6.5.12",
+     "6.5.14",
+     "6.5.15",
+     "6.7.2",
+     "B4.1.2A"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "f097af34697c",
+ "versao": "6612df032047",
  "itens": [
   {
    "numero": "1.1",
@@ -377,7 +442,13 @@
   {
    "numero": "6.5.14",
    "secao": "Capítulo 5 – Mensuração",
-   "texto": "(e, se aplicável, os itens 89 a 94 do CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração para a contabilização de cobertura de valor justo para uma cobertura de carteira de risco de taxa de juros) ao ativo financeiro que seja designado como item protegido."
+   "texto": "(e, se aplicável, os itens 89 a 94 do CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração para a contabilização de cobertura de valor justo para uma cobertura de carteira de risco de taxa de juros) ao ativo financeiro que seja designado como item protegido.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "O ganho ou perda acumulada no instrumento de hedge, relacionado à parcela efetiva do hedge que tiver sido acumulado na reserva de conversão de moeda estrangeira, deve ser reclassificado do patrimônio líquido para o resultado como ajuste de reclassificação (ver CPC 51 ), de acordo com os itens 48 e 49 do CPC 02, na alienação ou alienação parcial da operação no exterior. Contabilização do valor de opção no tempo"
+    }
+   ]
   },
   {
    "numero": "5.3",
@@ -557,7 +628,13 @@
   {
    "numero": "5.6.5",
    "secao": "Mensuração de perda de crédito esperada",
-   "texto": "Se a entidade reclassificar o ativo financeiro da categoria de mensuração ao valor justo por meio de outros resultados abrangentes para a categoria de mensuração ao custo amortizado, o ativo financeiro deve ser reclassificado ao seu valor justo na data da reclassificação. Entretanto, o ganho ou a perda acumulada anteriormente reconhecida em outros resultados abrangentes deve ser transferido do patrimônio líquido e ajustado contra o valor justo do ativo financeiro na data da reclassificação. Como resultado, o ativo financeiro deve ser mensurado na data da reclassificação como se tivesse sempre sido mensurado ao custo amortizado. Esse ajuste afetará outros resultados abrangentes, mas não afetará o resultado e, portanto, não deve ser ajuste de reclassificação (ver CPC 26 – Apresentação das Demonstrações Contábeis). A taxa de juros efetiva e a mensuração de perdas de crédito esperadas não devem ser ajustadas como resultado da reclassificação (ver item B5.6.1)."
+   "texto": "Se a entidade reclassificar o ativo financeiro da categoria de mensuração ao valor justo por meio de outros resultados abrangentes para a categoria de mensuração ao custo amortizado, o ativo financeiro deve ser reclassificado ao seu valor justo na data da reclassificação. Entretanto, o ganho ou a perda acumulada anteriormente reconhecida em outros resultados abrangentes deve ser transferido do patrimônio líquido e ajustado contra o valor justo do ativo financeiro na data da reclassificação. Como resultado, o ativo financeiro deve ser mensurado na data da reclassificação como se tivesse sempre sido mensurado ao custo amortizado. Esse ajuste afetará outros resultados abrangentes, mas não afetará o resultado e, portanto, não deve ser ajuste de reclassificação (ver CPC 26 – Apresentação das Demonstrações Contábeis). A taxa de juros efetiva e a mensuração de perdas de crédito esperadas não devem ser ajustadas como resultado da reclassificação (ver item B5.6.1).",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Se a entidade reclassificar o ativo financeiro da categoria de mensuração ao valor justo por meio de outros resultados abrangentes para a categoria de mensuração ao custo amortizado, o ativo financeiro deve ser reclassificado ao seu valor justo na data da reclassificação. Entretanto, o ganho ou a perda acumulada anteriormente reconhecida em outros resultados abrangentes deve ser transferido do patrimônio líquido e ajustado contra o valor justo do ativo financeiro na data da reclassificação. Como resultado, o ativo financeiro deve ser mensurado na data da reclassificação como se tivesse sempre sido mensurado ao custo amortizado. Esse ajuste afetará outros resultados abrangentes, mas não afetará o resultado e, portanto, não deve ser ajuste de reclassificação (ver CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis ). A taxa de juros efetiva e a mensuração de perdas de crédito esperadas não devem ser ajustadas como resultado da reclassificação (ver item B5.6.1).\n..."
+    }
+   ]
   },
   {
    "numero": "5.6.6",
@@ -567,7 +644,13 @@
   {
    "numero": "5.6.7",
    "secao": "Mensuração de perda de crédito esperada",
-   "texto": "Se a entidade reclassificar o ativo financeiro da categoria de mensuração ao valor justo, por meio de outros resultados abrangentes para a categoria de mensuração ao valor justo por meio do resultado o ativo financeiro deve continuar a ser mensurado ao valor justo. O ganho ou a perda acumulada, anteriormente reconhecido em outros resultados abrangentes, deve ser reclassificado do patrimônio líquido para o resultado como ajuste de reclassificação (ver CPC 26), na data da reclassificação."
+   "texto": "Se a entidade reclassificar o ativo financeiro da categoria de mensuração ao valor justo, por meio de outros resultados abrangentes para a categoria de mensuração ao valor justo por meio do resultado o ativo financeiro deve continuar a ser mensurado ao valor justo. O ganho ou a perda acumulada, anteriormente reconhecido em outros resultados abrangentes, deve ser reclassificado do patrimônio líquido para o resultado como ajuste de reclassificação (ver CPC 26), na data da reclassificação.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Se a entidade reclassificar o ativo financeiro da categoria de mensuração ao valor justo, por meio de outros resultados abrangentes para a categoria de mensuração ao valor justo por meio do resultado o ativo financeiro deve continuar a ser mensurado ao valor justo. O ganho ou a perda acumulada, anteriormente reconhecido em outros resultados abrangentes, deve ser reclassificado do patrimônio líquido para o resultado como ajuste de reclassificação (ver CPC 51 ) na data da reclassificação. 5.7 Ganhos e perdas\n... Ativo mensurado ao valor justo por meio de outros resultados abrangentes"
+    }
+   ]
   },
   {
    "numero": "5.7",
@@ -587,7 +670,13 @@
   {
    "numero": "5.7.2",
    "secao": "Mensuração de perda de crédito esperada",
-   "texto": "O ganho ou a perda em ativo financeiro, que seja mensurado ao custo amortizado e que não faça parte de relação de proteção (ver itens 6.5.8 a 6.5.14 e, se aplicável, itens 89 a 94 do CPC 38 para a contabilização de cobertura de valor justo para uma\ncobertura de carteira de risco de taxa de juros), deve ser reconhecido no resultado quando o ativo financeiro for desreconhecido, reclassificado de acordo com o item 5.6.2, por meio do processo de amortização ou para reconhecer ganhos ou perdas por redução ao valor recuperável. A entidade deve aplicar os itens 5.6.2 e 5.6.4 se reclassificar ativos financeiros da categoria de mensuração ao custo amortizado. O ganho ou a perda em ativo financeiro, que seja mensurado ao custo amortizado e que não faça parte de relação de proteção (ver itens 6.5.8 a 6.5.14 e, se aplicável, itens 89 a 94 do CPC 38 para a contabilização de cobertura de valor justo para uma cobertura de carteira de risco de taxa de juros), deve ser reconhecido no resultado quando o passivo financeiro for desreconhecido e por meio do processo de amortização (ver item B5.7.2 para orientação sobre ganhos ou perdas cambiais)."
+   "texto": "O ganho ou a perda em ativo financeiro, que seja mensurado ao custo amortizado e que não faça parte de relação de proteção (ver itens 6.5.8 a 6.5.14 e, se aplicável, itens 89 a 94 do CPC 38 para a contabilização de cobertura de valor justo para uma\ncobertura de carteira de risco de taxa de juros), deve ser reconhecido no resultado quando o ativo financeiro for desreconhecido, reclassificado de acordo com o item 5.6.2, por meio do processo de amortização ou para reconhecer ganhos ou perdas por redução ao valor recuperável. A entidade deve aplicar os itens 5.6.2 e 5.6.4 se reclassificar ativos financeiros da categoria de mensuração ao custo amortizado. O ganho ou a perda em ativo financeiro, que seja mensurado ao custo amortizado e que não faça parte de relação de proteção (ver itens 6.5.8 a 6.5.14 e, se aplicável, itens 89 a 94 do CPC 38 para a contabilização de cobertura de valor justo para uma cobertura de carteira de risco de taxa de juros), deve ser reconhecido no resultado quando o passivo financeiro for desreconhecido e por meio do processo de amortização (ver item B5.7.2 para orientação sobre ganhos ou perdas cambiais).",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 26",
+     "texto": "O ganho ou a perda em ativo financeiro, que seja mensurado ao custo amortizado e que não faça parte de relação de proteção (ver itens 6.5.8 a 6.5.14 e, se aplicável, itens 89 a 94 do CPC 38 para a contabilização de cobertura de valor justo para uma cobertura de carteira de risco de taxa de juros), deve ser reconhecido no resultado quando o ativo financeiro for desreconhecido, reclassificado de acordo com o item 5.6.2, por meio do processo de amortização ou para reconhecer ganhos ou perdas por redução ao valor recuperável. A entidade deve aplicar os itens 5.6.2 e 5.6.4 se reclassificar ativos financeiros da categoria de mensuração ao custo amortizado. O ganho ou a perda em passivo financeiro, que seja mensurado ao custo amortizado e que não faça parte de relação de proteção (ver itens 6.5.8 a 6.5.14 e, se aplicável, itens 89 a 94 do CPC 38 para a contabilização de cobertura de valor justo para uma cobertura de carteira de risco de taxa de juros), deve ser reconhecido no resultado quando o passivo financeiro for desreconhecido e por meio do processo de amortização (ver item B5.7.2 para orientação sobre ganhos ou perdas cambiais). 5.7.2 O ganho ou a perda em ativo financeiro, que seja mensurado ao custo amortizado e que não faça parte de relação de proteção (ver itens 6.5.8 a 6.5.14 e, se aplicável, itens 89 a 94 da NBC TG 38 para a contabilização de cobertura de valor justo para uma cobertura de carteira de risco de taxa de juros), deve ser reconhecido no resultado quando o ativo financeiro for desreconhecido, reclassificado de acordo com o item 5.6.2, por meio do processo de amortização ou para reconhecer ganhos ou perdas por redução ao valor recuperável. A entidade deve aplicar os itens 5.6.2 e 5.6.4 se reclassificar ativos financeiros da categoria de mensuração ao custo amortizado. O ganho ou a perda em passivo financeiro, que seja mensurado ao custo amortizado e que não faça parte de relação de proteção (ver itens 6.5.8 a 6.5.14 e, se aplicável, itens 89 a 94 da NBC TG 38 para a contabilização de cobertura de valor justo para uma cobertura de carteira de risco de taxa de juros), deve ser reconhecido no resultado quando o passivo financeiro for desreconhecido e por meio do processo de amortização (ver item B5.7.2 para orientação sobre ganhos ou perdas cambiais)."
+    }
+   ]
   },
   {
    "numero": "5.7.3",
@@ -627,7 +716,13 @@
   {
    "numero": "5.7.10",
    "secao": "Ativo mensurado ao valor justo por meio de outros resultados abrangentes",
-   "texto": "O ganho ou a perda em ativo financeiro mensurado ao valor justo por meio de outros resultados abrangentes, de acordo com o item 4.1.2A, deve ser reconhecido em outros resultados abrangentes, exceto ganhos ou perdas por redução ao valor recuperável (ver Seção 5.5) e ganhos e perdas de câmbio (ver itens B5.7.2 e B5.7.2A), até que o ativo financeiro seja desreconhecido ou reclassificado. Quando o ativo financeiro for desreconhecido, o ganho ou a perda acumulado, anteriormente reconhecido em outros resultados abrangentes, deve ser reclassificado do patrimônio líquido para o resultado como ajuste de reclassificação (ver CPC 26). Se o ativo financeiro for reclassificado da categoria de mensuração ao valor justo por meio de outros resultados abrangentes, a entidade deve contabilizar o ganho ou a perda acumulado, reconhecido anteriormente em outros resultados abrangentes, de acordo com os itens 5.6.5 e 5.6.7. Os juros calculados utilizando o método de juros efetivos devem ser reconhecidos no resultado."
+   "texto": "O ganho ou a perda em ativo financeiro mensurado ao valor justo por meio de outros resultados abrangentes, de acordo com o item 4.1.2A, deve ser reconhecido em outros resultados abrangentes, exceto ganhos ou perdas por redução ao valor recuperável (ver Seção 5.5) e ganhos e perdas de câmbio (ver itens B5.7.2 e B5.7.2A), até que o ativo financeiro seja desreconhecido ou reclassificado. Quando o ativo financeiro for desreconhecido, o ganho ou a perda acumulado, anteriormente reconhecido em outros resultados abrangentes, deve ser reclassificado do patrimônio líquido para o resultado como ajuste de reclassificação (ver CPC 26). Se o ativo financeiro for reclassificado da categoria de mensuração ao valor justo por meio de outros resultados abrangentes, a entidade deve contabilizar o ganho ou a perda acumulado, reconhecido anteriormente em outros resultados abrangentes, de acordo com os itens 5.6.5 e 5.6.7. Os juros calculados utilizando o método de juros efetivos devem ser reconhecidos no resultado.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "O ganho ou a perda em ativo financeiro mensurado ao valor justo por meio de outros resultados abrangentes, de acordo com o item 4.1.2A, deve ser reconhecido em outros resultados abrangentes, exceto ganhos ou perdas por redução ao valor recuperável (ver Seção 5.5) e ganhos e perdas de câmbio (ver itens B5.7.2 e B5.7.2A), até que o ativo financeiro seja desreconhecido ou reclassificado. Quando o ativo financeiro for desreconhecido, o ganho ou a perda acumulado, anteriormente reconhecido em outros resultados abrangentes, deve ser reclassificado do patrimônio líquido para o resultado como ajuste de reclassificação (ver CPC 51 ). Se o ativo financeiro for reclassificado da categoria de mensuração ao valor justo por meio de outros resultados abrangentes, a entidade deve contabilizar o ganho ou a perda acumulado, reconhecido anteriormente em outros resultados abrangentes, de acordo com os itens 5.6.5 e 5.6.7. Os juros calculados utilizando o método de juros efetivos devem ser reconhecidos no resultado.\n... Capítulo 6 – Contabilização de Hedge\n... 6.5 Contabilização de relação de proteção que se qualifica\n... Hedge de fluxo de caixa"
+    }
+   ]
   },
   {
    "numero": "5.7.11",
@@ -797,12 +892,24 @@
   {
    "numero": "6.5.11",
    "secao": "Hedge de fluxo de caixa",
-   "texto": "Enquanto o hedge de fluxo de caixa atender aos critérios de qualificação do item 6.4.1, a relação de proteção deve ser contabilizada da seguinte forma: (a) o componente separado do patrimônio líquido associado ao item protegido (reserva de hedge de fluxo de caixa) deve ser ajustado ao menor valor entre (em valores absolutos): (i) o ganho ou a perda acumulado no instrumento de hedge desde o início do hedge; e (ii) a alteração acumulada no valor justo (valor presente) do item protegido (ou seja, o valor presente da alteração acumulada nos fluxos de caixa futuros esperados protegidos) desde o início do hedge;\n(b) a parcela do ganho ou da perda no instrumento de hedge que for determinada como hedge efetivo (ou seja, a parcela que é compensada pela alteração na reserva de hedge de fluxo de caixa calculada de acordo com a alínea (a)) deve ser reconhecida em outros resultados abrangentes; (c) qualquer ganho ou perda remanescente no instrumento de hedge (ou qualquer ganho ou perda requerida para equilibrar a alteração na reserva de hedge de fluxo de caixa calculada de acordo com a alínea (a)) é uma inefetividade de hedge que deve ser reconhecida no resultado; (d) o valor acumulado na reserva de hedge de fluxo de caixa, de acordo com a alínea (a), deve ser contabilizado, conforme segue: (i) se a transação prevista protegida resultar subsequentemente no reconhecimento de ativo não financeiro ou passivo não financeiro, ou a transação prevista protegida para ativo não financeiro ou passivo não financeiro tornar-se um compromisso firme para o qual a contabilização de hedge do valor justo deve ser aplicada, a entidade deve transferir esse valor da reserva de hedge de fluxo de caixa e deve incluí-la diretamente no custo inicial ou em outro valor contábil do ativo ou do passivo. Isso não é ajuste de reclassificação (ver CPC 26) e, portanto, não afeta outros resultados abrangentes; (ii) para hedges de fluxo de caixa que não sejam aqueles cobertos pelo inciso (i), esse valor deve ser reclassificado da reserva de hedge de fluxo de caixa para o resultado como ajuste de reclassificação (ver CPC 26) no mesmo período ou períodos durante os quais os fluxos de caixa futuros esperados protegidos afetam o resultado (por exemplo, nos períodos em que a despesa ou a receita de juros é reconhecida ou quando ocorre a venda prevista); (iii) contudo, se esse valor for uma perda e a entidade espera que a totalidade ou qualquer parcela dessa perda não deva ser recuperada em um ou mais períodos futuros, ela imediatamente deve reclassificar o valor, que não se espera que seja recuperado, no resultado como ajuste de reclassificação (ver CPC 26)."
+   "texto": "Enquanto o hedge de fluxo de caixa atender aos critérios de qualificação do item 6.4.1, a relação de proteção deve ser contabilizada da seguinte forma: (a) o componente separado do patrimônio líquido associado ao item protegido (reserva de hedge de fluxo de caixa) deve ser ajustado ao menor valor entre (em valores absolutos): (i) o ganho ou a perda acumulado no instrumento de hedge desde o início do hedge; e (ii) a alteração acumulada no valor justo (valor presente) do item protegido (ou seja, o valor presente da alteração acumulada nos fluxos de caixa futuros esperados protegidos) desde o início do hedge;\n(b) a parcela do ganho ou da perda no instrumento de hedge que for determinada como hedge efetivo (ou seja, a parcela que é compensada pela alteração na reserva de hedge de fluxo de caixa calculada de acordo com a alínea (a)) deve ser reconhecida em outros resultados abrangentes; (c) qualquer ganho ou perda remanescente no instrumento de hedge (ou qualquer ganho ou perda requerida para equilibrar a alteração na reserva de hedge de fluxo de caixa calculada de acordo com a alínea (a)) é uma inefetividade de hedge que deve ser reconhecida no resultado; (d) o valor acumulado na reserva de hedge de fluxo de caixa, de acordo com a alínea (a), deve ser contabilizado, conforme segue: (i) se a transação prevista protegida resultar subsequentemente no reconhecimento de ativo não financeiro ou passivo não financeiro, ou a transação prevista protegida para ativo não financeiro ou passivo não financeiro tornar-se um compromisso firme para o qual a contabilização de hedge do valor justo deve ser aplicada, a entidade deve transferir esse valor da reserva de hedge de fluxo de caixa e deve incluí-la diretamente no custo inicial ou em outro valor contábil do ativo ou do passivo. Isso não é ajuste de reclassificação (ver CPC 26) e, portanto, não afeta outros resultados abrangentes; (ii) para hedges de fluxo de caixa que não sejam aqueles cobertos pelo inciso (i), esse valor deve ser reclassificado da reserva de hedge de fluxo de caixa para o resultado como ajuste de reclassificação (ver CPC 26) no mesmo período ou períodos durante os quais os fluxos de caixa futuros esperados protegidos afetam o resultado (por exemplo, nos períodos em que a despesa ou a receita de juros é reconhecida ou quando ocorre a venda prevista); (iii) contudo, se esse valor for uma perda e a entidade espera que a totalidade ou qualquer parcela dessa perda não deva ser recuperada em um ou mais períodos futuros, ela imediatamente deve reclassificar o valor, que não se espera que seja recuperado, no resultado como ajuste de reclassificação (ver CPC 26).",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Enquanto o hedge de fluxo de caixa atender aos critérios de qualificação do item 6.4.1, a relação de proteção deve ser contabilizada da seguinte forma:\n...\n(d) o valor acumulado na reserva de hedge de fluxo de caixa, de acordo com a alínea\n(a), deve ser contabilizado, conforme segue:\n(i) se a transação prevista protegida resultar subsequentemente no reconhecimento de ativo não financeiro ou passivo não financeiro, ou a transação prevista protegida para ativo não financeiro ou passivo não financeiro tornar-se um compromisso firme para o qual a contabilização de hedge do valor justo deve ser aplicada, a entidade deve transferir esse valor da reserva de hedge de fluxo de caixa e deve incluí-la diretamente no custo inicial ou em outro valor contábil do ativo ou do passivo. Isso não é ajuste de reclassificação (ver CPC 51 ) e, portanto, não afeta outros resultados abrangentes;\n(ii) para hedges de fluxo de caixa que não sejam aqueles cobertos pelo inciso\n(i), esse valor deve ser reclassificado da reserva de hedge de fluxo de caixa para o resultado como ajuste de reclassificação (ver CPC 51 ) no mesmo período ou períodos durante os quais os fluxos de caixa futuros esperados protegidos afetam o resultado (por exemplo, nos períodos em que a despesa ou a receita de juros é reconhecida ou quando ocorre a venda prevista);\n(iii) contudo, se esse valor for uma perda e a entidade espera que a totalidade ou qualquer parcela dessa perda não deva ser recuperada em um ou mais períodos futuros, ela imediatamente deve reclassificar o valor, que não se espera que seja recuperado, no resultado como ajuste de reclassificação (ver CPC 51 )."
+    }
+   ]
   },
   {
    "numero": "6.5.12",
    "secao": "Hedge de fluxo de caixa",
-   "texto": "Quando a entidade descontinuar a contabilização de hedge para hedge de fluxo de caixa (ver itens 6.5.6 e 6.5.7(b)), ela deve contabilizar o valor acumulado na reserva de hedge de fluxo de caixa, de acordo com o item 6.5.11(a), conforme abaixo: (a) se ainda se espera que ocorram os fluxos de caixa futuros protegidos, esse valor deve permanecer na reserva de hedge de fluxo de caixa até que ocorram os fluxos de caixa futuros ou até que se aplique o item 6.5.11(d)(iii). Quando ocorrerem fluxos de caixa futuros, deve ser aplicado o item 6.5.11(d); (b) se não se espera mais que ocorram fluxos de caixa futuros protegidos, esse valor deve ser imediatamente reclassificado da reserva de hedge de fluxo de caixa para o resultado como ajuste de reclassificação (ver CPC 26). Ainda se espera que o fluxo de caixa futuro protegido, que deixou de ser altamente provável, ocorra."
+   "texto": "Quando a entidade descontinuar a contabilização de hedge para hedge de fluxo de caixa (ver itens 6.5.6 e 6.5.7(b)), ela deve contabilizar o valor acumulado na reserva de hedge de fluxo de caixa, de acordo com o item 6.5.11(a), conforme abaixo: (a) se ainda se espera que ocorram os fluxos de caixa futuros protegidos, esse valor deve permanecer na reserva de hedge de fluxo de caixa até que ocorram os fluxos de caixa futuros ou até que se aplique o item 6.5.11(d)(iii). Quando ocorrerem fluxos de caixa futuros, deve ser aplicado o item 6.5.11(d); (b) se não se espera mais que ocorram fluxos de caixa futuros protegidos, esse valor deve ser imediatamente reclassificado da reserva de hedge de fluxo de caixa para o resultado como ajuste de reclassificação (ver CPC 26). Ainda se espera que o fluxo de caixa futuro protegido, que deixou de ser altamente provável, ocorra.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Quando a entidade descontinuar a contabilização de hedge para hedge de fluxo de caixa (ver itens 6.5.6 e 6.5.7(b)), ela deve contabilizar o valor acumulado na reserva de hedge de fluxo de caixa, de acordo com o item 6.5.11(a), conforme abaixo:\n...\n(b) se não se espera mais que ocorram fluxos de caixa futuros protegidos, esse valor deve ser imediatamente reclassificado da reserva de hedge de fluxo de caixa para o resultado como um ajuste de reclassificação (ver CPC 51 ). Ainda se espera que um fluxo de caixa futuro protegido, que deixou de ser altamente provável, ocorra. Hedges de investimento líquido em operação no exterior\n..."
+    }
+   ]
   },
   {
    "numero": "6.5.13",
@@ -817,7 +924,13 @@
   {
    "numero": "6.5.15",
    "secao": "Contabilização do valor de opção no tempo",
-   "texto": "Quando a entidade separar o valor intrínseco e o valor do contrato de opção no tempo e designar como instrumento de hedge somente a alteração no valor intrínseco da opção (ver item 6.2.4(a)), ela deve contabilizar o valor da opção no tempo, conforme abaixo especificado (ver itens B6.5.29 a B6.5.33): (a) a entidade deve distinguir o valor das opções no tempo pelo tipo de item protegido que a opção protege (ver item B6.5.29): (i) item protegido relativo à transação; ou (ii) item protegido relativo a período de tempo; (b) a alteração no valor justo do valor da opção, no tempo que cobre o item protegido relativo à transação, deve ser reconhecida em outros resultados abrangentes na medida em que se relacione com o item protegido e deve ser acumulada em componente separado do patrimônio líquido. A alteração acumulada no valor justo decorrente do valor da opção, no tempo que tem sido acumulado em componente separado de patrimônio líquido (“valor”), deve ser contabilizada da seguinte forma: (i) se o item protegido resultar, subsequentemente, no reconhecimento de ativo não financeiro ou passivo não financeiro, ou compromisso firme para ativo não financeiro ou passivo não financeiro, para o qual a contabilização de hedge do valor justo deve ser aplicada, a entidade deve transferir o valor do componente separado do patrimônio líquido e deve incluí-lo diretamente no custo inicial ou em outro valor contábil do ativo ou do passivo. Isso não é ajuste de reclassificação (ver CPC 26) e, portanto, não afeta outros resultados abrangentes; (ii) para relação de proteção que não sejam aquelas cobertas pelo inciso (i), esse valor deve ser reclassificado do componente separado do patrimônio líquido para o resultado, como ajuste de reclassificação (ver CPC 26), no mesmo período ou períodos durante os quais os fluxos de caixa futuros esperados protegidos afetam o resultado (por exemplo, quando ocorre uma venda prevista); (iii) entretanto, se não se espera que a totalidade ou parte desse valor seja recuperada em um ou mais períodos futuros, o valor que não se espera que seja recuperado deve ser imediatamente reclassificado para o resultado, como ajuste de reclassificação (ver CPC 26); (c) a alteração no valor justo do valor de opção no tempo que cobre item protegido, relativo a período de tempo, deve ser reconhecida em outros resultados abrangentes na medida em que se relacione com o item protegido e deve ser acumulada em componente separado do patrimônio líquido. O valor no tempo na data de designação da opção como instrumento de hedge, na medida em que se relaciona com o item protegido, deve ser amortizado de forma sistemática e racional ao longo do período durante o qual o instrumento de hedge para o valor intrínseco da opção possa afetar o resultado (ou outros resultados abrangentes, se o item protegido for instrumento patrimonial para o qual a entidade escolheu apresentar alterações no valor justo em outros resultados abrangentes, de acordo com o item 5.7.5). Portanto, em cada período contábil, o valor da amortização deve ser reclassificado do componente separado do patrimônio líquido para o resultado, como ajuste de reclassificação (ver CPC 26). Entretanto, se a contabilização de hedge for descontinuada para a relação de proteção que inclui a alteração no valor intrínseco da opção como instrumento de hedge, o valor líquido (ou seja, incluindo amortização acumulada), que tem sido acumulado no componente separado do patrimônio líquido, deve ser imediatamente reclassificado para o resultado, como ajuste de reclassificação (ver CPC 26).\nContabilização do elemento a termo de contrato a termo e spread com base em moeda estrangeira de instrumento financeiro"
+   "texto": "Quando a entidade separar o valor intrínseco e o valor do contrato de opção no tempo e designar como instrumento de hedge somente a alteração no valor intrínseco da opção (ver item 6.2.4(a)), ela deve contabilizar o valor da opção no tempo, conforme abaixo especificado (ver itens B6.5.29 a B6.5.33): (a) a entidade deve distinguir o valor das opções no tempo pelo tipo de item protegido que a opção protege (ver item B6.5.29): (i) item protegido relativo à transação; ou (ii) item protegido relativo a período de tempo; (b) a alteração no valor justo do valor da opção, no tempo que cobre o item protegido relativo à transação, deve ser reconhecida em outros resultados abrangentes na medida em que se relacione com o item protegido e deve ser acumulada em componente separado do patrimônio líquido. A alteração acumulada no valor justo decorrente do valor da opção, no tempo que tem sido acumulado em componente separado de patrimônio líquido (“valor”), deve ser contabilizada da seguinte forma: (i) se o item protegido resultar, subsequentemente, no reconhecimento de ativo não financeiro ou passivo não financeiro, ou compromisso firme para ativo não financeiro ou passivo não financeiro, para o qual a contabilização de hedge do valor justo deve ser aplicada, a entidade deve transferir o valor do componente separado do patrimônio líquido e deve incluí-lo diretamente no custo inicial ou em outro valor contábil do ativo ou do passivo. Isso não é ajuste de reclassificação (ver CPC 26) e, portanto, não afeta outros resultados abrangentes; (ii) para relação de proteção que não sejam aquelas cobertas pelo inciso (i), esse valor deve ser reclassificado do componente separado do patrimônio líquido para o resultado, como ajuste de reclassificação (ver CPC 26), no mesmo período ou períodos durante os quais os fluxos de caixa futuros esperados protegidos afetam o resultado (por exemplo, quando ocorre uma venda prevista); (iii) entretanto, se não se espera que a totalidade ou parte desse valor seja recuperada em um ou mais períodos futuros, o valor que não se espera que seja recuperado deve ser imediatamente reclassificado para o resultado, como ajuste de reclassificação (ver CPC 26); (c) a alteração no valor justo do valor de opção no tempo que cobre item protegido, relativo a período de tempo, deve ser reconhecida em outros resultados abrangentes na medida em que se relacione com o item protegido e deve ser acumulada em componente separado do patrimônio líquido. O valor no tempo na data de designação da opção como instrumento de hedge, na medida em que se relaciona com o item protegido, deve ser amortizado de forma sistemática e racional ao longo do período durante o qual o instrumento de hedge para o valor intrínseco da opção possa afetar o resultado (ou outros resultados abrangentes, se o item protegido for instrumento patrimonial para o qual a entidade escolheu apresentar alterações no valor justo em outros resultados abrangentes, de acordo com o item 5.7.5). Portanto, em cada período contábil, o valor da amortização deve ser reclassificado do componente separado do patrimônio líquido para o resultado, como ajuste de reclassificação (ver CPC 26). Entretanto, se a contabilização de hedge for descontinuada para a relação de proteção que inclui a alteração no valor intrínseco da opção como instrumento de hedge, o valor líquido (ou seja, incluindo amortização acumulada), que tem sido acumulado no componente separado do patrimônio líquido, deve ser imediatamente reclassificado para o resultado, como ajuste de reclassificação (ver CPC 26).\nContabilização do elemento a termo de contrato a termo e spread com base em moeda estrangeira de instrumento financeiro",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Quando a entidade separar o valor intrínseco e o valor do contrato de opção no tempo e designar como instrumento de hedge somente a alteração no valor intrínseco da opção (ver item 6.2.4(a)), ela deve contabilizar o valor da opção no tempo, conforme abaixo especificado (ver itens B6.5.29 a B6.5.33):\n...\n(b) a alteração no valor justo do valor da opção, no tempo que cobre o item protegido relativo à transação, deve ser reconhecida em outros resultados abrangentes na medida em que se relacione com o item protegido e deve ser acumulada em componente separado do patrimônio líquido. A alteração acumulada no valor justo decorrente do valor da opção, no tempo que tem sido acumulado em componente separado de patrimônio líquido (“valor”), deve ser contabilizada da seguinte forma:\n(i) se o item protegido resultar, subsequentemente, no reconhecimento de ativo não financeiro ou passivo não financeiro, ou compromisso firme para ativo não financeiro ou passivo não financeiro, para o qual a contabilização de hedge do valor justo deve ser aplicada, a entidade deve transferir o valor do componente separado do patrimônio líquido e deve incluí-lo diretamente no custo inicial ou em outro valor contábil do ativo ou do passivo. Isso não é ajuste de reclassificação (ver CPC 51 ) e, portanto, não afeta outros resultados abrangentes;\n(ii) para relação de proteção que não sejam aquelas cobertas pelo inciso (i), esse valor deve ser reclassificado do componente separado do patrimônio líquido para o resultado, como ajuste de reclassificação (ver CPC 51 ) no mesmo período ou períodos durante os quais os fluxos de caixa futuros esperados protegidos afetam o resultado (por exemplo, quando ocorre uma venda prevista);\n(iii) entretanto, se não se espera que a totalidade ou parte desse valor seja recuperada em um ou mais períodos futuros, o valor que não se espera que seja recuperado deve ser imediatamente reclassificado para o resultado, como ajuste de reclassificação (ver CPC 51 );\n(c) a alteração no valor justo do valor de opção no tempo que cobre item protegido, relativo a período de tempo, deve ser reconhecida em outros resultados abrangentes na medida em que se relacione com o item protegido e deve ser acumulada em componente separado do patrimônio líquido. O valor no tempo na data de designação da opção como instrumento de hedge, na medida em que se relaciona com o item protegido, deve ser amortizado de forma sistemática e racional ao longo do período durante o qual o instrumento de hedge para o valor intrínseco da opção possa afetar o resultado (ou outros resultados abrangentes, se o item protegido for instrumento patrimonial para o qual a entidade escolheu apresentar alterações no valor justo em outros resultados abrangentes, de acordo com o item 5.7.5). Portanto, em cada período contábil, o valor da amortização deve ser reclassificado do componente separado do patrimônio líquido para o resultado, como ajuste de reclassificação (ver CPC 51 ). Entretanto, se a contabilização de um hedge for descontinuada para a relação de hedge que inclui a mudança no valor intrínseco da opção como o instrumento de hedge, o valor líquido (ou seja, incluindo amortização acumulada) que tem sido acumulado no componente separado do patrimônio líquido deve ser imediatamente reclassificado para o resultado, como ajuste de reclassificação (vide CPC 51 ).\n... 6.7 Opção de designar a exposição de crédito como mensurada ao valor justo por meio do resultado\n... Contabilização de exposição de crédito designada ao valor justo por meio do resultado"
+    }
+   ]
   },
   {
    "numero": "6.5.16",
@@ -872,7 +985,13 @@
   {
    "numero": "6.7.2",
    "secao": "Posição líquida nula",
-   "texto": "Se o instrumento financeiro for designado de acordo com o item 6.7.1 como mensurado ao valor justo por meio do resultado após seu reconhecimento inicial, ou não tiver sido\nanteriormente reconhecido, a diferença no momento da designação entre o valor contábil, se houver, e o valor justo deve ser imediatamente reconhecida no resultado. Para ativos financeiros mensurados ao valor justo por meio de outros resultados abrangentes, de acordo com o item 4.1.2A, o ganho ou a perda acumulada, reconhecido anteriormente em outros resultados abrangentes, deve ser imediatamente reclassificado do patrimônio líquido para o resultado, como ajuste de reclassificação (ver CPC 26)."
+   "texto": "Se o instrumento financeiro for designado de acordo com o item 6.7.1 como mensurado ao valor justo por meio do resultado após seu reconhecimento inicial, ou não tiver sido\nanteriormente reconhecido, a diferença no momento da designação entre o valor contábil, se houver, e o valor justo deve ser imediatamente reconhecida no resultado. Para ativos financeiros mensurados ao valor justo por meio de outros resultados abrangentes, de acordo com o item 4.1.2A, o ganho ou a perda acumulada, reconhecido anteriormente em outros resultados abrangentes, deve ser imediatamente reclassificado do patrimônio líquido para o resultado, como ajuste de reclassificação (ver CPC 26).",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Se o instrumento financeiro for designado de acordo com o item 6.7.1 como mensurado ao valor justo por meio do resultado após seu reconhecimento inicial, ou não tiver sido anteriormente reconhecido, a diferença no momento da designação entre o valor contábil, se houver, e o valor justo deve ser imediatamente reconhecida no resultado. Para ativos financeiros mensurados ao valor justo por meio de outros resultados abrangentes, de acordo com o item 4.1.2A, o ganho ou a perda acumulada, reconhecido anteriormente em outros resultados abrangentes, deve ser imediatamente reclassificado do patrimônio líquido para o resultado, como ajuste de reclassificação (ver CPC 51 ).\n... Capítulo 7 – Data de vigência e transição 7.1 Data de vigência\n..."
+    }
+   ]
   },
   {
    "numero": "6.7.3",
@@ -1416,7 +1535,13 @@
   {
    "numero": "B4.1.2A",
    "secao": "Modelo de negócio da entidade para gestão de ativo financeiro",
-   "texto": "O modelo de negócios da entidade refere-se a como a entidade gerencia seus ativos financeiros para gerar fluxos de caixa. Ou seja, o modelo de negócios da entidade determina se os fluxos de caixa resultam do recebimento de fluxos de caixa contratuais, venda de ativos financeiros ou ambos. Consequentemente, essa avaliação não é realizada com base em cenários que a entidade não espera razoavelmente que ocorram, tal como os denominados “cenários de estresse” ou “piores hipóteses”. Por exemplo, se a entidade espera vender determinada carteira de ativos financeiros somente em cenário de estresse, esse cenário não afeta a avaliação da entidade do modelo de negócios para esses ativos se a entidade, razoavelmente, espera que esse cenário não ocorra. Se os fluxos de caixa são realizados de forma diferente das expectativas da entidade na data em que a entidade avaliou o modelo de negócios (por exemplo, se a entidade vende mais ou menos ativos financeiros do que esperava quando classificou os ativos), isso não origina erro de período anterior nas demonstrações contábeis da entidade (ver CPC 23), nem altera a classificação dos ativos financeiros remanescentes mantidos nesse modelo de negócios (ou seja, aqueles ativos que a entidade reconheceu em períodos anteriores e ainda mantém), uma vez que a entidade considerou todas as informações relevantes disponíveis na época em que realizou a avaliação do modelo de negócios. Contudo, quando a entidade avaliar o modelo de negócios para ativos financeiros recentemente concedidos ou comprados, ela deve considerar informações sobre como os fluxos de caixa foram realizados no passado, juntamente com todas as demais informações relevantes."
+   "texto": "O modelo de negócios da entidade refere-se a como a entidade gerencia seus ativos financeiros para gerar fluxos de caixa. Ou seja, o modelo de negócios da entidade determina se os fluxos de caixa resultam do recebimento de fluxos de caixa contratuais, venda de ativos financeiros ou ambos. Consequentemente, essa avaliação não é realizada com base em cenários que a entidade não espera razoavelmente que ocorram, tal como os denominados “cenários de estresse” ou “piores hipóteses”. Por exemplo, se a entidade espera vender determinada carteira de ativos financeiros somente em cenário de estresse, esse cenário não afeta a avaliação da entidade do modelo de negócios para esses ativos se a entidade, razoavelmente, espera que esse cenário não ocorra. Se os fluxos de caixa são realizados de forma diferente das expectativas da entidade na data em que a entidade avaliou o modelo de negócios (por exemplo, se a entidade vende mais ou menos ativos financeiros do que esperava quando classificou os ativos), isso não origina erro de período anterior nas demonstrações contábeis da entidade (ver CPC 23), nem altera a classificação dos ativos financeiros remanescentes mantidos nesse modelo de negócios (ou seja, aqueles ativos que a entidade reconheceu em períodos anteriores e ainda mantém), uma vez que a entidade considerou todas as informações relevantes disponíveis na época em que realizou a avaliação do modelo de negócios. Contudo, quando a entidade avaliar o modelo de negócios para ativos financeiros recentemente concedidos ou comprados, ela deve considerar informações sobre como os fluxos de caixa foram realizados no passado, juntamente com todas as demais informações relevantes.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "O modelo de negócios da entidade refere-se a como a entidade gerencia seus ativos financeiros para gerar fluxos de caixa. Ou seja, o modelo de negócios da entidade determina se os fluxos de caixa resultam do recebimento de fluxos de caixa contratuais, venda de ativos financeiros ou ambos. Consequentemente, essa avaliação não é realizada com base em cenários que a entidade não espera razoavelmente que ocorram, tal como os denominados “cenários de estresse” ou “piores hipóteses”. Por exemplo, se a entidade espera vender determinada carteira de ativos financeiros somente em cenário de estresse, esse cenário não afeta a avaliação da entidade do modelo de negócios para esses ativos se a entidade, razoavelmente, espera que esse cenário não ocorra. Se os fluxos de caixa são realizados de forma diferente das expectativas da entidade na data em que a entidade avaliou o modelo de negócios (por exemplo, se a entidade vende mais ou menos ativos financeiros do que esperava quando classificou os ativos), isso não origina erro de período anterior nas demonstrações contábeis da entidade (ver CPC 23 – Base de Preparação das Demonstrações Contábeis ) nem altera a classificação dos ativos financeiros remanescentes mantidos nesse modelo de negócios (ou seja, aqueles ativos que a entidade reconheceu em períodos anteriores e ainda mantém), uma vez que a entidade considerou todas as informações relevantes disponíveis na época em que realizou a avaliação do modelo de negócios. Contudo, quando a entidade avaliar o modelo de negócios para ativos financeiros recentemente concedidos ou comprados, ela deve considerar informações sobre como os fluxos de caixa foram realizados no passado, juntamente com todas as demais informações relevantes. Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro” no item 7.2.1. O novo texto está sublinhado. * Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis."
+    }
+   ]
   },
   {
    "numero": "B4.1.2B",
@@ -2787,6 +2912,138 @@
    "numero": "2.5#2",
    "secao": "Redução ao valor recuperável",
    "texto": "(ver itens 2.4 a 2.7).\nBA.3 Uma das características, que define um derivativo, é que ele possui investimento líquido inicial menor que o que seria necessário para outros tipos de contratos que se espera tenham resposta similar a alterações em fatores de mercado. O contrato de opção atende a essa definição, porque o prêmio é menor que o investimento que seria necessário para obter o instrumento financeiro subjacente ao qual a opção está ligada. O swap de moeda que exige a troca inicial de diferentes moedas de valores justos iguais atende à definição, pois possui investimento líquido inicial zero.\nBA.4 A compra ou a venda de forma regular dá origem a compromisso de preço fixo entre a data de negociação e a data de liquidação que atenda à definição de derivativo. Entretanto, por causa da curta duração do compromisso, ele não é reconhecido como\ninstrumento financeiro derivativo. Em vez disso, este pronunciamento prevê a contabilização especial dos contratos de forma regular (ver itens 3.1.2 e B3.1.3 a B3.1.6).\nBA.5 A definição de derivativo está relacionada a variáveis não financeiras, que não são específicas a uma parte do contrato. Essas variáveis incluem índice de perdas por terremoto em região específica e índice de temperaturas em cidade específica. As variáveis não financeiras, específicas a uma parte do contrato, incluem a ocorrência ou não ocorrência de incêndio que danifique ou destrua o ativo de uma parte do contrato. A alteração no valor justo do ativo não financeiro é específica ao sócio, se o valor justo refletir não apenas as alterações nos preços de mercado desses ativos (variável financeira), mas também a condição do ativo não financeiro específico mantido (variável não financeira). Por exemplo, se a garantia do valor residual de carro específico expuser o avalista ao risco de alterações na condição física do carro, a alteração nesse valor residual é específica ao proprietário do carro.\nAtivo e passivo financeiro mantido para negociação\nBA.6 A negociação, de modo geral, reflete a compra e a venda ativa e frequente, e os instrumentos financeiros mantidos para negociação, de modo geral, são usados com o objetivo de gerar lucro de flutuações de curto prazo no preço ou na margem do revendedor.\nBA.7 Passivos financeiros mantidos para negociação incluem: (a) passivos derivativos que não são contabilizados como instrumentos de hedge; (b) obrigações para entregar ativos financeiros emprestados por vendedor a descoberto (ou seja, a entidade que vende ativos financeiros que tomou por empréstimo e ainda não os possui); (c) passivos financeiros que são incorridos com a intenção de recomprá-los, em futuro próximo (por exemplo, instrumento de dívida cotado que o emitente possa recomprar, em futuro próximo, dependendo das alterações no seu valor justo); e (d) passivos financeiros, que fazem parte da carteira de instrumentos financeiros identificados, que são gerenciados em conjunto, e para os quais haja evidência de padrão recente de obtenção de lucro de curto prazo.\nBA.8 O fato de que o passivo seja usado para custear atividades de negociação, por si só, não torna esse passivo um passivo mantido para negociação."
+  },
+  {
+   "numero": "5.4.5",
+   "secao": "Redução ao valor recuperável",
+   "texto": "A entidade deve aplicar os itens 5.4.6 a 5.4.9 a um ativo financeiro ou passivo financeiro se, e somente se, a base para determinar os fluxos de caixa contratuais do ativo financeiro ou passivo financeiro muda como resultado da reforma da taxa de juros de referência. Para este efeito, o termo “Reforma da Taxa de Juros de Referência\" refere-se à reforma em todo o mercado de uma taxa de juros de referência como descrito no item 6.8.2.\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "5.4.6",
+   "secao": "Redução ao valor recuperável",
+   "texto": "A base para determinar os fluxos de caixa contratuais de um ativo financeiro ou passivo financeiro pode mudar:\n(a) alterando os termos contratuais especificados no reconhecimento inicial do instrumento financeiro (por exemplo, os termos contratuais são alterados para substituir a referência de taxa de juros por uma taxa de referência alternativa);\n(b) de uma forma que não foi considerada por (ou contemplada em) termos contratuais no reconhecimento inicial do instrumento financeiro, sem alterar os termos contratuais (por exemplo, o método para cálculo da taxa de juros de referência é alterado sem alterar os termos contratuais); ou\n(c) por causa do acionamento de um termo contratual existente (por exemplo, uma cláusula de salvaguarda (fallback) existente é acionada).\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "5.4.7",
+   "secao": "Redução ao valor recuperável",
+   "texto": "Como um expediente prático, a entidade deve aplicar o item B5.4.5 para contabilizar uma mudança na base para determinar os fluxos de caixa contratuais de um ativo ou passivo financeiro que é exigido pela Reforma da Taxa de Juros de Referência. Este expediente prático se aplica apenas a tais mudanças e apenas na medida em que a mudança é exigida pela Reforma da Taxa de Juros de Referência (ver também item 5.4.9). Para tanto, uma mudança na base de determinação dos fluxos de caixa contratuais é exigida pela Reforma da Taxa de Juros de Referência se, e somente se, ambas as condições forem atendidas:\n(a) a mudança é necessária como consequência direta da reforma da taxa de juros de referência; e\n(b) a nova base para determinar os fluxos de caixa contratuais é economicamente equivalente à base anterior (ou seja, a base imediatamente antes da mudança).\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "5.4.8",
+   "secao": "Redução ao valor recuperável",
+   "texto": "Exemplos de mudanças que dão origem a uma nova base para determinar fluxos de caixa contratuais que são economicamente equivalentes à base anterior (ou seja, a base imediatamente anterior à mudança) são:\n(a) a substituição de um referencial de taxa de juros existente usado para determinar os fluxos de caixa contratuais de um ativo financeiro ou passivo financeiro com uma taxa de referência alternativa - ou a implementação de tal reforma da taxa de juros de referência, alterando o método usado para calcular o referencial da taxa de juros - com a adição de um spread fixo necessário para compensar a diferença de base entre a referência de taxa de juros existente e a referência alternativa taxa;\n(b) mudanças no período de redefinição (reset), datas de redefinição (reset)ou o número de dias entre datas de pagamento de cupom, a fim de implementar a reforma da taxa de juros de referência; e\n(c) a adição de uma cláusula de contingência aos termos contratuais de um ativo financeiro ou passivo financeiro para permitir qualquer mudança descrita em (a) e (b) acima a serem implementadas. 5.4.9.Se forem feitas alterações em um ativo financeiro ou passivo financeiro, além de mudanças na base para determinar os fluxos de caixa contratuais exigidos pela reforma da taxa de juros de referência, a entidade deve primeiro aplicar o expediente prático do item 5.4.7 para as mudanças exigidas pela reforma da taxa de juros de referência. A entidade deve então aplicar os requisitos aplicáveis neste Pronunciamento para quaisquer alterações adicionais às quais o expediente prático não se aplica. Se a mudança adicional não resultar no desreconhecimento do ativo financeiro ou passivo financeiro, a entidade deve aplicar o item 5.4.3 ou item B5.4.6, conforme aplicável, para contabilizar essa alteração adicional. Se a mudança adicional resulta no desreconhecimento do ativo financeiro ou passivo financeiro, a entidade deve aplicar os requisitos de desreconhecimento.\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "6.8.13",
+   "secao": "Redução ao valor recuperável",
+   "texto": "A entidade deve cessar prospectivamente a aplicação dos itens 6.8.7 e 6.8.8, no que ocorrer primeiro entre:\n(a) quando as mudanças exigidas pela Reforma da Taxa de Juros de Referência foremfeitas para o componente de risco não especificado contratualmente aplicando item 6.9.1; ou\n(b) quando a relação de proteção (hedging) em que o componente de risco não contratualmente especificado é designado for descontinuado. 6.9 Exceções temporárias adicionais decorrentes da Reforma da Taxa de Juros de Referência\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "6.9.1",
+   "secao": "Redução ao valor recuperável",
+   "texto": "Como e quando os requisitos dos itens 6.8.4 a 6.8.8 cessarem de se aplicar a uma relação de proteção (ver itens 6.8.9 a 6.8.13), a entidade deve alterar a designação formal dessa relação de proteção, conforme documentado anteriormente para refletir as mudanças exigidas pela reforma da taxa de juros de referência, ou seja, as mudanças são consistentes com os requisitos dos itens 5.4.6 a 5.4.8. Nesse contexto, a designação de proteção deve ser alterada apenas para fazer um ou mais dessas mudanças:\n(a) designando uma taxa de referência alternativa (contratualmente especificada ou não) como um risco coberto;\n(b) alterar a descrição do item protegido, incluindo a descrição da parcela designada dos fluxos de caixa ou valor justo sendo coberto; ou\n(c) alterar a descrição do instrumento de cobertura.\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "6.9.2",
+   "secao": "Redução ao valor recuperável",
+   "texto": "A entidade também deve aplicar o requisito do item 6.9.1(c) se estas três condições forem atendidas:\n(a) a entidade faz uma alteração exigida pela reforma da taxa de juros de referência usando uma abordagem diferente da mudança de base para determinar os fluxos de caixa contratuais do instrumento de hedge (conforme descrito no item 5.4.6);\n(b) o instrumento de proteção original não é desreconhecido; e\n(c) a abordagem escolhida é economicamente equivalente a mudar a base para determinar os fluxos de caixa contratuais da proteção do instrumento original (conforme descrito nos itens 5.4.7 e 5.4.8).\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "6.9.3",
+   "secao": "Redução ao valor recuperável",
+   "texto": "Os requisitos dos itens 6.8.4 a 6.8.8 podem cessar a aplicação em diferentes situações. Portanto, ao aplicar o item 6.9.1, a entidade pode ser requerida a alterar a designação formal de suas relações de proteção em momentos diferentes, ou pode ser necessário alterar a designação formal de uma relação de proteção mais de uma vez. Quando, e somente quando, tal mudança for feita na designação de proteção, a entidade deve aplicar os itens 6.9.7 a 6.9.12 conforme aplicável. A entidade também deve aplicar o item 6.5.8 (para um hedge de valor justo) ou item 6.5.11 (para um hedge de fluxo de caixa) para contabilizar quaisquer mudanças no valor justo do item protegido ou do instrumento de hedge.\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "6.9.4",
+   "secao": "Redução ao valor recuperável",
+   "texto": "A entidade deve alterar uma relação de proteção conforme exigido no item 6.9.1 no final do período da demonstração contábil durante o qual uma mudança exigida pela reforma da taxa de juros de referência é feita para o risco protegido, item coberto ou instrumento de hedge. Para evitar dúvidas, tal alteração na designação formal de uma relação de proteção não constitui nem a descontinuação da relação de proteção nem a designação de uma nova relação de proteção.\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "6.9.5",
+   "secao": "Redução ao valor recuperável",
+   "texto": "Se alterações forem feitas além das alterações exigidas pela reforma da taxa de juros de referência para o ativo financeiro ou passivo financeiro designado em uma relação de proteção (conforme descrito nos itens 5.4.6 a 5.4.8) ou para a designação da relação de proteção (conforme exigido pelo item 6.9.1), a entidade deve primeiro aplicar os requisitos previstos neste Pronunciamento para determinar se essas mudanças adicionais resultam na descontinuação da contabilidade do hedge. Se as mudanças adicionais não resultarem na descontinuação da contabilidade de hedge, a entidade deve alterar a designação formal da relação de proteção conforme especificado no item 6.9.1.\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "6.9.6",
+   "secao": "Redução ao valor recuperável",
+   "texto": "Os itens 6.9.7 a 6.9.13 estabelecem exceções aos requisitos especificados para esses itens apenas. A entidade deve aplicar todos os outros requisitos da contabilidade de hedge deste Pronunciamento, incluindo os critérios de qualificação do item 6.4.1, para relações de hedge que foram diretamente afetadas pela reforma da taxa de juros de referência. Contabilização de relacionamentos de proteção qualificados Hedges de fluxo de caixa\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "6.9.7",
+   "secao": "Redução ao valor recuperável",
+   "texto": "Para efeitos de aplicação do item 6.5.11, no momento em que a entidade altera a descrição de um item coberto conforme exigido no item 6.9.1 (b), o valor acumulado na reserva do hedge de fluxo de caixa será considerado com base na taxa de referência alternativa na qual os fluxos de caixa futuro coberto são determinados.\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "6.9.8",
+   "secao": "Redução ao valor recuperável",
+   "texto": "Para uma relação de proteção descontinuada, quando é alterada a taxa de juros de referência em que os fluxos de caixa futuros cobertos foram baseados conforme exigido por reforma da taxa de juros de referência, para fins de aplicação do item 6.5.12 para determinar se os fluxos de caixa futuros cobertos são esperados para ocorrer, o valor acumulado na reserva de hedge de fluxo de caixa para aquela relação de proteção deve ser atribuída com base na taxa de referência alternativa na qual os fluxos de caixa futuros cobertos serão baseados. Grupos de itens\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "6.9.9",
+   "secao": "Redução ao valor recuperável",
+   "texto": "Quando a entidade aplica o item 6.9.1 a grupos de itens designados como itens protegidos num hedge de valor justo ou hedge de fluxo de caixa, a entidade deve alocar os itens cobertos para subgrupos com base na taxa de referência que está sendo protegida e designe a taxa de referência como o risco protegido para cada subgrupo. Por exemplo, em uma relação de proteção em que um grupo de itens é protegido para mudanças em uma referência de taxa de juros sujeita a reforma da taxa de juros de referência, os fluxos de caixa protegidos ou o valor justo de alguns itens do grupo poderiam ser alterados para fazer referência a uma taxa de referência alternativa antes de outros itens no grupo serem alterados. Neste exemplo, ao aplicar o item 6.9.1, a entidade designa a taxa de referência alternativa como o risco protegido para esse subgrupo relevante de itens cobertos. A entidade continua a designar a taxa de juros de referência existente como o risco protegido para o outro subgrupo de itens cobertos até os fluxos de caixa protegidos ou valor justo desses itens serem alterados para referenciar a taxa de referência alternativa ou os itens expiram e são substituídos por itens cobertos que fazem referência à taxa de referência alternativa.\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "6.9.10",
+   "secao": "Redução ao valor recuperável",
+   "texto": "A entidade deve avaliar separadamente se cada subgrupo atende aos requisitos do item 6.6.1 para ser um item protegido elegível. Caso existam subgrupo deixar de atender aos requisitos do item 6.6.1, a entidade deve descontinuar a contabilidade de hedge prospectivamente para a relação de proteção em seu por inteiro. A entidade também deve aplicar os requisitos dos itens 6.5.8 e 6.5.11 para contabilizar a ineficácia relacionada à relação de proteção em sua totalidade Designação de componentes de risco\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "6.9.11",
+   "secao": "Redução ao valor recuperável",
+   "texto": "Uma taxa de referência alternativa designada como um componente de risco não especificado contratualmente que não é identificável separadamente (ver itens 6.3.7(a) e B6.3.8) na data em que for designada será considerada como tendo cumprido este requisito nessa data, se, e somente se, a entidade razoavelmente espera que a taxa de referência alternativa será identificada separadamente dentro de 24 meses. O período de 24 meses se aplica separadamente a cada taxa de referência alternativa e começa a partir da data em que a entidade designa a taxa de referência alternativa como um componente de risco não especificado contratualmente pela primeira vez (isto é, o período de 24 meses aplica-se taxa por taxa).\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "6.9.12",
+   "secao": "Redução ao valor recuperável",
+   "texto": "Se subsequentemente a entidade razoavelmente espera que a taxa de referência alternativa não será identificável separadamente dentro de 24 meses a partir da data em que entidade o designou como um componente de risco contratualmente não especificado pela primeira vez, a entidade deve cessar a aplicação do requisito do item 6.9.11 a essa taxa de referência alternativa e descontinuar a contabilidade de hedge prospectivamente a partir da data dessa reavaliação para todas as relações de proteção em que a taxa de referência alternativa foi designada como componente de risco não especificado contratualmente.\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "6.9.13",
+   "secao": "Redução ao valor recuperável",
+   "texto": "Além dessas relações de proteção especificadas no item 6.9.1, a entidade deve aplicar os requisitos dos itens 6.9.11 e 6.9.12 para novas relações de proteção em que uma taxa de referência alternativa é designada como um componente de risco não contratualmente especificado (ver itens 6.3.7\n(a) e B6.3.8) quando, devido à reforma da taxa de juros de referência, esse componente de risco não é identificável separadamente na data em que é designada.\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "7.1.11",
+   "secao": "Redução ao valor recuperável",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou os itens 5.6.5, 5.6.7, 5.7.10, 6.5.11, 6.5.12, 6.5.14, 6.5.15, 6.7.2 e B4.1.2A. A entidade aplicará essas alterações quando aplicar o CPC 51.\n... Apêndice B Orientação de aplicação\n... Classificação (Capítulo 4) Classificação de ativo financeiro (Seção 4.1) Modelo de negócio da entidade para gestão de ativo financeiro\n...\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "7.2.43",
+   "secao": "Redução ao valor recuperável",
+   "texto": "A entidade deve aplicar as alterações introduzidas pela Reforma da Taxa de Juros de Referência\n- Fase 2 retrospectivamente de acordo com o CPC 23, exceto conforme especificado nos itens 7.2.44 a 7.2.46.\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "7.2.44",
+   "secao": "Redução ao valor recuperável",
+   "texto": "A entidade deve designar uma nova relação de proteção (por exemplo, como descrito no item 6.9.13) apenas prospectivamente (ou seja, a entidade é proibida designar uma nova relação de contabilidade de hedge em períodos anteriores). No entanto, a entidade deve restabelecer uma relação de cobertura descontinuada se, e somente se, essas condições forem atendidas:\n(a) a entidade havia descontinuado essa relação de proteção exclusivamente devido a mudanças exigidas pela reforma da taxa de juros de referência e não teria sido necessário interromper essa relação de proteção se essas alterações tivessem sido aplicadas naquele momento; e\n(b) no início do período das demonstrações contábeis em que a entidade aplica pela primeira vez essas alterações (data de aplicação inicial dessas alterações), essa relação de proteção descontinuada atende aos critérios de qualificação para contabilidade de hedge (depois de levar em consideração essas alterações).\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
+  },
+  {
+   "numero": "7.2.45",
+   "secao": "Redução ao valor recuperável",
+   "texto": "Se, ao aplicar o item 7.2.44, a entidade restabelece uma relação de proteção descontinuada, a entidade deve consideraras referências nos itens 6.9.11 e 6.9.12 até a data em que a taxa de referência alternativa é designada como componente de risco não especificado contratualmente pela primeira vez, referindo-se à data de aplicação inicial dessas alterações (ou seja, o período de 24 meses para aquela taxa de referência alternativa designada como um componente de risco não identificada especificação não estabelecida contratualmente começa a partir da data de aplicação inicial destes alterações).\n(Incluído pela Revisão CPC 17)",
+   "revisao": "Revisão CPC 17"
   }
  ]
 }

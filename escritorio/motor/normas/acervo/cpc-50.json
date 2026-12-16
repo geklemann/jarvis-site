@@ -8,11 +8,46 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/604_CPC_50.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=127",
   "arquivo": "cpc-50.pdf",
-  "sha256": "9316ce808bed976969fe37c5db89215db286a44cfe20b434a9803c39fb785b25"
+  "sha256": "9316ce808bed976969fe37c5db89215db286a44cfe20b434a9803c39fb785b25",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 21",
+    "aprovacao": "2022-11-04",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/637_Revis%C3%A3o%20Pronunciamentos21.pdf",
+    "sha256": "37272a6487545b4c86596394c2d6e06e787aa7d6ee62dca51e51ebc57c0b59ef",
+    "incluidos": [
+     "C2A",
+     "C28A",
+     "C28B",
+     "C28C",
+     "C28D",
+     "C28E",
+     "C33A"
+    ],
+    "alterados": [],
+    "eliminados": []
+   },
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "C2B"
+    ],
+    "alterados": [
+     "91",
+     "96",
+     "103",
+     "B129"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "17eb2cc6dfee",
+ "versao": "62455117b4c8",
  "itens": [
   {
    "numero": "1",
@@ -532,7 +567,13 @@
   {
    "numero": "91",
    "secao": "Receita ou despesa financeira com seguro (ver itens B128 a B136)",
-   "texto": "Se a entidade transfere o grupo de contratos de seguro ou desreconhece o contrato de seguro, aplicando o item 77: (a) ela deve reclassificar no resultado como ajuste de reclassificação (ver CPC 26 – Apresentação das Demonstrações Contábeis) quaisquer valores remanescentes do grupo (ou contrato) que foram anteriormente reconhecidos no resultado abrangente porque a entidade escolheu a política contábil prevista no item 88(b); (b) ela não deve reclassificar no resultado como ajuste de reclassificação (ver CPC 26) quaisquer valores remanescentes do grupo (ou contrato) que foram anteriormente reconhecidos no resultado abrangente porque a entidade escolheu a política contábil prevista no item 89(b)."
+   "texto": "Se a entidade transfere o grupo de contratos de seguro ou desreconhece o contrato de seguro, aplicando o item 77: (a) ela deve reclassificar no resultado como ajuste de reclassificação (ver CPC 26 – Apresentação das Demonstrações Contábeis) quaisquer valores remanescentes do grupo (ou contrato) que foram anteriormente reconhecidos no resultado abrangente porque a entidade escolheu a política contábil prevista no item 88(b); (b) ela não deve reclassificar no resultado como ajuste de reclassificação (ver CPC 26) quaisquer valores remanescentes do grupo (ou contrato) que foram anteriormente reconhecidos no resultado abrangente porque a entidade escolheu a política contábil prevista no item 89(b).",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Se a entidade transfere o grupo de contratos de seguro ou desreconhece o contrato de seguro, aplicando o item 77:\n(a) ela deve reclassificar no resultado como ajuste de reclassificação (ver CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis ) quaisquer valores remanescentes do grupo (ou contrato) que foram anteriormente reconhecidos no resultado abrangente porque a entidade escolheu a política contábil prevista no item 88(b);\n(b) ela não deve reclassificar no resultado como ajuste de reclassificação (ver CPC 51 ) quaisquer valores remanescentes do grupo (ou contrato) que foram anteriormente reconhecidos no resultado abrangente porque a entidade escolheu a política contábil prevista no item 89(b).\n... Divulgação\n..."
+    }
+   ]
   },
   {
    "numero": "92",
@@ -557,7 +598,13 @@
   {
    "numero": "96",
    "secao": "Divulgação",
-   "texto": "Os itens 29 a 31 do CPC 26 definem os requisitos referentes à materialidade e agregação de informações. São exemplos de bases de agregação que podem ser apropriadas para informações divulgadas sobre contratos de seguro: (a) tipo de contrato (por exemplo, principais linhas de produtos); (b) área geográfica (por exemplo, país ou região); ou (c) segmento reportável, conforme definido no CPC 22 – Informações por Segmento."
+   "texto": "Os itens 29 a 31 do CPC 26 definem os requisitos referentes à materialidade e agregação de informações. São exemplos de bases de agregação que podem ser apropriadas para informações divulgadas sobre contratos de seguro: (a) tipo de contrato (por exemplo, principais linhas de produtos); (b) área geográfica (por exemplo, país ou região); ou (c) segmento reportável, conforme definido no CPC 22 – Informações por Segmento.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Os itens 41 a 43 do CPC 51 definem os requisitos referentes à agregação e desagregação de informações. São exemplos de características que podem ser apropriadas como uma base para desagregar informações divulgadas sobre contratos de seguro:\n(a) tipo de contrato (por exemplo, importantes linhas de produtos);\n(b) área geográfica (por exemplo, país ou região); ou\n(c) segmento reportável, conforme definido no CPC 22 – Informações por Segmento. Explicação de valores reconhecidos\n..."
+    }
+   ]
   },
   {
    "numero": "97",
@@ -592,7 +639,13 @@
   {
    "numero": "103",
    "secao": "Explicação de valores reconhecidos",
-   "texto": "A entidade deve divulgar, separadamente, nas conciliações requeridas no item 100 cada um dos seguintes valores referentes a seguro, se aplicável: (a) receita de seguro; (b) despesas de seguro, indicando separadamente: (i) sinistros ocorridos (excluindo componentes de investimento) e outras despesas de seguro incorridas; (ii) amortização de fluxos de caixa de aquisições de seguro; (iii) mudanças que se referem à cobertura de seguro passada, ou seja, mudanças em fluxos de caixa de cumprimento referentes ao passivo para sinistros ocorridos; e (iv) mudanças que se referem à cobertura de seguro futura, ou seja, perdas em grupos onerosos de contratos e reversões dessas perdas; (c) componentes de investimento excluídos das receitas de seguro e das despesas de seguro (combinados com reembolsos de prêmios, a menos que os reembolsos de prêmios sejam apresentados como parte dos fluxos de caixa no período descrito no item 105(a)(i))."
+   "texto": "A entidade deve divulgar, separadamente, nas conciliações requeridas no item 100 cada um dos seguintes valores referentes a seguro, se aplicável: (a) receita de seguro; (b) despesas de seguro, indicando separadamente: (i) sinistros ocorridos (excluindo componentes de investimento) e outras despesas de seguro incorridas; (ii) amortização de fluxos de caixa de aquisições de seguro; (iii) mudanças que se referem à cobertura de seguro passada, ou seja, mudanças em fluxos de caixa de cumprimento referentes ao passivo para sinistros ocorridos; e (iv) mudanças que se referem à cobertura de seguro futura, ou seja, perdas em grupos onerosos de contratos e reversões dessas perdas; (c) componentes de investimento excluídos das receitas de seguro e das despesas de seguro (combinados com reembolsos de prêmios, a menos que os reembolsos de prêmios sejam apresentados como parte dos fluxos de caixa no período descrito no item 105(a)(i)).",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A entidade deve divulgar, separadamente, nas conciliações requeridas no item 100 cada um dos seguintes valores referentes a seguro, se aplicável:\n...\n(c) componentes de investimento excluídos das receitas de seguro e das despesas de seguro (combinados com reembolsos de prêmios, a menos que os reembolsos de prêmios sejam divulgados como parte dos fluxos de caixa no período descrito no item 105(a)(i)).\n... Apêndice B Orientação de aplicação\n... Receita ou despesa financeira com seguro (itens 87 a 92)\n..."
+    }
+   ]
   },
   {
    "numero": "104",
@@ -1497,7 +1550,13 @@
   {
    "numero": "B129",
    "secao": "Receita ou despesa financeira com seguro (itens 87 a 92)",
-   "texto": "Os itens 88 e 89 exigem que a entidade faça a escolha da política contábil quanto a se deve desagregar receitas ou despesas financeiras de seguro para o período entre o resultado e o resultado abrangente. A entidade deve aplicar sua escolha de política contábil a carteiras de contratos de seguro. Ao avaliar a política contábil apropriada para a carteira de contratos de seguro, aplicando o item 13 do CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro, a entidade deve considerar para cada carteira os ativos que a entidade mantém e como contabiliza esses ativos."
+   "texto": "Os itens 88 e 89 exigem que a entidade faça a escolha da política contábil quanto a se deve desagregar receitas ou despesas financeiras de seguro para o período entre o resultado e o resultado abrangente. A entidade deve aplicar sua escolha de política contábil a carteiras de contratos de seguro. Ao avaliar a política contábil apropriada para a carteira de contratos de seguro, aplicando o item 13 do CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro, a entidade deve considerar para cada carteira os ativos que a entidade mantém e como contabiliza esses ativos.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Os itens 88 e 89 exigem que a entidade faça a escolha da política contábil quanto a se deve desagregar receitas ou despesas financeiras de seguro para o período entre o resultado e o resultado abrangente. A entidade deve aplicar sua escolha de política contábil a carteiras de contratos de seguro. Ao avaliar a política contábil apropriada para a carteira de contratos de seguro, aplicando o item 13 do CPC 23 – Base de Preparação das Demonstrações Contábeis , a entidade deve considerar para cada carteira os ativos que a entidade mantém e como contabiliza esses ativos.\n... Apêndice C Data de vigência e transição Data de vigência\n..."
+    }
+   ]
   },
   {
    "numero": "B130",
@@ -1548,6 +1607,18 @@
    "numero": "C2",
    "secao": "Data de vigência",
    "texto": "Para as finalidades dos requisitos de transição dos itens C1 e C3 a C33: (a) a data da aplicação inicial é o início do período de relatório anual em que a entidade deve aplicar este pronunciamento pela primeira vez; e (b) a data de transição é o início do período de relatório anual imediatamente precedente à data de aplicação inicial."
+  },
+  {
+   "numero": "C2A",
+   "secao": "Data de vigência",
+   "texto": "Aplicação Inicial do CPC 50 e do CPC 48, incluída na Revisão de Pronunciamentos nº 21, aprovada pelo CPC em 4 de novembro de 2022, acrescentou os itens de C28A a C28E e\n(Incluído pela Revisão CPC 21)",
+   "revisao": "Revisão CPC 21"
+  },
+  {
+   "numero": "C2B",
+   "secao": "Data de vigência",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou os itens 91, 96, 103 e B129. A entidade aplicará essas alterações quando aplicar o CPC 51. Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro” no item C3(a). O novo texto está sublinhado. * Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   },
   {
    "numero": "C3",
@@ -1765,6 +1836,36 @@
    "texto": "A entidade não precisa divulgar informações não publicadas anteriormente sobre desenvolvimento de sinistros que ocorreram há mais de cinco anos antes do final do período de relatório anual em que a entidade aplica pela primeira vez este pronunciamento. Contudo, se a entidade não divulgar essas informações, ela deve divulgar esse fato."
   },
   {
+   "numero": "C28A",
+   "secao": "Informações comparativas",
+   "texto": "A entidade que aplica pela primeira vez o CPC 50 e o CPC 48 ao mesmo tempo está autorizada a aplicar os itens de C28B a C28E (sobreposição de classificação) com a finalidade de apresentar informações comparativas sobre um ativo financeiro se as informações comparativas para esse ativo financeiro não tiverem sido reapresentadas para o CPC 48. As informações comparativas para um ativo financeiro não serão reapresentadas para o CPC 48 se a entidade decidir não reapresentar períodos anteriores (ver item 7.2.15 do CPC 48), ou a entidade reapresentar períodos anteriores, mas o ativo financeiro tiver sido desreconhecido durante esses períodos anteriores (ver item 7.2.1 do CPC 48).\n(Incluído pela Revisão CPC 21)",
+   "revisao": "Revisão CPC 21"
+  },
+  {
+   "numero": "C28B",
+   "secao": "Informações comparativas",
+   "texto": "A entidade que aplica a sobreposição de classificação a um ativo financeiro apresentará informações comparativas como se os requisitos de classificação e mensuração do CPC 48 tivessem sido aplicados a esse ativo financeiro. A entidade usará informações razoáveis e sustentáveis disponíveis na data de transição (ver item C2(b)) para determinar como a entidade espera que o ativo financeiro seja classificado e mensurado na aplicação inicial do CPC 48 (por exemplo, uma entidade pode usar avaliações preliminares realizadas para se preparar para a aplicação inicial do CPC 48).\n(Incluído pela Revisão CPC 21)",
+   "revisao": "Revisão CPC 21"
+  },
+  {
+   "numero": "C28C",
+   "secao": "Informações comparativas",
+   "texto": "Ao aplicar a sobreposição de classificação a um ativo financeiro, uma entidade não é obrigada a aplicar os requisitos de redução ao valor recuperável da Seção 5.5 do CPC 48. Se, com base na classificação determinada aplicando o item C28B, o ativo financeiro estiver sujeito aos requisitos de redução ao valor recuperável da Seção 5.5 do CPC 48, mas a entidade não aplicar esses requisitos ao aplicar a sobreposição de classificação, a entidade continuará a apresentar qualquer valor reconhecido em relação à redução ao valor recuperável no período anterior de acordo com o CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração. Caso contrário, quaisquer desses valores serão revertidos.\n(Incluído pela Revisão CPC 21)",
+   "revisao": "Revisão CPC 21"
+  },
+  {
+   "numero": "C28D",
+   "secao": "Informações comparativas",
+   "texto": "Qualquer diferença entre o valor contábil anterior de um ativo financeiro e o valor contábil na data de transição que resulte da aplicação dos itens de C28B a C28C será reconhecida no saldo de abertura de lucros acumulados (ou outro componente do patrimônio, conforme apropriado) na data de transição.\n(Incluído pela Revisão CPC 21)",
+   "revisao": "Revisão CPC 21"
+  },
+  {
+   "numero": "C28E",
+   "secao": "Informações comparativas",
+   "texto": "Uma entidade que aplique os itens de C28B a C28D deve:\n(a) divulgar informações qualitativas que permitam aos usuários das demonstrações contábeis compreender:\n(i) até que ponto a sobreposição de classificação foi aplicada (por exemplo, se foi aplicada a todos os ativos financeiros desreconhecidos no período comparativo);\n(ii) se, e em que medida, os requisitos de redução ao valor recuperável da Seção 5.5 do CPC 48 foram aplicados (ver item C28C);\n(b) aplicar esses itens apenas a informações comparativas para períodos de relatório entre a data de transição para o CPC 50 e a data de aplicação inicial do CPC 50 (ver itens C2 e C25); e\n(c) na data de aplicação inicial do CPC 48, aplicar os requisitos de transição do CPC 48 (ver Seção 7.2 do CPC 48). C33A Para um ativo financeiro desreconhecido entre a data de transição e a data de aplicação inicial do CPC 50, uma entidade pode aplicar os itens de C28B a C28E (sobreposição de classificação) com a finalidade de apresentar informações comparativas como se o item C29 tivesse sido aplicado a esse ativo. Essa entidade deve adaptar os requisitos dos itens de C28B a C28E de modo que a sobreposição de classificação seja baseada em como a entidade espera que o ativo financeiro seja designado aplicando o item C29 na data de aplicação inicial do CPC 50.\n(Incluído pela Revisão CPC 21)",
+   "revisao": "Revisão CPC 21"
+  },
+  {
    "numero": "C29",
    "secao": "Redesignação de ativos financeiros",
    "texto": "Na data de aplicação inicial deste pronunciamento, a entidade que tenha aplicado o CPC 48 a períodos de relatórios anuais antes da aplicação inicial deste pronunciamento: (a) pode reavaliar se o ativo financeiro elegível atende à condição do item 4.1.2(a) ou do item 4.1.2A(a) do CPC 48. O ativo financeiro é elegível somente se o ativo financeiro não for mantido em relação à atividade que não esteja associada a contratos dentro do alcance deste pronunciamento. Exemplos de ativos financeiros que não seriam elegíveis para reavaliação são ativos financeiros mantidos em relação a atividades bancárias ou ativos financeiros mantidos em fundos referentes a contratos de investimento que estão fora do alcance deste pronunciamento; (b) deve revogar sua designação anterior de ativo financeiro como mensurado ao valor justo por meio do resultado se a condição do item 4.1.5 do CPC 48 não for mais atendida devido à aplicação deste pronunciamento; (c) pode designar o ativo financeiro como mensurado ao valor justo por meio do resultado se a condição do item 4.1.5 do CPC 48 for atendida; (d) pode designar o investimento em instrumento patrimonial como ao valor justo por meio do resultado abrangente, aplicando o item 5.7.5 do CPC 48; (e) pode revogar sua designação anterior de investimento em instrumento patrimonial como ao valor justo por meio do resultado abrangente, aplicando o item 5.7.5 do CPC 48."
@@ -1788,6 +1889,12 @@
    "numero": "C33",
    "secao": "Redesignação de ativos financeiros",
    "texto": "Quando a entidade aplica o item C29, a entidade deve divulgar nesse período de relatório anual informações qualitativas que permitiriam aos usuários das demonstrações contábeis compreenderem: (a) como aplicou o item C29 a ativos financeiros cuja classificação mudou ao aplicar inicialmente este pronunciamento; (b) as razões para qualquer designação ou designação revertida de ativos financeiros como mensurados ao valor justo por meio do resultado, aplicando o item 4.1.5 do CPC 48; e (c) por que a entidade chegou a quaisquer conclusões diferentes na nova avaliação, aplicando os itens 4.1.2(a) ou 4.1.2A(a) do CPC 48."
+  },
+  {
+   "numero": "C33A",
+   "secao": "Redesignação de ativos financeiros",
+   "texto": "A entidade que decide aplicar os itens de C28A a C28E e C33A os aplicará na aplicação inicial do CPC 50. Transição\n(...) Informação comparativa\n(...) Entidades que aplicam o CPC 50 e o CPC 48 pela primeira vez ao mesmo tempo\n(Incluído pela Revisão CPC 21)",
+   "revisao": "Revisão CPC 21"
   },
   {
    "numero": "C34",

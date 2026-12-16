@@ -8,11 +8,26 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/159_CPC_05_R1_rev%2006_ComAVISO.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=36",
   "arquivo": "cpc-05.pdf",
-  "sha256": "43f141c460b1ff4e183d40eac0d078b29df6a643d1ba41964be4722cb9c562e1"
+  "sha256": "43f141c460b1ff4e183d40eac0d078b29df6a643d1ba41964be4722cb9c562e1",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "28D"
+    ],
+    "alterados": [
+     "20"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "0401c878517e",
+ "versao": "33e43b7a7e20",
  "itens": [
   {
    "numero": "1",
@@ -140,7 +155,13 @@
   {
    "numero": "20",
    "secao": "Todas as entidades",
-   "texto": "A classificação de montantes a pagar e a receber de partes relacionadas em diferentes categorias conforme requerido no item 19 é uma extensão dos requerimentos de divulgação do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, para informações a serem prestadas no balanço patrimonial ou nas notas explicativas que o acompanham. As categorias de partes relacionadas são ampliadas para proporcionar uma análise mais abrangente dos saldos entre partes relacionadas, aplicando-a a transações com essas partes."
+   "texto": "A classificação de montantes a pagar e a receber de partes relacionadas em diferentes categorias conforme requerido no item 19 é uma extensão dos requerimentos de divulgação do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, para informações a serem prestadas no balanço patrimonial ou nas notas explicativas que o acompanham. As categorias de partes relacionadas são ampliadas para proporcionar uma análise mais abrangente dos saldos entre partes relacionadas, aplicando-a a transações com essas partes.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A classificação de montantes a pagar e a receber de partes relacionadas em diferentes categorias conforme requerido no item 19 é uma extensão dos requerimentos de divulgação do Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis , para informações a serem apresentadas no balanço patrimonial ou divulgadas nas notas explicativas que o acompanham. As categorias de partes relacionadas são ampliadas para proporcionar uma análise mais abrangente dos saldos entre partes relacionadas, aplicando-a a transações com essas partes.\n... Disposições transitórias\n..."
+    }
+   ]
   },
   {
    "numero": "21",
@@ -181,6 +202,12 @@
    "numero": "27",
    "secao": "Entidades relacionadas com o Estado",
    "texto": "Ao recorrer ao julgamento para determinar o nível de detalhe a ser divulgado de acordo com as exigências do item 26(b), a administração da entidade que reporta a informação deve considerar o quão próximo é o relacionamento com a parte relacionada, e outros fatores relevantes para o estabelecimento do nível de significância da transação, ao avaliar se a transação é: (a) significativa em termos de magnitude; (b) realizada fora das condições de mercado; (c) foge das operações normais do dia-a-dia dos negócios, como a compra e venda de negócios; (d) divulgada para autoridades de supervisão ou regulação; (e) reportada a administradores seniores; (f) sujeita à aprovação dos acionistas.\nDisposições transitórias\n28 e 29. (Eliminados)"
+  },
+  {
+   "numero": "28D",
+   "secao": "Entidades relacionadas com o Estado",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou o item 20. A entidade aplicará essas alterações quando aplicar o CPC 51.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   },
   {
    "numero": "30",

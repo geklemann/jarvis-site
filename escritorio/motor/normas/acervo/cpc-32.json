@@ -8,11 +8,51 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/340_CPC_32_rev%2024.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=63",
   "arquivo": "cpc-32.pdf",
-  "sha256": "35d38f77f5f1be468939f3d02d3599c44dbfd8d9d22bcb39d0b2243ca8f8910c"
+  "sha256": "35d38f77f5f1be468939f3d02d3599c44dbfd8d9d22bcb39d0b2243ca8f8910c",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 24",
+    "aprovacao": "2023-12-01",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/627_RevisaoPronunciamentos24_final.pdf",
+    "sha256": "0f6f01e9c0c10658d6a7f0ca6aafec4a7d8989333a9c570f7e6798200f09bc79",
+    "incluidos": [
+     "4A"
+    ],
+    "alterados": [],
+    "eliminados": []
+   },
+   {
+    "revisao": "Revisão CPC 26",
+    "aprovacao": "2024-04-05",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/642_Revisao26_CPC.pdf",
+    "sha256": "73f84a6c0f9dc37740f306da2987f02b7192a943d0377cca1a37e45afcf665d2",
+    "incluidos": [],
+    "alterados": [
+     "8"
+    ],
+    "eliminados": []
+   },
+   {
+    "revisao": "Revisão CPC 28",
+    "aprovacao": "2025-10-10",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/669_Revisao_Pronunciamentos_28.pdf",
+    "sha256": "969f9e25648e17824a935aa02abcfd0bb78403313c3b3c70bdc52b85da703a9d",
+    "incluidos": [
+     "98N"
+    ],
+    "alterados": [
+     "62A",
+     "77",
+     "78",
+     "81"
+    ],
+    "eliminados": []
+   }
+  ]
  },
- "importadoEm": "2026-11-04",
+ "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "a9b3c3ccb8c6",
+ "versao": "5b9029bea5e2",
  "itens": [
   {
    "numero": "1",
@@ -42,7 +82,13 @@
   {
    "numero": "8",
    "secao": null,
-   "texto": "A base fiscal de um passivo é o seu valor contábil, menos qualquer valor que será dedutível para fins fiscais relacionado àquele passivo em períodos futuros. No caso da receita que é recebida antecipadamente, a base fiscal do passivo resultante é o seu valor contábil, menos qualquer valor da receita que não será tributável em períodos futuros."
+   "texto": "A base fiscal de um passivo é o seu valor contábil, menos qualquer valor que será dedutível para fins fiscais relacionado àquele passivo em períodos futuros. No caso da receita que é recebida antecipadamente, a base fiscal do passivo resultante é o seu valor contábil, menos qualquer valor da receita que não será tributável em períodos futuros.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 26",
+     "texto": null
+    }
+   ]
   },
   {
    "numero": "1#2",
@@ -463,7 +509,13 @@
   {
    "numero": "62A",
    "secao": "Itens reconhecidos fora da demonstração do resultado",
-   "texto": "Os Pronunciamentos, Interpretações e Orientações do Comitê de Pronunciamentos Contábeis exigem ou permitem que itens específicos sejam creditados ou debitados diretamente no patrimônio líquido. Exemplos desses itens são: (a) ajuste no balanço de abertura de lucros retidos resultantes tanto de mudança na política contábil que é aplicada retrospectivamente ou da correção de erro (ver o Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro); e (b) valores advindos de reconhecimento inicial do componente de patrimônio de instrumento financeiro híbrido (ver item 23)."
+   "texto": "Os Pronunciamentos, Interpretações e Orientações do Comitê de Pronunciamentos Contábeis exigem ou permitem que itens específicos sejam creditados ou debitados diretamente no patrimônio líquido. Exemplos desses itens são: (a) ajuste no balanço de abertura de lucros retidos resultantes tanto de mudança na política contábil que é aplicada retrospectivamente ou da correção de erro (ver o Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro); e (b) valores advindos de reconhecimento inicial do componente de patrimônio de instrumento financeiro híbrido (ver item 23).",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "Os Pronunciamentos, Interpretações e Orientações do Comitê de Pronunciamentos Contábeis exigem ou permitem que itens específicos sejam creditados ou debitados diretamente no patrimônio líquido. Exemplos desses itens são:\n(a) ajuste no balanço de abertura de lucros retidos resultantes tanto de mudança na política contábil que é aplicada retrospectivamente ou da correção de erro (ver o Pronunciamento Técnico CPC 23 – Base de Preparação das Demonstrações Contábeis ); e\n(b) valores advindos de reconhecimento inicial do componente de patrimônio de instrumento financeiro híbrido (ver item 23).\n... Apresentação\n... Despesa Tributária Despesa (receita) tributária relacionada a itens reconhecidos no resultado"
+    }
+   ]
   },
   {
    "numero": "63",
@@ -564,7 +616,13 @@
   {
    "numero": "77",
    "secao": "Compensação de saldos",
-   "texto": "A despesa (receita) tributária relacionada a resultado de atividades ordinárias (operacionais) deve ser apresentada na demonstração do resultado."
+   "texto": "A despesa (receita) tributária relacionada a resultado de atividades ordinárias (operacionais) deve ser apresentada na demonstração do resultado.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "A despesa (receita) tributária relacionada a itens reconhecidos em resultado de operações em continuidade deve ser apresentada na categoria de tributos sobre o lucro na demonstração do resultado.\n... Diferenças de câmbio sobre ativos e passivos denominados em moeda estrangeira e passivos decorrentes de tributos sobre o lucro Se as diferenças de câmbio sobre ativos e passivos denominados em moeda estrangeira decorrentes de tributos sobre o lucro forem reconhecidas n o resultado de acordo com o CPC 02, tais diferenças devem ser classificadas aplicando os requisitos do item 67 do CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis . Divulgação\n..."
+    }
+   ]
   },
   {
    "numero": "77A",
@@ -574,7 +632,13 @@
   {
    "numero": "78",
    "secao": "Diferença de câmbio sobre ativo ou passivo diferido no exterior",
-   "texto": "O Pronunciamento Técnico CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis exige que determinadas diferenças de câmbio sejam reconhecidas como receita ou despesa, mas não especifica onde tais diferenças devem ser apresentadas na demonstração do resultado abrangente. Consequentemente, onde as diferenças de câmbio sobre ativos ou passivos de tributo estrangeiro diferidos forem reconhecidas na demonstração do resultado abrangente, tais diferenças podem também ser classificadas como despesa (receita) de tributo diferido, se aquela apresentação for considerada como sendo a mais útil para os usuários das demonstrações contábeis."
+   "texto": "O Pronunciamento Técnico CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis exige que determinadas diferenças de câmbio sejam reconhecidas como receita ou despesa, mas não especifica onde tais diferenças devem ser apresentadas na demonstração do resultado abrangente. Consequentemente, onde as diferenças de câmbio sobre ativos ou passivos de tributo estrangeiro diferidos forem reconhecidas na demonstração do resultado abrangente, tais diferenças podem também ser classificadas como despesa (receita) de tributo diferido, se aquela apresentação for considerada como sendo a mais útil para os usuários das demonstrações contábeis.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": null
+    }
+   ]
   },
   {
    "numero": "79",
@@ -589,7 +653,13 @@
   {
    "numero": "81",
    "secao": "Divulgação",
-   "texto": "O que está descrito a seguir também deve ser divulgado separadamente: (a) tributos diferido e corrente somados relacionados com os itens que são debitados ou creditados diretamente no patrimônio líquido (ver item 62A); (ab) valor do tributo sobre o lucro relacionado a cada componente de outros resultados abrangentes (ver o item 62 e o Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis); (b) (eliminada); (c) explicação do relacionamento entre a despesa (receita) tributária e o lucro contábil em uma ou em ambas as seguintes formas: (i) conciliação numérica entre despesa (receita) tributária e o produto do lucro contábil multiplicado pelas alíquotas aplicáveis de tributos, evidenciando também as bases sobre as quais as alíquotas aplicáveis de tributos estão sendo computadas; ou (ii) conciliação numérica entre a alíquota média efetiva de tributo e a alíquota aplicável, divulgando também a base sobre a qual a alíquota aplicável de tributo é computada; (d) explicação das alterações nas alíquotas aplicáveis de tributos comparadas com o período contábil anterior; (e) valor (e a data de expiração, se houver) das diferenças temporárias dedutíveis, prejuízos fiscais não utilizados, e créditos fiscais não utilizados para os quais nenhum ativo fiscal diferido está sendo reconhecido no balanço patrimonial; (f) valor total das diferenças temporárias associadas com investimento em controladas, filiais e coligadas e participações em empreendimentos sob controle conjunto (joint ventures), em relação às quais os passivos fiscais diferidos não foram reconhecidos (ver item 39); (g) com relação a cada tipo de diferença temporária e a cada tipo de prejuízos fiscais não utilizados e créditos fiscais não utilizados: (i) valor dos ativos e passivos fiscais diferidos reconhecidos no balanço patrimonial para cada período apresentado; (ii) valor da receita ou despesa fiscal diferida reconhecida no resultado, se esta não é evidente a partir das alterações nos valores reconhecidos no balanço; (h) com relação a operações descontinuadas, a despesa tributária relacionada a: (i) ganho ou perda com a descontinuidade; e (ii) resultado das atividades ordinárias (operacionais) da operação descontinuada para o período, juntamente com os valores correspondentes a cada período anterior apresentado;\n(i) valor dos efeitos tributários de dividendos aos sócios da entidade que foram propostos ou declarados antes das demonstrações contábeis terem sido autorizadas para emissão, mas não estão reconhecidos como passivo nas demonstrações contábeis; (j) se a combinação de negócios na qual a entidade é a adquirente causa alteração no valor reconhecido do seu ativo fiscal diferido pré-aquisição (ver item 67), o valor daquela alteração; e (k) se os benefícios do tributo diferido adquiridos em combinação de negócios não são reconhecidos na data da aquisição, mas são reconhecidos após a data da aquisição (ver o item 68), uma descrição do evento ou alteração nas circunstâncias que causaram o reconhecimento dos benefícios do tributo diferido."
+   "texto": "O que está descrito a seguir também deve ser divulgado separadamente: (a) tributos diferido e corrente somados relacionados com os itens que são debitados ou creditados diretamente no patrimônio líquido (ver item 62A); (ab) valor do tributo sobre o lucro relacionado a cada componente de outros resultados abrangentes (ver o item 62 e o Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis); (b) (eliminada); (c) explicação do relacionamento entre a despesa (receita) tributária e o lucro contábil em uma ou em ambas as seguintes formas: (i) conciliação numérica entre despesa (receita) tributária e o produto do lucro contábil multiplicado pelas alíquotas aplicáveis de tributos, evidenciando também as bases sobre as quais as alíquotas aplicáveis de tributos estão sendo computadas; ou (ii) conciliação numérica entre a alíquota média efetiva de tributo e a alíquota aplicável, divulgando também a base sobre a qual a alíquota aplicável de tributo é computada; (d) explicação das alterações nas alíquotas aplicáveis de tributos comparadas com o período contábil anterior; (e) valor (e a data de expiração, se houver) das diferenças temporárias dedutíveis, prejuízos fiscais não utilizados, e créditos fiscais não utilizados para os quais nenhum ativo fiscal diferido está sendo reconhecido no balanço patrimonial; (f) valor total das diferenças temporárias associadas com investimento em controladas, filiais e coligadas e participações em empreendimentos sob controle conjunto (joint ventures), em relação às quais os passivos fiscais diferidos não foram reconhecidos (ver item 39); (g) com relação a cada tipo de diferença temporária e a cada tipo de prejuízos fiscais não utilizados e créditos fiscais não utilizados: (i) valor dos ativos e passivos fiscais diferidos reconhecidos no balanço patrimonial para cada período apresentado; (ii) valor da receita ou despesa fiscal diferida reconhecida no resultado, se esta não é evidente a partir das alterações nos valores reconhecidos no balanço; (h) com relação a operações descontinuadas, a despesa tributária relacionada a: (i) ganho ou perda com a descontinuidade; e (ii) resultado das atividades ordinárias (operacionais) da operação descontinuada para o período, juntamente com os valores correspondentes a cada período anterior apresentado;\n(i) valor dos efeitos tributários de dividendos aos sócios da entidade que foram propostos ou declarados antes das demonstrações contábeis terem sido autorizadas para emissão, mas não estão reconhecidos como passivo nas demonstrações contábeis; (j) se a combinação de negócios na qual a entidade é a adquirente causa alteração no valor reconhecido do seu ativo fiscal diferido pré-aquisição (ver item 67), o valor daquela alteração; e (k) se os benefícios do tributo diferido adquiridos em combinação de negócios não são reconhecidos na data da aquisição, mas são reconhecidos após a data da aquisição (ver o item 68), uma descrição do evento ou alteração nas circunstâncias que causaram o reconhecimento dos benefícios do tributo diferido.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 28",
+     "texto": "O que está descrito a seguir também deve ser divulgado separadamente:\n...\n(ab) valor do tributo sobre o lucro relacionado a cada componente de outros resultados abrangentes (ver o item 62 e o item 93 do CPC 51\n...\n(h) com relação a operações descontinuadas, a despesa tributária relacionada a:\n(i) ganho ou perda com a descontinuidade; e\n(ii) resultado da operação descontinuada para o período, juntamente com os valores correspondentes a cada período anterior apresentado;\n... Data de vigência\n..."
+    }
+   ]
   },
   {
    "numero": "82",
@@ -644,7 +714,27 @@
   {
    "numero": "88",
    "secao": "Divulgação",
-   "texto": "A entidade deve divulgar quaisquer passivos contingentes e ativos contingentes relacionados a tributo de acordo com o Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes. Os passivos e os ativos contingentes podem surgir, por exemplo, de disputas não resolvidas com autoridades tributárias. Similarmente, quando as alterações nas alíquotas e leis fiscais são aprovadas ou anunciadas após período que está sendo reportado, a entidade divulga quaisquer efeitos significativos daquelas alterações em seus ativos e passivos fiscais correntes e diferidos (ver o Pronunciamento Técnico CPC 24 – Evento Subsequente). Reforma Tributária Internacional – Regras Modelo do Pilar Dois (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)\n88A A entidade deverá divulgar que aplicou a exceção de reconhecimento e divulgação de informações sobre ativos e passivos fiscais diferidos relacionados aos tributos sobre o lucro do Pilar Dois (ver item 4A). (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)\n88B A entidade deverá divulgar separadamente sua despesa (receita) de imposto corrente relacionada aos tributos sobre o lucro do Pilar Dois. (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)\n88C Nos períodos em que a legislação do Pilar Dois for promulgada ou substancialmente promulgada, mas ainda não estiver em vigor, a entidade deverá divulgar informações conhecidas ou razoavelmente estimáveis que ajudem os usuários das demonstrações financeiras a entender a exposição da entidade aos tributos sobre o lucro do Pilar Dois decorrentes dessa legislação. (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)\n88D Para atender ao objetivo de divulgação estabelecido no item 88C, a entidade deverá divulgar informações qualitativas e quantitativas sobre sua exposição aos tributos sobre o lucro do Pilar Dois no final do período de reporte. Essas informações não precisam refletir todos os requisitos específicos da legislação do Pilar Dois e podem ser fornecidas na forma de uma faixa indicativa. Na medida em que as informações não forem conhecidas ou razoavelmente estimáveis, a entidade deverá, em vez disso, divulgar uma declaração nesse sentido e informações sobre o progresso da entidade na avaliação de sua exposição. (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)\nExemplos que ilustram os itens 88C e 88D (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)\nExemplos de informações que a entidade pode divulgar para atender ao objetivo e aos requisitos dos itens 88C e 88D incluem:\n(a) informações qualitativas, como informações sobre como a entidade é afetada pela legislação do Pilar Dois e as principais jurisdições em que exposições aos tributos sobre o lucro do Pilar Dois podem existir; e (b) informações quantitativas, como: (i) uma indicação da proporção dos lucros de da entidade que poderiam estar sujeitos aos tributos sobre o lucro do Pilar Dois e a alíquota média efetiva aplicável a esses lucros; ou (ii) uma indicação de como a alíquota média efetiva da entidade teria sido alterada se a legislação do Pilar Dois estivesse em vigor.\n89 a 93. (Eliminados)."
+   "texto": "A entidade deve divulgar quaisquer passivos contingentes e ativos contingentes relacionados a tributo de acordo com o Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes. Os passivos e os ativos contingentes podem surgir, por exemplo, de disputas não resolvidas com autoridades tributárias. Similarmente, quando as alterações nas alíquotas e leis fiscais são aprovadas ou anunciadas após período que está sendo reportado, a entidade divulga quaisquer efeitos significativos daquelas alterações em seus ativos e passivos fiscais correntes e diferidos (ver o Pronunciamento Técnico CPC 24 – Evento Subsequente). Reforma Tributária Internacional – Regras Modelo do Pilar Dois (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)"
+  },
+  {
+   "numero": "88A",
+   "secao": "Divulgação",
+   "texto": "A entidade deverá divulgar que aplicou a exceção de reconhecimento e divulgação de informações sobre ativos e passivos fiscais diferidos relacionados aos tributos sobre o lucro do Pilar Dois (ver item 4A). (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)"
+  },
+  {
+   "numero": "88B",
+   "secao": "Divulgação",
+   "texto": "A entidade deverá divulgar separadamente sua despesa (receita) de imposto corrente relacionada aos tributos sobre o lucro do Pilar Dois. (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)"
+  },
+  {
+   "numero": "88C",
+   "secao": "Divulgação",
+   "texto": "Nos períodos em que a legislação do Pilar Dois for promulgada ou substancialmente promulgada, mas ainda não estiver em vigor, a entidade deverá divulgar informações conhecidas ou razoavelmente estimáveis que ajudem os usuários das demonstrações financeiras a entender a exposição da entidade aos tributos sobre o lucro do Pilar Dois decorrentes dessa legislação. (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)"
+  },
+  {
+   "numero": "88D",
+   "secao": "Divulgação",
+   "texto": "Para atender ao objetivo de divulgação estabelecido no item 88C, a entidade deverá divulgar informações qualitativas e quantitativas sobre sua exposição aos tributos sobre o lucro do Pilar Dois no final do período de reporte. Essas informações não precisam refletir todos os requisitos específicos da legislação do Pilar Dois e podem ser fornecidas na forma de uma faixa indicativa. Na medida em que as informações não forem conhecidas ou razoavelmente estimáveis, a entidade deverá, em vez disso, divulgar uma declaração nesse sentido e informações sobre o progresso da entidade na avaliação de sua exposição. (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)\nExemplos que ilustram os itens 88C e 88D (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)\nExemplos de informações que a entidade pode divulgar para atender ao objetivo e aos requisitos dos itens 88C e 88D incluem:\n(a) informações qualitativas, como informações sobre como a entidade é afetada pela legislação do Pilar Dois e as principais jurisdições em que exposições aos tributos sobre o lucro do Pilar Dois podem existir; e (b) informações quantitativas, como: (i) uma indicação da proporção dos lucros de da entidade que poderiam estar sujeitos aos tributos sobre o lucro do Pilar Dois e a alíquota média efetiva aplicável a esses lucros; ou (ii) uma indicação de como a alíquota média efetiva da entidade teria sido alterada se a legislação do Pilar Dois estivesse em vigor.\n89 a 93. (Eliminados)."
   },
   {
    "numero": "94",
@@ -669,7 +759,12 @@
   {
    "numero": "98L",
    "secao": "Divulgação",
-   "texto": "A entidade que aplique imposto diferido relacionado a ativos e passivos decorrentes de uma única transação também deve, no início do período comparativo mais antigo apresentado: (Incluído pela Revisão de Pronunciamentos Técnicos n.º 20) (a) reconhecer um ativo fiscal diferido - na medida em que seja provável que o lucro tributável estará disponível contra o qual a diferença temporária dedutível pode ser utilizada - e um passivo fiscal diferido para todas as diferenças temporárias dedutíveis e tributáveis associadas a: (i) ativos de direito de uso e passivos de arrendamento; e (ii) desativação, restauração e passivos semelhantes e os valores correspondentes reconhecidos como parte do custo do ativo relacionado; e (b) reconhecer o efeito cumulativo da aplicação inicial das emendas como um ajuste ao balanço de abertura nos lucros acumulados (ou outro componente do patrimônio líquido, conforme apropriado) naquela data.\nData de Vigência (Incluído pela Revisão de Pronunciamentos Técnicos nº 24) 98M A Revisão de Pronunciamentos Técnicos nº 24, aprovada pelo CPC em 1º de dezembro de 2023, adicionou os itens 4A e 88A a 88D ao Pronunciamento Técnico CPC 32 – Tributos sobre o Lucro. A entidade deverá: (a) aplicar os itens 4A e 88A imediatamente após a emissão dessas alterações e retrospectivamente, de acordo com o CPC 23; e (b) aplicar os itens 88B e 88D para períodos de reporte anuais iniciados em ou após 1º de janeiro de 2023. A entidade não precisa divulgar as informações exigidas por esses itens para qualquer período intermediário que termine em ou antes de 31 de dezembro de 2023. (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)\nApêndice A – Exemplos de diferença temporária\nO Apêndice acompanha, mas não faz parte do Pronunciamento. A. Exemplos de circunstâncias que dão margem a diferenças temporárias tributáveis\nTodas as diferenças temporárias tributáveis dão margem ao passivo fiscal diferido."
+   "texto": "A entidade que aplique imposto diferido relacionado a ativos e passivos decorrentes de uma única transação também deve, no início do período comparativo mais antigo apresentado: (Incluído pela Revisão de Pronunciamentos Técnicos n.º 20) (a) reconhecer um ativo fiscal diferido - na medida em que seja provável que o lucro tributável estará disponível contra o qual a diferença temporária dedutível pode ser utilizada - e um passivo fiscal diferido para todas as diferenças temporárias dedutíveis e tributáveis associadas a: (i) ativos de direito de uso e passivos de arrendamento; e (ii) desativação, restauração e passivos semelhantes e os valores correspondentes reconhecidos como parte do custo do ativo relacionado; e (b) reconhecer o efeito cumulativo da aplicação inicial das emendas como um ajuste ao balanço de abertura nos lucros acumulados (ou outro componente do patrimônio líquido, conforme apropriado) naquela data."
+  },
+  {
+   "numero": "98M",
+   "secao": "Data de Vigência (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 24, aprovada pelo CPC em 1º de dezembro de 2023, adicionou os itens 4A e 88A a 88D ao Pronunciamento Técnico CPC 32 – Tributos sobre o Lucro. A entidade deverá: (a) aplicar os itens 4A e 88A imediatamente após a emissão dessas alterações e retrospectivamente, de acordo com o CPC 23; e (b) aplicar os itens 88B e 88D para períodos de reporte anuais iniciados em ou após 1º de janeiro de 2023. A entidade não precisa divulgar as informações exigidas por esses itens para qualquer período intermediário que termine em ou antes de 31 de dezembro de 2023. (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)\nApêndice A – Exemplos de diferença temporária\nO Apêndice acompanha, mas não faz parte do Pronunciamento. A. Exemplos de circunstâncias que dão margem a diferenças temporárias tributáveis\nTodas as diferenças temporárias tributáveis dão margem ao passivo fiscal diferido."
   },
   {
    "numero": "1#3",
@@ -905,6 +1000,18 @@
    "numero": "4#7",
    "secao": "Consenso",
    "texto": "Uma alteração na situação fiscal de uma entidade ou de seus proprietários não origina aumentos ou reduções nos valores reconhecidos fora do resultado. Os efeitos fiscais correntes e diferidos de uma alteração na situação fiscal serão incluídos no resultado do período, exceto se esses efeitos estiverem relacionados a transações e eventos que resultem, no mesmo período ou em período diferente, em um crédito ou débito direto ao valor reconhecido de patrimônio líquido ou em valores reconhecidos em outros resultados abrangentes. Esses efeitos fiscais que estão relacionados às alterações no valor reconhecido de patrimônio líquido, no mesmo período ou em período diferente (não incluídos no resultado), serão debitados ou creditados diretamente ao patrimônio líquido. Esses efeitos fiscais que estão relacionados a valores reconhecidos em outros resultados abrangentes serão reconhecidos em outros resultados abrangentes."
+  },
+  {
+   "numero": "4A",
+   "secao": "Consenso",
+   "texto": "Este Pronunciamento se aplica a tributos sobre o lucro decorrentes de legislação e/ou da regulação tributária promulgada ou substancialmente promulgada para implementar as regras modelo do Pilar Dois publicadas pela Organização para a Cooperação e Desenvolvimento Econômico (OCDE), incluindo a legislação e/ou da regulação tributária que implementa impostos complementares mínimos nacionais descritos nessas regras. Essa legislação e/ou da regulação tributária e os tributos sobre o lucro decorrentes dela serão doravante referidos como \"legislação do Pilar Dois\" e \"tributos sobre o lucro do Pilar Dois\". Como exceção aos requisitos deste Pronunciamento, a entidade não deverá reconhecer nem divulgar informações sobre ativos e passivos fiscais diferidos relacionados aos tributos sobre o lucro do Pilar Dois. Reforma Tributária Internacional – Regras Modelo do Pilar Dois\n(Incluído pela Revisão CPC 24)",
+   "revisao": "Revisão CPC 24"
+  },
+  {
+   "numero": "98N",
+   "secao": "Consenso",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou o texto do subtítulo “objetivo”, os itens 62A, 77 (e seu respectivo subtítulo) e 78 (e seu respectivo subtítulo) e o item 81. A entidade aplicará essas alterações quando aplicar o CPC 51. Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro” no item 98H. O novo texto está sublinhado. * Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28, o CPC alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.\n(Incluído pela Revisão CPC 28)",
+   "revisao": "Revisão CPC 28"
   }
  ]
 }

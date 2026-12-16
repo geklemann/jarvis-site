@@ -113,6 +113,12 @@ tarefa nem atalho; é o que `testes/coletor_instalador.test.mjs` roda).
 | `computador` | O nome que aparece no Jarvis (vazio = o nome do computador) |
 | `estado` | Onde o coletor anota o que já leu da pasta (padrão `./estado-coletor.json`; sem o conteúdo das notas) |
 
+## Reinstalar: o coletor antigo sai sozinho (desde a 2.7.1, 16/12/2026)
+
+O Coletor manda em toda chamada o nome do Windows (`maquina`). Quando um coletor novo da empresa fala com o Jarvis, os
+mais antigos da mesma empresa são revogados se rodam na mesma máquina, ou se estão sem contato há mais de 6 horas e não
+falaram mais depois que o novo começou. Um segundo computador em uso não é mexido. Detalhes em `docs/modulos/auditor.md`.
+
 ## Modo contador: as notas de saída de SC pela SEF-SC (desde a 2.7.0, 16/12/2026)
 
 Com `"modo": "contador"` no `config.json`, o Coletor busca na SEF-SC (web service `NfeDownloadContab`, BT SC-2026/003)

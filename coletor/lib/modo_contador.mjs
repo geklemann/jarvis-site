@@ -84,7 +84,7 @@ export async function ligarContador({ cfg, arquivo, pastaDoConfig, args, log }) 
   const cpfContador = so(cfg.contador?.cpf);
 
   const enviar = async (corpo) => {
-    const r = await fetch(cfg.url, { method: 'POST', headers: { Authorization: `Bearer ${cfg.token}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ computador, versao: VERSAO, ...corpo }), signal: AbortSignal.timeout(120000) });
+    const r = await fetch(cfg.url, { method: 'POST', headers: { Authorization: `Bearer ${cfg.token}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ computador, maquina: os.hostname().slice(0, 80), versao: VERSAO, ...corpo }), signal: AbortSignal.timeout(120000) });
     return { status: r.status, corpo: await r.json().catch(() => ({})) };
   };
   const certificado = () => {

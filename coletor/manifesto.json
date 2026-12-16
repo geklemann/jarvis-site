@@ -1,6 +1,6 @@
 {
   "produto": "Coletor Jarvis",
-  "versao": "2.6.0",
+  "versao": "2.7.0",
   "arquivos": [
     {
       "caminho": "Instalar Coletor Jarvis.cmd",
@@ -10,23 +10,23 @@
     },
     {
       "caminho": "instalar.ps1",
-      "tamanho": 33083,
-      "sha256": "a336cf79e20cd922433c55e4b726cdce2d2de93808f6706d8fa8250b5c77607b"
+      "tamanho": 41858,
+      "sha256": "c69d89517c0da93093a734d3ca1c7ccb7c91f4e73e1844c00159951217665299"
     },
     {
       "caminho": "coletor.mjs",
-      "tamanho": 25690,
-      "sha256": "2db75fa6d4b5ac24d35968459e4809b689ee566f393bdcc368e9b45169daf342"
+      "tamanho": 26381,
+      "sha256": "85376395f09cba3481b11ff935dfb0f7688376d70463977bb9aeeb8130c1f3c3"
     },
     {
       "caminho": "package.json",
       "tamanho": 767,
-      "sha256": "9a748965daebc1423e9c7414ef2a0b1a70d960b2109cece5bdc119f73d35224e"
+      "sha256": "dd70e204295793d50fa025faa135acd7d6734ef718f32d9331bed79b36c3f6fd"
     },
     {
       "caminho": "README.md",
-      "tamanho": 23854,
-      "sha256": "cd16bf79bb6ad0d4570811b152eb6144fe5f5ee7b981f931a8baae29e746b7d2"
+      "tamanho": 25437,
+      "sha256": "78903e005dcb5690bec98aca9c0e90948cc4643c26c9ad69fd3dae1fba6fc0bb"
     },
     {
       "caminho": "config.exemplo.json",
@@ -54,6 +54,11 @@
       "sha256": "e04322b8d872af7ab6c2f11da72db5af89011d60f08a64cc95325a9751a233dc"
     },
     {
+      "caminho": "lib/contador.mjs",
+      "tamanho": 10862,
+      "sha256": "6f6041bd4cef72a465ff1efbda7350b1cc8222122eb6331eae9b4b90468487bf"
+    },
+    {
       "caminho": "lib/diagnostico.mjs",
       "tamanho": 5407,
       "sha256": "41299bb4739b919f6fba5804c2014bdda4e9113310b3598e29e9e4ef7f26cec4"
@@ -61,7 +66,12 @@
     {
       "caminho": "lib/envio.mjs",
       "tamanho": 8810,
-      "sha256": "bb24d2c2d945f2ed9d4da12e46c434b2c8f210c43e4c67eb8596f606c0b7cee0"
+      "sha256": "17f73c3c76c11a3dba54c73a321535fef5a08e4e27738011e04fa11263580e85"
+    },
+    {
+      "caminho": "lib/modo_contador.mjs",
+      "tamanho": 14419,
+      "sha256": "ab85765ab53dada6bd4a9e5b7a68b06125c8c8522e9bf5947d756167c0f4fcf3"
     },
     {
       "caminho": "lib/pastas.mjs",
@@ -70,13 +80,18 @@
     },
     {
       "caminho": "lib/sefaz.mjs",
-      "tamanho": 22676,
-      "sha256": "8d94907a69df930e49f795c92796ea4a9e7c5dd93d6e13b9da6b83835b7fa6f0"
+      "tamanho": 22868,
+      "sha256": "74c6ec465d3816c55f705fa4781af12fef235dda148880b037aa49a3e9b299ad"
     },
     {
       "caminho": "lib/sefaz_dfe.mjs",
       "tamanho": 33855,
       "sha256": "536768b1d4353919ce7406b98210303209986a5896a09754dcd22ec1b149e193"
+    },
+    {
+      "caminho": "lib/sefaz_sc.mjs",
+      "tamanho": 15186,
+      "sha256": "ee7412f6cfcfadd7a4ec364446b7c6926f18a5c2f88f957b7d1c3d0fcbeba454"
     },
     {
       "caminho": "lib/segredo.mjs",

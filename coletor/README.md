@@ -113,6 +113,24 @@ tarefa nem atalho; é o que `testes/coletor_instalador.test.mjs` roda).
 | `computador` | O nome que aparece no Jarvis (vazio = o nome do computador) |
 | `estado` | Onde o coletor anota o que já leu da pasta (padrão `./estado-coletor.json`; sem o conteúdo das notas) |
 
+## Modo contador: as notas de saída de SC pela SEF-SC (desde a 2.7.0, 16/12/2026)
+
+Com `"modo": "contador"` no `config.json`, o Coletor busca na SEF-SC (web service `NfeDownloadContab`, BT SC-2026/003)
+as **notas emitidas** pelas empresas de Santa Catarina da conta, com o **e-CPF do contador responsável**, e manda para o
+Jarvis (função `reforma-sefsc`, token `jvs_`). É o mesmo motivo da SEFAZ nacional: a SEF-SC pede o certificado no meio
+da conexão e o servidor do Jarvis não consegue.
+
+- **Instalar:** Jarvis Reforma › Parâmetros › Certificado do contador (SEF-SC) › **Baixar o Coletor do contador para
+  Windows**, no computador onde o e-CPF do contador está instalado. Extrair e dar dois cliques em **Instalar Coletor
+  Jarvis**: ele acha o certificado pelo CPF do contador (ou pede o .pfx), guarda cifrado pelo Windows e liga a tarefa
+  "Coletor Jarvis Contador <CPF>" (pasta `ColetorJarvis-Contador-<CPF>`, separada do Coletor da empresa).
+- **Como roda:** de 5 em 5 minutos pede ao Jarvis a fila (até 6 empresas vencidas, reservadas por 20 minutos), consulta
+  cada uma em lotes de 50, manda as NF-e e os cancelamentos e registra o retorno. As esperas da SEF-SC (12 horas depois de
+  sincronizar, 1 hora no 110…) são garantidas também pelo Jarvis. Para a volta com 3 respostas `8002` ou 2 falhas de
+  conexão seguidas.
+- **Comandos:** `node coletor.mjs --certificado --pfx=<arquivo> --senha-stdin --cpf=<CPF>`, `--contador` (o contador e as
+  empresas, numa linha JSON), `--diagnostico` (token, e-CPF do contador, conexão com a SEF-SC), `--uma-vez`.
+
 ## Comandos
 ```sh
 cd C:\Jarvis\coletor-xml

@@ -22,6 +22,9 @@
 // por dia), o XML que veio da SEFAZ e não estava nas pastas fica gravado em "<primeira pasta>/Baixados da SEFAZ" e os
 // furos de numeração das notas emitidas vão para o log (lib/pastas.mjs). Desde a 2.5.1 o resumo (pastas, furos e o último
 // confronto) vai também para a tela Ligar uma pasta › Coletor Jarvis (ação pasta_resumo).
+// Desde a 2.7.0 há o MODO CONTADOR ("modo": "contador" no config.json, o pacote baixado em Jarvis Reforma › Parâmetros ›
+// Certificado do contador): as notas de SAÍDA das empresas de SC pelo download da SEF-SC, com o e-CPF do contador, que o
+// servidor do Jarvis não consegue usar (lib/contador.mjs e lib/modo_contador.mjs; node coletor.mjs --contador dá o contador).
 // Desde a 2.6.0 o Coletor se atualiza sozinho pelo site de onde o pacote veio (config.json › "site"; lib/atualizar.mjs):
 // confere o SHA-256 de cada arquivo, prova o código novo antes de trocar e desfaz se ele cair logo ao ligar.
 //       node coletor.mjs --versao                      só diz a versão (a prova do código novo antes de trocar)
@@ -58,6 +61,12 @@ function log(...m) {
     if (fs.existsSync(LOG) && fs.statSync(LOG).size > 1024 * 1024) fs.renameSync(LOG, `${LOG}.1`); // guarda 1 MB e o anterior
     fs.appendFileSync(LOG, `${linha}\n`);
   } catch { /* sem disco para o log: segue */ }
+}
+
+// ── o MODO CONTADOR (2.7.0): as notas de saída das empresas de SC pela SEF-SC, com o e-CPF do contador (lib/modo_contador.mjs) ──
+if (cfg.modo === 'contador') {
+  const { ligarContador } = await import('./lib/modo_contador.mjs');
+  await ligarContador({ cfg, arquivo, pastaDoConfig, args, log });
 }
 
 if (!/^https:\/\//.test(cfg.url || '')) { console.error('config.json: "url" precisa ser o endereço https da função reforma-coletor (aparece no Jarvis ao criar o coletor).'); process.exit(1); }

@@ -14,6 +14,10 @@
 #      "node coletor.mjs --certificado"). Sem certificado instalado (ou sem poder exportar): a janela para escolher o .pfx
 #      e a senha digitada aqui (Read-Host -AsSecureString). Nada disso vai para o Jarvis;
 #   5. roda o diagnóstico e diz em linguagem simples se está tudo certo;
+#   (desde a 2.7.0, o pacote do MODO CONTADOR — "modo": "contador" no config.json, baixado em Parâmetros › Certificado do
+#   contador — vai para %LOCALAPPDATA%\ColetorJarvis-Contador-<CPF>, escolhe no Windows o e-CPF do contador responsável
+#   (pelo CPF que o Jarvis informa) e cria a tarefa "Coletor Jarvis Contador <CPF>": as notas de saída das empresas de SC
+#   pela SEF-SC; sem pastas de XML);
 #   6. cria a tarefa "Coletor Jarvis <CNPJ>" no Agendador (liga quando você entra no Windows, volta se cair e, de hora em
 #      hora, religa se tiver parado) e já faz a primeira busca;
 #   7. os atalhos no menu Iniciar: "Coletor Jarvis – <empresa> – ver situação" e "Desinstalar Coletor Jarvis – <empresa>".
@@ -47,13 +51,25 @@ function Get-CnpjDaPasta([string]$Pasta) {
   if (-not (Test-Path -LiteralPath $arq)) { return '' }
   try { return ("$((Get-Content -LiteralPath $arq -Raw -Encoding UTF8 | ConvertFrom-Json).empresa.cnpj)" -replace '\D', '') } catch { return '' }
 }
+<# O modo do config.json de uma pasta ('contador' ou '') e o CPF do contador (só os dígitos). #>
+function Get-ModoDaPasta([string]$Pasta) {
+  $arq = Join-Path $Pasta 'config.json'
+  if (-not (Test-Path -LiteralPath $arq)) { return '' }
+  try { return "$((Get-Content -LiteralPath $arq -Raw -Encoding UTF8 | ConvertFrom-Json).modo)" } catch { return '' }
+}
+function Get-CpfDaPasta([string]$Pasta) {
+  $arq = Join-Path $Pasta 'config.json'
+  if (-not (Test-Path -LiteralPath $arq)) { return '' }
+  try { return ("$((Get-Content -LiteralPath $arq -Raw -Encoding UTF8 | ConvertFrom-Json).contador.cpf)" -replace '\D', '') } catch { return '' }
+}
 <# Onde instalar: a ver situação e o desinstalar rodam na própria pasta instalada (o atalho chama o instalar.ps1 de lá);
    a instalação vai para ColetorJarvis-<CNPJ> ou, quando a instalação antiga é da mesma empresa, atualiza a antiga. #>
 if (-not $Destino) {
   if ($Situacao -or $Desinstalar) { $Destino = $origem }
   else {
     $cnpjPacote = Get-CnpjDaPasta $origem
-    if ($cnpjPacote -and (Get-CnpjDaPasta $raizAntiga) -eq $cnpjPacote) { $Destino = $raizAntiga }
+    if ((Get-ModoDaPasta $origem) -eq 'contador') { $Destino = Join-Path $env:LOCALAPPDATA "ColetorJarvis-Contador-$(Get-CpfDaPasta $origem)" }
+    elseif ($cnpjPacote -and (Get-CnpjDaPasta $raizAntiga) -eq $cnpjPacote) { $Destino = $raizAntiga }
     elseif ($cnpjPacote) { $Destino = Join-Path $env:LOCALAPPDATA "ColetorJarvis-$cnpjPacote" }
     else { $Destino = $raizAntiga }
   }
@@ -62,6 +78,11 @@ $Destino = [IO.Path]::GetFullPath($Destino)
 <# A tarefa do Agendador desta pasta: a antiga continua "Coletor Jarvis"; as novas, "Coletor Jarvis <CNPJ>". #>
 function Get-NomeTarefa([string]$Pasta) {
   if ([IO.Path]::GetFullPath($Pasta).TrimEnd('\') -ieq [IO.Path]::GetFullPath($raizAntiga).TrimEnd('\')) { return 'Coletor Jarvis' }
+  if ((Get-ModoDaPasta $Pasta) -eq 'contador' -or (Split-Path -Leaf $Pasta) -match '^ColetorJarvis-Contador-') {
+    $p = Get-CpfDaPasta $Pasta
+    if (-not $p -and (Split-Path -Leaf $Pasta) -match '^ColetorJarvis-Contador-(\d{11})$') { $p = $Matches[1] }
+    return "Coletor Jarvis Contador $p".Trim()
+  }
   $c = Get-CnpjDaPasta $Pasta
   if (-not $c -and (Split-Path -Leaf $Pasta) -match '^ColetorJarvis-(\d{14})$') { $c = $Matches[1] }
   if ($c) { return "Coletor Jarvis $c" }
@@ -105,6 +126,22 @@ function Select-CertificadosDaEmpresa($Certificados, [string]$Cnpj, [datetime]$A
       $doc = "$(Get-CnpjDoCertificado "$($_.Subject)")"
       $_.HasPrivateKey -and $_.NotAfter -gt $Agora -and ($null -eq $_.NotBefore -or $_.NotBefore -le $Agora) -and $doc.Length -eq 14 -and $doc.StartsWith($base)
     } | Sort-Object @{ Expression = { if ("$(Get-CnpjDoCertificado "$($_.Subject)")" -eq $c) { 0 } else { 1 } } }, @{ Expression = 'NotAfter'; Descending = $true })
+}
+<# O CPF do titular no assunto do e-CPF ICP-Brasil (o CN "NOME:CPF"), ou $null. #>
+function Get-CpfDoCertificado([string]$Assunto) {
+  if ($Assunto -match '(?:^|,\s*)CN=(?:"([^"]+)"|([^,]+))') {
+    $cn = if ($Matches[1]) { $Matches[1] } else { $Matches[2] }
+    if ($cn -match ':(\d{11})\s*$') { return $Matches[1] }
+  }
+  return $null
+}
+<# Os e-CPF do contador: com a chave privada, na validade e do mesmo CPF; o que vence por último primeiro. #>
+function Select-CertificadosDoContador($Certificados, [string]$Cpf, [datetime]$Agora = (Get-Date)) {
+  $c = $Cpf -replace '\D', ''
+  if ($c.Length -ne 11) { return @() }
+  return @($Certificados | Where-Object {
+      $_.HasPrivateKey -and $_.NotAfter -gt $Agora -and ($null -eq $_.NotBefore -or $_.NotBefore -le $Agora) -and "$(Get-CpfDoCertificado "$($_.Subject)")" -eq $c
+    } | Sort-Object @{ Expression = 'NotAfter'; Descending = $true })
 }
 <# Uma senha aleatória para o .pfx local (24 bytes do gerador criptográfico do Windows). #>
 function New-SenhaAleatoria {
@@ -191,9 +228,9 @@ function Get-CertificadosDoWindows {
   }
   return @(Get-ChildItem -Path Cert:\CurrentUser\My -ErrorAction SilentlyContinue)
 }
-function Select-Certificado($Lista) {
+function Select-Certificado($Lista, [string]$Quem = 'desta empresa') {
   if ($Lista.Count -eq 1) { return $Lista[0] }
-  Escrever 'Achei mais de um certificado desta empresa neste computador:'
+  Escrever "Achei mais de um certificado $Quem neste computador:"
   for ($i = 0; $i -lt $Lista.Count; $i++) { Escrever ('  {0}. {1} (CNPJ {2}, vence em {3:dd/MM/yyyy})' -f ($i + 1), (Get-NomeDoCertificado $Lista[$i]), (Get-CnpjDoCertificado "$($Lista[$i].Subject)"), $Lista[$i].NotAfter) 'White' }
   Escrever '  0. Nenhum destes (escolher o arquivo .pfx)' 'White'
   for ($t = 0; $t -lt 5; $t++) {
@@ -225,8 +262,9 @@ function Select-ArquivoPfx {
     return (Read-Host 'Caminho do arquivo .pfx (ex.: C:\Certificados\empresa.pfx)').Trim('"', ' ')
   }
 }
-function Save-Segredo([string]$Pfx, [string]$Senha, [string]$Cnpj) {
-  $r = Invoke-Node @((Join-Path $Destino 'coletor.mjs'), '--certificado', "--pfx=$Pfx", '--senha-stdin', "--cnpj=$Cnpj", (Join-Path $Destino 'config.json')) $Senha
+function Save-Segredo([string]$Pfx, [string]$Senha, [string]$Cnpj, [string]$Cpf = '') {
+  $doc = if ($Cpf) { "--cpf=$Cpf" } else { "--cnpj=$Cnpj" }
+  $r = Invoke-Node @((Join-Path $Destino 'coletor.mjs'), '--certificado', "--pfx=$Pfx", '--senha-stdin', $doc, (Join-Path $Destino 'config.json')) $Senha
   foreach ($l in $r.Linhas) { if ($l) { Escrever "  $l" $(if ($r.Codigo -eq 0) { 'Gray' } else { 'Yellow' }) } }
   return $r.Codigo
 }
@@ -269,6 +307,45 @@ function Set-Certificado($Empresa) {
   return $false
 }
 
+<# O e-CPF do contador (modo contador): do Windows, pelo CPF (exporta), ou do arquivo .pfx. Devolve $true quando ficou guardado. #>
+function Set-CertificadoContador($Contador) {
+  $pfxLocal = Join-Path $Destino 'certificado.pfx'
+  $lista = @(Select-CertificadosDoContador (Get-CertificadosDoWindows) $Contador.cpf)
+  if ($lista.Count) {
+    $c = Select-Certificado $lista 'do contador'
+    if ($c) {
+      Escrever "Certificado: $(Get-NomeDoCertificado $c) (e-CPF, vence em $($c.NotAfter.ToString('dd/MM/yyyy')))."
+      if ($Simular) { Simulado "certificado escolhido: $($c.Thumbprint)"; return $true }
+      try {
+        $senha = Export-CertificadoLocal $c $pfxLocal
+        $cod = Save-Segredo $pfxLocal $senha '' $Contador.cpf
+        $senha = $null
+        if ($cod -eq 0) { return $true }
+      } catch { Escrever 'O Windows não deixou copiar este certificado (a chave privada foi instalada como não exportável). Vamos usar o arquivo .pfx.' 'Yellow' }
+      Remove-Item -LiteralPath $pfxLocal -Force -ErrorAction SilentlyContinue
+    }
+  } else {
+    Escrever "Não achei no Windows o e-CPF A1 do contador $($Contador.nome) com a chave privada e na validade."
+  }
+  if ($Simular) { Simulado 'pediria o arquivo .pfx do e-CPF e a senha'; return $true }
+  for ($t = 1; $t -le 3; $t++) {
+    Escrever 'Escolha o arquivo do e-CPF A1 do contador (.pfx) na janela que abriu...' 'White'
+    $arq = Select-ArquivoPfx
+    if (-not $arq -or -not (Test-Path -LiteralPath $arq)) { Escrever 'Nenhum arquivo escolhido.' 'Yellow'; continue }
+    $seg = Read-Host 'Senha do certificado (não aparece na tela; fica só neste computador)' -AsSecureString
+    $ptr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($seg)
+    try { $senha = [Runtime.InteropServices.Marshal]::PtrToStringBSTR($ptr) } finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($ptr) }
+    Copy-Item -LiteralPath $arq -Destination $pfxLocal -Force
+    Set-SoEsteUsuario $pfxLocal
+    $cod = Save-Segredo $pfxLocal $senha '' $Contador.cpf
+    $senha = $null
+    if ($cod -eq 0) { return $true }
+    Remove-Item -LiteralPath $pfxLocal -Force -ErrorAction SilentlyContinue
+    Escrever 'Vamos tentar de novo.' 'Yellow'
+  }
+  return $false
+}
+
 # ───────────────────────── tarefa e atalhos ─────────────────────────
 <# A ação da tarefa: o Node SEM janela (2.2.1, 01/12/2026: com o node.exe direto, a janela do terminal abria a cada
    religada e, fechada no X, o Coletor parava e voltava 5 minutos depois). O conhost.exe --headless (Windows 10 1809 em
@@ -290,6 +367,8 @@ function Register-Tarefa {
     (New-ScheduledTaskTrigger -Once -At ((Get-Date).AddMinutes(5)) -RepetitionInterval (New-TimeSpan -Hours 1))
   )
   $ajustes = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -RestartCount 999 -RestartInterval (New-TimeSpan -Minutes 5) -ExecutionTimeLimit ([TimeSpan]::Zero) -StartWhenAvailable -MultipleInstances IgnoreNew
+  $descricao = if ((Get-ModoDaPasta $Destino) -eq 'contador') { 'Jarvis: o Coletor do contador busca na SEF-SC as notas de saída das empresas de SC (e-CPF do contador, só neste computador).' } else { '' }
+  if ($descricao) { Register-ScheduledTask -TaskName $tarefa -Action $acao -Trigger $gatilhos -Settings $ajustes -Description $descricao -Force | Out-Null; Start-ScheduledTask -TaskName $tarefa; return }
   Register-ScheduledTask -TaskName $tarefa -Action $acao -Trigger $gatilhos -Settings $ajustes -Description "Jarvis: busca na SEFAZ as notas da empresa $(Get-CnpjDaPasta $Destino) (e, se ligada, manda os XML novos da pasta) para o Jarvis Reforma." -Force | Out-Null
   Start-ScheduledTask -TaskName $tarefa
 }
@@ -440,6 +519,58 @@ function Install-Coletor {
   if ($Simular) { Simulado 'fim' }
 }
 
+function Install-ColetorContador {
+  Escrever 'Coletor Jarvis do CONTADOR (notas de saída das empresas de SC pela SEF-SC): instalação' 'Cyan'
+  $cfg = Read-Config (Join-Path $origem 'config.json')
+  if ("$($cfg.token)" -notmatch '^jvs_[0-9a-f]{64}$') { throw 'O config.json deste pacote não tem o token do Coletor do contador. Baixe o pacote de novo no Jarvis Reforma › Parâmetros › Certificado do contador.' }
+  $contador = [pscustomobject]@{ nome = "$($cfg.contador.nome)"; cpf = ("$($cfg.contador.cpf)" -replace '\D', '') }
+
+  Passo "[1/5] Copiando o Coletor para $Destino"
+  if (-not $Simular) { Stop-Coletor }
+  Copy-Coletor
+  $cfgArq = Join-Path $Destino 'config.json'
+
+  Passo '[2/5] Conferindo o Node.js (o motor do Coletor)'
+  $script:node = Get-NodeUsavel
+  if ($script:node) { Escrever "Usando $($script:node)." } else { $script:node = Install-NodePortatil }
+  if (-not $script:node -and -not $Simular) { throw 'O Node.js não ficou disponível.' }
+
+  Passo '[3/5] Conferindo o token com o Jarvis'
+  if ($Simular) { Simulado "não falaria com o Jarvis; contador do pacote: $($contador.nome)" }
+  else {
+    $r = Invoke-Node @((Join-Path $Destino 'coletor.mjs'), '--contador', $cfgArq)
+    if ($r.Codigo -ne 0) { throw "O Jarvis não aceitou este pacote: $($r.Linhas -join ' ') Baixe o pacote de novo no Jarvis Reforma (o token pode ter sido revogado) e confira a internet." }
+    try {
+      $o = ($r.Linhas | Where-Object { $_ -like '{*' } | Select-Object -Last 1) | ConvertFrom-Json
+      if ($o.contador.cpf) { $contador.cpf = ("$($o.contador.cpf)" -replace '\D', ''); $contador.nome = "$($o.contador.nome)" }
+      Escrever "Token aceito: contador $($contador.nome), $($o.empresas) empresa(s) de SC na conta." 'Green'
+    } catch { Escrever 'Token aceito.' 'Green' }
+  }
+  if ($contador.cpf.Length -ne 11) { throw 'O Jarvis não informou o CPF do contador responsável: cadastre-o em Parâmetros › Certificado do contador e baixe o pacote de novo.' }
+  Set-SoEsteUsuario $cfgArq
+
+  Passo '[4/5] e-CPF do contador (fica só neste computador)'
+  if (-not (Set-CertificadoContador $contador)) { throw 'O certificado não foi guardado. Rode o instalador de novo com o arquivo .pfx e a senha certos.' }
+
+  Passo "[5/5] Diagnóstico e o Coletor ligado (tarefa `"$tarefa`", liga quando você entra no Windows)"
+  $tudoCerto = $true
+  if ($Simular) { Simulado "rodaria node coletor.mjs --diagnostico e criaria a tarefa '$tarefa' e os atalhos em $menu" }
+  else {
+    $d = Invoke-Node @((Join-Path $Destino 'coletor.mjs'), '--diagnostico', $cfgArq)
+    $falhas = @($d.Linhas | Where-Object { $_ -like '*FALHA*' })
+    $tudoCerto = $d.Codigo -eq 0 -and -not $falhas.Count
+    if (-not $tudoCerto) { foreach ($l in $falhas) { Escrever ("  " + ($l -replace '^\[FALHA\]\s*', '')) 'Yellow' } }
+    Register-Tarefa
+    New-Atalho 'Coletor Jarvis – Contador (SEF-SC) – ver situação' '-Situacao'
+    New-Atalho 'Desinstalar Coletor Jarvis – Contador (SEF-SC)' '-Desinstalar'
+  }
+  Write-Host ''
+  if ($tudoCerto) { Escrever 'Tudo certo: o Coletor do contador já está buscando na SEF-SC as notas de saída das empresas de SC. O resultado aparece no Jarvis Reforma em Parâmetros › Certificado do contador.' 'Green' }
+  else { Escrever 'O Coletor do contador foi instalado, mas o diagnóstico acusou o problema acima. Corrija e veja de novo em Iniciar › Coletor Jarvis › Coletor Jarvis – Contador (SEF-SC) – ver situação.' 'Yellow' }
+  Escrever "O registro fica em $(Join-Path $Destino 'coletor.log')."
+  if ($Simular) { Simulado 'fim' }
+}
+
 function Show-Situacao {
   Escrever 'Coletor Jarvis: situação' 'Cyan'
   $todas = @(Get-ScheduledTask -ErrorAction SilentlyContinue | Where-Object { $_.TaskName -like 'Coletor Jarvis*' })
@@ -485,6 +616,7 @@ function Remove-Coletor {
 try {
   if ($Desinstalar) { Remove-Coletor }
   elseif ($Situacao) { Show-Situacao }
+  elseif ((Get-ModoDaPasta $origem) -eq 'contador') { Install-ColetorContador }
   else { Install-Coletor }
   Pausar
   exit 0

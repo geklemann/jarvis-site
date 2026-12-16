@@ -53,6 +53,8 @@ export function redeSefaz(cert, { ca = null, timeout = 60000, rejeitarNaoAutoriz
   return {
     async soap(url, acao, corpo) { const r = await pedir(url, { metodo: 'POST', corpo, cabecalhos: { 'Content-Type': D.tipoSoap(acao) } }); return D.respostaSoap(r.status, r.texto); },
     get: (url) => pedir(url, { cabecalhos: { Accept: 'application/json' } }),
+    /** POST cru (o download da SEF-SC do modo contador, lib/contador.mjs): { status, texto }. */
+    post: (url, corpo, cabecalhos = {}) => pedir(url, { metodo: 'POST', corpo, cabecalhos }),
     fechar() { agente.destroy(); },
   };
 }

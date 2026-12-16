@@ -8,11 +8,25 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/304_CPC_25_rev%2019.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=56",
   "arquivo": "cpc-25.pdf",
-  "sha256": "65cf567bb61564745df0a78aa00a8f4249b1f15d96e3323c710e2c46feb636c3"
+  "sha256": "65cf567bb61564745df0a78aa00a8f4249b1f15d96e3323c710e2c46feb636c3",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 29",
+    "aprovacao": "2026-02-06",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/674_CPC%2029_Revis%C3%A3o_Pronunciamento.pdf",
+    "sha256": "4cb258a23277c0cadd5a4866937589d47da91d0afebf099b31b2cc6fc3a8d3d8",
+    "incluidos": [],
+    "alterados": [],
+    "eliminados": [
+     "8",
+     "9"
+    ]
+   }
+  ]
  },
  "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "3326b9ef3580",
+ "versao": "5b34861e7a6b",
  "itens": [
   {
    "numero": "1",
@@ -58,12 +72,14 @@
   {
    "numero": "8",
    "secao": null,
-   "texto": "Outros Pronunciamentos Técnicos especificam se os gastos são tratados como ativo ou como despesa. Esses assuntos não são tratados neste Pronunciamento Técnico. Consequentemente, este Pronunciamento Técnico não proíbe nem exige a capitalização dos custos reconhecidos quando a provisão é feita."
+   "texto": "Outros Pronunciamentos Técnicos especificam se os gastos são tratados como ativo ou como despesa. Esses assuntos não são tratados neste Pronunciamento Técnico. Consequentemente, este Pronunciamento Técnico não proíbe nem exige a capitalização dos custos reconhecidos quando a provisão é feita.",
+   "eliminadoPor": "Revisão CPC 29"
   },
   {
    "numero": "9",
    "secao": null,
-   "texto": "Este Pronunciamento Técnico aplica-se a provisões para reestruturações (incluindo unidades operacionais descontinuadas). Quando uma reestruturação atende à definição de unidade operacional descontinuada, o Pronunciamento Técnico CPC 31 – Ativo NãoCirculante Mantido para Venda e Operação Descontinuada pode exigir divulgação adicional."
+   "texto": "Este Pronunciamento Técnico aplica-se a provisões para reestruturações (incluindo unidades operacionais descontinuadas). Quando uma reestruturação atende à definição de unidade operacional descontinuada, o Pronunciamento Técnico CPC 31 – Ativo NãoCirculante Mantido para Venda e Operação Descontinuada pode exigir divulgação adicional.",
+   "eliminadoPor": "Revisão CPC 29"
   },
   {
    "numero": "10",

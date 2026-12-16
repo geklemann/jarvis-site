@@ -42,12 +42,25 @@
      "33",
      "34"
     ]
+   },
+   {
+    "revisao": "Revisão CPC 29",
+    "aprovacao": "2026-02-06",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/674_CPC%2029_Revis%C3%A3o_Pronunciamento.pdf",
+    "sha256": "4cb258a23277c0cadd5a4866937589d47da91d0afebf099b31b2cc6fc3a8d3d8",
+    "incluidos": [
+     "65"
+    ],
+    "alterados": [
+     "37"
+    ],
+    "eliminados": []
    }
   ]
  },
  "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "4754e9ba410b",
+ "versao": "35e62d412bbb",
  "itens": [
   {
    "numero": "1",
@@ -323,7 +336,13 @@
   {
    "numero": "37",
    "secao": "Investimento em controlada, coligada e empreendimento controlado em conjunto",
-   "texto": "Quando o critério contábil de investimento em coligada, empreendimento controlado em conjunto ou controlada basear-se no método da equivalência patrimonial ou no método de custo, a entidade investidora fica limitada a apresentar, na demonstração dos fluxos de caixa, os fluxos de caixa entre a própria entidade investidora e a entidade na qual participe (por exemplo, coligada, empreendimento controlado em conjunto ou controlada), representados, por exemplo, por dividendos e por adiantamentos. (Alterado pela Revisão CPC 03)"
+   "texto": "Quando o critério contábil de investimento em coligada, empreendimento controlado em conjunto ou controlada basear-se no método da equivalência patrimonial ou no método de custo, a entidade investidora fica limitada a apresentar, na demonstração dos fluxos de caixa, os fluxos de caixa entre a própria entidade investidora e a entidade na qual participe (por exemplo, coligada, empreendimento controlado em conjunto ou controlada), representados, por exemplo, por dividendos e por adiantamentos. (Alterado pela Revisão CPC 03)",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 29",
+     "texto": "Quando o critério contábil de investimento em coligada, empreendimento controlado em conjunto ou controlada basear-se no método da equivalência patrimonial ou no custo, a entidade investidora fica limitada a apresentar, na demonstração dos fluxos de caixa, os fluxos de caixa entre a própria entidade investidora e a entidade na qual participe representados, por exemplo, por dividendos e por adiantamentos. [...]"
+    }
+   ]
   },
   {
    "numero": "38#anterior",
@@ -592,6 +611,12 @@
    "secao": "B. Demonstração dos fluxos de caixa para instituição financeira",
    "texto": "A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025, alterou os itens 6, 10, 12, 14, 16, 17, 18, 20, 20A, 31, 32, 35, 46 e 47, acrescentou os itens 33A e de 34B a 34D, e excluiu os itens 33 e 34. A entidade aplicará essas alterações quando aplicar o CPC 51.\n(Incluído pela Revisão CPC 28)",
    "revisao": "Revisão CPC 28"
+  },
+  {
+   "numero": "65",
+   "secao": "B. Demonstração dos fluxos de caixa para instituição financeira",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 29, aprovada pelo CPC em 6 de fevereiro de 2026, alterou o item 37. A entidade deve aplicar estas alterações para o período anual de reporte iniciado em, ou após, 1º de janeiro de 2026.\n(Incluído pela Revisão CPC 29)",
+   "revisao": "Revisão CPC 29"
   }
  ]
 }

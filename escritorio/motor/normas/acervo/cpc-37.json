@@ -27,12 +27,26 @@
      "D30"
     ],
     "eliminados": []
+   },
+   {
+    "revisao": "Revisão CPC 29",
+    "aprovacao": "2026-02-06",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/674_CPC%2029_Revis%C3%A3o_Pronunciamento.pdf",
+    "sha256": "4cb258a23277c0cadd5a4866937589d47da91d0afebf099b31b2cc6fc3a8d3d8",
+    "incluidos": [
+     "39AK"
+    ],
+    "alterados": [
+     "B5",
+     "B6"
+    ],
+    "eliminados": []
    }
   ]
  },
  "importadoEm": "2026-12-16",
  "avisos": [],
- "versao": "bd01220352ae",
+ "versao": "4d37d6031bf2",
  "itens": [
   {
    "numero": "1",
@@ -345,6 +359,12 @@
    "texto": "A Revisão de Pronunciamentos Técnicos nº 27, aprovada pelo CPC em 5 de julho de 2024, alterou os itens 31C e D27 do CPC 37 (R1) - Adoção Inicial das Normas Internacionais de Contabilidade. A entidade deverá aplicar essas alterações quando aplicar o Pronunciamento Técnico CPC 02. (Incluído pela Revisão de Pronunciamentos Técnicos 27)"
   },
   {
+   "numero": "39AK",
+   "secao": "Início de vigência",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 29, aprovada pelo CPC em 6 de fevereiro de 2026, alterou os itens B5 e B6. A entidade deve aplicar essas alterações para o período anual de reporte iniciado em, ou após, 1º de janeiro de 2026. [...]\n(Incluído pela Revisão CPC 29)",
+   "revisao": "Revisão CPC 29"
+  },
+  {
    "numero": "40",
    "secao": "Disposição especial",
    "texto": "As demonstrações contábeis consolidadas em IFRSs regidas por este Pronunciamento devem seguir as mesmas políticas e práticas contábeis que a entidade utiliza em suas demonstrações segundo a prática contábil brasileira, a não ser que haja conflito entre elas e seja vedada a utilização, nas demonstrações segundo a prática contábil brasileira, das estipuladas pelas IFRSs. No caso de existência de políticas contábeis alternativas nas normas em IFRSs bem como nas deste CPC, a entidade deve observar nas demonstrações consolidadas em IFRSs as mesmas utilizadas para as demonstrações segundo este CPC, como é o caso da escolha entre avaliação ao custo ou ao valor justo para as propriedades para investimento. No caso de existência de alternativas nas normas em IFRSs, mas não existindo alternativa segundo este CPC, nas demonstrações consolidadas em IFRSs, deve ser seguida a alternativa determinada por este CPC, entre aquelas permitidas pelas IFRSs, como é o caso da obrigação da utilização da demonstração do resultado e da demonstração do resultado abrangente, ao invés de ambas em uma única demonstração. No caso de inexistência de alternativa nas demonstrações segundo este CPC por imposição legal, como é o caso da reavaliação espontânea de ativos, é também vedada a utilização dessa alternativa nas demonstrações contábeis consolidadas em IFRSs.\nApêndice A – Glossário de termos utilizados no Pronunciamento\nEste apêndice é parte integrante deste Pronunciamento.\nData de transição para as IFRSs é o início do primeiro período para o qual a entidade apresenta informação comparativa completa pelas IFRSs em suas primeiras demonstrações contábeis em IFRSs.\nCusto atribuído é o montante utilizado como substituto para o custo (ou o custo depreciado ou amortizado) em determinada data. Nas depreciações e amortizações subsequentes é admitida a presunção de que a entidade tenha inicialmente reconhecido o ativo ou o passivo na determinada data por um custo igual ao custo atribuído.\nValor justo é o montante pelo qual um ativo poderia ser trocado ou uma obrigação liquidada entre partes independentes, conhecedoras do assunto, e dispostas a negociar com base na melhor informação disponível, em uma transação sem favorecimentos.\nValor justo é o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração (ver Pronunciamento Técnico CPC 46). (Alterada pela Revisão CPC 03)\nPrimeiras demonstrações contábeis em IFRSs são as primeiras demonstrações contábeis anuais nas quais a entidade adota as IFRSs por meio de declaração explícita e sem ressalvas de conformidade com as IFRSs.\nPrimeiro período de divulgação em IFRSs é o último período coberto pelas primeiras demonstrações contábeis da entidade em IFRSs.\nAdotante pela primeira vez é a entidade que apresenta suas primeiras demonstrações contábeis em IFRSs.\nNormas Internacionais de Contabilidade (IFRSs) são normas e interpretações adotadas pelo IASB (International Accounting Standards Board) e elas compreendem as International Financial Reporting Standards (IFRSs) emitidas pelo IASB, as International Accounting Standards (IASs) emitidas pelo seu antecessor, o IASC (International Accounting Standards Committee) e as Interpretações desenvolvidas pelo IFRIC (International Financial Reporting Interpretations Committee) e pelo seu antecessor, o SIC (Standing Interpretations Committee).\nBalanço patrimonial de abertura em IFRSs é o balanço patrimonial da entidade na data da transição para as IFRSs.\nCritérios contábeis anteriores são a base contábil que uma adotante pela primeira vez utilizava imediatamente antes de adotar as IFRSs.\nApêndice B – Exceções à aplicação retroativa de outras IFRSs\nEste apêndice é parte integrante deste Pronunciamento."
@@ -396,7 +416,13 @@
   {
    "numero": "B5",
    "secao": "Contabilidade de hedge (proteção) (hedge accounting)",
-   "texto": "A entidade não deve incorporar em seu balanço patrimonial de abertura em IFRS a vinculação de proteção do tipo que não se qualifica como contabilidade de hedge (proteção) pela IFRS 9 (CPC 48) (por exemplo, vinculações de proteção em que o instrumento de hedge é a opção lançada separada ou a opção lançada líquida ou quando o hedge for a posição líquida em hedge de fluxo de caixa para outro risco que não o risco de moeda). Contudo, se a entidade designar a posição líquida como item de hedge (proteção) em conformidade com os critérios contábeis anteriores, ela pode designar um item individual dentro dessa posição líquida como hedge de acordo com as IFRS, ou a posição líquida se atender aos requisitos no item 6.6.1 do CPC 48, contanto que ela faça isso até a data de transição para as IFRS. (Alterado pela Revisão CPC 12)"
+   "texto": "A entidade não deve incorporar em seu balanço patrimonial de abertura em IFRS a vinculação de proteção do tipo que não se qualifica como contabilidade de hedge (proteção) pela IFRS 9 (CPC 48) (por exemplo, vinculações de proteção em que o instrumento de hedge é a opção lançada separada ou a opção lançada líquida ou quando o hedge for a posição líquida em hedge de fluxo de caixa para outro risco que não o risco de moeda). Contudo, se a entidade designar a posição líquida como item de hedge (proteção) em conformidade com os critérios contábeis anteriores, ela pode designar um item individual dentro dessa posição líquida como hedge de acordo com as IFRS, ou a posição líquida se atender aos requisitos no item 6.6.1 do CPC 48, contanto que ela faça isso até a data de transição para as IFRS. (Alterado pela Revisão CPC 12)",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 29",
+     "texto": "A entidade não deve incorporar em seu balanço patrimonial de abertura em IFRS a vinculação de proteção do tipo que não se qualifica como contabilidade de hedge (proteção) pela IFRS 9 (CPC 48) (por exemplo, vinculações de proteção em que o instrumento de hedge é a opção lançada separada ou a opção lançada líquida ou quando o hedge for a posição líquida em hedge de fluxo de caixa para outro risco que não o risco de moeda) (vide item 6.4.1(a) do CPC 48). Contudo, se a entidade designar a posição líquida como item de hedge (proteção) em conformidade com os critérios contábeis anteriores, ela pode designar um item individual dentro dessa posição líquida como hedge de acordo com as IFRS, ou a posição líquida se atender aos requisitos no item 6.6.1 do CPC 48, contanto que ela faça isso até a data de transição para as IFRS."
+    }
+   ]
   },
   {
    "numero": "B6#anterior",
@@ -407,7 +433,13 @@
   {
    "numero": "B6",
    "secao": "Contabilidade de hedge (proteção) (hedge accounting)",
-   "texto": "Se, antes da data de transição para as IFRS, a entidade tiver designado a transação como hedge (proteção), porém esse hedge não atende às condições previstas na IFRS 9 (CPC 48) para a contabilidade de hedge (proteção), a entidade deve aplicar o disposto nos itens 6.5.6 e 6.5.7 da IFRS 9 (CPC 48) para descontinuar tal contabilidade de hedge (proteção). Transações levadas a efeito antes da data de transição para as IFRS não devem ser designadas retrospectivamente como hedge. (Alterado pela Revisão CPC 12)"
+   "texto": "Se, antes da data de transição para as IFRS, a entidade tiver designado a transação como hedge (proteção), porém esse hedge não atende às condições previstas na IFRS 9 (CPC 48) para a contabilidade de hedge (proteção), a entidade deve aplicar o disposto nos itens 6.5.6 e 6.5.7 da IFRS 9 (CPC 48) para descontinuar tal contabilidade de hedge (proteção). Transações levadas a efeito antes da data de transição para as IFRS não devem ser designadas retrospectivamente como hedge. (Alterado pela Revisão CPC 12)",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 29",
+     "texto": "Se, antes da data de transição para as IFRS, a entidade tiver designado a transação como hedge (proteção), porém esse hedge não atende aos critérios qualificáveis do item 6.4.1(b) e (c) da IFRS 9 (CPC 48) para a contabilidade de hedge (proteção), a entidade deve aplicar o disposto nos itens 6.5.6 e 6.5.7 da IFRS 9 (CPC 48) para descontinuar tal contabilidade de hedge (proteção). Transações levadas a efeito antes da data de transição para as IFRS não devem ser designadas retrospectivamente como hedge."
+    }
+   ]
   },
   {
    "numero": "B7#anterior",

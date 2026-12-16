@@ -8,11 +8,32 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/448_CPC_36_R3_rev%2008_ComAVISO.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=67",
   "arquivo": "cpc-36.pdf",
-  "sha256": "3a368fc673b5fbb70b78325eda80e42e3b128b81d54f9cd40ab307fd0c3f11a1"
+  "sha256": "3a368fc673b5fbb70b78325eda80e42e3b128b81d54f9cd40ab307fd0c3f11a1",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 29",
+    "aprovacao": "2026-02-06",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/674_CPC%2029_Revis%C3%A3o_Pronunciamento.pdf",
+    "sha256": "4cb258a23277c0cadd5a4866937589d47da91d0afebf099b31b2cc6fc3a8d3d8",
+    "incluidos": [
+     "C1B"
+    ],
+    "alterados": [
+     "9",
+     "25",
+     "31",
+     "B74",
+     "B85L",
+     "B91",
+     "B99A"
+    ],
+    "eliminados": []
+   }
+  ]
  },
  "importadoEm": "2026-11-04",
  "avisos": [],
- "versao": "230c9dd4cb88",
+ "versao": "a7060bac0ddf",
  "itens": [
   {
    "numero": "1",
@@ -77,7 +98,13 @@
   {
    "numero": "9",
    "secao": "CPC_36(R3)",
-   "texto": "Dois ou mais investidores controlam coletivamente a investida quando devem agir em conjunto para dirigir as atividades relevantes. Nesses casos, como nenhum investidor pode dirigir as atividades sem a cooperação dos demais, nenhum investidor individualmente controla a investida. Cada investidor deve contabilizar sua participação na investida de acordo com os Pronunciamentos Técnicos, Orientações e Interpretações do CPC relevantes, como, por exemplo, os Pronunciamentos Técnicos CPC 19 – Negócios em Conjunto, CPC 18 – Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto ou CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração."
+   "texto": "Dois ou mais investidores controlam coletivamente a investida quando devem agir em conjunto para dirigir as atividades relevantes. Nesses casos, como nenhum investidor pode dirigir as atividades sem a cooperação dos demais, nenhum investidor individualmente controla a investida. Cada investidor deve contabilizar sua participação na investida de acordo com os Pronunciamentos Técnicos, Orientações e Interpretações do CPC relevantes, como, por exemplo, os Pronunciamentos Técnicos CPC 19 – Negócios em Conjunto, CPC 18 – Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto ou CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 29",
+     "texto": "Dois ou mais investidores controlam coletivamente a investida quando devem agir em conjunto para dirigir as atividades relevantes. Nesses casos, como nenhum investidor pode dirigir as atividades sem a cooperação dos demais, nenhum investidor individualmente controla a investida. Cada investidor deve contabilizar sua participação na investida de acordo com os Pronunciamentos Técnicos, Orientações e Interpretações do CPC relevantes, como, por exemplo, os Pronunciamentos Técnicos CPC 19 – Negócios em Conjunto, CPC 18 – Investimento em Coligada e em Empreendimento Controlado em Conjunto ou CPC 48 – Instrumentos Financeiros . [...]"
+    }
+   ]
   },
   {
    "numero": "10",
@@ -157,7 +184,13 @@
   {
    "numero": "25",
    "secao": "Perda de controle",
-   "texto": "Se a controladora perder o controle da controlada, a controladora deve: (a) desreconhecer os ativos e passivos da ex-controlada do balanço patrimonial consolidado; (b) reconhecer o investimento remanescente na ex-controlada, se houver, ao seu valor justo na data em que o controle foi perdido e, subsequentemente, contabiliza esse investimento e quaisquer montantes a pagar ou a receber da ex-controlada, de acordo com os Pronunciamentos Técnicos, Orientações e Interpretações relevantes do CPC. Esse valor justo deve ser considerado como o valor justo no reconhecimento inicial de ativo financeiro de acordo com o Pronunciamento Técnico CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração ou, quando apropriado, como custo no reconhecimento inicial de investimento em coligada ou empreendimento controlado em conjunto; (b) reconhecer o investimento remanescente na ex-controlada, se houver, e, subsequentemente, contabilizar esse investimento e quaisquer montantes a pagar ou a receber da ex-controlada, de acordo com os Pronunciamentos Técnicos, Orientações e Interpretações aplicáveis do CPC. Essa participação mantida deve ser remensurada, conforme descrito nos itens B98(b)(iii) e B99A. O valor remensurado no momento que esse controle é perdido deve ser considerado como o valor justo no reconhecimento inicial de ativo financeiro de acordo com o Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração ou, quando apropriado, como custo no reconhecimento inicial de investimento em coligada ou empreendimento controlado em conjunto, se for o caso; (Alterada pela Revisão CPC 08) (c) reconhecer o ganho ou a perda associado à perda do controle atribuível à ex-controladora. (c) reconhecer o ganho ou a perda associado à perda do controle atribuível à ex-controladora, como especificado nos itens B98 a B99A. (Alterada pela Revisão CPC 08)"
+   "texto": "Se a controladora perder o controle da controlada, a controladora deve: (a) desreconhecer os ativos e passivos da ex-controlada do balanço patrimonial consolidado; (b) reconhecer o investimento remanescente na ex-controlada, se houver, ao seu valor justo na data em que o controle foi perdido e, subsequentemente, contabiliza esse investimento e quaisquer montantes a pagar ou a receber da ex-controlada, de acordo com os Pronunciamentos Técnicos, Orientações e Interpretações relevantes do CPC. Esse valor justo deve ser considerado como o valor justo no reconhecimento inicial de ativo financeiro de acordo com o Pronunciamento Técnico CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração ou, quando apropriado, como custo no reconhecimento inicial de investimento em coligada ou empreendimento controlado em conjunto; (b) reconhecer o investimento remanescente na ex-controlada, se houver, e, subsequentemente, contabilizar esse investimento e quaisquer montantes a pagar ou a receber da ex-controlada, de acordo com os Pronunciamentos Técnicos, Orientações e Interpretações aplicáveis do CPC. Essa participação mantida deve ser remensurada, conforme descrito nos itens B98(b)(iii) e B99A. O valor remensurado no momento que esse controle é perdido deve ser considerado como o valor justo no reconhecimento inicial de ativo financeiro de acordo com o Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração ou, quando apropriado, como custo no reconhecimento inicial de investimento em coligada ou empreendimento controlado em conjunto, se for o caso; (Alterada pela Revisão CPC 08) (c) reconhecer o ganho ou a perda associado à perda do controle atribuível à ex-controladora. (c) reconhecer o ganho ou a perda associado à perda do controle atribuível à ex-controladora, como especificado nos itens B98 a B99A. (Alterada pela Revisão CPC 08)",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 29",
+     "texto": "Se a controladora perder o controle da controlada, a controladora deve:\n(a) desreconhecer os ativos e passivos da ex-controlada do balanço patrimonial consolidado;\n(b) reconhecer o investimento remanescente na ex-controlada, se houver, e, subsequentemente, contabilizar esse investimento e quaisquer montantes a pagar ou a receber da ex-controlada, de acordo com os Pronunciamentos Técnicos, Orientações e Interpretações aplicáveis do CPC. Essa participação mantida deve ser remensurada, conforme descrito nos itens B98(b)(iii) e B99A. O valor remensurado no momento que esse controle é perdido deve ser considerado como o valor justo no reconhecimento inicial de ativo financeiro de acordo com o Pronunciamento Técnico CPC 48 – Instrumentos Financeiros ou, quando apropriado, como custo no reconhecimento inicial de investimento em coligada ou empreendimento controlado em conjunto, se for o caso; [...]"
+    }
+   ]
   },
   {
    "numero": "26#anterior",
@@ -193,7 +226,13 @@
   {
    "numero": "31",
    "secao": "Entidades de investimento: exceção à consolidação",
-   "texto": "Salvo conforme descrito no item 32, a entidade de investimento não deve consolidar as suas controladas nem deve aplicar o Pronunciamento Técnico CPC 15 quando obtiver o controle de outra entidade. Em vez disso, a entidade de investimento deve mensurar esse investimento em controlada ao valor justo por meio do resultado, de acordo com o Pronunciamento Técnico CPC 38. (Incluído pela Revisão CPC 04)"
+   "texto": "Salvo conforme descrito no item 32, a entidade de investimento não deve consolidar as suas controladas nem deve aplicar o Pronunciamento Técnico CPC 15 quando obtiver o controle de outra entidade. Em vez disso, a entidade de investimento deve mensurar esse investimento em controlada ao valor justo por meio do resultado, de acordo com o Pronunciamento Técnico CPC 38. (Incluído pela Revisão CPC 04)",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 29",
+     "texto": "Salvo conforme descrito no item 32, a entidade de investimento não deve consolidar as suas controladas nem deve aplicar o Pronunciamento Técnico CPC 15 quando obtiver o controle de outra entidade. Em vez disso, a entidade de investimento deve mensurar esse investimento em controlada ao valor justo por meio do resultado, de acordo com o Pronunciamento Técnico CPC 48 ."
+    }
+   ]
   },
   {
    "numero": "32#anterior",
@@ -579,7 +618,13 @@
   {
    "numero": "B74",
    "secao": "CPC_36(R3)",
-   "texto": "Esse relacionamento não precisa envolver um acordo contratual. Uma parte é agente de fato quando o investidor ou aqueles que dirigem as atividades do investidor possuem a capacidade de instruir essa parte a agir em nome do investidor. Nessas circunstâncias, o investidor deve considerar os direitos de tomada de decisões de seu agente de fato e a sua exposição indireta a, ou direitos sobre, retornos variáveis por meio do agente de fato, juntamente com os seus próprios, ao avaliar o controle da investida."
+   "texto": "Esse relacionamento não precisa envolver um acordo contratual. Uma parte é agente de fato quando o investidor ou aqueles que dirigem as atividades do investidor possuem a capacidade de instruir essa parte a agir em nome do investidor. Nessas circunstâncias, o investidor deve considerar os direitos de tomada de decisões de seu agente de fato e a sua exposição indireta a, ou direitos sobre, retornos variáveis por meio do agente de fato, juntamente com os seus próprios, ao avaliar o controle da investida.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 29",
+     "texto": "Esse relacionamento não precisa envolver um acordo contratual. Uma parte é agente de fato quando o investidor possui a capacidade de instruir essa parte a agir em nome do investidor. A parte pode ainda ser um agente de fato quando aqueles que dirigem as atividades do investidor tem a habilidade de dirigir aquela parte a atuar em nome do investidor. O investidor deve considerar os direitos de tomada de decisões de seu agente de fato e a sua exposição indireta a, ou direitos sobre, retornos variáveis por meio do agente de fato, juntamente com os seus próprios, ao avaliar o controle da investida. [...]"
+    }
+   ]
   },
   {
    "numero": "B75",
@@ -706,7 +751,13 @@
   {
    "numero": "B85L",
    "secao": "Mensuração ao valor justo",
-   "texto": "A fim de satisfazer o requisito do item B85K(a), a entidade de investimento deve: (a) optar por contabilizar qualquer propriedade para investimento utilizando o método do valor justo a que se refere o Pronunciamento Técnico CPC 28 – Propriedade para Investimento; (b) optar pela isenção da aplicação do método da equivalência patrimonial do Pronunciamento Técnico CPC 18 para seus investimentos em coligadas e em empreendimentos controlados em conjunto; e (c) mensurar seus ativos financeiros ao valor justo utilizando os requisitos do Pronunciamento Técnico CPC 38. (Incluído pela Revisão CPC 04)"
+   "texto": "A fim de satisfazer o requisito do item B85K(a), a entidade de investimento deve: (a) optar por contabilizar qualquer propriedade para investimento utilizando o método do valor justo a que se refere o Pronunciamento Técnico CPC 28 – Propriedade para Investimento; (b) optar pela isenção da aplicação do método da equivalência patrimonial do Pronunciamento Técnico CPC 18 para seus investimentos em coligadas e em empreendimentos controlados em conjunto; e (c) mensurar seus ativos financeiros ao valor justo utilizando os requisitos do Pronunciamento Técnico CPC 38. (Incluído pela Revisão CPC 04)",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 29",
+     "texto": "A fim de satisfazer o requisito do item B85K(a), a entidade de investimento deve:\n(a) optar por contabilizar qualquer propriedade para investimento utilizando o método do valor justo a que se refere o Pronunciamento Técnico CPC 28 – Propriedade para Investimento;\n(b) optar pela isenção da aplicação do método da equivalência patrimonial do Pronunciamento Técnico CPC 18 para seus investimentos em coligadas e em empreendimentos controlados em conjunto; e\n(c) mensurar seus ativos financeiros ao valor justo utilizando os requisitos do Pronunciamento Técnico CPC 48 ."
+    }
+   ]
   },
   {
    "numero": "B85M",
@@ -791,7 +842,13 @@
   {
    "numero": "B91",
    "secao": "Direitos de voto potenciais",
-   "texto": "O Pronunciamento Técnico CPC 38 não se aplica a participações em controladas que sejam consolidadas. Quando instrumentos contendo direitos de voto potenciais, em essência, concedem atualmente acesso aos retornos associados à participação societária em controlada, esses instrumentos não estão sujeitos aos requisitos do Pronunciamento Técnico CPC 38. Em\nCPC_36(R3) todos os outros casos, instrumentos contendo direitos de voto potencial em controlada são contabilizados de acordo com o Pronunciamento Técnico CPC 38."
+   "texto": "O Pronunciamento Técnico CPC 38 não se aplica a participações em controladas que sejam consolidadas. Quando instrumentos contendo direitos de voto potenciais, em essência, concedem atualmente acesso aos retornos associados à participação societária em controlada, esses instrumentos não estão sujeitos aos requisitos do Pronunciamento Técnico CPC 38. Em\nCPC_36(R3) todos os outros casos, instrumentos contendo direitos de voto potencial em controlada são contabilizados de acordo com o Pronunciamento Técnico CPC 38.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 29",
+     "texto": "O Pronunciamento Técnico CPC 48 não se aplica a participações em controladas que sejam consolidadas. Quando instrumentos contendo direitos de voto potenciais, em essência, concedem atualmente acesso aos retornos associados à participação societária em controlada, esses instrumentos não estão sujeitos aos requisitos do Pronunciamento Técnico CPC 48 . Em todos os outros casos, instrumentos contendo direitos de voto potencial em controlada são contabilizados de acordo com o Pronunciamento Técnico CPC 48 ."
+    }
+   ]
   },
   {
    "numero": "B92",
@@ -836,7 +893,13 @@
   {
    "numero": "B99A",
    "secao": "CPC_36(R3)",
-   "texto": "Se a controladora perder o controle de controlada que não contém um negócio, tal como definido no Pronunciamento Técnico CPC 15, como resultado de transação envolvendo coligada ou empreendimento controlado em conjunto que é contabilizado utilizando o método da equivalência patrimonial, a controladora deve contabilizar o ganho ou a perda de acordo com os itens B98 e B99. O ganho ou a perda resultante da operação (incluindo os valores previamente reconhecidos em outros resultados abrangentes que seriam reclassificados para o resultado de acordo com o item B99) deve ser reconhecido no resultado da controladora apenas na extensão das participações dos investidores não relacionados nessa coligada ou empreendimento controlado em conjunto. A parte restante do ganho deve ser eliminada contra o valor contábil do investimento nessa coligada ou empreendimento controlado em conjunto. Além disso, se a controladora mantém investimento na antiga controlada e essa ex-controlada é agora uma coligada ou empreendimento controlado em conjunto que é contabilizado utilizando o método da equivalência patrimonial, a controladora deve reconhecer parte do ganho ou da perda resultante da remensuração do valor justo do investimento mantido na ex-controlada no resultado apenas na extensão das participações dos investidores não relacionados na nova coligada ou empreendimento controlado em conjunto. A parte restante desse ganho ou perda deve ser eliminada contra o valor contábil do investimento mantido na ex-controlada. Se a controladora mantém investimento na antiga controlada, que agora é contabilizado de acordo com o Pronunciamento Técnico CPC 38, a parte do ganho ou da perda resultante da remensuração ao valor justo do investimento mantido na ex-controlada deve ser reconhecida integralmente no resultado da controladora. (Incluído pela Revisão CPC 08)\nExemplos de aplicação\nExemplo 17 (Incluído pela Revisão CPC 08)\nUma controladora tem a participação de 100% em controlada que não contém um negócio. A controladora vende 70% da sua participação na controlada a uma coligada na qual tem a participação de 20%. Como consequência dessa operação, a controladora perde o controle da controlada. O valor contábil dos ativos líquidos da controlada é $ 100 e o valor contábil da participação vendida é $ 70 ($ 70 = $ 100 × 70%). O valor justo da contraprestação recebida é $ 210, que também é o valor justo da participação vendida. O investimento mantido na ex-controlada torna-se uma participação em coligada contabilizado utilizando o método da equivalência patrimonial, e o seu valor justo é $ 90. O ganho determinado, de acordo com os itens B98 e B99, antes da eliminação exigida pelo item B99A, é $ 200 ($ 200 = $ 210 + $ 90 - $ 100). Esse ganho é composto por duas partes: (a) o ganho ($ 140) resultante da venda da participação de 70% na controlada para a coligada. Esse ganho é a diferença entre o valor justo da contraprestação recebida ($ 210) e o valor contábil da participação vendida ($ 70). De acordo com o item B99A, a controladora deve reconhecer, no resultado, o valor do ganho atribuível às participações existentes dos investidores não relacionados na coligada. Isto é, 80% do ganho, que é $ 112 ($ 112 = $ 140 × 80%). Os restantes 20% do ganho ($ 28 = $ 140 × 20%) são eliminados contra o valor contábil do investimento existente na coligada; (b) o ganho ($ 60) resultante da remensuração ao valor justo do investimento diretamente mantido na ex-controlada. Esse ganho é a diferença entre o valor justo do investimento mantido na ex-controlada ($ 90) e 30% do valor contábil dos ativos líquidos da controlada ($ 30 = $ 100 × 30%). De acordo com o item B99A, a controladora deve reconhecer, em seu resultado, o valor do ganho atribuível às participações dos investidores não relacionados na nova coligada. Isto é 56% (70% x 80%) do ganho, que é $ 34 ($ 34 = $ 60 × 56%). Os restantes 44% do ganho, que são R$ 26 ($ 26 = $ 60 × 44%), são eliminados contra o valor contábil do investimento mantido na ex-controlada."
+   "texto": "Se a controladora perder o controle de controlada que não contém um negócio, tal como definido no Pronunciamento Técnico CPC 15, como resultado de transação envolvendo coligada ou empreendimento controlado em conjunto que é contabilizado utilizando o método da equivalência patrimonial, a controladora deve contabilizar o ganho ou a perda de acordo com os itens B98 e B99. O ganho ou a perda resultante da operação (incluindo os valores previamente reconhecidos em outros resultados abrangentes que seriam reclassificados para o resultado de acordo com o item B99) deve ser reconhecido no resultado da controladora apenas na extensão das participações dos investidores não relacionados nessa coligada ou empreendimento controlado em conjunto. A parte restante do ganho deve ser eliminada contra o valor contábil do investimento nessa coligada ou empreendimento controlado em conjunto. Além disso, se a controladora mantém investimento na antiga controlada e essa ex-controlada é agora uma coligada ou empreendimento controlado em conjunto que é contabilizado utilizando o método da equivalência patrimonial, a controladora deve reconhecer parte do ganho ou da perda resultante da remensuração do valor justo do investimento mantido na ex-controlada no resultado apenas na extensão das participações dos investidores não relacionados na nova coligada ou empreendimento controlado em conjunto. A parte restante desse ganho ou perda deve ser eliminada contra o valor contábil do investimento mantido na ex-controlada. Se a controladora mantém investimento na antiga controlada, que agora é contabilizado de acordo com o Pronunciamento Técnico CPC 38, a parte do ganho ou da perda resultante da remensuração ao valor justo do investimento mantido na ex-controlada deve ser reconhecida integralmente no resultado da controladora. (Incluído pela Revisão CPC 08)\nExemplos de aplicação\nExemplo 17 (Incluído pela Revisão CPC 08)\nUma controladora tem a participação de 100% em controlada que não contém um negócio. A controladora vende 70% da sua participação na controlada a uma coligada na qual tem a participação de 20%. Como consequência dessa operação, a controladora perde o controle da controlada. O valor contábil dos ativos líquidos da controlada é $ 100 e o valor contábil da participação vendida é $ 70 ($ 70 = $ 100 × 70%). O valor justo da contraprestação recebida é $ 210, que também é o valor justo da participação vendida. O investimento mantido na ex-controlada torna-se uma participação em coligada contabilizado utilizando o método da equivalência patrimonial, e o seu valor justo é $ 90. O ganho determinado, de acordo com os itens B98 e B99, antes da eliminação exigida pelo item B99A, é $ 200 ($ 200 = $ 210 + $ 90 - $ 100). Esse ganho é composto por duas partes: (a) o ganho ($ 140) resultante da venda da participação de 70% na controlada para a coligada. Esse ganho é a diferença entre o valor justo da contraprestação recebida ($ 210) e o valor contábil da participação vendida ($ 70). De acordo com o item B99A, a controladora deve reconhecer, no resultado, o valor do ganho atribuível às participações existentes dos investidores não relacionados na coligada. Isto é, 80% do ganho, que é $ 112 ($ 112 = $ 140 × 80%). Os restantes 20% do ganho ($ 28 = $ 140 × 20%) são eliminados contra o valor contábil do investimento existente na coligada; (b) o ganho ($ 60) resultante da remensuração ao valor justo do investimento diretamente mantido na ex-controlada. Esse ganho é a diferença entre o valor justo do investimento mantido na ex-controlada ($ 90) e 30% do valor contábil dos ativos líquidos da controlada ($ 30 = $ 100 × 30%). De acordo com o item B99A, a controladora deve reconhecer, em seu resultado, o valor do ganho atribuível às participações dos investidores não relacionados na nova coligada. Isto é 56% (70% x 80%) do ganho, que é $ 34 ($ 34 = $ 60 × 56%). Os restantes 44% do ganho, que são R$ 26 ($ 26 = $ 60 × 44%), são eliminados contra o valor contábil do investimento mantido na ex-controlada.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 29",
+     "texto": "Se a controladora perder o controle de controlada que não contém um negócio, tal como definido no Pronunciamento Técnico CPC 15, como resultado de transação envolvendo coligada ou empreendimento controlado em conjunto que é contabilizado utilizando o método da equivalência patrimonial, a controladora deve contabilizar o ganho ou a perda de acordo com os itens B98 e B99. O ganho ou a perda resultante da operação (incluindo os valores previamente reconhecidos em outros resultados abrangentes que seriam reclassificados para o resultado de acordo com o item B99) deve ser reconhecido no resultado da controladora apenas na extensão das participações dos investidores não relacionados nessa coligada ou empreendimento controlado em conjunto. A parte restante do ganho deve ser eliminada contra o valor contábil do investimento nessa coligada ou empreendimento controlado em conjunto. Além disso, se a controladora mantém investimento na antiga controlada e essa ex-controlada é agora uma coligada ou empreendimento controlado em conjunto que é contabilizado utilizando o método da equivalência patrimonial, a controladora deve reconhecer parte do ganho ou da perda resultante da remensuração do valor justo do investimento mantido na ex-controlada no resultado apenas na extensão das participações dos investidores não relacionados na nova coligada ou empreendimento controlado em conjunto. A parte restante desse ganho ou perda deve ser eliminada contra o valor contábil do investimento mantido na excontrolada. Se a controladora mantém investimento na antiga controlada, que agora é contabilizado de acordo com o Pronunciamento Técnico CPC 48 , a parte do ganho ou da perda resultante da remensuração ao valor justo do investimento mantido na ex-controlada deve ser reconhecida integralmente no resultado da controladora."
+    }
+   ]
   },
   {
    "numero": "B100",
@@ -857,6 +920,12 @@
    "numero": "C1A",
    "secao": "Data de vigência",
    "texto": "(Eliminado). (Incluído pela Revisão CPC 03)"
+  },
+  {
+   "numero": "C1B",
+   "secao": "Data de vigência",
+   "texto": "A Revisão de Pronunciamentos Técnicos nº 29, aprovada pelo CPC em 6 de fevereiro de 2026, alterou o item B74. A entidade deve aplicar essas alterações para o período anual de reporte iniciado em, ou após, 1º de janeiro de 2026.\n(Incluído pela Revisão CPC 29)",
+   "revisao": "Revisão CPC 29"
   },
   {
    "numero": "C2#anterior",

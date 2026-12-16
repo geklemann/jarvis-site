@@ -8,16 +8,36 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/619_CPC%2012%20(R1)%20-%20Ajuste%20a%20Valor%20Presente.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=43",
   "arquivo": "cpc-12.pdf",
-  "sha256": "356573e52dcccc952d813396eb5d4cf1226f38eb6629f175a12ff87ef6079276"
+  "sha256": "356573e52dcccc952d813396eb5d4cf1226f38eb6629f175a12ff87ef6079276",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 29",
+    "aprovacao": "2026-02-06",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/674_CPC%2029_Revis%C3%A3o_Pronunciamento.pdf",
+    "sha256": "4cb258a23277c0cadd5a4866937589d47da91d0afebf099b31b2cc6fc3a8d3d8",
+    "incluidos": [],
+    "alterados": [
+     "1",
+     "7"
+    ],
+    "eliminados": []
+   }
+  ]
  },
  "importadoEm": "2026-11-04",
  "avisos": [],
- "versao": "a2e1359f5b84",
+ "versao": "97326d2c6808",
  "itens": [
   {
    "numero": "1",
    "secao": null,
-   "texto": "O objetivo deste Pronunciamento é esclarecer os requisitos básicos a serem observados quando da apuração do ajuste a valor presente de elementos do ativo e do passivo quando da elaboração de demonstrações contábeis, dirimindo algumas questões controversas advindas de tal procedimento, do tipo:\n(a) se a adoção do ajuste a valor presente é aplicável tão-somente a fluxos de caixa contratados ou se porventura seria aplicada também a fluxos de caixa estimados ou esperados;\n(b) em que situações é requerida a ado’ção do ajuste a valor presente de ativos e passivos, se no momento de registro inicial de ativos e passivos, se na mudança da base de avaliação de ativos e passivos , ou se em ambos os momentos;\n(c) se passivos não contratuais, como aqueles decorrentes de obrigações não formalizadas ou legais, são alcançados pelo ajuste a valor presente; (d) qual a taxa apropriada de desconto para um ativo ou um passivo e quais os cuidados necessários para se evitarem distorções de cômputo e viés;\n(e) qual o método de alocação de descontos (juros) recomendado;\n(f) se o ajuste a valor presente deve ser efetivado líquido de efeitos fiscais."
+   "texto": "O objetivo deste Pronunciamento é esclarecer os requisitos básicos a serem observados quando da apuração do ajuste a valor presente de elementos do ativo e do passivo quando da elaboração de demonstrações contábeis, dirimindo algumas questões controversas advindas de tal procedimento, do tipo:\n(a) se a adoção do ajuste a valor presente é aplicável tão-somente a fluxos de caixa contratados ou se porventura seria aplicada também a fluxos de caixa estimados ou esperados;\n(b) em que situações é requerida a ado’ção do ajuste a valor presente de ativos e passivos, se no momento de registro inicial de ativos e passivos, se na mudança da base de avaliação de ativos e passivos , ou se em ambos os momentos;\n(c) se passivos não contratuais, como aqueles decorrentes de obrigações não formalizadas ou legais, são alcançados pelo ajuste a valor presente; (d) qual a taxa apropriada de desconto para um ativo ou um passivo e quais os cuidados necessários para se evitarem distorções de cômputo e viés;\n(e) qual o método de alocação de descontos (juros) recomendado;\n(f) se o ajuste a valor presente deve ser efetivado líquido de efeitos fiscais.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 29",
+     "texto": "O objetivo deste Pronunciamento é esclarecer os requisitos básicos a serem observados quando da apuração do ajuste a valor presente de elementos do ativo e do passivo quando da elaboração de demonstrações contábeis, dirimindo algumas questões controversas advindas de tal procedimento, do tipo: [...]\n(b) em que situações é requerida a adoção do ajuste a valor presente de ativos e passivos, se no momento de registro inicial de ativos e passivos, se na mudança da base de avaliação de ativos e passivos, ou se em ambos os momentos; [...]"
+    }
+   ]
   },
   {
    "numero": "2",
@@ -47,7 +67,13 @@
   {
    "numero": "7",
    "secao": "Alcance",
-   "texto": "É necessário observar que a aplicação do conceito de ajuste a valor presente nem sempre equipara o ativo ou o passivo a seu valor justo. O CPC 46 disciplina os aspectos a serem\nCPC_12 R1 considerados na mensuração do valor justo de ativos e passivos, incluindo a abordagem de receita como uma técnica de avaliação na qual pode se aplicar o conceito de valor presente. Quando a mensuração do valor presente for realizada como uma metodologia para mensuração de valor justo, o CPC 46 deve ser aplicado em sua completude. No entando, nas situações em que a mensuração do valor presente não seja aplicada como uma medida de valor justo de ativos e passivos no contexto do CPC 46 ou que a mensuração não seja de outra forma disciplinada por outro Pronunciamento específico vigente, este Pronunicamento deve ser aplicado."
+   "texto": "É necessário observar que a aplicação do conceito de ajuste a valor presente nem sempre equipara o ativo ou o passivo a seu valor justo. O CPC 46 disciplina os aspectos a serem\nCPC_12 R1 considerados na mensuração do valor justo de ativos e passivos, incluindo a abordagem de receita como uma técnica de avaliação na qual pode se aplicar o conceito de valor presente. Quando a mensuração do valor presente for realizada como uma metodologia para mensuração de valor justo, o CPC 46 deve ser aplicado em sua completude. No entando, nas situações em que a mensuração do valor presente não seja aplicada como uma medida de valor justo de ativos e passivos no contexto do CPC 46 ou que a mensuração não seja de outra forma disciplinada por outro Pronunciamento específico vigente, este Pronunicamento deve ser aplicado.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 29",
+     "texto": "É necessário observar que a aplicação do conceito de ajuste a valor presente nem sempre equipara o ativo ou o passivo a seu valor justo. O CPC 46 disciplina os aspectos a serem considerados na mensuração do valor justo de ativos e passivos, incluindo a abordagem de receita como uma técnica de avaliação na qual pode se aplicar o conceito de valor presente. Quando a mensuração do valor presente for realizada como uma metodologia para mensuração de valor justo, o CPC 46 deve ser aplicado em sua completude. No entanto , nas situações em que a mensuração do valor presente não seja aplicada como uma medida de valor justo de ativos e passivos no contexto do CPC 46 ou que a mensuração não seja de outra forma disciplinada por outro Pronunciamento específico vigente, este Pronunciamento deve ser aplicado."
+    }
+   ]
   },
   {
    "numero": "8",

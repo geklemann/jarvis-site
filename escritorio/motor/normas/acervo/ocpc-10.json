@@ -8,11 +8,25 @@
   "url": "https://www.cpc.org.br/Arquivos/Documentos/662_OCPC_10_Vers%C3%A3o_final.pdf",
   "pagina": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Orientacoes/Orientacao?Id=161",
   "arquivo": "ocpc-10.pdf",
-  "sha256": "8bdbd19c2c53c253e9d361b515ba0d0d1253120ccf190cec200d8c876b4f6b28"
+  "sha256": "8bdbd19c2c53c253e9d361b515ba0d0d1253120ccf190cec200d8c876b4f6b28",
+  "revisoes": [
+   {
+    "revisao": "Revisão CPC 29",
+    "aprovacao": "2026-02-06",
+    "url": "https://www.cpc.org.br/Arquivos/Documentos/674_CPC%2029_Revis%C3%A3o_Pronunciamento.pdf",
+    "sha256": "4cb258a23277c0cadd5a4866937589d47da91d0afebf099b31b2cc6fc3a8d3d8",
+    "incluidos": [],
+    "alterados": [
+     "5",
+     "7"
+    ],
+    "eliminados": []
+   }
+  ]
  },
  "importadoEm": "2026-11-04",
  "avisos": [],
- "versao": "eb0cbf008a68",
+ "versao": "36d7edfd69ab",
  "itens": [
   {
    "numero": "1",
@@ -37,7 +51,13 @@
   {
    "numero": "5",
    "secao": null,
-   "texto": "Em função da ausência de tratamento contábil específico para o tema nas normas internacionais de relatórios financeiros (IFRS Accounting Standards), este Comitê embasou esta Orientação em pronunciamentos, interpretações e orientações já existentes no arcabouço contábil brasileiro e nas normas internacionais de contabilidade, em linha com a estrutura conceitual para relatórios financeiros, para definição dos tratamentos aqui dispostos."
+   "texto": "Em função da ausência de tratamento contábil específico para o tema nas normas internacionais de relatórios financeiros (IFRS Accounting Standards), este Comitê embasou esta Orientação em pronunciamentos, interpretações e orientações já existentes no arcabouço contábil brasileiro e nas normas internacionais de contabilidade, em linha com a estrutura conceitual para relatórios financeiros, para definição dos tratamentos aqui dispostos.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 29",
+     "texto": "Em função da ausência de tratamento contábil específico para o tema nas Normas Contábeis IFRS (IFRS Accounting Standards), este Comitê embasou esta Orientação em pronunciamentos, interpretações e orientações já existentes no arcabouço contábil brasileiro e nas normas internacionais de contabilidade, em linha com a estrutura conceitual para relatórios financeiros, para definição dos tratamentos aqui dispostos. [...]"
+    }
+   ]
   },
   {
    "numero": "6",
@@ -47,7 +67,13 @@
   {
    "numero": "7",
    "secao": "ALCANCE",
-   "texto": "Esta Orientação trata dos critérios contábeis de reconhecimento, mensuração e evidenciação dos eventos econômicos relacionados à participação ou atuação de entidades em mercados compulsórios ou voluntários de créditos de carbono (tCO2e) (comumente chamados de mercados de créditos de carbono), Permissões de emissão (allowances) e créditos de descarbonização (CBIO). Tais eventos econômicos estão comumente ligados à originação, negociação ou aposentadoria desses ativos, bem como situações que possam dar origem a eventuais passivos associados à participação de entidades nesses mercados, decorrentes de obrigações legais ou não\nPara os fins desta Orientação, o significado do termo “crédito de carbono” abrange o Certificado de Remoção ou Redução Verificada de Emissões – CRVE e o crédito de carbono externo ao Sistema Brasileiro de Comércio de Emissões de Gases de Efeito Estufa – SBCE, conforme aprovado pela Câmara dos Deputados em 22/11/24 e enviado para sanção presidencial. Para os fins desta Orientação, o significado do termo “permissão de emissão” abrange a Cota Brasileira de Emissões (CBE), conforme aprovado pela Câmara dos Deputados em 22/11/24 e enviado para sanção presidencial. formalizadas. Os requerimentos desta Orientação foram elaborados tomando como base a dinâmica, estrutura e funcionamento do mercado de créditos de carbono (tCO2e) , permissões de emissão (allowances) e créditos de descarbonização (CBIO). Contudo, conforme previsto no item 11(a) do CPC 23, tais requerimentos devem ser consultados e podem ser considerados como referência na contabilização de outros tipos de créditos ambientais, quer sejam em mercado voluntário ou compulsório (quando instituído), desde que a substância econômica dos eventos relacionados sejam similares aos aqui descritos."
+   "texto": "Esta Orientação trata dos critérios contábeis de reconhecimento, mensuração e evidenciação dos eventos econômicos relacionados à participação ou atuação de entidades em mercados compulsórios ou voluntários de créditos de carbono (tCO2e) (comumente chamados de mercados de créditos de carbono), Permissões de emissão (allowances) e créditos de descarbonização (CBIO). Tais eventos econômicos estão comumente ligados à originação, negociação ou aposentadoria desses ativos, bem como situações que possam dar origem a eventuais passivos associados à participação de entidades nesses mercados, decorrentes de obrigações legais ou não\nPara os fins desta Orientação, o significado do termo “crédito de carbono” abrange o Certificado de Remoção ou Redução Verificada de Emissões – CRVE e o crédito de carbono externo ao Sistema Brasileiro de Comércio de Emissões de Gases de Efeito Estufa – SBCE, conforme aprovado pela Câmara dos Deputados em 22/11/24 e enviado para sanção presidencial. Para os fins desta Orientação, o significado do termo “permissão de emissão” abrange a Cota Brasileira de Emissões (CBE), conforme aprovado pela Câmara dos Deputados em 22/11/24 e enviado para sanção presidencial. formalizadas. Os requerimentos desta Orientação foram elaborados tomando como base a dinâmica, estrutura e funcionamento do mercado de créditos de carbono (tCO2e) , permissões de emissão (allowances) e créditos de descarbonização (CBIO). Contudo, conforme previsto no item 11(a) do CPC 23, tais requerimentos devem ser consultados e podem ser considerados como referência na contabilização de outros tipos de créditos ambientais, quer sejam em mercado voluntário ou compulsório (quando instituído), desde que a substância econômica dos eventos relacionados sejam similares aos aqui descritos.",
+   "alteracoes": [
+    {
+     "revisao": "Revisão CPC 29",
+     "texto": "Esta Orientação trata dos critérios contábeis de reconhecimento, mensuração e evidenciação dos eventos econômicos relacionados à participação ou atuação de entidades em mercados compulsórios ou voluntários de créditos de carbono (tCO2e) (comumente chamados de mercados de créditos de carbono), permissões de emissão (allowances) e créditos de descarbonização (CBIO). Tais eventos econômicos estão comumente ligados à originação, negociação ou aposentadoria desses ativos, bem como situações que possam dar origem a eventuais passivos associados à participação de entidades nesses mercados, decorrentes de obrigações legais ou não formalizadas. Os requerimentos desta Orientação foram elaborados tomando como base a dinâmica, estrutura e funcionamento do mercado de créditos de carbono (tCO2e) , permissões de emissão (allowances) e créditos de descarbonização (CBIO). Contudo, conforme previsto no item 11(a) do CPC 23, tais requerimentos devem ser consultados e podem ser considerados como referência na contabilização de outros tipos de créditos ambientais, quer sejam em mercado voluntário ou compulsório (quando instituído), desde que a substância econômica dos eventos relacionados seja similar ao aqui descrito ."
+    }
+   ]
   },
   {
    "numero": "8",

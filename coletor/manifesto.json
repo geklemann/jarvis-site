@@ -85,8 +85,8 @@
     },
     {
       "caminho": "lib/sefaz_dfe.mjs",
-      "tamanho": 33855,
-      "sha256": "536768b1d4353919ce7406b98210303209986a5896a09754dcd22ec1b149e193"
+      "tamanho": 34166,
+      "sha256": "8858c15068ca1813174cad3a7164fd9597bf5ebc53b592e961ed7a1dfb6a16dc"
     },
     {
       "caminho": "lib/sefaz_sc.mjs",

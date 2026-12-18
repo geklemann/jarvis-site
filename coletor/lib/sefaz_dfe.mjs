@@ -217,10 +217,13 @@ export function lerRespostaAdn(status, texto, ultNSU) {
     const n = campo(d, 'NSU'), c = campo(d, 'ChaveAcesso');
     return { nsu: typeof n === 'number' ? n : Number(so(n)) || 0, chave: typeof c === 'string' ? c : null, conteudo: String(campo(d, 'ArquivoXml')) };
   }) : [];
-  const nenhum = situacao.toUpperCase().includes('NENHUM') || (status === 404 && docs.length === 0);
+  const erros = campo(raiz, 'Erros');
+  // 18/12/2026: o 404 com a lista de Erros do ADN é erro, não "nenhum documento" (antes virava "nenhum" e a busca parava
+  // 1 hora sem avisar, como se não houvesse NFS-e tomada). O 404 sem documentos e sem erros continua "nenhum".
+  const temErros = Array.isArray(erros) && erros.length > 0;
+  const nenhum = situacao.toUpperCase().includes('NENHUM') || (status === 404 && docs.length === 0 && !temErros);
   const sucesso = status === 200 || nenhum;
   const ult = docs.length ? Math.max(ultNSU, ...docs.map((d) => d.nsu)) : ultNSU;
-  const erros = campo(raiz, 'Erros');
   const motivo = sucesso ? situacao : Array.isArray(erros) && erros.length ? erros.map((x) => { const d = campo(x, 'Descricao'); return typeof d === 'string' ? d : JSON.stringify(x); }).join('; ') : situacao;
   return { sucesso, semDocumentos: nenhum, temMais: sucesso && docs.length > 0, situacao, motivo, cStat: nenhum ? 137 : status, ultNSU: ult, docs };
 }

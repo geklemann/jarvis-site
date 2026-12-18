@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-18",
  "normas": [
   {
    "codigo": "CPC 00",
@@ -941,8 +941,8 @@
    "codigo": "CPC 32",
    "titulo": "Tributos sobre o Lucro",
    "arquivo": "cpc-32.json",
-   "versao": "5b9029bea5e2",
-   "itens": 184,
+   "versao": "dc98c37b0a97",
+   "itens": 191,
    "correlacao": "IAS 12",
    "fonte": {
     "url": "https://www.cpc.org.br/Arquivos/Documentos/340_CPC_32_rev%2024.pdf",
@@ -950,17 +950,6 @@
     "arquivo": "cpc-32.pdf",
     "sha256": "35d38f77f5f1be468939f3d02d3599c44dbfd8d9d22bcb39d0b2243ca8f8910c",
     "revisoes": [
-     {
-      "revisao": "Revisão CPC 24",
-      "aprovacao": "2023-12-01",
-      "url": "https://www.cpc.org.br/Arquivos/Documentos/627_RevisaoPronunciamentos24_final.pdf",
-      "sha256": "0f6f01e9c0c10658d6a7f0ca6aafec4a7d8989333a9c570f7e6798200f09bc79",
-      "incluidos": [
-       "4A"
-      ],
-      "alterados": [],
-      "eliminados": []
-     },
      {
       "revisao": "Revisão CPC 26",
       "aprovacao": "2024-04-05",
@@ -990,7 +979,7 @@
      }
     ]
    },
-   "importadoEm": "2026-12-16",
+   "importadoEm": "2026-12-18",
    "ficticio": false
   },
   {
@@ -2161,6 +2150,71 @@
     "sha256": "9b1175013acefab9554b1f482e66a655aef29bcf3bc084882660b73614581979"
    },
    "importadoEm": "2026-12-04",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 260",
+   "titulo": "Comunicação com os Responsáveis pela Governança",
+   "arquivo": "nbc-ta-260.json",
+   "versao": "77496887946c",
+   "itens": 80,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://cfc.org.br/wp-content/uploads/2026/06/NBCTA260-R2-2.pdf",
+    "pagina": null,
+    "arquivo": "NBCTA260-R2-2.pdf",
+    "sha256": "12c0ad6f56dbfdbe00dcacc70c75d3ccfffc22f9f58ec9b7cdf832c707a5f3ae"
+   },
+   "importadoEm": "2026-12-18",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 530",
+   "titulo": "Amostragem em Auditoria",
+   "arquivo": "nbc-ta-530.json",
+   "versao": "e29728df008c",
+   "itens": 38,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://cfc.org.br/wp-content/uploads/2018/04/Publicacao_NBC_TA_AUDITORIA.pdf",
+    "pagina": null,
+    "arquivo": "Publicacao_NBC_TA_AUDITORIA.pdf",
+    "sha256": "78d4cb2e9e187c3fc2e8764257a70adf4cca9bca6fe0f88c42e864bf17811483",
+    "paginas": "336-349"
+   },
+   "importadoEm": "2026-12-18",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 700",
+   "titulo": "Formação da Opinião e Emissão do Relatório do Auditor Independente sobre as Demonstrações Contábeis",
+   "arquivo": "nbc-ta-700.json",
+   "versao": "e601c8bdb9f8",
+   "itens": 149,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://cfc.org.br/wp-content/uploads/2026/06/NBCTA700.pdf",
+    "pagina": null,
+    "arquivo": "NBCTA700.pdf",
+    "sha256": "23a021758dbb7935c6d46017181de02de84dfa96448aebafaf7a212838c11161"
+   },
+   "importadoEm": "2026-12-18",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 706",
+   "titulo": "Parágrafos de Ênfase e Parágrafos de Outros Assuntos no Relatório do Auditor Independente",
+   "arquivo": "nbc-ta-706.json",
+   "versao": "c121e5a84b97",
+   "itens": 30,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://cfc.org.br/wp-content/uploads/2026/06/NBC-TA-706.pdf",
+    "pagina": null,
+    "arquivo": "NBC-TA-706.pdf",
+    "sha256": "047eadedbd2d04c4d4b1a5b845863ab9a9d8996151931f6102528b2a7b766ac4"
+   },
+   "importadoEm": "2026-12-18",
    "ficticio": false
   },
   {

@@ -1,0 +1,211 @@
+{
+ "codigo": "NBC TA 530",
+ "codigoNoTexto": null,
+ "titulo": "Amostragem em Auditoria",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://cfc.org.br/wp-content/uploads/2018/04/Publicacao_NBC_TA_AUDITORIA.pdf",
+  "pagina": null,
+  "arquivo": "Publicacao_NBC_TA_AUDITORIA.pdf",
+  "sha256": "78d4cb2e9e187c3fc2e8764257a70adf4cca9bca6fe0f88c42e864bf17811483",
+  "paginas": "336-349"
+ },
+ "importadoEm": "2026-12-18",
+ "avisos": [
+  "Texto da publicação eletrônica do CFC \"NBC TA – de auditoria independente\" (2012), páginas 336 a 349 do PDF (Resolução CFC nº 1.222/09). A lista oficial do CFC consultada em 18/12/2026 traz a NBC TA 530 sem revisão; alteração posterior por Revisão NBC, se houver, a conferir no texto do sistema do CFC (www2.cfc.org.br/sisweb), que não abriu daqui."
+ ],
+ "versao": "e29728df008c",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "Esta Norma se aplica quando o auditor independente decide usar amostragem na execução de procedimentos de auditoria. Essa Norma trata do uso de amostragem estatística e não estatística na definição e seleção da amostra de auditoria, na execução de testes de controles e de detalhes e na avaliação dos resultados da amostra."
+  },
+  {
+   "numero": "2",
+   "secao": null,
+   "texto": "Esta Norma complementa a NBC TA 500 – Evidência de Auditoria, que trata da responsabilidade do auditor na definição e execução de procedimentos de auditoria para obter evidência de auditoria apropriada e suficiente para chegar a conclusões razoáveis que fundamentem sua opinião de auditoria. A NBC TA 500 fornece orientação sobre os meios disponíveis para o auditor selecionar os itens para teste, dos quais a amostragem de auditoria é um deles."
+  },
+  {
+   "numero": "3",
+   "secao": "Data de vigência",
+   "texto": "Esta Norma é aplicável a auditoria de demonstrações contábeis para os períodos iniciados em ou após 1º de janeiro de 2010."
+  },
+  {
+   "numero": "4",
+   "secao": "Objetivo",
+   "texto": "O objetivo do auditor, ao usar a amostragem em auditoria, é o de proporcionar uma base razoável para o auditor concluir quanto à população da qual a amostra é selecionada."
+  },
+  {
+   "numero": "5",
+   "secao": "Definições",
+   "texto": "Para fins das normas de auditoria, os termos a seguir têm os significados a eles atribuídos: Amostragem em auditoria é a aplicação de procedimentos de auditoria em menos de 100% dos itens de população relevante para fins de auditoria, de maneira que todas as unidades de amostragem tenham a mesma chance de serem selecionadas para proporcionar uma base razoável que possibilite o auditor concluir sobre toda a população. População é o conjunto completo de dados sobre o qual a amostra é selecionada e sobre o qual o auditor deseja concluir. Risco de amostragem é o risco de que a conclusão do auditor, com base em amostra, pudesse ser diferente se toda a população fosse sujeita ao mesmo procedimento de auditoria. O risco de amostragem pode levar a dois tipos de conclusões errôneas: (a) no caso de teste de controles, em que os controles são considerados mais eficazes do que realmente são ou no caso de teste de detalhes, em que não seja identificada distorção relevante, quando, na verdade, ela existe. O auditor está preocupado com esse tipo de conclusão errônea porque ela afeta a eficácia da auditoria e é provável que leve a uma opinião de auditoria não apropriada. (b) no caso de teste de controles, em que os controles são considerados menos eficazes do que realmente são ou no caso de teste de detalhes, em que seja identificada distorção relevante, quando, na verdade, ela não existe. Esse tipo de conclusão errônea afeta a eficiência da auditoria porque ela normalmente levaria a um trabalho adicional para estabelecer que as conclusões iniciais estavam incorretas. Risco não resultante da amostragem é o risco de que o auditor chegue a uma conclusão errônea por qualquer outra razão que não seja relacionada ao risco de amostragem (ver item A1). Anomalia é a distorção ou o desvio que é comprovadamente não representativo de distorção ou desvio em uma população. Unidade de amostragem é cada um dos itens individuais que constituem uma população (ver item A2). Amostragem estatística é a abordagem à amostragem com as seguintes características: (a) seleção aleatória dos itens da amostra; e (b) o uso da teoria das probabilidades para avaliar os resultados das amostras, incluindo a mensuração do risco de amostragem. A abordagem de amostragem que não tem as características (i) e (ii) é considerada uma amostragem não estatística. Estratificação é o processo de dividir uma população em subpopulações, cada uma sendo um grupo de unidades de amostragem com características semelhantes (geralmente valor monetário). Distorção tolerável é um valor monetário definido pelo auditor para obter um nível apropriado de segurança de que esse valor monetário não seja excedido pela distorção real na população (ver item A3). Taxa tolerável de desvio é a taxa de desvio dos procedimentos de controles internos previstos, definida pelo auditor para obter um nível apropriado de segurança de que essa taxa de desvio não seja excedida pela taxa real de desvio na população."
+  },
+  {
+   "numero": "6",
+   "secao": "Definição da amostra, tamanho e seleção dos itens para teste",
+   "texto": "Ao definir uma amostra de auditoria, o auditor deve considerar a finalidade do procedimento de auditoria e as características da população da qual será retirada a amostra (ver itens A4 a A9)."
+  },
+  {
+   "numero": "7",
+   "secao": "Definição da amostra, tamanho e seleção dos itens para teste",
+   "texto": "O auditor deve determinar o tamanho de amostra suficiente para reduzir o risco de amostragem a um nível mínimo aceitável (ver itens A10 e A11)."
+  },
+  {
+   "numero": "8",
+   "secao": "Definição da amostra, tamanho e seleção dos itens para teste",
+   "texto": "O auditor deve selecionar itens para a amostragem de forma que cada unidade de amostragem da população tenha a mesma chance de ser selecionada (ver itens A12 e A13)."
+  },
+  {
+   "numero": "9",
+   "secao": "Execução de procedimentos de auditoria",
+   "texto": "O auditor deve executar os procedimentos de auditoria, apropriados à finalidade, para cada item selecionado."
+  },
+  {
+   "numero": "10",
+   "secao": "Execução de procedimentos de auditoria",
+   "texto": "Se o procedimento de auditoria não for aplicável ao item selecionado, o auditor deve executar o procedimento em um item que substitua o anteriormente selecionado (ver item A14)."
+  },
+  {
+   "numero": "11",
+   "secao": "Execução de procedimentos de auditoria",
+   "texto": "Se o auditor não puder aplicar os procedimentos de auditoria definidos ou procedimentos alternativos adequados em um item selecionado, o auditor deve tratar esse item como um desvio do controle previsto, no caso de testes de controles ou uma distorção, no caso de testes de detalhes (ver itens A15 e A16)."
+  },
+  {
+   "numero": "12",
+   "secao": "Natureza e causa de desvios e distorções",
+   "texto": "O auditor deve investigar a natureza e a causa de quaisquer desvios ou distorções identificados e avaliar o possível efeito causado por eles na finalidade do procedimento de auditoria e em outras áreas de auditoria (ver item A17)."
+  },
+  {
+   "numero": "13",
+   "secao": "Natureza e causa de desvios e distorções",
+   "texto": "Em circunstâncias extremamente raras, quando o auditor considera que uma distorção ou um desvio descobertos na amostra são anomalias, o auditor deve obter um alto grau de certeza de que essa distorção ou esse desvio não sejam representativos da população. O auditor deve obter esse grau de certeza mediante a execução de procedimentos adicionais de auditoria, para obter evidência de auditoria apropriada e suficiente de que a distorção ou o desvio não afetam o restante da população."
+  },
+  {
+   "numero": "14",
+   "secao": "Projeção de distorções",
+   "texto": "Para os testes de detalhes, o auditor deve projetar, para a população, as distorções encontradas na amostra (ver itens A18 a A20)."
+  },
+  {
+   "numero": "15",
+   "secao": "Avaliação do resultado da amostragem em auditoria",
+   "texto": "O auditor deve avaliar: (a) os resultados da amostra (ver itens A21 e A22); e (b) se o uso de amostragem de auditoria forneceu uma base razoável para conclusões sobre a população que foi testada (ver item A23)."
+  },
+  {
+   "numero": "A1",
+   "secao": "Risco não resultante da amostragem (ver item 5(d))",
+   "texto": "Os exemplos de risco não resultante da amostragem incluem o uso de procedimentos de auditoria não apropriados ou a interpretação errônea da evidência de auditoria e o não reconhecimento de uma distorção ou de um desvio."
+  },
+  {
+   "numero": "A2",
+   "secao": "Unidade de amostragem (ver item 5(f))",
+   "texto": "As unidades de amostragem podem ser itens físicos (por exemplo, cheques relacionados em comprovante de depósito, lançamentos de crédito em extratos bancários, faturas de venda ou saldos de devedores) ou unidades monetárias."
+  },
+  {
+   "numero": "A3",
+   "secao": "Distorção tolerável (ver item 5(i))",
+   "texto": "Ao definir uma amostra, o auditor determina a distorção tolerável para avaliar o risco de que o conjunto de distorções individualmente irrelevantes possa fazer com que as demonstrações contábeis apresentem distorções relevantes e forneça margem para possíveis distorções não detectadas. A distorção tolerável é a aplicação da materialidade na execução da auditoria, conforme definido na NBC TA 320, item 9, em procedimento de amostragem específico. A distorção tolerável pode ter o mesmo valor ou valor menor do que o da materialidade na execução da auditoria."
+  },
+  {
+   "numero": "A4",
+   "secao": "Definição da amostra (ver item 6)",
+   "texto": "A amostragem de auditoria permite que o auditor obtenha e avalie a evidência de auditoria em relação a algumas características dos itens selecionados de modo a concluir, ou ajudar a\nconcluir sobre a população da qual a amostra é retirada. A amostragem em auditoria pode ser aplicada usando tanto a abordagem de amostragem não estatística como a estatística."
+  },
+  {
+   "numero": "A5",
+   "secao": "Definição da amostra (ver item 6)",
+   "texto": "Ao definir uma amostra de auditoria, o auditor deve considerar os fins específicos a serem alcançados e a combinação de procedimentos de auditoria que devem alcançar esses fins. A consideração da natureza da evidência de auditoria desejada e as eventuais condições de desvio ou distorção ou outras características relacionadas com essa evidência de auditoria ajudam o auditor a definir o que constitui desvio ou distorção e qual população usar para a amostragem. Ao cumprir com as exigências do item 8 da NBC TA 500, quando definir a amostragem em auditoria, o auditor executa os procedimentos de auditoria para obter evidência de que a população da qual a amostra de auditoria foi extraída está completa."
+  },
+  {
+   "numero": "A6",
+   "secao": "Definição da amostra (ver item 6)",
+   "texto": "A consideração do auditor sobre a finalidade do procedimento de auditoria, conforme exigido pelo item 6, inclui um claro entendimento do que constitui desvio ou distorção, de modo que todas essas condições, e somente elas, que são relevantes para a finalidade do procedimento de auditoria estejam inclusas na avaliação de desvios ou na projeção de distorções. Por exemplo, em um teste de detalhes relacionado com a existência de contas a receber tais como, confirmação, pagamentos efetuados pelo cliente da entidade antes da data de confirmação, mas que a entidade recebeu pouco depois dessa data, não é considerada distorção. Adicionalmente, um registro errôneo entre as contas de clientes não afeta o saldo total das contas a receber. Portanto, pode não ser apropriado considerar que isso seja uma distorção na avaliação dos resultados da amostragem desse procedimento de auditoria em particular, embora isso possa ter um efeito importante em outras áreas da auditoria, como por exemplo, na avaliação do risco de fraude ou da adequação da provisão para créditos de liquidação duvidosa."
+  },
+  {
+   "numero": "A7",
+   "secao": "Definição da amostra (ver item 6)",
+   "texto": "Ao considerar as características de uma população, para testes de controles, o auditor faz uma avaliação da taxa esperada de desvio com base no entendimento do auditor dos controles relevantes ou no exame de pequena quantidade de itens da população. Essa avaliação é feita para estabelecer a amostra de auditoria e determinar o tamanho dessa amostra. Por exemplo, se a taxa esperada de desvio for inaceitavelmente alta, o auditor geralmente decide por não executar os testes de controles. Da mesma forma, para os testes de detalhes, o auditor faz uma avaliação da distorção esperada na população. Se a distorção esperada for alta, o exame completo ou o uso de amostra maior pode ser apropriado ao executar os testes de detalhes."
+  },
+  {
+   "numero": "A8",
+   "secao": "Definição da amostra (ver item 6)",
+   "texto": "Ao considerar as características da população da qual a amostra será extraída, o auditor pode determinar que a estratificação ou a seleção com base em valores é apropriada. O Apêndice 1 apresenta mais informações sobre estratificação e seleção com base em valores."
+  },
+  {
+   "numero": "A9",
+   "secao": "Definição da amostra (ver item 6)",
+   "texto": "A decisão quanto ao uso de abordagem de amostragem estatística ou não estatística é uma questão de julgamento do auditor, entretanto, o tamanho da amostra não é um critério válido para distinguir entre as abordagens estatísticas e não estatísticas."
+  },
+  {
+   "numero": "A10",
+   "secao": "Tamanho da amostra (ver item 7)",
+   "texto": "O nível de risco de amostragem que o auditor está disposto a aceitar afeta o tamanho da amostra exigido. Quanto menor o risco que o auditor está disposto a aceitar, maior deve ser o tamanho da amostra."
+  },
+  {
+   "numero": "A11",
+   "secao": "Tamanho da amostra (ver item 7)",
+   "texto": "O tamanho da amostra pode ser determinado mediante aplicação de fórmula com base em estatística ou por meio do exercício do julgamento profissional. Os Apêndices 2 e 3 indicam a influência que geralmente vários fatores têm na determinação do tamanho da amostra. Quando as circunstâncias são semelhantes, o efeito de fatores no tamanho da amostra, como aqueles identificados nos Apêndices 2 e 3 é semelhante, independentemente da abordagem escolhida, estatística ou não estatística."
+  },
+  {
+   "numero": "A12",
+   "secao": "Seleção dos itens para teste (ver item 8)",
+   "texto": "Pela amostragem estatística, os itens da amostra são selecionados de modo que cada unidade de amostragem tenha uma probabilidade conhecida de ser selecionada. Pela amostragem não estatística, o julgamento é usado para selecionar os itens da amostra. Como a finalidade da amostragem é a de fornecer base razoável para o auditor concluir quanto à população da qual a amostra é selecionada, é importante que o auditor selecione uma amostra representativa, de modo a evitar tendenciosidade mediante a escolha de itens da amostra que tenham características típicas da população."
+  },
+  {
+   "numero": "A13",
+   "secao": "Seleção dos itens para teste (ver item 8)",
+   "texto": "Os principais métodos para selecionar amostras correspondem ao uso de seleção aleatória, seleção sistemática e seleção ao acaso. Cada um desses métodos é discutido no Apêndice 4."
+  },
+  {
+   "numero": "A14",
+   "secao": "Execução dos procedimentos de auditoria (ver itens 10 e 11)",
+   "texto": "Um exemplo de quando é necessário executar o procedimento em item de substituição é quando um cheque cancelado é selecionado durante teste de evidência de autorização de pagamento. Se o auditor estiver satisfeito que o cheque foi cancelado de forma apropriada de modo a não constituir desvio, um item escolhido de maneira apropriada para substituí-lo é examinado."
+  },
+  {
+   "numero": "A15",
+   "secao": "Execução dos procedimentos de auditoria (ver itens 10 e 11)",
+   "texto": "Um exemplo de quando o auditor não pode aplicar os procedimentos de auditoria definidos a um item selecionado é quando a documentação relacionada com esse item tiver sido perdida."
+  },
+  {
+   "numero": "A16",
+   "secao": "Execução dos procedimentos de auditoria (ver itens 10 e 11)",
+   "texto": "Um exemplo de procedimento alternativo adequado pode ser o exame de recebimentos subsequentes, juntamente com a evidência da fonte dos recebimentos e os itens que eles visam liquidar quando nenhuma resposta tiver sido recebida para uma solicitação positiva de confirmação."
+  },
+  {
+   "numero": "A17",
+   "secao": "Natureza e causa de desvios e distorções (ver item 12)",
+   "texto": "Ao analisar os desvios e as distorções identificados, o auditor talvez observe que muitos têm uma característica em comum como, por exemplo, o tipo de operação, local, linha de produto ou período de tempo. Nessas circunstâncias, o auditor pode decidir identificar todos os itens da população que tenham a característica em comum e estender os procedimentos de auditoria para esses itens. Além disso, esses desvios ou distorções podem ser intencionais e podem indicar a possibilidade de fraude."
+  },
+  {
+   "numero": "A18",
+   "secao": "Projeção de distorções (ver item 14)",
+   "texto": "O auditor deve projetar as distorções para a população para obter uma visão mais ampla da escala de distorção, mas essa projeção pode não ser suficiente para determinar o valor a ser registrado."
+  },
+  {
+   "numero": "A19",
+   "secao": "Projeção de distorções (ver item 14)",
+   "texto": "Quando a distorção tiver sido estabelecida como uma anomalia, ela pode ser excluída da projeção das distorções para a população. Entretanto, o efeito de tal distorção, se não for corrigido, ainda precisa ser considerado, além da projeção das distorções não anômalas."
+  },
+  {
+   "numero": "A20",
+   "secao": "Projeção de distorções (ver item 14)",
+   "texto": "Para testes de controles, não é necessária qualquer projeção explícita dos desvios uma vez que a taxa de desvio da amostra também é a taxa de desvio projetada para a população como um todo. A NBC TA 330, item 17, fornece orientação para quando são detectados desvios nos controles nos quais o auditor pretende confiar."
+  },
+  {
+   "numero": "A21",
+   "secao": "Avaliação do resultado da amostragem de auditoria (ver item 15)",
+   "texto": "Para os testes de controles, uma taxa de desvio da amostra inesperadamente alta pode levar a um aumento no risco identificado de distorção relevante, a menos que sejam obtidas evidências adicionais de auditoria que comprovem a avaliação inicial. Para os testes de detalhes, o valor de distorção inesperadamente alto em uma amostra pode levar o auditor a acreditar que uma classe de operações ou o saldo de uma conta está distorcido de modo relevante, na ausência de evidências adicionais de auditoria de que não há distorções relevantes."
+  },
+  {
+   "numero": "A22",
+   "secao": "Avaliação do resultado da amostragem de auditoria (ver item 15)",
+   "texto": "No caso de testes de detalhes, a distorção projetada mais a distorção anômala, quando houver, é a melhor estimativa do auditor de distorção na população. Quando a distorção projetada mais a distorção anômala, se houver, excederem uma distorção tolerável, a amostra não fornece uma base razoável para conclusões sobre a população que foi testada. Quanto mais próximo o somatório da distorção projetada e da distorção anômala estiver da distorção tolerável, mais provável será que a distorção real na população exceda a distorção tolerável. Além disso, se a distorção projetada for maior do que as expectativas de distorção do auditor usadas para determinar o tamanho da amostra, o auditor pode concluir que há um risco inaceitável de amostragem de que a distorção real na população exceda a distorção tolerável. A consideração dos resultados de outros procedimentos de auditoria ajuda o auditor a avaliar o risco de que a distorção real na população exceda a distorção tolerável e o risco pode ser reduzido se for obtida evidência adicional de auditoria."
+  },
+  {
+   "numero": "A23",
+   "secao": "Avaliação do resultado da amostragem de auditoria (ver item 15)",
+   "texto": "Se o auditor conclui que a amostragem de auditoria não forneceu uma base razoável para conclusões sobre a população que foi testada, o auditor pode:  solicitar que a administração investigue as distorções identificadas e o potencial para distorções adicionais e faça quaisquer ajustes necessários; ou  ajustar a natureza, época e extensão desses procedimentos adicionais de auditoria para melhor alcançar a segurança exigida. Por exemplo, no caso de testes de controles, o auditor pode aumentar o tamanho da amostra, testar um controle alternativo ou modificar os respectivos procedimentos substantivos.\nApêndice 1 (ver item A8)\nEstratificação e seleção com base em valor\nAo considerar as características da população da qual a amostra será retirada, o auditor pode determinar que a estratificação ou a seleção com base em valores é apropriada. Este Apêndice fornece orientação para o auditor sobre o uso das técnicas de estratificação e de amostragem com base em valores."
+  }
+ ]
+}

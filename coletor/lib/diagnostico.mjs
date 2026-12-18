@@ -2,7 +2,8 @@
 // Coletor Jarvis › o diagnóstico do modo SEFAZ (node coletor.mjs --diagnostico): passo a passo, cada um com ok/falha e o
 // que fazer — o token com o Jarvis, o certificado (abre, validade, mesmo CNPJ da empresa), a conexão TLS com a SEFAZ (o
 // certificado do servidor) e uma consulta de verdade em HOMOLOGAÇÃO (a renegociação com o certificado do cliente; não
-// mexe no NSU de produção). Respeita a espera de 1 hora também em homologação. A rede entra por parâmetro.
+// mexe no NSU de produção). Respeita a espera de 1 hora também em homologação. A rede entra por parâmetro. Com a NFS-e
+// ligada, um último passo consulta o ADN (sem gravar nem andar o NSU).
 import tls from 'node:tls';
 import * as D from './sefaz_dfe.mjs';
 import { consultarLote, explicarFalha } from './sefaz.mjs';
@@ -66,6 +67,19 @@ export async function diagnostico(dep) {
       } catch (e) { passo('Consulta de teste (NF-e, homologação)', false, explicarFalha(e)); }
       finally { try { rede?.fechar(); } catch { /* ok */ } }
     }
+  }
+  // 5) 18/12/2026: a NFS-e tomada no ADN (produção), a partir do último NSU lido. Não grava nem anda o NSU: só confere se o
+  // ADN aceita o certificado para o CNPJ da empresa e se há NFS-e à espera.
+  if ((s?.servicos || []).includes('nfse') && cert && s?.cnpj) {
+    let rede;
+    try {
+      rede = dep.abrirRede(cert, s);
+      const ult = Number(s.nsu?.nfse?.ult_nsu || 0);
+      const r = await rede.get(D.urlAdn(s.ambiente || 'producao', ult, s.cnpj));
+      const t = D.textoDiagnosticoAdn(D.lerRespostaAdn(r.status, r.texto, ult), { cnpj: s.cnpj });
+      passo('NFS-e nacional (ADN)', t.ok, t.texto);
+    } catch (e) { passo('NFS-e nacional (ADN)', false, explicarFalha(e)); }
+    finally { try { rede?.fechar(); } catch { /* ok */ } }
   }
   return passos;
 }

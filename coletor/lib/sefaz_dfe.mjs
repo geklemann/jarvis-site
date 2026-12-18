@@ -228,6 +228,22 @@ export function lerRespostaAdn(status, texto, ultNSU) {
   return { sucesso, semDocumentos: nenhum, temMais: sucesso && docs.length > 0, situacao, motivo, cStat: nenhum ? 137 : status, ultNSU: ult, docs };
 }
 /**
+ * 18/12/2026: o passo "NFS-e nacional (ADN)" do diagnóstico, em linguagem simples. Lê a RespostaAdn de uma consulta de teste
+ * (que não grava nada nem anda o NSU): aceito com documentos à espera, aceito sem nenhum, recusado (401/403: o ADN não
+ * aceitou o certificado para este CNPJ), CNPJ não habilitado (404 com Erros) ou outra falha.
+ * @param {RespostaAdn} r @param {{ cnpj?: string }} [o]
+ * @returns {{ ok: boolean, codigo: 'documentos'|'nenhum'|'recusado'|'erro', texto: string }}
+ */
+export function textoDiagnosticoAdn(r, o = {}) {
+  const doc = so(o.cnpj || '');
+  const cnpj = doc.length === 14 ? `${doc.slice(0, 2)}.${doc.slice(2, 5)}.${doc.slice(5, 8)}/${doc.slice(8, 12)}-${doc.slice(12)}` : 'da empresa';
+  if (r.sucesso && r.docs.length) return { ok: true, codigo: 'documentos', texto: `O ADN aceitou o certificado e tem ${r.docs.length}${r.temMais ? ' ou mais' : ''} NFS-e do CNPJ ${cnpj} à espera: a próxima busca traz.` };
+  if (r.sucesso) return { ok: true, codigo: 'nenhum', texto: `O ADN aceitou o certificado e não há NFS-e nova do CNPJ ${cnpj} depois da última lida.` };
+  const status = Number(r.cStat);
+  if (status === 401 || status === 403) return { ok: false, codigo: 'recusado', texto: `O ADN recusou o certificado para o CNPJ ${cnpj} (HTTP ${status}). Confira se o certificado é desta empresa (mesma raiz de CNPJ) e se não está vencido. Resposta: ${r.motivo}`.slice(0, 600) };
+  return { ok: false, codigo: 'erro', texto: `O ADN respondeu com erro (HTTP ${status}): ${r.motivo}`.slice(0, 600) };
+}
+/**
  * A resposta do ADN já com os documentos lidos → o lote (o maior NSU é o próprio último: o ADN não informa).
  * @template D
  * @param {RespostaAdn} r @param {D[]} documentos @param {number} [ilegiveis]

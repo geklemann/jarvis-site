@@ -113,6 +113,14 @@ tarefa nem atalho; é o que `testes/coletor_instalador.test.mjs` roda).
 | `computador` | O nome que aparece no Jarvis (vazio = o nome do computador) |
 | `estado` | Onde o coletor anota o que já leu da pasta (padrão `./estado-coletor.json`; sem o conteúdo das notas) |
 
+## As NFS-e das filiais sem cadastro próprio e o ADN no diagnóstico (desde a 2.7.2, 18/12/2026)
+
+O ADN da NFS-e nacional entrega a nota pelo CNPJ consultado. As filiais que a empresa incluiu em **Empresas e certificados ›
+NFS-e das filiais sem cadastro próprio** chegam no `sefaz_estado` (`filiais`, cada uma com o seu NSU); o Coletor consulta o
+CNPJ de cada uma com o mesmo certificado e manda o lote com o `cnpj` da filial. O Jarvis grava as notas na empresa e anda
+só o NSU da filial. O `--diagnostico` ganhou o passo **NFS-e nacional (ADN)**, uma consulta de teste que não grava nada.
+Da 2.6.0 em diante a troca para a 2.7.2 é sozinha; antes dela, o Jarvis avisa na tela e no e-mail diário para reinstalar.
+
 ## Reinstalar: o coletor antigo sai sozinho (desde a 2.7.1, 16/12/2026)
 
 O Coletor manda em toda chamada o nome do Windows (`maquina`). Quando um coletor novo da empresa fala com o Jarvis, os

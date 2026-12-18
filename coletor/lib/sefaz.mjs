@@ -186,7 +186,9 @@ export async function umaVoltaSefaz(cfg, estado, dep) {
   if (!s.cnpj) { r.resumo = 'SEFAZ: a empresa não tem CNPJ no Jarvis.'; return r; }
 
   const pendentes = (s.servicos || []).map((sv) => ({ sv, v: vencido(s.nsu?.[sv], s, estado, sv, agora()) })).filter((x) => x.v.vencido);
-  const temTrabalho = pendentes.length || (s.manifestacoes || []).length || (s.baixar || []).length || (s.situacoes || []).length;
+  // 18/12/2026 (2.7.2): as filiais sem cadastro próprio no ADN, cada CNPJ com o seu NSU (a espera de cada uma é dela)
+  const filiais = (s.servicos || []).includes('nfse') ? (s.filiais || []).filter((f) => /^[0-9A-Z]{12}[0-9]{2}$/.test(String(f?.cnpj || '')) && vencido(f.nsu, s, estado, `nfse:${f.cnpj}`, agora()).vencido) : [];
+  const temTrabalho = pendentes.length || filiais.length || (s.manifestacoes || []).length || (s.baixar || []).length || (s.situacoes || []).length;
   for (const sv of s.servicos || []) if (!pendentes.some((x) => x.sv === sv)) { const v = vencido(s.nsu?.[sv], s, estado, sv, agora()); r.servicos.push({ servico: sv, pulado: v.motivo, ate: v.ate || null }); }
   if (!temTrabalho) return fim(r, estado, agora);
 
@@ -222,30 +224,35 @@ export async function umaVoltaSefaz(cfg, estado, dep) {
         r.parou = x.parou;
       }
     }
-    // 2b) distribuição
-    for (const { sv } of r.parou ? [] : pendentes) {
+    // 2b) distribuição. cnpj: a filial (o lote leva o CNPJ consultado; o Jarvis grava as notas na empresa e o NSU na filial)
+    const distribuirUm = async (sv, ultNsu, cnpj = null) => {
       const livre = cota(estado, sv, max, agora());
-      if (!livre) { r.servicos.push({ servico: sv, pulado: 'cota' }); continue; }
-      let pedido = Number(s.nsu?.[sv]?.ult_nsu || 0); // o NSU pedido (a idempotência do Jarvis é por ele)
+      const marca = cnpj ? { servico: sv, cnpj } : { servico: sv };
+      if (!livre) { r.servicos.push({ ...marca, pulado: 'cota' }); return true; }
+      const sc = cnpj ? { ...s, cnpj } : s;
+      let pedido = Number(ultNsu || 0); // o NSU pedido (a idempotência do Jarvis é por ele)
       const res = await D.baixarLotes({
         ultNsu: pedido,
         maxLotes: Math.min(D.LOTES_POR_CHAMADA, livre),
-        consultar: async (nsu) => { pedido = nsu; contar(estado, sv, agora()); return consultarLote(rede, s, sv, nsu); },
+        consultar: async (nsu) => { pedido = nsu; contar(estado, sv, agora()); return consultarLote(rede, sc, sv, nsu); },
         registrar: async (lote) => {
           let de = pedido;
           for (const p of partirLote(lote)) {
-            const x = await chamar(dep.enviar, { ...base, acao: 'sefaz_lote', servico: sv, ambiente: s.ambiente || 'producao', nsu_de: de, ...p });
+            const x = await chamar(dep.enviar, { ...base, acao: 'sefaz_lote', servico: sv, ambiente: s.ambiente || 'producao', nsu_de: de, ...(cnpj ? { cnpj } : {}), ...p });
             if (x.parou) { const err = new Error(x.parou.motivo || 'O Jarvis não recebeu o lote.'); err.parou = x.parou; throw err; }
             salvar(p.documentos);
             de = Math.max(de, Number(p.ret.ultNSU) || 0);
           }
         },
       }).catch((err) => { if (err.parou) { r.parou = err.parou; return null; } throw err; });
-      if (!res) break;
-      if (res.ultimo && D.pedeEspera(res.ultimo)) estado.espera[`${sv}|${s.ambiente || 'producao'}`] = agora() + D.ESPERA_MS;
-      r.servicos.push({ servico: sv, lotes: res.lotes, documentos: res.documentos, cStat: res.ultimo?.cStat ?? null, motivo: res.ultimo?.motivo || '', erro: res.erro ? explicarFalha(res.erro) : null });
+      if (!res) return false;
+      if (res.ultimo && D.pedeEspera(res.ultimo)) estado.espera[`${cnpj ? `nfse:${cnpj}` : sv}|${s.ambiente || 'producao'}`] = agora() + D.ESPERA_MS;
+      r.servicos.push({ ...marca, lotes: res.lotes, documentos: res.documentos, cStat: res.ultimo?.cStat ?? null, motivo: res.ultimo?.motivo || '', erro: res.erro ? explicarFalha(res.erro) : null });
       if (res.ultimo?.cStat === 656) log(`${NOMES[sv]}: a SEFAZ acusou consumo indevido (656): a próxima consulta só depois de 1 hora.`);
-    }
+      return true;
+    };
+    for (const { sv } of r.parou ? [] : pendentes) if (!(await distribuirUm(sv, s.nsu?.[sv]?.ult_nsu))) break;
+    for (const f of r.parou ? [] : filiais) if (!(await distribuirUm('nfse', f.nsu?.ult_nsu, f.cnpj))) break;
     // 2c) o XML completo das notas com ciência (consChNFe), dentro da cota da NF-e
     for (const chave of r.parou ? [] : (s.baixar || []).slice(0, PADROES.baixarPorVolta)) {
       if (!cota(estado, 'nfe', max, agora())) break;
@@ -310,13 +317,14 @@ function fim(r, estado, agora) {
 
 /** Uma linha para o log. */
 export function resumoSefaz(r) {
+  const nome = (x) => `${NOMES[x.servico]}${x.cnpj ? ` da filial ${String(x.cnpj).replace(/^(.{2})(.{3})(.{3})(.{4})(.{2})$/, '$1.$2.$3/$4-$5')}` : ''}`;
   const partes = r.servicos.map((x) => {
-    if (x.pulado === 'espera') return `${NOMES[x.servico]}: esperando a SEFAZ até ${hora(x.ate)}`;
-    if (x.pulado === 'cota') return `${NOMES[x.servico]}: cota de consultas da hora cheia`;
-    if (x.pulado === 'frequencia') return `${NOMES[x.servico]}: próxima busca ~${hora(x.ate)}`;
-    if (x.pulado === 'so_quando_pedir') return `${NOMES[x.servico]}: só quando pedirem na tela`;
-    if (x.erro) return `${NOMES[x.servico]}: falhou (${x.erro})`;
-    return `${NOMES[x.servico]}: ${x.documentos} documento(s) em ${x.lotes} lote(s), cStat ${x.cStat}${x.motivo ? ` ${x.motivo}` : ''}`;
+    if (x.pulado === 'espera') return `${nome(x)}: esperando a SEFAZ até ${hora(x.ate)}`;
+    if (x.pulado === 'cota') return `${nome(x)}: cota de consultas da hora cheia`;
+    if (x.pulado === 'frequencia') return `${nome(x)}: próxima busca ~${hora(x.ate)}`;
+    if (x.pulado === 'so_quando_pedir') return `${nome(x)}: só quando pedirem na tela`;
+    if (x.erro) return `${nome(x)}: falhou (${x.erro})`;
+    return `${nome(x)}: ${x.documentos} documento(s) em ${x.lotes} lote(s), cStat ${x.cStat}${x.motivo ? ` ${x.motivo}` : ''}`;
   });
   if (r.eventos) partes.push(`${r.eventos} manifestação(ões) enviada(s)`);
   if (r.situacoes) partes.push(`${r.situacoes} chave(s) consultada(s) na SEFAZ`);

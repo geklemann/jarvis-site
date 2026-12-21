@@ -1,0 +1,343 @@
+{
+ "codigo": "NBC TR 2410",
+ "codigoNoTexto": null,
+ "titulo": "Revisão de Informações Intermediárias Executada pelo Auditor da Entidade",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/Res_1274.doc",
+  "pagina": null,
+  "arquivo": "Res_1274.doc",
+  "sha256": "16798ac153acfa727ca925af8a15281c1b45486ca33cb281116898682346f125"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [],
+ "versao": "9cb8acb3b812",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "O objetivo desta Norma é estabelecer padrões e orientar quanto às responsabilidades profissionais do auditor quando este realiza trabalho de revisão de informações intermediárias de cliente de auditoria e quanto à forma e ao conteúdo do relatório. O termo “auditor” é utilizado nesta Norma não porque o auditor está executando auditoria, mas porque o alcance desta Norma é limitado à revisão de informações intermediárias executada pelo próprio auditor independente das demonstrações contábeis da entidade."
+  },
+  {
+   "numero": "2",
+   "secao": null,
+   "texto": "Para fins desta Norma, as informações intermediárias são as informações contábeis elaboradas e apresentadas de acordo com a estrutura de relatório financeiro aplicável (por exemplo, NBC TG ESTRUTURA CONCEITUAL – Estrutura Conceitual para a Elaboração e Apresentação das Demonstrações Contábeis aprovada pelo CFC) e incluem o conjunto completo ou condensado de demonstrações contábeis para um período menor do que o exercício financeiro da entidade."
+  },
+  {
+   "numero": "3",
+   "secao": null,
+   "texto": "O auditor contratado para executar a revisão de informações intermediárias deve executar a revisão de acordo com esta Norma. Mediante a execução da auditoria das demonstrações contábeis, o auditor obtém entendimento da entidade e de seu ambiente, incluindo seu controle interno. Quando o auditor é contratado para revisar as informações intermediárias, esse entendimento é atualizado por meio de indagações feitas durante a revisão, as quais auxiliam o auditor a focar suas indagações, aplicar os procedimentos analíticos e outros procedimentos. O auditor independente, contratado para executar a revisão de informações intermediárias e que não é o auditor da entidade, executa a revisão de acordo com a NBC TR 2400 – Trabalhos de Revisão de Demonstrações Contábeis. Como esse outro auditor independente geralmente não tem o mesmo entendimento que o auditor da entidade sobre o ambiente da entidade, incluindo seu controle interno, ele precisa realizar diferentes indagações e procedimentos para alcançar o objetivo da revisão."
+  },
+  {
+   "numero": "4",
+   "secao": "Princípios gerais da revisão de informações intermediárias",
+   "texto": "O auditor deve cumprir com as exigências éticas relevantes para a auditoria das demonstrações contábeis anuais da entidade. Essas exigências éticas estabelecem as responsabilidades profissionais do auditor nas seguintes áreas: independência, integridade, objetividade, competência e zelo profissional, confidencialidade, comportamento profissional e normas técnicas."
+  },
+  {
+   "numero": "5",
+   "secao": "Princípios gerais da revisão de informações intermediárias",
+   "texto": "O auditor deve implementar procedimentos de controle de qualidade que são aplicáveis ao trabalho de revisão. Os elementos do controle de qualidade que são relevantes para o trabalho de revisão incluem: responsabilidade da liderança da firma de auditores pela qualidade do trabalho; exigências éticas; aceitação e continuidade das relações com o cliente e trabalhos específicos; designação de equipes e observação de seu desempenho; e também o monitoramento."
+  },
+  {
+   "numero": "6",
+   "secao": "Princípios gerais da revisão de informações intermediárias",
+   "texto": "O auditor deve planejar e executar a revisão com atitude de ceticismo profissional, reconhecendo que podem existir circunstâncias que fazem com que as informações intermediárias requeiram ajuste relevante para que elas sejam elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável.\nUma atitude de ceticismo profissional significa que o auditor faz uma avaliação crítica, com postura questionadora, da validade da evidência obtida e está atento às evidências que contradizem ou colocam em dúvida a confiabilidade dos documentos ou representações da administração da entidade."
+  },
+  {
+   "numero": "7",
+   "secao": "Objetivo do trabalho de revisão de informações intermediárias",
+   "texto": "O objetivo do trabalho de revisão de informações intermediárias é permitir que o auditor expresse uma conclusão, caso ele, com base na revisão, venha a tomar conhecimento de algum fato que o leve a acreditar que as informações intermediárias não foram elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável. O auditor faz indagações e executa procedimentos analíticos e outros procedimentos de revisão a fim de reduzir a um nível moderado o risco de expressar uma conclusão inadequada quando as informações intermediárias apresentarem distorção relevante."
+  },
+  {
+   "numero": "8",
+   "secao": "Objetivo do trabalho de revisão de informações intermediárias",
+   "texto": "O objetivo da revisão de informações intermediárias difere, significativamente, daquele da auditoria conduzida de acordo com as normas de auditoria (NBC TAs). A revisão de informações intermediárias não fornece base para expressar uma opinião (conclusão da forma positiva) sobre se as informações contábeis estão apresentadas adequadamente, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável."
+  },
+  {
+   "numero": "9",
+   "secao": "Objetivo do trabalho de revisão de informações intermediárias",
+   "texto": "Ao contrário da auditoria, a revisão não é planejada para obter segurança razoável de que as informações intermediárias não apresentam distorção relevante. A revisão consiste na execução de indagações, principalmente das pessoas responsáveis pelos assuntos financeiros e contábeis, e na aplicação de procedimentos analíticos e de outros procedimentos de revisão. A revisão pode fazer com que o auditor tome conhecimento de questões importantes que afetam as informações intermediárias, mas não fornece todas as evidências que seriam necessárias na auditoria."
+  },
+  {
+   "numero": "10",
+   "secao": "Acordo sobre os termos do trabalho",
+   "texto": "O auditor e o cliente devem chegar a um acordo comum sobre os termos do trabalho."
+  },
+  {
+   "numero": "11",
+   "secao": "Acordo sobre os termos do trabalho",
+   "texto": "Os termos acordados do trabalho são geralmente registrados em uma carta de contratação. Essa carta de contratação ajuda a evitar mal-entendidos com relação à natureza do trabalho e, em particular, o objetivo e o alcance da revisão, as responsabilidades da administração, a extensão das responsabilidades do auditor, a segurança obtida, assim como a natureza e a forma do relatório. Essa carta geralmente cobre os seguintes assuntos:\n• objetivo da revisão de informações intermediárias;\n• alcance da revisão;\n• responsabilidade da administração pelas informações intermediárias;\n• responsabilidade da administração para estabelecer e manter controle interno eficaz, relevante para a elaboração das informações intermediárias;\n• responsabilidade da administração em disponibilizar todos os registros e as respectivas informações para o auditor;\n• concordância da administração em fornecer representações por escrito para o auditor confirmar as representações verbais feitas durante a revisão, bem como as representações que estão implícitas nos registros da entidade;\n• forma e conteúdo previstos do relatório a ser emitido, incluindo a identificação do destinatário do relatório;\n• concordância da administração quando qualquer documento que contenha informações intermediárias indicar que elas foram revisadas pelo auditor da entidade, o relatório de revisão também será incluído no documento.\nO Apêndice 1 desta Norma inclui um exemplo de carta de contratação ilustrativa. Os termos do trabalho de revisão de informações intermediárias também podem ser combinados com os termos do trabalho de auditoria das demonstrações contábeis anuais."
+  },
+  {
+   "numero": "12",
+   "secao": "Entendimento da entidade e de seu ambiente, incluindo seu controle interno",
+   "texto": "O auditor deve ter entendimento da entidade e de seu ambiente, incluindo o seu controle interno relacionado com a elaboração das informações contábeis anuais e intermediárias, suficiente para planejar e conduzir o trabalho para:\n(a) identificar os tipos de potencial distorção relevante e considerar a probabilidade de sua ocorrência; e\n(b) selecionar as indagações, os procedimentos analíticos e outros procedimentos de revisão que fornecerão ao auditor base para reportar se ele tomou conhecimento de algum fato que o leve a acreditar que as informações intermediárias não foram elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável."
+  },
+  {
+   "numero": "13",
+   "secao": "Entendimento da entidade e de seu ambiente, incluindo seu controle interno",
+   "texto": "Conforme requerido pela NBC TA 315, o auditor que examinou as demonstrações contábeis da entidade por um ou mais períodos anuais obteve entendimento da entidade e de seu ambiente, incluindo o seu controle interno, relacionado com a elaboração das informações contábeis anuais, que foi suficiente para conduzir a auditoria. No planejamento da revisão de informações intermediárias, o auditor atualiza esse entendimento. O auditor também obtém entendimento suficiente do controle interno relacionado com a elaboração das informações intermediárias, uma vez que esse controle pode divergir do controle interno relacionado com as informações contábeis anuais."
+  },
+  {
+   "numero": "14",
+   "secao": "Entendimento da entidade e de seu ambiente, incluindo seu controle interno",
+   "texto": "O auditor usa o entendimento da entidade e de seu ambiente, incluindo o seu controle interno, para determinar as indagações a serem feitas e os procedimentos analíticos e outros procedimentos de revisão a serem aplicados. Esse entendimento é usado, também, para identificar os eventos, as transações ou as afirmações em particular às quais as indagações podem ser direcionadas, assim como os procedimentos analíticos ou outros procedimentos de revisão que podem ser aplicados."
+  },
+  {
+   "numero": "15",
+   "secao": "Entendimento da entidade e de seu ambiente, incluindo seu controle interno",
+   "texto": "Os procedimentos executados pelo auditor para atualizar o entendimento da entidade e de seu ambiente, incluindo o seu controle interno, geralmente compreendem o seguinte:\n• Leitura da documentação, na extensão necessária, da auditoria do exercício anterior e das revisões do(s) período(s) intermediário(s) anteriores do exercício corrente e do(s) período(s) intermediário(s) correspondentes do exercício anterior, para permitir que o auditor identifique assuntos que possam afetar as informações intermediárias do período corrente.\n• Consideração de quaisquer riscos significativos, incluindo o risco de que a administração burle os controles, os quais foram identificados na auditoria das demonstrações contábeis do exercício anterior.\n• Leitura das informações contábeis anuais mais recentes e aquelas comparáveis do período intermediário anterior.\n• Consideração da materialidade com relação à estrutura de relatório financeiro aplicável às informações intermediárias para auxiliar na determinação da natureza e extensão dos procedimentos a serem executados e avaliar o efeito das distorções.\n• Consideração da natureza de qualquer distorção relevante corrigida e de qualquer distorção não relevante não corrigida identificada nas demonstrações contábeis do exercício anterior.\n• Consideração dos assuntos contábeis, financeiros e de relatório significativos que podem ser de importância recorrente, como, por exemplo, deficiências relevantes no controle interno.\n• Consideração dos resultados de quaisquer procedimentos de auditoria executados com relação às demonstrações contábeis do exercício corrente.\n• Consideração dos resultados de auditorias internas executadas e das ações subsequentes tomadas pela administração.\n• Indagação à administração acerca dos resultados de sua avaliação sobre o risco de que as informações intermediárias possam apresentar distorção relevante como resultado de fraude.\n• Indagação à administração acerca do efeito das mudanças nos negócios da entidade.\n• Indagação à administração acerca de quaisquer mudanças significativas no controle interno e do potencial efeito de qualquer uma dessas mudanças na elaboração das informações intermediárias.\n• Indagação à administração sobre o processo pelo qual as informações intermediárias foram elaboradas e a confiabilidade dos registros contábeis com os quais as informações intermediárias são confrontadas ou conciliadas."
+  },
+  {
+   "numero": "16",
+   "secao": "Entendimento da entidade e de seu ambiente, incluindo seu controle interno",
+   "texto": "O auditor determina a natureza dos procedimentos de revisão, se houver, a serem executados para os componentes e, quando aplicável, informa esses assuntos aos demais auditores (dos componentes) envolvidos na revisão. Os fatores a serem considerados incluem a materialidade das informações intermediárias dos componentes, o risco de distorção nessas informações e o entendimento do auditor sobre a extensão na qual o controle interno, na elaboração dessas informações, é centralizado ou descentralizado."
+  },
+  {
+   "numero": "17",
+   "secao": "Entendimento da entidade e de seu ambiente, incluindo seu controle interno",
+   "texto": "Para planejar e conduzir a revisão de informações intermediárias, o auditor recentemente contratado, que ainda não executou a auditoria das demonstrações contábeis anuais de acordo com as normas de auditoria, deve obter entendimento da entidade e de seu ambiente, incluindo seu controle interno, relacionado com a elaboração das informações contábeis anuais e intermediárias."
+  },
+  {
+   "numero": "18",
+   "secao": "Entendimento da entidade e de seu ambiente, incluindo seu controle interno",
+   "texto": "Esse entendimento permite que o auditor se concentre nas indagações feitas e nos procedimentos analíticos, assim como em outros procedimentos de revisão aplicados na execução da revisão de informações intermediárias de acordo com esta Norma. Como parte da obtenção desse entendimento, o auditor geralmente faz indagações ao auditor antecessor e, quando praticável, revisa a documentação do auditor antecessor referente à auditoria anual anterior e à de quaisquer períodos intermediários anteriores do exercício corrente que foram revisadas pelo auditor antecessor. Ao fazer isso, o auditor considera a natureza de quaisquer distorções corrigidas e não corrigidas identificadas pelo auditor antecessor, quaisquer riscos significativos, incluindo o risco de que a administração burle os controles, e quaisquer assuntos contábeis significativos e de apresentação de relatórios que podem ser de importância recorrente, como, por exemplo, deficiências relevantes no controle interno."
+  },
+  {
+   "numero": "19",
+   "secao": "Indagações, procedimentos analíticos e outros procedimentos de revisão",
+   "texto": "O auditor deve fazer indagações, principalmente às pessoas responsáveis pelos assuntos financeiros e contábeis, e executar procedimentos analíticos e outros procedimentos de revisão que permitam ao auditor concluir sobre se, com base nos procedimentos executados, tomou conhecimento de algum fato que o leve a acreditar que as informações intermediárias não foram elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável."
+  },
+  {
+   "numero": "20",
+   "secao": "Indagações, procedimentos analíticos e outros procedimentos de revisão",
+   "texto": "Geralmente, uma revisão não exige testes dos registros contábeis por meio de inspeção, observação ou confirmação. Os procedimentos para a execução da revisão de informações intermediárias estão geralmente limitados à realização de indagações, principalmente às pessoas responsáveis pelos assuntos financeiros e contábeis, e à aplicação de procedimentos analíticos e outros procedimentos de revisão, ao invés da confirmação das informações obtidas referentes aos assuntos contábeis significativos relacionados com as informações intermediárias. O entendimento do auditor da entidade e de seu ambiente, incluindo seu controle interno, os resultados das avaliações de risco relacionados com a auditoria anterior e a consideração do auditor quanto à materialidade relacionada com as informações intermediárias, afetam a natureza e a extensão das indagações feitas e os procedimentos analíticos e outros procedimentos de revisão aplicados."
+  },
+  {
+   "numero": "21",
+   "secao": "Indagações, procedimentos analíticos e outros procedimentos de revisão",
+   "texto": "O auditor geralmente executa os seguintes procedimentos:\n• leitura das atas das reuniões dos acionistas, dos responsáveis pela governança e de outros comitês apropriados para identificar assuntos que podem afetar as informações intermediárias e indagação sobre assuntos tratados nas reuniões, para os quais as atas não estão disponíveis, que podem afetar as informações intermediárias;\n• consideração do efeito, se houver, de assuntos que dão origem a uma modificação do relatório de auditoria ou de revisão, ajustes contábeis ou distorções não ajustadas, na época da auditoria ou das revisões anteriores;\n• comunicação, quando apropriado, com outros auditores que estão executando a revisão de informações intermediárias dos componentes significativos da entidade;\n• indagação aos membros da administração responsáveis pelos assuntos financeiros e contábeis, e outros, conforme apropriado, sobre o que segue:\n• se as informações intermediárias foram elaboradas e estão apresentadas de acordo com a estrutura de relatório financeiro aplicável;\n• se houve alguma alteração nos princípios contábeis ou nos métodos de aplicação dos princípios ou práticas contábeis;\n• se alguma transação nova precisou da aplicação de um princípio contábil novo;\n• se as informações intermediárias contêm alguma distorção conhecida não ajustada;\n• situações complexas, ou não usuais, que podem ter afetado as informações intermediárias, como, por exemplo, combinação de negócios ou alienação de segmento do negócio;\n• premissas significativas que são relevantes para a mensuração ou divulgação do valor justo e a intenção, assim como a capacidade da administração de realizar ações específicas em nome da entidade;\n• se as transações com partes relacionadas foram adequadamente contabilizadas e divulgadas nas informações intermediárias;\n• mudanças significativas nos compromissos e obrigações contratuais;\n• mudanças significativas nos passivos contingentes, incluindo litígios ou reclamações;\n• cumprimento das cláusulas restritivas (covenants) em contratos de financiamento;\n• assuntos sobre os quais surgiram dúvidas no curso da aplicação dos procedimentos de revisão;\n• transações significativas que ocorreram nos últimos dias do período intermediário ou nos primeiros dias do período intermediário seguinte;\n• conhecimento de alguma fraude ou suspeita de fraude que afeta a entidade, envolvendo:\n• a administração;\n• os empregados que tenham papéis significativos no controle interno; ou\n• outros nos quais a fraude poderia ter efeito relevante nas informações intermediárias;\n• conhecimento de quaisquer alegações ou suspeitas de fraude que afetam as informações intermediárias da entidade comunicada pelos empregados, ex-empregados, analistas, reguladores, entre outros;\n• conhecimento de qualquer não cumprimento, real ou possível, de leis ou regulamentos que poderia ter efeito relevante nas informações intermediárias;\n• aplicação de procedimentos analíticos nas informações intermediárias que visam identificar relações e itens individuais que parecem ser não usuais e que podem refletir uma distorção relevante nas informações intermediárias. Os procedimentos analíticos podem incluir análise de índices e técnicas estatísticas, como, por exemplo, análise de tendências ou análise de regressão e podem ser realizados manualmente ou com o uso de técnicas assistidas por computador. O Apêndice 2 desta Norma contém exemplos de procedimentos analíticos que o auditor pode considerar na execução da revisão de informações intermediárias;\n• leitura das informações intermediárias, considerando se o auditor tomou conhecimento de algum fato que o leve a acreditar que as informações intermediárias não foram elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável."
+  },
+  {
+   "numero": "22",
+   "secao": "Indagações, procedimentos analíticos e outros procedimentos de revisão",
+   "texto": "O auditor pode executar vários dos procedimentos de revisão antes ou simultaneamente à elaboração das informações intermediárias da entidade. Por exemplo, pode ser mais prático atualizar o entendimento da entidade e de seu ambiente, incluindo seu controle interno, e começar a leitura das atas antes do final do período intermediário. A execução de alguns procedimentos de revisão no início do período intermediário também permite a identificação antecipada e a consideração de assuntos contábeis significativos que afetam as informações intermediárias."
+  },
+  {
+   "numero": "23",
+   "secao": "Indagações, procedimentos analíticos e outros procedimentos de revisão",
+   "texto": "O auditor que executa a revisão de informações intermediárias também é contratado para auditar as demonstrações contábeis anuais da entidade. Por conveniência e eficiência, o auditor pode decidir executar certos procedimentos de auditoria simultaneamente à revisão de informações intermediárias. Por exemplo, as informações obtidas na leitura das atas de reuniões do conselho de administração conjuntamente com a revisão de informações intermediárias também podem ser usadas para a auditoria anual. O auditor também pode decidir executar, na época da revisão intermediária, procedimentos de auditoria que teriam que ser executados para fins da auditoria das demonstrações contábeis, como, por exemplo, a execução de procedimentos de auditoria em transações significativas, ou não usuais, que ocorreram durante o período, como, por exemplo, combinações de negócios, reestruturações ou transações significativas de receita."
+  },
+  {
+   "numero": "24",
+   "secao": "Indagações, procedimentos analíticos e outros procedimentos de revisão",
+   "texto": "A revisão de informações intermediárias geralmente não exige que indagações sobre litígios ou reclamações sejam corroboradas (pela obtenção de informações dos advogados que estão patrocinando as causas). Geralmente, portanto, não é necessário enviar carta de circularização para o advogado da entidade. A comunicação direta com o advogado da entidade com relação a litígios ou reclamações pode, entretanto, ser apropriada se o auditor tomou conhecimento de algum fato que o leve a questionar se as informações intermediárias não foram elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável e se o auditor entender que o advogado da entidade pode ter informações pertinentes."
+  },
+  {
+   "numero": "25",
+   "secao": "Indagações, procedimentos analíticos e outros procedimentos de revisão",
+   "texto": "O auditor deve obter evidências de que as informações intermediárias foram confrontadas ou conciliadas com os registros contábeis que as suportam. O auditor pode obter evidências de que as informações intermediárias foram confrontadas ou conciliadas com os registros contábeis que as suportam mediante o rastreamento das informações intermediárias aos:\n(a) registros contábeis, como o razão geral, ou demonstrativo de consolidação que foi confrontado ou conciliado com os registros contábeis; e\n(b) outros dados de suporte existentes nos registros da entidade, se necessário."
+  },
+  {
+   "numero": "26",
+   "secao": "Indagações, procedimentos analíticos e outros procedimentos de revisão",
+   "texto": "O auditor deve indagar se a administração identificou todos os eventos até a data do relatório de revisão que podem exigir ajuste ou divulgação nas informações intermediárias. O auditor não precisa executar outros procedimentos para identificar eventos que ocorreram após a data do relatório de revisão."
+  },
+  {
+   "numero": "27",
+   "secao": "Indagações, procedimentos analíticos e outros procedimentos de revisão",
+   "texto": "O auditor deve indagar se a administração mudou a sua avaliação da capacidade de continuidade da entidade. Quando, como resultado dessa indagação ou de outros procedimentos de revisão, o auditor tomar conhecimento de eventos ou condições que podem levantar dúvida significativa quanto à capacidade de continuidade da entidade, o auditor deve:\n(a) indagar à administração quanto aos planos para ações futuras, com base em sua avaliação da continuidade da entidade, a viabilidade desses planos e se a administração acredita que o resultado desses planos melhorará a situação; e\n(b) considerar a adequação da divulgação sobre esses assuntos nas informações intermediárias."
+  },
+  {
+   "numero": "28",
+   "secao": "Indagações, procedimentos analíticos e outros procedimentos de revisão",
+   "texto": "Eventos ou condições que podem levantar dúvida significativa quanto à capacidade de continuidade da entidade podem ter existido na data das demonstrações contábeis anuais ou podem ser identificados como resultado de indagações à administração ou no curso da execução de outros procedimentos de revisão. Quando esses eventos ou condições chegam ao conhecimento do auditor, ele indaga à administração quanto aos seus planos de ações futuras, como, por exemplo, seus planos para liquidar ativos, tomar empréstimos ou reestruturar dívidas, reduzir ou postergar gastos ou, ainda, aumentar o capital. O auditor também indaga quanto à viabilidade dos planos da administração e se a administração acredita que o resultado desses planos melhorará a situação. Entretanto, o auditor geralmente não precisa corroborar a viabilidade dos planos da administração e se os resultados desses planos melhorarão a situação."
+  },
+  {
+   "numero": "29",
+   "secao": "Indagações, procedimentos analíticos e outros procedimentos de revisão",
+   "texto": "Quando o auditor toma conhecimento de assunto que o leve a questionar se um ajuste relevante deve ser feito nas informações intermediárias a serem elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável, o auditor deve fazer indagações adicionais ou executar outros procedimentos para permitir expressar uma conclusão no relatório de revisão. Por exemplo, se os procedimentos de revisão do auditor o levem a questionar se uma transação significativa de venda está registrada de acordo com a estrutura de relatório financeiro aplicável, o auditor executa procedimentos adicionais suficientes para esclarecer esses assuntos, como, por exemplo, discutir os termos da transação com o pessoal sênior de marketing e da contabilidade ou ler o contrato de vendas."
+  },
+  {
+   "numero": "30",
+   "secao": "Avaliação de distorções",
+   "texto": "O auditor deve avaliar, de forma individual e agregada, se as distorções não corrigidas que chegaram ao seu conhecimento são relevantes para as informações intermediárias."
+  },
+  {
+   "numero": "31",
+   "secao": "Avaliação de distorções",
+   "texto": "A revisão de informações intermediárias, ao contrário de trabalho de auditoria, não é planejada para obter segurança razoável de que as informações intermediárias não apresentam distorções relevantes. Entretanto, as distorções que chegam ao conhecimento do auditor, incluindo divulgações inadequadas, são avaliadas de forma individual e agregada para determinar se é necessário um ajuste relevante nas informações intermediárias para que elas estejam elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável."
+  },
+  {
+   "numero": "32",
+   "secao": "Avaliação de distorções",
+   "texto": "O auditor exerce o julgamento profissional para avaliar a materialidade de qualquer distorção que a entidade não corrigiu. O auditor considera: a natureza, a causa e o montante das distorções; se as distorções se originaram no exercício anterior ou no período intermediário do exercício atual; e o potencial efeito das distorções nos períodos intermediários ou anuais futuros."
+  },
+  {
+   "numero": "33",
+   "secao": "Avaliação de distorções",
+   "texto": "O auditor pode indicar o valor abaixo do qual as distorções não precisam ser agregadas porque o auditor espera que a soma desses valores não tenha, claramente, efeito relevante nas informações intermediárias. Ao fazê-lo, o auditor considera o fato de que a determinação da materialidade envolve considerações tanto quantitativas como qualitativas e de que as distorções de valor relativamente baixo poderiam, não obstante, ter efeito relevante nas informações intermediárias."
+  },
+  {
+   "numero": "34",
+   "secao": "Representações da administração",
+   "texto": "O auditor deve obter representações formais da administração de que:\n(a) ela reconhece sua responsabilidade pelo planejamento e implementação do controle interno para evitar e detectar fraude e erro;\n(b) as informações intermediárias foram elaboradas e apresentadas de acordo com a estrutura de relatório financeiro aplicável;\n(c) ela acredita que o efeito das distorções não corrigidas identificadas pelo auditor durante a revisão são irrelevantes, tanto individualmente como no agregado, para as informações intermediárias tomadas em conjunto. O resumo desses itens é incluído nas representações formais ou anexo a elas;\n(d) ela divulgou para o auditor todos os fatos significativos relacionados com quaisquer fraudes ou suspeitas de fraude de conhecimento da administração que possam ter afetado a entidade;\n(e) ela divulgou para o auditor os resultados de sua avaliação dos riscos de que as informações intermediárias podem apresentar distorção relevante como resultado de fraude. A natureza, a extensão e a frequência dessa avaliação varia de entidade para entidade e que a administração pode fazer uma avaliação detalhada anualmente ou como parte de monitoramento contínuo. Dessa forma, essa representação, à medida que ela se relaciona com as informações intermediárias, é feita sob medida para as circunstâncias específicas da entidade;\n(f) ela divulgou para o auditor todo o não cumprimento real ou possível das leis e regulamentações, cujos efeitos devem ser considerados na elaboração das informações intermediárias; e\n(g) ela divulgou para o auditor todos os eventos significativos que ocorreram após a data do balanço patrimonial até a data do relatório de revisão que podem exigir ajuste das informações intermediárias ou sua divulgação."
+  },
+  {
+   "numero": "35",
+   "secao": "Representações da administração",
+   "texto": "O auditor obtém representações adicionais, conforme apropriado, relacionadas com assuntos específicos do negócio ou do setor da entidade. Carta de representação ilustrativa está apresentada no Apêndice 3 desta Norma."
+  },
+  {
+   "numero": "36",
+   "secao": "Responsabilidade do auditor pelas informações que acompanham as informações intermediárias",
+   "texto": "O auditor deve ler as outras informações que acompanham as informações intermediárias para considerar se algumas dessas informações são inconsistentes de forma relevante com as informações intermediárias. Se o auditor identificar inconsistência relevante, ele considera se as informações intermediárias ou as outras informações precisam ser alteradas. Se for necessária a alteração das informações intermediárias e a administração se recusar a fazê-la, o auditor considera as implicações para o relatório de revisão. Se for necessária a alteração nas outras informações e a administração se recusar a fazê-la, o auditor considera a inclusão no relatório de revisão de parágrafo adicional que descreva a inconsistência relevante ou toma outras ações, como, por exemplo, reter a emissão do relatório de revisão ou retirar-se do trabalho. Por exemplo, a administração pode apresentar medidas alternativas de resultados que retratam o desempenho de suas operações de forma mais positiva do que as informações intermediárias e é dada excessiva proeminência a essas medidas alternativas, que não estão claramente definidas ou não estão claramente conciliadas com as informações intermediárias, de forma que elas são confusas e potencialmente enganosas."
+  },
+  {
+   "numero": "37",
+   "secao": "Responsabilidade do auditor pelas informações que acompanham as informações intermediárias",
+   "texto": "Se o auditor tomar conhecimento de assunto que o leve a acreditar que as outras informações parecem incluir distorção relevante de um fato, o auditor deve discutir o assunto com a administração da entidade. Durante a leitura das outras informações, para fins de identificar inconsistências relevantes, o auditor pode tomar conhecimento de uma aparente distorção relevante de um fato (isto é, informações não relacionadas com assuntos que aparecem nas informações intermediárias que estão demonstradas ou apresentadas incorretamente). Durante a discussão do assunto com a administração da entidade, o auditor considera a validade das outras informações e as respostas da administração às indagações do auditor, se há diferenças válidas de opinião ou julgamento e se deve solicitar à administração consulta com terceiro qualificado para resolver a distorção aparente de um fato. Se for necessária alteração para corrigir distorção relevante de um fato e a administração se recusar a fazer a alteração, o auditor considera a tomada de medidas adicionais, conforme apropriado, como, por exemplo, a notificação dos responsáveis pela governança e a obtenção de consultoria jurídica."
+  },
+  {
+   "numero": "38",
+   "secao": "Comunicação",
+   "texto": "Quando, como resultado da execução da revisão de informações intermediárias, algum assunto chega ao conhecimento do auditor que o leve a acreditar que é necessário um ajuste relevante nas informações intermediárias, para que elas estejam elaboradas em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável, o auditor deve comunicar esse assunto assim que possível ao nível apropriado da administração."
+  },
+  {
+   "numero": "39",
+   "secao": "Comunicação",
+   "texto": "Quando, no julgamento do auditor, a administração não responde apropriadamente dentro de um período de tempo razoável, o auditor deve informar os responsáveis pela governança. A comunicação é feita assim que possível, seja verbalmente ou por escrito. A decisão do auditor de comunicar verbalmente ou por escrito é afetada por fatores, como a natureza, a sensibilidade e a importância do assunto a ser comunicado e a época dessas comunicações. Se as informações forem comunicadas verbalmente, o auditor documenta a comunicação."
+  },
+  {
+   "numero": "40",
+   "secao": "Comunicação",
+   "texto": "Quando, no julgamento do auditor, os responsáveis pela governança não respondem apropriadamente dentro de um período de tempo razoável, o auditor deve considerar:\n(a) se modifica o relatório;\n(b) a possibilidade de se retirar do trabalho; e\n(c) a possibilidade de renunciar à nomeação para auditar as demonstrações contábeis anuais."
+  },
+  {
+   "numero": "41",
+   "secao": "Comunicação",
+   "texto": "Quando, como resultado da execução da revisão de informações intermediárias, algum assunto chega ao conhecimento do auditor que o leve a acreditar na existência de fraude ou no não cumprimento pela entidade de leis e regulamentos, o auditor deve comunicar o assunto assim que possível ao nível apropriado da administração. A determinação de qual nível da administração é o apropriado é afetada pela probabilidade de conluio ou de envolvimento de membro da administração. O auditor também considera a necessidade de informar esses assuntos aos responsáveis pela governança e considera a implicação para a revisão."
+  },
+  {
+   "numero": "42",
+   "secao": "Comunicação",
+   "texto": "O auditor deve comunicar os assuntos relevantes de interesse de governança decorrentes da revisão de informações intermediárias aos responsáveis pela governança. Como resultado da execução da revisão de informações intermediárias, o auditor pode tomar conhecimento de assuntos que, em sua opinião, são importantes e relevantes para os responsáveis pela governança na supervisão do processo de apresentação e divulgação de relatórios financeiros. O auditor comunica esses assuntos aos responsáveis pela governança.\nRelatório sobre a natureza, a extensão e os resultados da revisão de informações intermediárias"
+  },
+  {
+   "numero": "43",
+   "secao": "Comunicação",
+   "texto": "O auditor deve emitir relatório por escrito que contém o que segue:\n(a) título adequado;\n(b) destinatário, conforme exigido pelas circunstâncias do trabalho;\n(c) identificação das informações intermediárias revisadas, incluindo a identificação do título de cada uma das demonstrações contida no conjunto completo ou condensado de demonstrações contábeis e a data e o período coberto pelas informações intermediárias;\n(d) se as informações intermediárias contiverem um conjunto completo de demonstrações contábeis para fins gerais, elaboradas de acordo com uma estrutura de relatório financeiro planejada para obter uma apresentação adequada, uma declaração de que a administração é responsável pela elaboração e apresentação adequada das informações intermediárias de acordo com a estrutura de relatório financeiro aplicável;\n(e) em outras circunstâncias, uma declaração de que a administração é responsável pela elaboração e apresentação das informações intermediárias de acordo com a estrutura de relatório financeiro aplicável;\n(f) uma declaração de que o auditor é responsável por expressar uma conclusão sobre as informações intermediárias com base na revisão;\n(g) declaração de que a revisão de informações intermediárias foi conduzida de acordo com a norma de revisão, ou seja, a NBC TR 2410, e de que ela consiste na realização de indagações, principalmente às pessoas responsáveis por assuntos financeiros e contábeis, e na aplicação de procedimentos analíticos e outros procedimentos de revisão;\n(h) declaração de que o alcance de uma revisão é significativamente menor do que o de uma auditoria conduzida de acordo com as normas de auditoria e, consequentemente, não permite que o auditor obtenha a segurança necessária para que ele tenha conhecimento de todos os assuntos significativos que poderiam ser identificados em uma auditoria e que, portanto, nenhuma opinião de auditoria é expressa;\n(i) se as informações intermediárias contêm o conjunto completo de demonstrações contábeis para fins gerais e forem elaboradas de acordo com uma estrutura de relatório financeiro planejada para obter uma apresentação adequada, uma conclusão quanto a se o auditor tomou conhecimento de algum fato que o leve a acreditar que as informações intermediárias não foram apresentadas adequadamente, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável (incluindo uma referência à jurisdição ou ao país de origem da estrutura de relatório financeiro quando a estrutura de relatório financeiro usada não for as práticas contábeis adotadas no Brasil, conforme definido na NBC TG 26 – Apresentação das Demonstrações Contábeis, aprovada pelo CFC);\n(j) em outras circunstâncias, uma conclusão quanto a se o auditor tomou conhecimento de algum fato que o leve a acreditar que as informações intermediárias não foram elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável (incluindo uma referência à jurisdição ou ao país de origem da estrutura de relatório financeiro quando a estrutura de relatório financeiro usada não for a NBC TG ESTRUTURA CONCEITUAL – Estrutura Conceitual para a Elaboração e Apresentação das Demonstrações Contábeis, aprovada pelo CFC);\n(k) data do relatório;\n(l) local no país ou na jurisdição em que o auditor exerce sua prática;\n(m) assinatura e registro do auditor.\nRelatórios de revisão ilustrativos estão apresentados no Apêndice 4 desta Norma."
+  },
+  {
+   "numero": "44",
+   "secao": "Comunicação",
+   "texto": "Em algumas jurisdições, a lei ou o regulamento que determina a revisão de informações intermediárias pode prever texto para a conclusão do auditor que difere daquele descrito no item 43(i) ou (j). Embora o auditor possa ser obrigado a usar o texto previsto, as responsabilidades do auditor, conforme descritas nesta Norma, para se chegar à conclusão, permanecem as mesmas.\n(No Brasil inexiste determinação legal sobre o texto a ser utilizado.)"
+  },
+  {
+   "numero": "45",
+   "secao": "Desvio da estrutura de relatório financeiro aplicável",
+   "texto": "O auditor deve expressar uma conclusão com ressalva ou adversa quando o auditor toma conhecimento de assunto que o leve a acreditar que deva ser feito ajuste relevante nas informações intermediárias para que elas estejam elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável."
+  },
+  {
+   "numero": "46",
+   "secao": "Desvio da estrutura de relatório financeiro aplicável",
+   "texto": "Se o auditor tomou conhecimento de assuntos que o leve a acreditar que as informações intermediárias estão ou podem ser afetadas de forma relevante por desvio da estrutura de relatório financeiro aplicável, e a administração não corrige as informações intermediárias, o auditor inclui uma modificação no seu relatório de revisão. A modificação descreve a natureza do desvio e, caso seja possível, apresenta os efeitos nas informações intermediárias. Se as informações que o auditor acredita serem necessárias para a divulgação adequada não estiverem incluídas nas informações intermediárias, o auditor inclui modificação no seu relatório de revisão e, caso seja praticável, inclui as informações necessárias no relatório de revisão. A modificação no relatório de revisão é geralmente realizada mediante a inclusão de um parágrafo explicativo no relatório de revisão e uma ressalva na conclusão. Relatórios de revisão ilustrativos com conclusão com ressalva estão apresentados no Apêndice 5 desta Norma."
+  },
+  {
+   "numero": "47",
+   "secao": "Desvio da estrutura de relatório financeiro aplicável",
+   "texto": "Quando o efeito do desvio é tão relevante para as informações intermediárias e está disseminado de forma generalizada, o auditor acredita que uma conclusão com ressalva não é adequada para divulgar a natureza enganosa ou incompleta das informações intermediárias, expressando uma conclusão adversa. Relatório de revisão ilustrativo com conclusão adversa está apresentado no Apêndice 7 desta Norma."
+  },
+  {
+   "numero": "48",
+   "secao": "Limitação de alcance",
+   "texto": "A limitação no alcance geralmente impede que o auditor conclua a revisão."
+  },
+  {
+   "numero": "49",
+   "secao": "Limitação de alcance",
+   "texto": "Quando o auditor fica impossibilitado de concluir a revisão, ele deve comunicar, por escrito, ao nível apropriado da administração e aos responsáveis pela governança, a razão pela qual a revisão não pode ser concluída e considera se a emissão de relatório é apropriada."
+  },
+  {
+   "numero": "50",
+   "secao": "Limitação de alcance imposta pela administração",
+   "texto": "O auditor não aceita um trabalho de revisão de informações intermediárias se o seu conhecimento preliminar das circunstâncias do trabalho indicar que ele ficaria impossibilitado de concluir a revisão em decorrência de uma limitação do alcance da sua revisão a ser imposta pela administração da entidade."
+  },
+  {
+   "numero": "51",
+   "secao": "Limitação de alcance imposta pela administração",
+   "texto": "Caso, após a aceitação do trabalho, a administração imponha limitação no alcance da revisão, o auditor requererá a remoção dessa limitação. Se a administração se recusar a removê-la, o auditor fica impossibilitado de concluir a revisão e expressar uma conclusão. Nesses casos, o auditor comunica, por escrito, ao nível apropriado da administração e aos responsáveis pela governança a razão pela qual a revisão não pode ser concluída. Não obstante, se o auditor tomar conhecimento de assunto que o leve a acreditar que é necessário ajuste relevante nas informações intermediárias para que elas estejam elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável, o auditor comunica esses assuntos de acordo com a orientação nos itens 38 a 40."
+  },
+  {
+   "numero": "52",
+   "secao": "Limitação de alcance imposta pela administração",
+   "texto": "O auditor também considera as responsabilidades legais e regulamentares, incluindo se há exigência de que o auditor emita relatório. Se houver tal exigência, o auditor se abstém de emitir uma conclusão e inclui, no relatório de revisão, a razão pela qual a revisão não pode ser concluída. Entretanto, se o auditor tomar conhecimento de assunto que o leve a acreditar que é necessário ajuste relevante nas informações intermediárias para que elas estejam elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável, o auditor também comunica esse assunto no relatório."
+  },
+  {
+   "numero": "53",
+   "secao": "Outras limitações de alcance",
+   "texto": "A limitação no alcance pode ocorrer devido a outras circunstâncias que não sejam impostas pela administração. Nessas circunstâncias, o auditor fica geralmente impossibilitado de concluir a revisão e expressar uma conclusão e é orientado pelos itens 51 e 52. Pode haver, entretanto, algumas circunstâncias raras em que a limitação no alcance do trabalho do auditor é claramente limitada a um ou mais assuntos específicos que, embora relevantes, não são, no julgamento do auditor, disseminados nas informações intermediárias. Nessas circunstâncias, o auditor modifica o relatório de revisão mediante a indicação de que, exceto pelo assunto descrito em um parágrafo explicativo no relatório de revisão, a revisão foi conduzida de acordo com esta Norma e a inclusão de ressalva na conclusão. Relatórios de revisão ilustrativos com conclusão com ressalva estão apresentados no Apêndice 6 desta Norma."
+  },
+  {
+   "numero": "54",
+   "secao": "Outras limitações de alcance",
+   "texto": "O auditor pode ter expressado uma opinião com ressalva sobre a auditoria das demonstrações contábeis anuais mais recentes devido a uma limitação no alcance dessa auditoria. O auditor considera se essa limitação de escopo ainda existe e, caso afirmativo, suas implicações no relatório de revisão."
+  },
+  {
+   "numero": "55",
+   "secao": "Continuidade da entidade e incertezas significativas",
+   "texto": "Em certas circunstâncias, um parágrafo de ênfase pode ser adicionado no relatório de revisão sem afetar a conclusão do auditor, para destacar o assunto que está incluído em nota explicativa às informações intermediárias que explique o assunto mais detalhadamente. Preferivelmente, o parágrafo seria incluído após o parágrafo de conclusão, geralmente pelo fato de que a conclusão não contém ressalva nesse sentido."
+  },
+  {
+   "numero": "56",
+   "secao": "Continuidade da entidade e incertezas significativas",
+   "texto": "Se for feita divulgação adequada nas informações intermediárias, o auditor deve adicionar um parágrafo de ênfase no relatório de revisão para destacar uma incerteza relevante relacionada com evento ou condição que pode levantar dúvida significativa quanto à capacidade de continuidade da entidade."
+  },
+  {
+   "numero": "57",
+   "secao": "Continuidade da entidade e incertezas significativas",
+   "texto": "O auditor pode ter emitido relatório anterior de auditoria ou de revisão mediante a adição de um parágrafo de ênfase para destacar uma incerteza relevante relacionada com evento ou condição que pode levantar dúvida significativa quanto à capacidade de continuidade da entidade. Se a incerteza relevante ainda existir e for feita divulgação adequada nas informações intermediárias, o auditor adiciona um parágrafo no relatório de revisão sobre as informações intermediárias atuais para destacar que a incerteza relevante continua."
+  },
+  {
+   "numero": "58",
+   "secao": "Continuidade da entidade e incertezas significativas",
+   "texto": "Se, como resultado de indagações ou de outros procedimentos de revisão, o auditor tomar conhecimento de uma incerteza relevante relacionada com evento ou condição que pode levantar dúvida significativa quanto à capacidade de continuidade da entidade, e a divulgação adequada for feita nas informações intermediárias, o auditor adiciona ao seu relatório de revisão um parágrafo de ênfase."
+  },
+  {
+   "numero": "59",
+   "secao": "Continuidade da entidade e incertezas significativas",
+   "texto": "Se uma incerteza relevante que levanta dúvida significativa quanto à capacidade de continuidade da entidade não for adequadamente divulgada nas informações intermediárias, o auditor deve expressar uma conclusão com ressalva ou adversa, conforme seja apropriado. O relatório deve incluir referência específica ao fato de que há incerteza relevante."
+  },
+  {
+   "numero": "60",
+   "secao": "Continuidade da entidade e incertezas significativas",
+   "texto": "O auditor deve considerar a adição de parágrafo no relatório de revisão para destacar uma incerteza significativa (que não problema de continuidade da entidade) da qual tenha tomado conhecimento, e a decisão, para tanto, depende de eventos futuros que podem afetar as informações intermediárias."
+  },
+  {
+   "numero": "61",
+   "secao": "Outras considerações",
+   "texto": "Os termos do trabalho incluem a concordância da administração de que qualquer documento que contenha informações intermediárias deve indicar que essas informações foram revisadas pelo auditor da entidade e o relatório de revisão também será incluído no documento. Se a administração não incluiu o relatório de revisão no documento, o auditor considera buscar assessoria legal para auxiliá-lo na determinação do curso apropriado de ação nessas circunstâncias."
+  },
+  {
+   "numero": "62",
+   "secao": "Outras considerações",
+   "texto": "Se o auditor emitiu relatório de revisão modificado e a administração divulgou as informações intermediárias sem incluir o relatório de revisão modificado no documento que contém as informações intermediárias, o auditor considera buscar assessoria legal para auxiliá-lo na determinação do curso apropriado de ação nessas circunstâncias e a possibilidade de renunciar a sua contratação para auditar as demonstrações contábeis anuais."
+  },
+  {
+   "numero": "63",
+   "secao": "Outras considerações",
+   "texto": "As informações intermediárias que consistem em conjunto condensado de demonstrações contábeis não incluem necessariamente todas as informações que seriam incluídas no conjunto completo de demonstrações contábeis, mas podem apresentar, entretanto, uma explicação dos eventos e alterações que são significativas para o entendimento das mutações na posição patrimonial e financeira no desempenho operacional da entidade desde a data do relatório anual. Isso porque se presume que os usuários das informações intermediárias terão acesso às demonstrações contábeis auditadas mais recentes, como, por exemplo, no caso de companhias abertas. Em outras circunstâncias, o auditor discute com a administração a necessidade de que essas informações intermediárias incluam declaração que deve ser lida em conjunto com as demonstrações contábeis auditadas mais recentes. Na ausência dessa declaração, o auditor considera se, sem uma referência às demonstrações contábeis auditadas mais recentes, as informações intermediárias são enganosas nessas circunstâncias e as implicações no relatório de revisão."
+  },
+  {
+   "numero": "64",
+   "secao": "Documentação",
+   "texto": "O auditor deve elaborar uma documentação de revisão que seja suficiente e apropriada para fundamentar a sua conclusão e fornecer evidência de que a revisão foi executada de acordo com esta Norma e com as exigências legais e regulamentares aplicáveis. A documentação permite que um auditor experiente que não tenha envolvimento anterior com o trabalho entenda a natureza, a época e a extensão das indagações feitas e os procedimentos analíticos e outros procedimentos de revisão aplicados, as informações obtidas e quaisquer assuntos significativos considerados durante a execução da revisão, incluindo a solução desses assuntos."
+  },
+  {
+   "numero": "65",
+   "secao": "Data de vigência",
+   "texto": "Esta Norma é aplicável a revisões de informações intermediárias para períodos iniciados em ou após 1º de janeiro de 2010."
+  }
+ ]
+}

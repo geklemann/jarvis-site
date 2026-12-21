@@ -1,0 +1,475 @@
+{
+ "codigo": "NBC PG 100",
+ "codigoNoTexto": null,
+ "titulo": "Cumprimento do Código, dos Princípios Fundamentais e da Estrutura Conceitual",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG100(R1).doc",
+  "pagina": null,
+  "arquivo": "NBCPG100(R1).doc",
+  "sha256": "1a2d9a2b61f90ab9005ad9db1f601e327452d2f5a5463697ec5d09b7430701da",
+  "secoes": true
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [],
+ "versao": "d5208bc09f36",
+ "itens": [
+  {
+   "numero": "100.1",
+   "secao": null,
+   "texto": "Uma marca característica da profissão contábil é a aceitação da responsabilidade de agir no interesse público. (Alterado pela Revisão NBC 24)\n. (Excluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "100.2",
+   "secao": null,
+   "texto": "A confiança na profissão contábil é uma razão pela qual empresas, governos e outras organizações envolvem contadores profissionais em uma ampla gama de áreas, incluindo relatórios financeiros e corporativos, asseguração e outras atividades profissionais. Contadores entendem e reconhecem que essa confiança é baseada nas habilidades e nos valores que os contadores trazem para as atividades profissionais que realizam, incluindo:\n(a) adesão a princípios éticos e normas profissionais;\n(b) uso de visão de negócios;\n(c) aplicação de conhecimento em assuntos técnicos e outros assuntos; e\n(d) exercício de julgamento profissional.\nA aplicação dessas habilidades e valores permite que os profissionais da contabilidade prestem assessoria ou forneçam outros resultados que atendam ao propósito para o qual foram produzidos e que possam ser considerados confiáveis pelos usuários pretendidos desses resultados. (Alterado pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)\n(Alterado para R100.6 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "100.3",
+   "secao": null,
+   "texto": "As normas estabelecem padrões de alta qualidade de comportamento ético esperado de profissionais da contabilidade para adoção por organizações profissionais de contabilidade que são membros da Ifac, ou para utilização por esses membros como base para seus códigos de ética. As normas também poderão ser utilizadas ou adotadas pelos responsáveis por estabelecer padrões éticos para contadores profissionais em determinados setores ou jurisdições e por firmas no desenvolvimento de suas políticas de ética e independência. (Incluído pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "100.4",
+   "secao": "Violações do Código",
+   "texto": "As normas estabelecem cinco princípios fundamentais a serem observados por todos os profissionais da contabilidade. Também incluem uma estrutura conceitual que define a abordagem a ser adotada para identificar, avaliar e tratar ameaças ao cumprimento desses princípios fundamentais e, para auditorias e outros trabalhos de asseguração, ameaças à independência. As normas também aplicam os princípios fundamentais e a estrutura conceitual a uma série de fatos e circunstâncias que os profissionais da contabilidade podem encontrar, seja em negócios ou na prática pública. (Incluído pela Revisão NBC 24)\n(b) (Renumerado para R100.8 pela Revisão NBC 24)\n(Renumerado de R100.8A1 para R100.8A1 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "100.5A1",
+   "secao": "REQUERIMENTOS E APLICAÇÃO DO MATERIAL",
+   "texto": "Os requisitos nas normas, designados com a letra “R”, impõem obrigações. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "100.5A2",
+   "secao": "REQUERIMENTOS E APLICAÇÃO DO MATERIAL",
+   "texto": "O material de aplicação, designado com a letra “A”, fornece contexto, explicações e sugestões de ações ou assuntos a serem considerados, assim como ilustrações e outras orientações pertinentes para o entendimento correto da norma. Em particular, o material de aplicação visa auxiliar o profissional da contabilidade a entender a forma de aplicar a estrutura conceitual a um conjunto de circunstâncias específico e a entender e a cumprir com exigência específica. Embora esse material de aplicação não imponha, por si só, uma exigência, a consideração do material é necessária para a aplicação correta dos requisitos das normas, incluindo a aplicação da estrutura conceitual. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "R100.6",
+   "secao": "REQUERIMENTOS E APLICAÇÃO DO MATERIAL",
+   "texto": "O profissional da contabilidade deve cumprir com as normas. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "100.6A1",
+   "secao": "REQUERIMENTOS E APLICAÇÃO DO MATERIAL",
+   "texto": "A conformidade com os princípios fundamentais e os requisitos específicos das normas permitem que os profissionais da contabilidade cumpram sua responsabilidade de agir de acordo com o interesse público. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "100.6A2",
+   "secao": "REQUERIMENTOS E APLICAÇÃO DO MATERIAL",
+   "texto": "O cumprimento das normas inclui dar a devida atenção ao objetivo e intenção dos requisitos específicos. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "100.6A3",
+   "secao": "REQUERIMENTOS E APLICAÇÃO DO MATERIAL",
+   "texto": "A conformidade com os requisitos das normas não significa que os profissionais da contabilidade sempre cumprirão sua responsabilidade de agir de acordo com o interesse público. Pode haver circunstâncias incomuns ou excepcionais nas quais um profissional da contabilidade acredite que o cumprimento de um requisito ou requisitos das normas pode não ser estar de acordo com o interesse público ou levar a um resultado desproporcional. Nessas circunstâncias, o profissional da contabilidade é incentivado a consultar um órgão apropriado, como um órgão profissional ou regulador. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "100.6A4",
+   "secao": "REQUERIMENTOS E APLICAÇÃO DO MATERIAL",
+   "texto": "Ao agir de acordo com o interesse público, um profissional da contabilidade considera não apenas as preferências ou os requisitos de um cliente individual ou organização empregadora, mas também os interesses de outras partes interessadas ao exercer atividades profissionais. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "R100.7",
+   "secao": "REQUERIMENTOS E APLICAÇÃO DO MATERIAL",
+   "texto": "Se houver circunstâncias em que leis ou regulamentos impeçam um profissional da contabilidade de cumprir certas partes das normas, essas leis e regulamentos prevalecerão, e o contador deverá cumprir todas as outras partes das normas. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "100.7A1",
+   "secao": "REQUERIMENTOS E APLICAÇÃO DO MATERIAL",
+   "texto": "O princípio do comportamento profissional exige que um profissional da contabilidade profissional cumpra as leis e regulamentos relevantes. Algumas jurisdições podem ter disposições diferentes ou que vão além daquelas estabelecidas nas normas. Os profissionais da contabilidade nessas jurisdições precisam estar cientes dessas diferenças e cumprir as disposições mais rigorosas, a menos que seja proibido por lei ou regulamento. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "R100.8",
+   "secao": "Violações do Código",
+   "texto": "Os itens de R400.80 a R400.89 da NBC PA 400 e de R900.50 a R900.55 da NBC PO 900 tratam da violação das normas brasileiras e internacionais de independência. O profissional da contabilidade que identifica uma violação de qualquer outra disposição das normas deve avaliar a importância da violação e seu impacto na sua capacidade de cumprir com os princípios fundamentais. Ele também deve:\n(a) tomar quaisquer ações que possam estar disponíveis, tão logo quanto possível, para tratar as consequências da violação de forma satisfatória; e\n(b) determinar se deve comunicar a violação às partes pertinentes. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "100.8A1",
+   "secao": "Violações do Código",
+   "texto": "As partes pertinentes para as quais tal violação pode ser comunicada incluem aquelas que podem ter sido afetadas por ela, órgão profissional ou regulador ou autoridade supervisora. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "110.1A1",
+   "secao": "Geral",
+   "texto": "Existem cinco princípios fundamentais de ética para os profissionais da contabilidade:\n(a) Integridade – ser direto e honesto em todas as relações profissionais e comerciais.\n(b) Objetividade – exercer julgamentos profissional ou comercial sem que seja comprometido por:\n(i) comportamento tendencioso;\n(ii) conflito de interesses; ou\n(iii) influência indevida de, ou confiança indevida, em pessoas, organizações, tecnologia ou outros fatores.\n(c) Competência profissional e devido zelo – para:\n(i) obter e manter conhecimento profissional e habilidade no nível necessário para assegurar que o cliente ou a organização empregadora receba serviço profissional competente, com base em padrões técnicos e profissionais atuais e legislação relevante; e\n(ii) atuar de forma diligente e de acordo com os padrões técnicos e profissionais aplicáveis.\n(d) Confidencialidade – respeitar a confidencialidade das informações obtidas em decorrência de relações profissionais e comerciais.\n(e) Comportamento profissional – . Para:\n(i) cumprir com as leis e os regulamentos pertinentes relevantes.\n(ii) comportar-se de maneira consistente com a responsabilidade da profissão para agir de acordo com o interesse público em todas as atividades profissionais; e\n(iii) e evitar qualquer conduta da qual o profissional da contabilidade tenha conhecimento ou deva ter conhecimento que possa desacreditar a profissão. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "R110.2",
+   "secao": "Geral",
+   "texto": "O profissional da contabilidade deve cumprir com cada um dos princípios fundamentais."
+  },
+  {
+   "numero": "110.2A1",
+   "secao": "Geral",
+   "texto": "Os princípios fundamentais de ética estabelecem o padrão de comportamento esperado do profissional da contabilidade. A estrutura conceitual estabelece a abordagem que o profissional da contabilidade deve aplicar no cumprimento dos princípios fundamentais. As subseções de 111 a 115 apresentam requisitos e material de aplicação relacionados com cada um dos princípios fundamentais. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "110.2A2",
+   "secao": "Geral",
+   "texto": "O profissional da contabilidade pode enfrentar uma situação na qual o cumprimento com um princípio fundamental esteja em conflito com um ou mais princípios fundamentais. Nessa situação, ele pode considerar a consulta, de forma anônima se necessário, com:\n▪ outros dentro da firma ou da organização empregadora;\n▪ os responsáveis pela governança;\n▪ órgão profissional;\n▪ órgão regulador;\n▪ assessores jurídicos.\nEntretanto, essa consulta não desobriga o profissional da contabilidade da responsabilidade de exercer julgamento profissional para resolver o conflito ou, se necessário e salvo se proibido por lei ou regulamento, desassociar-se do assunto que criou o conflito."
+  },
+  {
+   "numero": "110.2A3",
+   "secao": "Geral",
+   "texto": "O profissional da contabilidade deve documentar a essência da questão, os detalhes de todas as discussões, as decisões tomadas e a lógica dessas decisões."
+  },
+  {
+   "numero": "R111.1",
+   "secao": "SUBSEÇÃO 111 – INTEGRIDADE",
+   "texto": "O profissional da contabilidade deve cumprir com o princípio da integridade que requer que ele seja direto e honesto em todos os relacionamentos profissionais e comerciais."
+  },
+  {
+   "numero": "111.1A1",
+   "secao": "SUBSEÇÃO 111 – INTEGRIDADE",
+   "texto": "Integridade envolve negociação justa, veracidade e força de caráter para agir adequadamente, mesmo ao enfrentar pressão para agir de outra forma ou quando isso puder criar possíveis consequências pessoais ou organizacionais adversas. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "111.1A2",
+   "secao": "SUBSEÇÃO 111 – INTEGRIDADE",
+   "texto": "Agir adequadamente envolve:\n(a) manter-se firme quando confrontado com dilemas e situações difíceis; ou\n(b) desafiar os demais conforme e quando as circunstâncias assim justificarem, de maneira apropriada às circunstâncias. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "R111.2",
+   "secao": "SUBSEÇÃO 111 – INTEGRIDADE",
+   "texto": "O profissional da contabilidade não deve, de forma consciente, estar associado com relatórios, declarações, comunicações ou outras informações nos quais ele acredita que as informações:\n(a) contenham declaração significativamente falsa ou enganosa;\n(b) contenham declarações ou informações fornecidas de maneira leviana; ou\n(c) omitam ou ocultem informações necessárias em casos em que essa omissão ou ocultação seria enganosa."
+  },
+  {
+   "numero": "111.2A1",
+   "secao": "SUBSEÇÃO 111 – INTEGRIDADE",
+   "texto": "Se o profissional da contabilidade fornece relatório modificado com relação a tal relatório, declaração, comunicação ou outras informações, ele não está violando o item R111.2."
+  },
+  {
+   "numero": "R111.3",
+   "secao": "SUBSEÇÃO 111 – INTEGRIDADE",
+   "texto": "Quando o profissional da contabilidade toma conhecimento de que esteve associado com as informações descritas no item R111.2, ele deve tomar providências para desassociar-se dessas informações."
+  },
+  {
+   "numero": "R112.1",
+   "secao": "SUBSEÇÃO 112 – OBJETIVIDADE",
+   "texto": "O profissional da contabilidade deve cumprir com o princípio da objetividade que requer que ele exerça seu julgamento profissional ou comercial sem estar comprometido por:\n(a) comportamento tendencioso;\n(b) conflito de interesses; ou\n(c) influência indevida ou confiança indevida, em pessoas, organizações, tecnologia ou outros fatores. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "R112.2",
+   "secao": "SUBSEÇÃO 112 – OBJETIVIDADE",
+   "texto": "O profissional da contabilidade não deve realizar uma atividade profissional se uma circunstância ou relação influenciar, de forma indevida, o seu julgamento com relação a essa atividade."
+  },
+  {
+   "numero": "R113.1",
+   "secao": "SUBSEÇÃO 113 – COMPETÊNCIA PROFISSIONAL E DEVIDO ZELO",
+   "texto": "O profissional da contabilidade deve cumprir com o princípio da competência profissional e devido zelo que requer que ele:\n(a) obtenha e mantenha conhecimento profissional e habilidade no nível necessário para assegurar que o cliente ou a organização empregadora receba serviço profissional competente, com base em padrões técnicos e profissionais atuais e legislação relevante; e\n(b) aja de forma diligente e de acordo com os padrões técnicos e profissionais aplicáveis.\n(Alterado pela Revisão NBC 28)"
+  },
+  {
+   "numero": "113.1A1",
+   "secao": "SUBSEÇÃO 113 – COMPETÊNCIA PROFISSIONAL E DEVIDO ZELO",
+   "texto": "Atender a clientes e organizações empregadoras com competência profissional envolve o exercício de bom senso na aplicação de conhecimentos e habilidades profissionais. (Alterado pela Revisão NBC 28)"
+  },
+  {
+   "numero": "113.1A2",
+   "secao": "SUBSEÇÃO 113 – COMPETÊNCIA PROFISSIONAL E DEVIDO ZELO",
+   "texto": "O conhecimento e as habilidades necessárias para uma atividade profissional variam de acordo com a natureza da atividade que está sendo realizada. Por exemplo, além da aplicação de qualquer conhecimento técnico pertinente à atividade profissional, habilidades interpessoais, de comunicação e organizacionais facilitam a interação do profissional da contabilidade com entidades e profissionais. (Incluído pela Revisão NBC 28)\n(Renumerado de 113.1A2 para 113.1A3 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "113.1A3",
+   "secao": "SUBSEÇÃO 113 – COMPETÊNCIA PROFISSIONAL E DEVIDO ZELO",
+   "texto": "Manter a competência profissional requer que o profissional da contabilidade tenha consciência contínua e entendimento dos desenvolvimentos técnicos, profissionais, comerciais e relacionados à tecnologia relevantes para as atividades profissionais realizadas pelo profissional da contabilidade. O desenvolvimento profissional contínuo permite que o profissional da contabilidade desenvolva e mantenha as capacidades para atuar com competência dentro do ambiente profissional. (Renumerado de 113.1A2 para 113.1A3 pela Revisão NBC 28)\n. (Renumerado de 113.1A3 para 113.1A4 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "113.1A4",
+   "secao": "SUBSEÇÃO 113 – COMPETÊNCIA PROFISSIONAL E DEVIDO ZELO",
+   "texto": "A diligência abrange a responsabilidade de agir de acordo com os requisitos de designação de forma cuidadosa, exaustiva e tempestiva. (Renumerado de 113.1A3 para 113.1A4 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "R113.2",
+   "secao": "SUBSEÇÃO 113 – COMPETÊNCIA PROFISSIONAL E DEVIDO ZELO",
+   "texto": "Ao cumprir com o princípio da competência profissional e devido zelo, o profissional da contabilidade deve tomar as providências razoáveis para assegurar que os que estão trabalhando na qualidade de profissional sob sua autoridade tenham o treinamento e a supervisão adequados.\n(Alterado pela Revisão NBC 28)"
+  },
+  {
+   "numero": "R113.3",
+   "secao": "SUBSEÇÃO 113 – COMPETÊNCIA PROFISSIONAL E DEVIDO ZELO",
+   "texto": "Quando apropriado, o profissional da contabilidade deve informar os clientes, a organização empregadora ou os outros usuários das suas atividades profissionais sobre as limitações inerentes às atividades e explicar as implicações dessas limitações. (Alterado pela Revisão NBC 28)\nSUBSEÇÃO 114 – CONFIDENCIALIDADE\n(g) (Alterado pela Revisão NBC 28)"
+  },
+  {
+   "numero": "R114.1",
+   "secao": "SUBSEÇÃO 113 – COMPETÊNCIA PROFISSIONAL E DEVIDO ZELO",
+   "texto": "O profissional da contabilidade deverá cumprir o princípio da confidencialidade, que exige que o profissional da contabilidade respeite a confidencialidade das informações adquiridas no curso das relações profissionais e comerciais. O profissional da contabilidade deverá:\n(a) estar alerta para a possibilidade de divulgação inadvertida, inclusive em um ambiente social, e particularmente a um parceiro de negócios próximo ou um familiar imediato ou próximo;\n(b) manter a confidencialidade das informações dentro da firma ou organização empregadora;\n(c) manter a confidencialidade das informações divulgadas por um cliente em potencial ou organização empregadora; e\n(d) tomar medidas razoáveis para garantir que o pessoal sob o controle do profissional da contabilidade e os profissionais de quem se obtém assessoria e assistência cumpram o dever de confidencialidade do profissional da contabilidade. (Alterado pela Revisão NBC 28)"
+  },
+  {
+   "numero": "114.1A1",
+   "secao": "SUBSEÇÃO 113 – COMPETÊNCIA PROFISSIONAL E DEVIDO ZELO",
+   "texto": "Manter a confidencialidade das informações adquiridas no curso das relações profissionais e comerciais implica que o profissional da contabilidade tome medidas apropriadas para proteger a confidencialidade dessas informações no curso de sua coleta, uso, transferência, armazenamento ou retenção, divulgação e destruição legal. (Incluído pela Revisão NBC 28)"
+  },
+  {
+   "numero": "R114.2",
+   "secao": "SUBSEÇÃO 113 – COMPETÊNCIA PROFISSIONAL E DEVIDO ZELO",
+   "texto": "Sujeito ao item R114.3, o profissional da contabilidade não deverá:\na) divulgar fora da firma ou da organização empregadora informações confidenciais obtidas no curso de relações profissionais e comerciais;\nb) usar informações confidenciais obtidas no curso de relações profissionais e comerciais para seu benefício, da firma, da organização empregadora ou de terceiro;\nc) usar ou divulgar nenhuma informação confidencial obtida ou recebida no curso da relação profissional ou comercial após o término dessa relação; e\nd) Uutilizar ou divulgar informações às quais se aplica o dever de confidencialidade independentemente de essas informações terem se tornado publicamente disponíveis, seja devida ou indevidamente. (Alterado pela Revisão NBC 28)"
+  },
+  {
+   "numero": "R114.3",
+   "secao": "SUBSEÇÃO 113 – COMPETÊNCIA PROFISSIONAL E DEVIDO ZELO",
+   "texto": "Como exceção ao item R114.2, o profissional da contabilidade poderá divulgar ou usar informações confidenciais quando:\na) Hhouver um dever ou direito legal ou profissional de fazê-lo; ou\nb) Eessa prática for autorizada pelo cliente ou qualquer pessoa com autoridade para permitir a divulgação ou uso das informações confidenciais e não for proibida por lei ou regulamento. (Incluído pela Revisão NBC 28)\n(iv) (Alterado e renumerado de 114.1A1 para 114.3A1 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "114.3A1",
+   "secao": "SUBSEÇÃO 113 – COMPETÊNCIA PROFISSIONAL E DEVIDO ZELO",
+   "texto": "A confidencialidade serve o interesse público porque ela facilita o fluxo livre de informações do cliente ou da organização empregadora do profissional da contabilidade para o profissional da contabilidade, com a certeza de que essas informações não serão divulgadas para terceiro. Não obstante, as seguintes circunstâncias nas quais os profissionais da contabilidade são ou podem ser solicitados ou ter o dever ou o direito dea divulgar informações confidenciais ou nas quais essa divulgação pode ser apropriada:\n(a) a divulgação é exigida por lei ou regulamento, como, por exemplo:\n(i) produção de documentos ou outra disponibilização de evidências no curso dos procedimentos legais; ou\n(ii) divulgação às autoridades públicas competentes de infrações da lei que são reveladas; e\n(b) há o dever ou direito profissional de divulgação ou utilização, quando não for proibido por lei ou regulamento, de:\n(i) cumprir com a revisão de qualidade de órgão profissional;\n(ii) responder à indagação ou à investigação por órgão profissional ou regulador;\n(iii) proteger os interesses profissionais do profissional da contabilidade em procedimentos legais; ou\n(iv) cumprir com as normas técnicas e profissionais, incluindo as exigências éticas. (Alterado e renumerado de 114.1A1 para 114.3A1 pela Revisão NBC 28)\n▪ (Alterado e renumerado de 114.1A2 para 114.3A2 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "114.3A2",
+   "secao": "SUBSEÇÃO 113 – COMPETÊNCIA PROFISSIONAL E DEVIDO ZELO",
+   "texto": "Ao decidir sobre a divulgação ou utilização das informações confidenciais, os fatores a serem considerados, dependendo das circunstâncias, incluemabrangem:\n▪ se os interesses de todas as partes, incluindo terceiros cujos interesses podem ser afetados, poderiam ser prejudicados se o cliente ou a organização empregadora autorizasse a divulgação ou utilização das informações pelo profissional da contabilidade;\n▪ se todas as informações relevantes são conhecidas e comprovadas na medida praticável. Os fatores que afetam a decisão de divulgação ou utilização das informações incluem:\n• fatos não comprovados;\n• informações incompletas;\n• conclusões não comprovadas;\n▪ o meio de comunicação proposto e a quem ela é dirigida;.\n▪ se as partes para as quais as informações devam ser fornecidas, dirigidas ou o acesso deva ser concedido são os receptores apropriados.\n• qualquer lei ou regulamento aplicável (incluindo aqueles que regem a privacidade) em uma jurisdição onde a divulgação pode ocorrer e, se for diferente, a jurisdição onde as informações confidenciais se originam. (Alterado e renumerado de 114.1A2 para 114.3A2 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "114.3A3",
+   "secao": "SUBSEÇÃO 113 – COMPETÊNCIA PROFISSIONAL E DEVIDO ZELO",
+   "texto": "As circunstâncias em que uma firma ou organização empregadora busca autorização para usar ou divulgar informações confidenciais, incluindo onde as informações devam ser usadas para fins de treinamento, no desenvolvimento de produtos ou tecnologia, em pesquisa ou como material de origem para dados ou estudos de mercado, da indústria ou outros. Essa autorização pode ser geral em sua aplicação (por exemplo, em relação ao uso das informações para fins de treinamento interno ou iniciativas de melhoria da qualidade). Ao obter a autorização do profissional ou entidade que forneceu tais informações para uso em circunstâncias específicas, as considerações pertinentes a serem comunicadas (de preferência por escrito) podem incluir:\n• a natureza das informações a serem usadas ou divulgadas;.\n• a finalidade para a qual as informações serão usadas ou divulgadas (por exemplo, desenvolvimento tecnológico, pesquisa ou dados ou estudos de benchmarking);.\n• o profissional ou entidade que realizará a atividade para a qual as informações serão usadas ou divulgadas;. e\n• se a identidade do profissional ou da entidade que forneceu tais informações ou de quaisquer profissionais ou entidades aos quais tais informações se referem for identificável a partir do resultado da atividade para a qual elas serão usadas ou divulgadas. (Incluído pela Revisão NBC 28)\n(Alterado e renumerado de R114.2 para R114.4 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "R114.4",
+   "secao": "SUBSEÇÃO 113 – COMPETÊNCIA PROFISSIONAL E DEVIDO ZELO",
+   "texto": "O profissional da contabilidade deve continuar a cumprir com o princípio de confidencialidade, mesmo após o término da sua relação com o cliente ou com a organização empregadora. Ao mudar de emprego ou obter novo cliente, ele pode usar a experiência anterior, mas não deve usar ou divulgar nenhuma informação confidencial obtida ou recebida no curso da relação profissional ou comercial. (Alterado e renumerado de R114.2 para R114.4 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "R115.1",
+   "secao": "SUBSEÇÃO 115 – COMPORTAMENTO PROFISSIONAL",
+   "texto": "O profissional da contabilidade deve cumprir com o princípio de comportamento profissional que requer que:\n(a) ele cumpra com as leis e os regulamentos pertinentes;\n(b) ele comporte-se de maneira consistente com a responsabilidade da profissão em agir de acordo com o interesse público em todas as atividades profissionais e relações comerciais; e\n(c) ele evite qualquer conduta da qual ele tem conhecimento ou deveria ter conhecimento que pode desacreditar a profissão. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "115.1A1",
+   "secao": "SUBSEÇÃO 115 – COMPORTAMENTO PROFISSIONAL",
+   "texto": "A conduta que pode desacreditar a profissão inclui a conduta que um terceiro informado e prudente poderia concluir que afetaria, de forma adversa, a boa reputação da profissão."
+  },
+  {
+   "numero": "R115.2",
+   "secao": "SUBSEÇÃO 115 – COMPORTAMENTO PROFISSIONAL",
+   "texto": "Ao realizar atividades de marketing ou promocionais, o profissional da contabilidade não deve desprestigiar a profissão. O profissional da contabilidade deve ser honesto e verdadeiro e não deve fazer:\n(a) declarações exageradas sobre os serviços oferecidos por ele ou sobre suas qualificações ou experiências; ou\n(b) referências depreciativas ou comparações infundadas com o trabalho de outros."
+  },
+  {
+   "numero": "115.2A1",
+   "secao": "SUBSEÇÃO 115 – COMPORTAMENTO PROFISSIONAL",
+   "texto": "Se o profissional da contabilidade está em dúvida quanto à adequação da forma de publicidade ou marketing, ele deve consultar o órgão profissional relevante."
+  },
+  {
+   "numero": "120.1",
+   "secao": "Introdução",
+   "texto": "As circunstâncias nas quais o profissional da contabilidade trabalha podem gerar ameaças ao cumprimento dos princípios fundamentais. A Seção 120 descreve os requisitos e o material de aplicação, incluindo uma estrutura conceitual, para auxiliar o profissional da contabilidade no cumprimento dos princípios fundamentais e da sua responsabilidade de agir no interesse público. Esses requisitos e material de aplicação contêm vasta gama de fatos e circunstâncias, incluindo as diversas atividades profissionais, interesses e relações que criam ameaças ao cumprimento dos princípios fundamentais. Além disso, eles impedem que o profissional da contabilidade conclua que uma situação é permitida, exclusivamente, porque essa situação não é especificamente proibida pelo Código."
+  },
+  {
+   "numero": "120.2",
+   "secao": "Introdução",
+   "texto": "A estrutura conceitual especifica uma abordagem para que o profissional da contabilidade:\n(a) identifique ameaças ao cumprimento dos princípios fundamentais;\n(b) avalie as ameaças identificadas; e\n(c) trate as ameaças de forma a eliminá-las ou reduzi-las a um nível aceitável."
+  },
+  {
+   "numero": "R120.3",
+   "secao": "Geral",
+   "texto": "O profissional da contabilidade deve aplicar a estrutura conceitual para identificar, avaliar e tratar as ameaças ao cumprimento dos princípios fundamentais descritos na Seção 110."
+  },
+  {
+   "numero": "120.3A1",
+   "secao": "Geral",
+   "texto": "Os requisitos e o material de aplicação adicionais que são pertinentes para a aplicação da estrutura conceitual estão descritos na:\n(a) NBC PG 200 – Contadores Empregados (Contadores Internos);\n(b) NBC PG 300 – Contadores que Prestam Serviços (Contadores Externos); e\n(c) Normas Internacionais de Independência, como segue:\n(i) NBC PA 400 – Independência para Trabalho de Auditoria e Revisão; e\n(ii) NBC PO 900 – Independência para Trabalho de Asseguração Diferente de Auditoria e Revisão."
+  },
+  {
+   "numero": "R120.4",
+   "secao": "Geral",
+   "texto": "Ao lidar com uma questão ética, o profissional da contabilidade deve considerar o contexto no qual a questão surgiu ou pode surgir. Quando uma pessoa que é profissional da contabilidade na prática pública estiver desenvolvendo atividades profissionais, de acordo com a sua relação com a firma, seja como contratado, empregado ou proprietário, o indivíduo deve cumprir com as disposições na NBC PG 200 que se aplicam a essas circunstâncias.\n(Alterado pela Revisão NBC 28)"
+  },
+  {
+   "numero": "R120.5",
+   "secao": "Geral",
+   "texto": "Ao aplicar a estrutura conceitual, o profissional da contabilidade deve:\n(a) ter uma mente questionadora;\n(b) exercer o julgamento profissional; e\n(c) usar o teste do terceiro informado e prudente descrito no item 120.5A9. (Alterado pela Revisão NBC 28)\n. (Renumerado de 120.5A1 para 120.5A4 pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)\n▪ (Excluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.5A1",
+   "secao": "Ter uma mente questionadora",
+   "texto": "Uma mente questionadora é um pré-requisito para obter um entendimento dos fatos e circunstâncias conhecidos necessários para a aplicação adequada da estrutura conceitual. Ter uma mente questionadora envolve:\n(a) considerar a fonte, a relevância e a suficiência das informações obtidas, levando em conta a natureza, o âmbito e os resultados da atividade profissional realizada; e\n(b) estar aberto e alerta para a necessidade de uma investigação mais aprofundada ou outra ação. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.5A2",
+   "secao": "Ter uma mente questionadora",
+   "texto": "Ao considerar a fonte, a relevância e a suficiência das informações obtidas, o profissional da contabilidade pode considerar, entre outras questões, se:\n• Novas informações surgiram ou houve mudanças nos fatos e circunstâncias.\n• As informações ou sua fonte podem ser influenciadas por comportamento tendencioso ou interesse próprio.\n• Há motivos para se preocupar com a falta de informações potencialmente relevantes dos fatos e circunstâncias conhecidos pelo profissional da contabilidade.\n• Há uma inconsistência entre os fatos e circunstâncias conhecidos e as expectativas do profissional da contabilidade.\n• As informações fornecem uma base razoável para se chegar a uma conclusão.\n• Pode haver outras conclusões razoáveis que poderiam ser alcançadas a partir das informações obtidas. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.5A3",
+   "secao": "Ter uma mente questionadora",
+   "texto": "O item R120.5 exige que todos os profissionais da contabilidade tenham uma mente questionadora ao identificar, avaliar e tratar ameaças aos princípios fundamentais. Esse pré-requisito para a aplicação da estrutura conceitual aplica-se a todos os contadores, independentemente da atividade profissional exercida. De acordo com as normas de auditoria, revisão e outras normas de asseguração, incluindo aquelas emitidas pelo CFC, os profissionais da contabilidade também devem exercer ceticismo profissional, o que inclui uma avaliação crítica das evidências. (Incluído pela Revisão NBC 24)\n(Renumerado de 120.5A4 para 120.5A6 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.5A4",
+   "secao": "Exercício do julgamento profissional",
+   "texto": "O julgamento profissional envolve a aplicação de treinamento relevante, conhecimento profissional, habilidade e experiência proporcionalmente aos fatos e às circunstâncias, incluindo a natureza e escopo das atividades profissionais específicas e os interesses e os relacionamentos envolvidos. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.5A5",
+   "secao": "Exercício do julgamento profissional",
+   "texto": "Julgamento profissional é necessário quando o profissional da contabilidade aplica a estrutura conceitual a fim de tomar decisões informadas sobre os cursos de ação disponíveis e determinar se essas decisões são apropriadas nas circunstâncias. Ao fazer essa determinação, o profissional da contabilidade pode considerar questões, como por exemplo, se:\n• O conhecimento e a experiência do profissional da contabilidade são suficientes para chegar a uma conclusão.\n• É necessário consultar outras pessoas com conhecimento ou experiência relevantes.\n• O preconceito ou comportamento tendencioso do próprio profissional da contabilidade pode estar afetando o exercício de julgamento profissional do profissional da contabilidade. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.5A6",
+   "secao": "Exercício do julgamento profissional",
+   "texto": "As circunstâncias em que os profissionais da contabilidade exercem atividades profissionais e os fatores envolvidos variam consideravelmente em seu alcance e complexidade. O julgamento profissional exercido pelos profissionais da contabilidade pode precisar considerar a complexidade decorrente do efeito cumulativo da interação entre, e das mudanças em, elementos dos fatos e das circunstâncias que são incertos e variáveis e de premissas que estão interligadas ou são interdependentes. (Incluído pela Revisão NBC 28)"
+  },
+  {
+   "numero": "120.5A7",
+   "secao": "Exercício do julgamento profissional",
+   "texto": "Gerenciar complexidade envolve:\n• conscientizar a firma ou a organização empregadora e, se apropriado, os stakeholders relevantes sobre as incertezas inerentes ou dificuldades decorrentes dos fatos e das circunstâncias; e. (Vver item R113.3)\n• estar atento a quaisquer evoluções ou mudanças nos fatos e nas circunstâncias e avaliar se eles podem impactar quaisquer julgamentos feitos pelo profissional da contabilidade. (Ver itens R120.5 a 120.5A3, e R120.9 a 120.9A2) (Incluído pela Revisão NBC 28)"
+  },
+  {
+   "numero": "120.5A8",
+   "secao": "Exercício do julgamento profissional",
+   "texto": "Gerenciar complexidade também pode envolver:\n• aAnalisar e investigar como relevantes quaisquer elementos incertos, as variáveis e as premissas e como eles estão conectados ou são interdependentes;.\n• Uusar a tecnologia para analisar dados relevantes a fim de informar o julgamento do profissional da contabilidade; .e\n• Cconsultar outras pessoas, incluindo especialistas, para garantir o desafio apropriado e informações adicionais como parte do processo de avaliação. (Incluído pela Revisão NBC 28)\nTerceiro informado e prudente\n(Renumerado de 120. 5A6 para 120.5A9 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "120.5A9",
+   "secao": "Exercício do julgamento profissional",
+   "texto": "O teste do terceiro informado e prudente é a consideração por parte do profissional da contabilidade quanto a se as mesmas conclusões seriam provavelmente obtidas por outra parte. Essa consideração é feita do ponto de vista de um terceiro informado e prudente que pondera todos os fatos e circunstâncias relevantes dos quais o profissional da contabilidade tem conhecimento ou dos quais poderia, de forma razoável, ter conhecimento, na época em que as conclusões são feitas. O terceiro informado e prudente não precisa ser profissional da contabilidade, mas teria o conhecimento e a experiência pertinentes para entender e avaliar a adequação das conclusões do profissional da contabilidade de forma imparcial. (Renumerado de 120. 5A6 para 120.5A9 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "R120.6",
+   "secao": "Identificação de ameaças",
+   "texto": "O profissional da contabilidade deve identificar ameaças ao cumprimento dos princípios fundamentais."
+  },
+  {
+   "numero": "120.6A1",
+   "secao": "Identificação de ameaças",
+   "texto": "O entendimento dos fatos e circunstâncias, incluindo quaisquer atividades profissionais, interesses e relacionamentos que podem comprometer o cumprimento dos princípios fundamentais, é um pré-requisito para a identificação de ameaças por parte do profissional da contabilidade a esse cumprimento. A existência de determinadas condições, políticas e procedimentos estabelecidos pela profissão, legislação, regulamentação, firma ou organização empregadora que pode melhorar a postura ética do profissional da contabilidade também pode ajudar na identificação de ameaças ao cumprimento dos princípios fundamentais. O item 120.8A2 inclui exemplos gerais dessas condições, políticas e procedimentos que também são fatores relevantes na avaliação dos níveis de ameaças."
+  },
+  {
+   "numero": "120.6A2",
+   "secao": "Identificação de ameaças",
+   "texto": "Ameaças ao cumprimento dos princípios fundamentais podem ser criadas por vasta gama de fatos e circunstâncias. Não é possível definir todas as situações que criam ameaças. Além disso, a natureza dos trabalhos e das designações de trabalho pode diferir e, consequentemente, diferentes tipos de ameaças podem ser criadas."
+  },
+  {
+   "numero": "120.6A3",
+   "secao": "Identificação de ameaças",
+   "texto": "As ameaças ao cumprimento dos princípios fundamentais se enquadram em uma ou mais das seguintes categorias:\n(a) ameaça de interesse próprio – a ameaça de que interesse financeiro ou outro interesse influenciará, de forma inadequada, o julgamento ou o comportamento do profissional da contabilidade;\n(b) ameaça de autorrevisão – a ameaça de que o profissional da contabilidade não avaliará adequadamente os resultados de julgamento feito anteriormente ou de atividade desenvolvida pelo profissional da contabilidade ou por outra pessoa da firma ou organização empregadora do profissional da contabilidade nos quais o profissional da contabilidade confiará para formar um julgamento como parte do desenvolvimento da atividade atual;\n(c) ameaça de defesa de interesse do cliente – a ameaça de que o profissional da contabilidade promoverá ou defenderá uma posição de cliente ou da organização empregadora a ponto em que sua objetividade fique comprometida;\n(d) ameaça de familiaridade – a ameaça de que, devido ao relacionamento longo ou próximo com o cliente ou a organização empregadora, o profissional da contabilidade torne-se solidário aos interesses deles ou aceitar seu trabalho sem muito questionamento; e\n(e) ameaça de intimidação – a ameaça de que o profissional da contabilidade será dissuadido de agir de forma objetiva devido a pressões reais ou aparentes, incluindo tentativas de exercer influência indevida sobre o profissional da contabilidade."
+  },
+  {
+   "numero": "120.6A4",
+   "secao": "Identificação de ameaças",
+   "texto": "Uma circunstância pode criar mais de uma ameaça, e uma ameaça pode afetar o cumprimento de mais de um dos princípios fundamentais."
+  },
+  {
+   "numero": "R120.7",
+   "secao": "Avaliação das ameaças",
+   "texto": "Quando o profissional da contabilidade identificar uma ameaça ao cumprimento dos princípios fundamentais, ele deve avaliar se essa ameaça está em nível aceitável."
+  },
+  {
+   "numero": "120.7A1",
+   "secao": "Nível aceitável",
+   "texto": "Nível aceitável é o nível no qual o profissional da contabilidade que usa o teste do terceiro informado e prudente provavelmente concluiria que ele está cumprindo com os princípios fundamentais."
+  },
+  {
+   "numero": "120.8A1",
+   "secao": "Fatores relevantes na avaliação do nível das ameaças",
+   "texto": "A consideração dos fatores qualitativos, assim como quantitativos, é relevante na avaliação do profissional da contabilidade das ameaças, assim como o efeito combinado de ameaças múltiplas, quando aplicável."
+  },
+  {
+   "numero": "120.8A2",
+   "secao": "Fatores relevantes na avaliação do nível das ameaças",
+   "texto": "A existência de condições, políticas e procedimentos descritos no item 120.6A1 também pode ser fator relevante na avaliação do nível das ameaças ao cumprimento dos princípios fundamentais. Exemplos dessas condições, políticas e procedimentos incluem:\n▪ exigências de governança corporativa;\n▪ exigências educacionais, de formação e de experiência para a profissão;\n▪ sistemas eficientes de denúncia que permitem que o profissional da contabilidade e o público em geral chamem a atenção para o comportamento antiético;\n▪ o dever explicitamente declarado de comunicar violações de exigências éticas;\n▪ monitoramento de órgãos profissionais ou de reguladores e procedimentos disciplinares."
+  },
+  {
+   "numero": "R120.9",
+   "secao": "Consideração de novas informações ou mudanças nos fatos e circunstâncias",
+   "texto": "Se o profissional da contabilidade tomar conhecimento de novas informações ou mudanças em fatos e circunstâncias que possam afetar a eliminação ou redução de uma ameaça a um nível aceitável, ele deve reavaliar e tratar essa ameaça de acordo."
+  },
+  {
+   "numero": "120.9A1",
+   "secao": "Consideração de novas informações ou mudanças nos fatos e circunstâncias",
+   "texto": "Permanecer atento durante toda a atividade profissional auxilia o profissional da contabilidade a determinar se surgiram novas informações ou se ocorreram mudanças em fatos e circunstâncias que:\n(a) afetam o nível de uma ameaça; ou\n(b) afetam as conclusões do profissional da contabilidade quanto a se as salvaguardas aplicadas continuam a ser apropriadas para tratar as ameaças identificadas."
+  },
+  {
+   "numero": "120.9A2",
+   "secao": "Consideração de novas informações ou mudanças nos fatos e circunstâncias",
+   "texto": "Se as novas informações resultarem na identificação de nova ameaça, o profissional da contabilidade deve avaliar e, conforme apropriado, tratar essa ameaça (ver itens R120.7 e R120.10)."
+  },
+  {
+   "numero": "R120.10",
+   "secao": "Tratamento das ameaças",
+   "texto": "Se o profissional da contabilidade determinar que as ameaças ao cumprimento dos princípios fundamentais identificadas não estão em nível aceitável, ele deve tratar essas ameaças mediante a sua eliminação ou redução a um nível aceitável. O profissional da contabilidade deve assim fazê-lo, mediante:\n(a) a eliminação das circunstâncias, incluindo interesses ou relacionamentos, que estão gerando as ameaças;\n(b) a aplicação de salvaguardas, quando disponíveis e que possam ser aplicadas, para reduzir as ameaças a um nível aceitável; ou\n(c) a recusa ou o término da atividade profissional específica."
+  },
+  {
+   "numero": "120.10A1",
+   "secao": "Ações para eliminar ameaças",
+   "texto": "Dependendo dos fatos e circunstâncias, a ameaça pode ser tratada mediante a eliminação da circunstância que gerou a ameaça. Entretanto, há algumas situações em que as ameaças só podem ser tratadas mediante a recusa ou o término da atividade profissional específica. Isso é porque as circunstâncias que criaram as ameaças não podem ser eliminadas, e as salvaguardas não podem ser aplicadas para reduzir a ameaça a um nível aceitável."
+  },
+  {
+   "numero": "120.10A2",
+   "secao": "Salvaguardas",
+   "texto": "As salvaguardas são ações isoladas ou combinadas que o profissional da contabilidade toma que, efetivamente, reduzem as ameaças ao cumprimento dos princípios fundamentais a um nível aceitável."
+  },
+  {
+   "numero": "R120.11",
+   "secao": "Consideração de julgamentos significativos feitos e conclusões gerais obtidas",
+   "texto": "O profissional da contabilidade deve formar uma conclusão geral quanto a se as ações que ele tomar, ou pretende tomar, para tratar as ameaças criadas eliminarão essas ameaças ou as reduzirão a um nível aceitável. Ao formar uma conclusão geral, o profissional da contabilidade deve:\n(a) rever todos os julgamentos significativos feitos ou conclusões obtidas; e\n(b) usar o teste do terceiro informado e prudente.\n(b) (Renumerado de 120.12A1 para 120.15A1 pela Revisão NBC 24)\n. (Renumerado de 120.12A2 para 120.15A2 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.12A1",
+   "secao": "Comportamento tendencioso",
+   "texto": "O comportamento tendencioso consciente ou inconsciente afeta o exercício do julgamento profissional ao identificar, avaliar e tratar ameaças ao cumprimento dos princípios fundamentais. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.12A2",
+   "secao": "Comportamento tendencioso",
+   "texto": "Exemplos de possíveis comportamentos tendenciosos a serem considerados ao exercer julgamento profissional incluem:\n• Comportamento tendencioso de ancoragem, que é a tendência de usar uma informação inicial como uma âncora em relação à qual as informações subsequentes são avaliadas inadequadamente.\n• Comportamento tendencioso de automação, que é a tendência de favorecer os resultados gerados por sistemas automatizados, mesmo quando o raciocínio humano ou informações contraditórias levantam questões quanto à confiabilidade ou à adequação de tais resultados.\n• Comportamento tendencioso de disponibilidade, que é a tendência de dar mais peso a eventos ou experiências que vêm imediatamente à mente ou que estão prontamente disponíveis do que àqueles que não estão.\n• Comportamento tendencioso de confirmação, que é a tendência de dar mais peso a informações que corroboram uma crença existente do que a informações que contradizem ou lançam dúvidas sobre essa crença.\n• Pensamento de grupo, que é a tendência de um grupo de pessoas desencorajar a criatividade e a responsabilidade individual e, como resultado, tomar uma decisão sem raciocínio crítico ou consideração de alternativas.\n• Comportamento tendencioso de excesso de confiança, que é a tendência de superestimar a própria capacidade de fazer avaliações precisas de risco ou outros julgamentos ou decisões.\n• Comportamento tendencioso de representação, que é a tendência de basear um entendimento em um padrão de experiências, eventos ou crenças que se supõe ser representativo.\n• Percepção seletiva, que é a tendência de as expectativas de uma pessoa influenciarem a forma como a pessoa vê um assunto ou pessoa em particular. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.12A3",
+   "secao": "Comportamento tendencioso",
+   "texto": "As ações que podem mitigar o efeito do comportamento tendencioso incluem:\n• Buscar conselhos de especialistas para obter informações adicionais.\n• Consultar outras pessoas para garantir o desafio apropriado como parte do processo de avaliação.\n• Receber treinamento relacionado à identificação de comportamento tendencioso como parte do desenvolvimento profissional. (Incluído pela Revisão NBC 24)\n(Renumerado de 120.13A1 para 120.16A1 pela Revisão NBC 24)\n(Renumerado de 120.13A2 para 120.16A2 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.13A1",
+   "secao": "Cultura organizacional",
+   "texto": "A aplicação efetiva da estrutura conceitual por um contador profissional é aprimorada quando a importância dos valores éticos que se alinham com os princípios fundamentais e outras disposições estabelecidas no Código é promovida por meio da cultura interna da organização do contador profissional. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.13A2",
+   "secao": "Cultura organizacional",
+   "texto": "A promoção de uma cultura ética dentro de uma organização é mais eficaz quando:\n(a) líderes e aqueles em funções gerenciais promovem a importância dos valores éticos da organização e responsabilizam a si mesmos e aos outros pela demonstração desses valores;\n(b) programas apropriados de educação e treinamento, processos de gerenciamento e avaliação de desempenho e critérios de recompensa que promovem uma cultura ética estão em vigor;\n(c) existem políticas e procedimentos eficazes para encorajar e proteger aqueles que denunciam comportamentos ilegais ou antiéticos, reais ou suspeitos, incluindo os denunciantes; e\n(d) a organização adere a valores éticos em suas negociações com terceiros. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.13A3#anterior",
+   "secao": "Cultura organizacional",
+   "texto": "Espera-se que os contadores profissionais incentivem e promovam uma cultura baseada na ética em sua organização, levando em consideração a sua posição e senioridade. (Incluído pela Revisão NBC 24)",
+   "anterior": true
+  },
+  {
+   "numero": "120.13A3",
+   "secao": "Cultura organizacional",
+   "texto": "Espera-se que os profissionais da contabilidade:\n(a) incentivem e promovam uma cultura baseada na ética em sua organização, levando em consideração a sua posição e senioridade; e\n(b) demonstrem comportamento ético nas negociações com profissionais e entidades com os quais os profissionais da contabilidade, a firma ou a organização empregadora têm uma relação profissional ou comercial. (Alterado pela Revisão NBC 28)"
+  },
+  {
+   "numero": "120.14A1",
+   "secao": "Cultura da firma",
+   "texto": "A NBC PA 01 estabelece os requisitos e o material de aplicação relacionados à cultura da firma no contexto das responsabilidades de uma firma de projetar, implementar e operar um sistema de gestão da qualidade para trabalhos de auditorias ou revisões de demonstrações financeiras, ou outros trabalhos de asseguração ou serviços relacionados. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.15A1",
+   "secao": "Independência",
+   "texto": "As normas internacionais de independência exigem que os contadores que prestam serviços (contadores externos) sejam independentes ao realizar trabalhos de auditoria, de revisão e de outros trabalhos de asseguração. A independência está relacionada com os princípios fundamentais de objetividade e de integridade. Ela compreende:\na) independência de pensamento – postura que permite a expressão de uma conclusão que não seja afetada por influências que comprometem o julgamento profissional, permitindo assim que pessoa atue com integridade e exerça a objetividade e o ceticismo profissional;\nb) aparência de independência – a prevenção de fatos e circunstâncias que sejam tão significativos que um terceiro informado e prudente provavelmente concluiria que a integridade, a objetividade ou o ceticismo profissional da firma ou de membro da equipe de auditoria ou asseguração tenham sido comprometidos. (Renumerado de 120.12A1 para 120.15A1 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.15A2",
+   "secao": "Independência",
+   "texto": "As normas internacionais de independência apresentam os requisitos e o material de aplicação sobre a forma de aplicar a estrutura conceitual para manter a independência na realização de trabalhos de auditoria, de revisão ou de outros trabalhos de asseguração. Os profissionais da contabilidade e as firmas têm que cumprir com essas normas para que sejam independentes na condução desses trabalhos. A estrutura conceitual para identificar, avaliar e tratar as ameaças ao cumprimento dos princípios fundamentais se aplica da mesma forma ao cumprimento dos requisitos de independência. As categorias de ameaças ao cumprimento dos princípios fundamentais descritas no item 120.6A3 também são as categorias de ameaças ao cumprimento dos requisitos de independência. (Renumerado de 120.12A2 para 120.15A2 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.15A3",
+   "secao": "Independência",
+   "texto": "As condições, as políticas e os procedimentos descritos nos itens 120.6 A1 e 120.8 A2 que podem auxiliar na identificação e na avaliação de ameaças ao cumprimento dos princípios fundamentais também podem ser fatores relevantes para identificar e avaliar ameaças à independência. No contexto dos trabalhos de auditorias, revisões e outros trabalhos de asseguração, a existência de um sistema de gestão de qualidade projetado e implementado por uma firma de acordo com as normas de gestão de qualidade emitidas pelo CFC é um exemplo dessas condições, políticas e procedimentos. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.16A1",
+   "secao": "Ceticismo profissional",
+   "texto": "Nos termos das normas de auditoria, de revisão e de outras normas de asseguração, os contadores que prestam serviços (contadores externos) têm que exercer o ceticismo profissional no planejamento e condução de trabalhos de auditoria, de revisão e de outros trabalhos de asseguração. O ceticismo profissional e os princípios fundamentais que estão descritos na Seção 110 são conceitos inter-relacionados. (Renumerado de 120.13A1 para 120.16A1 pela Revisão NBC 24)\n▪ sem estar comprometido por:\n(f) . (Renumerado e alterado de 120.13A2 para 120.16A2 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "120.16A2",
+   "secao": "Ceticismo profissional",
+   "texto": "Na auditoria das demonstrações contábeis, o cumprimento com os princípios fundamentais, individual e coletivamente, apoia o exercício de ceticismo profissional, conforme demonstrado nos exemplos a seguir:\n▪ integridade requer que o profissional da contabilidade seja direto e honesto. Por exemplo, o profissional da contabilidade cumpre com o princípio de integridade ao:\n• ser direto e honesto ao levantar preocupações quanto à posição tomada por cliente; e\n• procurar fazer indagações sobre informações inconsistentes e buscar evidências de auditoria adicionais para tratar de preocupações sobre declarações que podem ser significativamente falsas ou enganosas para a tomada de decisões fundamentadas sobre o curso de ação apropriado nas circunstâncias;\n• ter força de caráter para agir adequadamente, mesmo ao enfrentar pressão para agir de outra forma ou quando isso puder gerar possíveis consequências pessoais ou organizacionais adversas. Agir adequadamente envolve:\n(a) manter-se firme quando confrontado com dilemas e situações difíceis; ou\n(b) desafiar os demais conforme e quando as circunstâncias assim justificarem, de maneira adequada às circunstâncias.\nAo assim fazê-lo, o profissional da contabilidade se comporta de forma a contribuir para o exercício do ceticismo profissional.\n▪ objetividade – requer que o profissional da contabilidade exerça o julgamento profissional ou comercial sem estar comprometido por:\n(a) comportamento tendencioso,\n(b) conflito de interesses; ou\n(c) influência indevida ou confiança indevida em pessoas, organizações, tecnologia ou outros fatores."
+  }
+ ]
+}

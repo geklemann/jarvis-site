@@ -1,0 +1,173 @@
+{
+ "codigo": "NBC PG 12",
+ "codigoNoTexto": null,
+ "titulo": "Educação Profissional Continuada",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG12(R5).docx",
+  "pagina": null,
+  "arquivo": "NBCPG12(R5).docx",
+  "sha256": "290dc49a8d15e5f966ce3b2c7914adc39e356767f302c766dc26fce854c06dbf"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [],
+ "versao": "048f7ca99406",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "A presente Norma tem por objetivo regulamentar o Programa de Educação Profissional Continuada (PEPC), instituído pela Lei nº 12.249, de 11 de junho de 2010, em seu artigo 76, que alterou o Decreto-Lei nº 9.295, de 27 de maio de 1946, para os profissionais da contabilidade."
+  },
+  {
+   "numero": "2",
+   "secao": null,
+   "texto": "O desenvolvimento profissional contínuo visa desenvolver e manter a competência profissional necessária para prestar serviços de alta qualidade a clientes, empregadores e outras partes interessadas, e, assim, fortalecer a confiança pública na profissão contábil por meio do Programa de Educação Profissional Continuada."
+  },
+  {
+   "numero": "3",
+   "secao": null,
+   "texto": "O Programa de Educação Profissional Continuada tem como diretrizes básicas:\n(a) incentivar o desenvolvimento profissional contínuo dos profissionais da contabilidade;\n(b) registrar e monitorar as atividades dos profissionais no PEPC;\n(c) reconhecer atividades de desenvolvimento profissional;\n(d) ampliar parcerias com capacitadoras com o objetivo de apoio ao PEPC;\n(e) estabelecer uniformidade de critérios no âmbito do Sistema CFC/CRCs;\n(f) fornecer abordagens de medição por meio de pontos;\n(g) habilitar capacitadoras, cursos e eventos para o PEPC, conforme resolução específica e manual de procedimentos para capacitadoras;\n(h) promover a gestão do PEPC; e\n(i) manter os cadastros de cursos e eventos."
+  },
+  {
+   "numero": "4",
+   "secao": "Profissionais obrigados",
+   "texto": "A Educação Profissional Continuada (EPC) é obrigatória para todos os profissionais da contabilidade que atuam no Brasil como:\nAuditores Independentes\n(a) para manutenção nos cadastros do CFC como Auditores Independentes, nos termos das exigências dos órgãos reguladores, no:\n(i) registro no CNAI com aprovação no exame QTG/Auditor (AUD);\n(ii) registro no CNAI com aprovação no exame da CVM (CVM)\n(iii) registro no CNAI com aprovação no exame do BCB (CMN);\n(iv) registro no CNAI com aprovação no exame da Susep (Susep);\n(v) registro no CNAI com aprovação no exame da Previc (PrevicAud).\n(b) Estejam registrados na Comissão de Valores Mobiliários (CVM), inclusive sócios, exercendo, ou não, atividade de auditoria independente, responsáveis técnicos e demais profissionais que exerçam cargos de direção ou gerência técnica, nas firmas de auditoria registradas na CVM; e\n(c) Exercem atividades de auditoria independente de entidades não mencionadas na alínea (b), como sócio, responsável técnico ou em cargo de direção ou gerência técnica de firmas de auditoria e de organizações contábeis. Estão incluídas nessa obrigação as organizações contábeis que tenham explicitamente em seu objeto social a previsão de atividade de auditoria independente (AUD);\nPeritos Contábeis\n(d) Estejam inscritos no Cadastro Nacional de Peritos Contábeis (CNPC) do CFC;\nResponsáveis Técnicos\n(e) Sejam responsáveis técnicos pelas demonstrações contábeis, ou que exerçam funções de gerência/chefia no processo de elaboração das demonstrações contábeis das empresas e entidades, reguladas e/ou supervisionadas pela Comissão de Valores Mobiliários (CVM), pelo Banco Central do Brasil (BCB), pela Superintendência de Seguros Privados (Susep), pela Superintendência Nacional de Previdência Complementar (Previc) e, ainda, das sociedades consideradas de grande porte nos termos da Lei nº 11.638, de 28 de dezembro de 2007, e também as entidades sem finalidade de lucros que se enquadrem nos limites monetários da citada lei (ProGP) e (Previc);\n(f) Sejam responsáveis técnicos pelas demonstrações contábeis das sociedades e das entidades de direito privado com ou sem finalidade de lucros que tiverem, no exercício social anterior, receita bruta total, igual ou superior a R$ 78 milhões e que não se enquadram na alínea (e) (ProRT)."
+  },
+  {
+   "numero": "5",
+   "secao": "Profissionais Facultativos",
+   "texto": "O programa incentiva a Educação Profissional Continuada de forma voluntária para todos os demais profissionais da contabilidade, tais como:\n(a) Responsáveis técnicos pelas demonstrações contábeis de órgãos da administração direta municipal estadual, distrital e federal, bem como das suas autarquias, agências reguladoras e fundações criadas ou mantidas pelo poder público;\n(b) professores e coordenadores de cursos de Ciências Contábeis e áreas correlatas;\n(c) que componham o quadro técnico da firma de auditoria que exerçam função de especialista. Para fins desta Norma, entende-se como especialista o indivíduo ou a empresa que detenha habilidades, conhecimento e experiência em áreas específicas não relacionadas à contabilidade ou à auditoria das demonstrações contábeis, exceto os sócios da firma de auditoria; e;\n(d) os demais profissionais da contabilidade com registro ativo em Conselho Regional de Contabilidade (CRC), que não estejam elencados no item 4."
+  },
+  {
+   "numero": "6",
+   "secao": "Pontuação e Categorias",
+   "texto": "A Norma exige, no mínimo, 40 (quarenta) pontos de Educação Profissional Continuada por ano-calendário. Por deliberação da Câmara de Desenvolvimento Profissional do CFC, a pontuação exigida, excepcionalmente e de modo fundamentado, poderá ser reduzida para determinado ano-calendário, cabendo ao Plenário do Conselho Federal de Contabilidade homologar a nova pontuação a ser exigida para o período em questão."
+  },
+  {
+   "numero": "7",
+   "secao": "Pontuação e Categorias",
+   "texto": "Da pontuação anual exigida no item 6, deverá ser cumprido o mínimo de 12 (doze) pontos em Aquisição de Conhecimento."
+  },
+  {
+   "numero": "8",
+   "secao": "Pontuação e Categorias",
+   "texto": "Para a atribuição de pontos, será considerada a seguinte referência: cada hora equivale a 1 (um) ponto. A pontuação resultante da conversão das horas não deve apresentar fracionamento inferior ou superior a meio ponto (0,5). Os cálculos decorrentes do número de horas cumpridas pelo profissional devem ser “arredondados” para maior ou menor, de acordo com a aproximação."
+  },
+  {
+   "numero": "9",
+   "secao": "Pontuação e Categorias",
+   "texto": "Os profissionais obrigados ao cumprimento da educação continuada, que se enquadrarem em mais de uma categoria do item 4, devem cumprir a pontuação exigida para cada categoria/habilitação e, dentro do total de pontos anuais, o mínimo exigido pelo respectivo órgão regulador."
+  },
+  {
+   "numero": "10",
+   "secao": "Pontuação e Categorias",
+   "texto": "O profissional deve observar seu desenvolvimento profissional contínuo nas temáticas multidisciplinares, habilidades e competências, para cumprimento da pontuação da Educação Profissional Continuada, conforme as diretrizes desta norma."
+  },
+  {
+   "numero": "11",
+   "secao": "Pontuação e Categorias",
+   "texto": "O profissional deve cumprir a EPC a partir do ano subsequente ao de seu enquadramento nesta Norma."
+  },
+  {
+   "numero": "12",
+   "secao": "Pontuação e Categorias",
+   "texto": "É responsabilidade do profissional a verificação do devido credenciamento no PEPC da atividade realizada e pontuação atribuída."
+  },
+  {
+   "numero": "13",
+   "secao": "Pontuação e Categorias",
+   "texto": "O profissional deve acompanhar ou apresentar a comprovação documental de sua atividade, no Sistema Web EPC do CFC/CRCs, tão logo tenha sido realizada e no máximo até 31 de janeiro do exercício subsequente."
+  },
+  {
+   "numero": "14",
+   "secao": "Pontuação e Categorias",
+   "texto": "O profissional deve apresentar comprovação documental no Sistema Web EPC:\n(a) em conclusão e aprovação em cada disciplina de graduação e pós-graduação cursada no ano com documentação emitida pela Instituição de Ensino Superior (IES), especificando o exercício de conclusão da disciplina e carga horária;\n(b) em atividades de docência, produção intelectual, participação em comissões técnicas, orientação de artigos científicos e trabalhos de conclusão de curso e participação em bancas acadêmicas, mediação e por produção em comitês técnicos, científicos e editoriais de IES; e\n(c) em atividades de EPC realizadas no exterior por meio de documentação emitida pela entidade realizadora, constando a carga horária e o período de realização. As atividades válidas para o Programa de Educação Profissional Continuada no país onde foram realizadas receberão a mesma pontuação no PEPC"
+  },
+  {
+   "numero": "15",
+   "secao": "Pontuação e Categorias",
+   "texto": "Até 30 de abril de cada ano, a certidão do PEPC, referente ao exercício anterior, estará disponível para acesso por meio do Sistema Web EPC."
+  },
+  {
+   "numero": "16",
+   "secao": "Pontuação e Categorias",
+   "texto": "A certidão a que se refere o item anterior não exime o profissional de prestar qualquer esclarecimento ou comprovação que se faça necessária em decorrência de ação fiscalizatória."
+  },
+  {
+   "numero": "17",
+   "secao": "Pontuação e Categorias",
+   "texto": "No exercício em que os profissionais deixarem de se enquadrar no item 4, ficam desobrigados do cumprimento do Programa de Educação Profissional Continuada, enquanto perdurar essa condição, devendo comunicar esta situação ao CRC de sua jurisdição."
+  },
+  {
+   "numero": "18",
+   "secao": "Pontuação e Categorias",
+   "texto": "O profissional deve manter os seus dados cadastrais atualizados no Conselho Regional de Contabilidade de sua jurisdição."
+  },
+  {
+   "numero": "19",
+   "secao": "Atividades de Educação Profissional Continuada",
+   "texto": "Constituem-se atividades de EPC os temas relacionados aos comportamentos e conjuntos de habilidades necessários para cada uma das seis competências essenciais necessárias aos profissionais da contabilidade, para melhor exercer as suas funções, que incluem:\n(a) produtividade;\n(b) conhecimento técnico;\n(c) qualidade do serviço;\n(d) desenvolvimento de pessoas e trabalho em equipe; e\n(e) desenvolvimento de negócios."
+  },
+  {
+   "numero": "20",
+   "secao": "Aquisição de conhecimento",
+   "texto": "Considera-se aquisição de conhecimento as atividades realizadas, incluindo autoestudo, estudo dirigido, a distância e equivalentes, por meio de:\n(a) cursos credenciados;\n(b) eventos credenciados;\n(c) conclusão de disciplinas de cursos oferecidos por IES credenciadas pelo Ministério da Educação (MEC):\n(i) graduação (limitada a 10 (dez) pontos por disciplina concluída);\n(ii) pós-graduação lato sensu; e\n(iii) pós-graduação stricto sensu;\n(d) cursos de extensão oferecidos por IES credenciada no MEC; e\n(e) cursos realizados no exterior desde que abordem temas relacionados ao PEPC."
+  },
+  {
+   "numero": "21",
+   "secao": "Docência",
+   "texto": "Docência em:\n(a) disciplinas ministradas em cursos de graduação, pós-graduação lato e stricto sensu oferecidos por IES credenciadas pelo MEC;\n(b) participação em atividades relacionadas ao PEPC como conferencista, palestrante, painelista, instrutor, avaliador, moderador ou em funções equivalentes as citadas, em eventos nacionais credenciados e em eventos internacionais, quando o tema abordado for relacionado ao PEPC;\n(c) orientador de tese, dissertação, monografia, trabalho de conclusão de curso e artigo científico."
+  },
+  {
+   "numero": "22",
+   "secao": "Atuação como participante",
+   "texto": "Atuação como participante em atividades relacionadas ao PEPC, limitada a 20 (vinte) pontos do total exigido pelo programa, tais como:\n(a) comissões técnicas, grupos de trabalhos e grupos de estudos técnicos e profissionais instituídos pelo CFC, pelos Conselhos Regionais de Contabilidade (CRCs), pela Fundação Brasileira de Contabilidade (FBC), pela Academia Brasileira de Ciências Contábeis (Abracicon), pelo Instituto de Auditoria Independente do Brasil (Ibracon) e por outros órgãos reguladores/supervisores técnicos ou profissionais, nacionais e internacionais;\n(b) comissões técnicas e de pesquisa de instituições de reconhecido prestígio, tais como: Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon), Sindicato das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Sescon/Sescap) e academias estaduais de contabilidade;\n(c) comissões, órgãos e comitês de orientações ao mercado de companhias abertas;\n(d) avaliador de trabalhos técnicos-científicos, em eventos, revistas e periódicos, nacionais e internacionais; e;\n(e) participação em bancas acadêmicas de graduação e pós-graduação lato sensu e stricto sensu."
+  },
+  {
+   "numero": "23",
+   "secao": "Produção Intelectual",
+   "texto": "Produção intelectual de forma impressa ou eletrônica, nacional ou internacional, relacionada ao PEPC e analisadas pela CEPC CRCs/CFC, por meio de:\n(a) matérias e artigos relacionados à Contabilidade, à Auditoria, à Perícia e à profissão contábil, homologados pela CEPC/CFC – 3 (três) pontos por item;\n(b) artigos técnico-científicos publicado em revista qualificada pela Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (Capes) – 10 (dez) pontos por artigo;\n(c) estudos e trabalhos de pesquisa apresentados em congressos:\n(i) nacionais - 10 (dez) pontos por trabalho;\n(ii) internacionais 15 (quinze) pontos por trabalho;\n(d) teses, dissertações e monografias aprovadas, de conclusão de graduação, lato sensu e stricto sensu:\n(i) doutorado – 20 (vinte) pontos\n(ii) mestrado – 14 (quatorze) pontos\n(iii) especialização – 6 (seis) pontos.\n(v) bacharelado – 4 (quatro) pontos.\n(e) autoria, coautoria e/ou tradução de livros publicados – 20 (vinte) pontos por obra; e\n(f) conteúdos didáticos desenvolvidos por profissional, desde que aprovados pela CEPC/CRCs e CEPC/CFC –3 (três) pontos por programa."
+  },
+  {
+   "numero": "24",
+   "secao": "Produção Intelectual",
+   "texto": "Os cursos de pós-graduação e extensão oferecidos por IES registradas no MEC estão dispensados de credenciamento."
+  },
+  {
+   "numero": "25",
+   "secao": "SEÇÃO IV – JUSTIFICATIVAS E RECURSOS",
+   "texto": "O profissional poderá justificar o não cumprimento desta Norma, por meio de documentação, conforme prazo definido em edital a ser publicado anualmente pelo CFC."
+  },
+  {
+   "numero": "26",
+   "secao": "SEÇÃO IV – JUSTIFICATIVAS E RECURSOS",
+   "texto": "A justificativa será encaminhada para apreciação da CEPC ou pela Câmara de Desenvolvimento Profissional do CRC da jurisdição do registro principal do profissional que, de modo fundamentado, proferirá decisão de análise de justificativa, acolhendo, ou não, as razões apresentadas pelo profissional. Da decisão de análise de justificativa, caberá recurso ao Conselho Regional de Contabilidade, por razões de legalidade e de mérito. O recurso deverá ser dirigido ao CRC, que proferiu a decisão, o qual, de modo fundamentado, proferirá decisão de primeira instância. Das decisões de primeira instância, caberá recurso ao Conselho Federal de Contabilidade, que processará e julgará o pleito em segunda instância. Com a prolação da decisão em segunda instância, pelo Conselho Federal de Contabilidade, encerra-se o trâmite do processo administrativo."
+  },
+  {
+   "numero": "27",
+   "secao": "SEÇÃO IV – JUSTIFICATIVAS E RECURSOS",
+   "texto": "O prazo para a interposição dos recursos previstos no item 26 desta Norma é de 15 (quinze) dias úteis. A contagem do prazo terá início no primeiro dia útil subsequente à data da ciência das respectivas decisões."
+  },
+  {
+   "numero": "28",
+   "secao": "SEÇÃO IV – JUSTIFICATIVAS E RECURSOS",
+   "texto": "O profissional sujeito ao cumprimento desta Norma que, por motivos comprovadamente justificados, esteja impedido de exercer a profissão, deve cumprir a EPC proporcionalmente aos meses trabalhados no ano. São consideradas justificativas válidas para este fim:\n(a) licença-maternidade/paternidade;\n(b) enfermidades;\n(c) acidente de trabalho; e\n(d) outras situações, julgadas pertinentes, a critério da Comissão de Educação Profissional Continuada (CEPC CRCs/CFC)."
+  },
+  {
+   "numero": "29",
+   "secao": "SEÇÃO V – PENALIDADES",
+   "texto": "O descumprimento pelos profissionais obrigados a esta Norma implica a baixa do seu cadastro no Cadastro Nacional de Auditores Independentes (CNAI) e no Cadastro Nacional de Peritos Contábeis (CNPC), observando o direito da ampla defesa e o contraditório, sendo permitido o restabelecimento nos cadastros por meio de Exame de Qualificação Técnica."
+  },
+  {
+   "numero": "30",
+   "secao": "Vigência",
+   "texto": "Esta Norma entra em vigor na data de sua publicação, devendo ser aplicada a partir de 1º de janeiro de 2026. Esta Norma revoga a NBC PG 12 e suas revisões (R1), (R2), (R3) e (R4) e as Revisões NBC 02, 05 e 08, publicadas no DOU, Seção 1, 8/12/2014, 21/12/2015, 21/12/2016, 7/12/2017, 12/12/2018, 17/12/2019 e 24/12/2020."
+  },
+  {
+   "numero": "31",
+   "secao": "Vigência",
+   "texto": "As exceções serão julgadas pela Comissão de Educação Profissional Continuada do CFC/CRCs, apreciadas na Câmara de Desenvolvimento Profissional do CFC/CRCs, e aprovadas em plenário do CFC/CRCs."
+  }
+ ]
+}

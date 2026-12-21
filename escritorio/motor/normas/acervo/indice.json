@@ -2153,6 +2153,187 @@
    "ficticio": false
   },
   {
+   "codigo": "NBC PA 01",
+   "titulo": "Gestão de Qualidade para Firmas (Pessoas Jurídicas e Físicas) de Auditores Independentes",
+   "arquivo": "nbc-pa-01.json",
+   "versao": "3bcd53f3eef8",
+   "itens": 266,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPA01.doc",
+    "pagina": null,
+    "arquivo": "NBCPA01.doc",
+    "sha256": "3174a905f514e005640a4d57ec50221c401a24893d21aa72e9415b2c6d0bc393"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC PA 02",
+   "titulo": "Revisão de Qualidade do Trabalho",
+   "arquivo": "nbc-pa-02.json",
+   "versao": "e9bb92a1c27c",
+   "itens": 83,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPA02.doc",
+    "pagina": null,
+    "arquivo": "NBCPA02.doc",
+    "sha256": "4056336326b56fa13b94e8cc70c2740f09dd04657a59069d8ddd1d5a980e6dfb"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC PA 11",
+   "titulo": "Revisão Externa de Qualidade pelos Pares",
+   "arquivo": "nbc-pa-11.json",
+   "versao": "450c4dbb1e3b",
+   "itens": 60,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPA11.doc",
+    "pagina": null,
+    "arquivo": "NBCPA11.doc",
+    "sha256": "552f6c774d3ccf8b478251e811f13954bff66972e2b90d65c362fe64df7ed235"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC PA 13",
+   "titulo": "Exame de Qualificação Técnica para Auditor",
+   "arquivo": "nbc-pa-13.json",
+   "versao": "e0375dd8e293",
+   "itens": 24,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPA13(R4).docx",
+    "pagina": null,
+    "arquivo": "NBCPA13(R4).docx",
+    "sha256": "50a88beae2a2e2f08131c94e2b9dc1b853627d99c853bb98944fbdcf71031bd7"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC PA 400",
+   "titulo": "Independência para Trabalho de Auditoria e Revisão",
+   "arquivo": "nbc-pa-400.json",
+   "versao": "58c36091477f",
+   "itens": 531,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPA400_Rev28.doc",
+    "pagina": null,
+    "arquivo": "NBCPA400_Rev28.doc",
+    "sha256": "36aa0285db00dd38d042c441ad95c1dae152892fdad1ea11c9679b81de800177",
+    "secoes": true
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC PG 01",
+   "titulo": "Código de Ética Profissional do Contador",
+   "arquivo": "nbc-pg-01.json",
+   "versao": "50cdc5db48bb",
+   "itens": 26,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG01.doc",
+    "pagina": null,
+    "arquivo": "NBCPG01.doc",
+    "sha256": "fb8ef91add7df62bb56eb67ded2ce9bd95cff5438be2483fa8ca095271e5e8c9"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC PG 12",
+   "titulo": "Educação Profissional Continuada",
+   "arquivo": "nbc-pg-12.json",
+   "versao": "048f7ca99406",
+   "itens": 31,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG12(R5).docx",
+    "pagina": null,
+    "arquivo": "NBCPG12(R5).docx",
+    "sha256": "290dc49a8d15e5f966ce3b2c7914adc39e356767f302c766dc26fce854c06dbf"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC PG 100",
+   "titulo": "Cumprimento do Código, dos Princípios Fundamentais e da Estrutura Conceitual",
+   "arquivo": "nbc-pg-100.json",
+   "versao": "d5208bc09f36",
+   "itens": 91,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG100(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCPG100(R1).doc",
+    "sha256": "1a2d9a2b61f90ab9005ad9db1f601e327452d2f5a5463697ec5d09b7430701da",
+    "secoes": true
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC PG 200",
+   "titulo": "Contadores Empregados (Contadores Internos)",
+   "arquivo": "nbc-pg-200.json",
+   "versao": "2ef961658721",
+   "itens": 209,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG200(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCPG200(R1).doc",
+    "sha256": "e67b2360038aad9663ed15f8ff251a4741602f583a1a722704c7510304b78aec",
+    "secoes": true
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC PG 300",
+   "titulo": "Contadores que Prestam Serviços (Contadores Externos)",
+   "arquivo": "nbc-pg-300.json",
+   "versao": "a8f3555fd096",
+   "itens": 268,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG300(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCPG300(R1).doc",
+    "sha256": "e806e029c40f3a75b819205dfe569a37fbb6b1da384597db74e8e0b278dd1486",
+    "secoes": true
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC PO 900",
+   "titulo": "Independência para Trabalho de Asseguração Diferente de Auditoria e Revisão",
+   "arquivo": "nbc-po-900.json",
+   "versao": "7365a883cd5a",
+   "itens": 197,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPO900.doc",
+    "pagina": null,
+    "arquivo": "NBCPO900.doc",
+    "sha256": "5951231dc0a3eb723402a462bd9e6b897d84760872ccec75e841bdce9765c775",
+    "secoes": true
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
    "codigo": "NBC TA 200",
    "titulo": "Objetivos Gerais do Auditor Independente e a Condução da Auditoria em Conformidade com Normas de Auditoria",
    "arquivo": "nbc-ta-200.json",
@@ -2807,6 +2988,134 @@
     "sha256": "22e993c60f44fb4aedeea3a51af2a4a5a8fa3baf440d9e413e0fddcbda9bd335"
    },
    "importadoEm": "2026-12-04",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TO 3000",
+   "titulo": "Trabalho de Asseguração Diferente de Auditoria e Revisão",
+   "arquivo": "nbc-to-3000.json",
+   "versao": "e3fc55fe6ed4",
+   "itens": 288,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTO3000.doc",
+    "pagina": null,
+    "arquivo": "NBCTO3000.doc",
+    "sha256": "e6eee3a824553def777d1b9c746978d5f66623d352031ef150e05f8def92e97d"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TO 3402",
+   "titulo": "Relatórios de Asseguração de Controles em Organização Prestadora de Serviços",
+   "arquivo": "nbc-to-3402.json",
+   "versao": "ace70ae32ebb",
+   "itens": 109,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/Res_1354.doc",
+    "pagina": null,
+    "arquivo": "Res_1354.doc",
+    "sha256": "1251da79d80163527b80905400ac63f45cc5133984e093383dc9dae2ba0777d2"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TO 3410",
+   "titulo": "Trabalho de Asseguração para Declarações de Emissões de Gases de Efeito Estufa (GEE) e de Mudanças Climáticas",
+   "arquivo": "nbc-to-3410.json",
+   "versao": "a15fe7f3ada9",
+   "itens": 239,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBC%20TO%203410.doc",
+    "pagina": null,
+    "arquivo": "NBC TO 3410.doc",
+    "sha256": "41edce220519e0a337d73cb9ff30d78125d143febb39f2c6bc1353bfa79c01a8"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TO 3420",
+   "titulo": "Trabalho de Asseguração sobre a Compilação de Informações Financeiras Pro Forma Incluídas em Prospecto",
+   "arquivo": "nbc-to-3420.json",
+   "versao": "40946ea89ff4",
+   "itens": 93,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTO3420(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCTO3420(R1).doc",
+    "sha256": "606039343f5310626407481dfa4f8efd1f204dd9e70c00593b910b0fb21caac2"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TR 2400",
+   "titulo": "Trabalhos de Revisão de Demonstrações Contábeis",
+   "arquivo": "nbc-tr-2400.json",
+   "versao": "1656abe2d1a8",
+   "itens": 248,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTR2400.doc",
+    "pagina": null,
+    "arquivo": "NBCTR2400.doc",
+    "sha256": "26b0540b0c3c6d5bc62bd59cde76a2bcce4eaf0b213b73a64ec2da88526d5000"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TR 2410",
+   "titulo": "Revisão de Informações Intermediárias Executada pelo Auditor da Entidade",
+   "arquivo": "nbc-tr-2410.json",
+   "versao": "9cb8acb3b812",
+   "itens": 65,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/Res_1274.doc",
+    "pagina": null,
+    "arquivo": "Res_1274.doc",
+    "sha256": "16798ac153acfa727ca925af8a15281c1b45486ca33cb281116898682346f125"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSC 4400",
+   "titulo": "Trabalhos de Procedimentos Previamente Acordados sobre Informações Contábeis",
+   "arquivo": "nbc-tsc-4400.json",
+   "versao": "7c0b2670b818",
+   "itens": 95,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBC-TSC_4400.doc",
+    "pagina": null,
+    "arquivo": "NBC-TSC_4400.doc",
+    "sha256": "b78aff60d03457551ee7abe440f9de438967a9c2b8d0ecc715fbba52e8ba0ffa"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSC 4410",
+   "titulo": "Trabalhos de Compilação de Demonstrações Contábeis",
+   "arquivo": "nbc-tsc-4410.json",
+   "versao": "9639eb935d20",
+   "itens": 111,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSC4410.doc",
+    "pagina": null,
+    "arquivo": "NBCTSC4410.doc",
+    "sha256": "485167e965414c6951312ce95df3d1935b6e8bf62d0b65ddfdd1a4c6d77beaeb"
+   },
+   "importadoEm": "2026-12-21",
    "ficticio": false
   },
   {

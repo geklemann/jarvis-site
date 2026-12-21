@@ -1,0 +1,483 @@
+{
+ "codigo": "NBC TO 3420",
+ "codigoNoTexto": null,
+ "titulo": "Trabalho de Asseguração sobre a Compilação de Informações Financeiras Pro Forma Incluídas em Prospecto",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTO3420(R1).doc",
+  "pagina": null,
+  "arquivo": "NBCTO3420(R1).doc",
+  "sha256": "606039343f5310626407481dfa4f8efd1f204dd9e70c00593b910b0fb21caac2"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [],
+ "versao": "40946ea89ff4",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "A presente Norma para Trabalhos de Asseguração (NBC TO) trata dos trabalhos de asseguração razoável de atestação executados por auditor independente para emitir relatório sobre a compilação de informações financeiras pro forma incluídas em prospecto pela parte responsável. (Esses termos Parte responsável e Auditor independente estão descritos no item 12 da NBC TO 3000). Esta norma é aplicável quando: (Alterado pela NBC TO 3420 (R1))\n esse tipo de relatório é exigido por lei ou pelo regulamento da bolsa de valores ou do órgão regulador do mercado de capitais; ou\n a emissão desse tipo de relatório constitui prática geralmente aceita na referida jurisdição (ver item A1)."
+  },
+  {
+   "numero": "2",
+   "secao": "Natureza da responsabilidade do auditor independente",
+   "texto": "Em trabalho executado de acordo com esta Norma, não é responsabilidade do auditor independente compilar as informações financeiras pro forma para a entidade. Essa responsabilidade é da administração da entidade (parte responsável). A responsabilidade do auditor independente é reportar se as informações financeiras pro forma foram compiladas, pela parte responsável, em todos os aspectos relevantes, com base nos critérios aplicáveis."
+  },
+  {
+   "numero": "3",
+   "secao": "Natureza da responsabilidade do auditor independente",
+   "texto": "Esta Norma não trata de trabalhos que não sejam de asseguração, como, por exemplo, trabalhos de compilação de acordo com NBC TSC específica, em que o auditor independente pode ser contratado pela entidade para compilar suas demonstrações contábeis históricas. (O Conselho Federal de Contabilidade (CFC) e o Comitê de Pronunciamentos Contábeis (CPC) em seus normativos e demais documentos usam a expressão demonstrações contábeis, enquanto que a legislação societária e os normativos da CVM utilizam a expressão demonstrações financeiras. Essas duas expressões possuem o mesmo significado)."
+  },
+  {
+   "numero": "4",
+   "secao": "Finalidade das informações financeiras pro forma incluídas em prospecto",
+   "texto": "A finalidade das informações financeiras pro forma incluídas em prospecto é a de unicamente ilustrar o impacto de um evento ou de uma transação significativa sobre as informações financeiras históricas da entidade, como se o evento ou a transação tivesse ocorrido na data selecionada para propósito ilustrativo. Isso é feito aplicando-se ajustes pro forma às informações financeiras históricas. As informações financeiras pro forma não representam a posição patrimonial e financeira, o desempenho operacional ou os fluxos de caixa reais da entidade (ver itens A2 e A3)."
+  },
+  {
+   "numero": "5",
+   "secao": "Compilação das informações financeiras pro forma",
+   "texto": "A compilação de informações financeiras pro forma envolve a seleção, classificação, resumo e apresentação das informações financeiras pela parte responsável demonstrando o impacto do evento ou transação relevante sobre as informações financeiras históricas da entidade como se o evento ou a transação tivesse ocorrido na data selecionada. As etapas desse processo incluem:\n identificação da fonte das informações financeiras históricas a serem usadas na compilação das informações financeiras pro forma, assim como a extração dessas informações financeiras históricas dessa referida fonte (ver itens A4 e A5);\n aplicação de ajustes pro forma às informações financeiras históricas para o objetivo para o qual as informações financeiras pro forma são apresentadas; e\n apresentação das informações financeiras pro forma resultantes com as respectivas divulgações."
+  },
+  {
+   "numero": "6",
+   "secao": "Natureza do trabalho de asseguração razoável",
+   "texto": "O trabalho de asseguração razoável sobre a compilação de informações financeiras pro forma envolve a execução de procedimentos descritos nesta Norma para avaliar se os critérios aplicáveis utilizados pela parte responsável na compilação das informações financeiras pro forma oferecem base razoável para a apresentação dos efeitos relevantes diretamente atribuíveis ao evento ou transação, e para obter suficiente e apropriada evidência sobre se (ver item A6):\n os ajustes pro forma correspondentes proporcionam o efeito apropriado a esses critérios; e\n a coluna de valores pro forma resultante (ver item 11(c)) reflete a apropriada aplicação desses ajustes às informações financeiras históricas.\nO trabalho envolve, também, a avaliação geral da apresentação das informações financeiras pro forma. No entanto, o trabalho não envolve:\n(a) a atualização ou reemissão pelo auditor independente de quaisquer relatórios ou opiniões sobre quaisquer informações financeiras históricas utilizadas na compilação das informações financeiras pro forma; ou\n(b) a auditoria ou a revisão das informações financeiras históricas utilizadas na compilação das informações financeiras pro forma.\nRelação com a NBC TO 3000, outros pronunciamentos profissionais e outros requerimentos (Alterado pela NBC TO 3420 (R1))"
+  },
+  {
+   "numero": "7",
+   "secao": "Natureza do trabalho de asseguração razoável",
+   "texto": "O auditor independente é requerido a cumprir com a NBC TO 3000 e com esta norma quando executa trabalho de asseguração de compilação de informações financeiras incluídas em prospecto. Esta norma suplementa, mas não substitui a NBC TO 3000, e expande sobre como a NBC TO 3000 deve ser aplicada no trabalho de asseguração razoável para emitir relatório sobre a compilação de informações financeiras pro forma. (Alterado pela NBC TO 3420 (R1))"
+  },
+  {
+   "numero": "8",
+   "secao": "Natureza do trabalho de asseguração razoável",
+   "texto": "O cumprimento da NBC TO 3000 requer, entre outros procedimentos, cumprimento com as normas NBCs PG 100 e 200 e NBCs PA 290 e 291 relacionado a trabalho de asseguração, outros requerimentos profissionais, ou requerimentos exigidos por lei ou regulamento (ver NBC TO 3000, itens 3(a), 20 e 34). A NBC TO 3000 também requer que o sócio do trabalho seja membro de firma de auditoria que apliquem os procedimentos de controle de qualidade estabelecidos pela NBC PA 01 (ver NBC TO 3000, itens 3(b) e 31(a)), ou outros requerimentos profissionais, ou requerimentos exigidos por lei ou regulamento. (Alterado pela NBC TO 3420 (R1))"
+  },
+  {
+   "numero": "9",
+   "secao": "Natureza do trabalho de asseguração razoável",
+   "texto": "A vigência desta Norma está definida no seu item 36."
+  },
+  {
+   "numero": "10",
+   "secao": "Objetivo",
+   "texto": "Os objetivos do auditor independente são:\n(a) obter segurança razoável sobre se as informações financeiras pro forma foram compiladas, pela parte responsável, em todos os aspectos relevantes, de acordo com os critérios aplicáveis; e\n(b) emitir relatório de acordo com as suas constatações."
+  },
+  {
+   "numero": "11",
+   "secao": "Definições",
+   "texto": "Para os fins desta Norma, os termos a seguir possuem os significados a eles atribuídos:\nCritérios aplicáveis – Os critérios adotados pela parte responsável na compilação das informações financeiras pro forma. Os critérios podem ser estabelecidos por órgão regulador autorizado ou reconhecido, ou ainda, por lei ou regulamento. Quando não existem critérios estabelecidos, eles devem ser desenvolvidos pela parte responsável (ver itens A7 a A9).\nAjustes pro forma – Com relação às informações financeiras históricas, incluem:\n(a) ajustes a essas informações financeiras históricas demonstrando o impacto do evento ou transação relevante (evento ou transação) como se o evento ou a transação tivesse ocorrido em data anterior selecionada para propósito ilustrativo; e\n(b) ajustes às informações financeiras históricas necessários para que as informações financeiras pro forma sejam compiladas de forma consistente com a estrutura de relatório financeiro aplicável à entidade que apresenta relatório (entidade) e suas políticas contábeis segundo a referida estrutura (ver itens A15 e A16).\nOs ajustes pro forma incluem as informações financeiras relevantes da entidade que foi, ou será, adquirida, ou da entidade que foi, ou será, alienada, na medida em que essas informações são usadas na compilação das informações financeiras pro forma (informações financeiras da adquirida ou da alienada).\nInformações financeiras pro forma ― Informações financeiras apresentadas juntamente com os ajustes para ilustrar o impacto de evento ou de transação sobre informações financeiras históricas como se o evento ou a transação tivessem ocorrido em data anterior selecionada para propósito ilustrativo. Nesta Norma, presume-se que as informações financeiras pro forma sejam apresentadas em forma de coluna contendo (a) as informações financeiras históricas; (b) os ajuste pro forma; e (c) a coluna de informações financeiras pro forma resultantes (ver item A2).\nProspecto ― Documento emitido de acordo com exigências legais ou regulatórias relacionadas com os valores mobiliários da entidade para que um terceiro possa tomar uma decisão de investimento.\nInformações financeiras publicadas ― Informações financeiras da entidade, da entidade adquirida ou da entidade alienada que são disponibilizadas publicamente.\nInformações financeiras históricas ― Informações financeiras da entidade que serviram de base para a compilação das informações financeiras pro forma, portanto são as demonstrações contábeis sobre as quais são aplicados ajustes pro forma pela parte responsável pela sua elaboração ou compilação (ver itens A4 e A5)."
+  },
+  {
+   "numero": "12",
+   "secao": "NBC TO 3000",
+   "texto": "O auditor independente somente pode declarar o cumprimento desta Norma quando tiver cumprido com os requisitos desta Norma e os da NBC TO 3000."
+  },
+  {
+   "numero": "13",
+   "secao": "Aceitação do trabalho",
+   "texto": "Antes de concordar em aceitar o trabalho para emitir relatório sobre se as informações financeiras pro forma incluídas em prospecto foram compiladas, em todos os aspectos relevantes, com base nos critérios aplicáveis, o auditor independente deve:\n(a) determinar que os executores do trabalho tenham coletivamente capacidade e competência apropriada (ver item A10); (Alterada pela NBC TO 3420 (R1))\n(b) com base em conhecimento preliminar das circunstâncias do trabalho e em discussão com a parte responsável, determinar que os critérios que o auditor independente espera aplicar sejam adequados e que não é provável que as informações financeiras pro forma sejam enganosas para os fins a que se pretende; (Alterada pela NBC TO 3420 (R1))\n(c) avaliar a redação da opinião prevista em lei ou regulamento aplicável, se houver, para determinar que seja provável que ele terá condições de expressar a opinião prevista com base na execução dos procedimentos especificados nesta Norma (ver itens A54 a 56);\n(d) na medida em que as fontes das quais as informações financeiras históricas e quaisquer outras informações da adquirida ou alienada forem extraídas de demonstrações contábeis auditadas ou revisadas, sobre as quais uma opinião de auditoria ou uma conclusão de revisão foi emitida contendo modificação ou adição de parágrafo de ênfase, o auditor independente deve determinar se a lei ou o regulamento aplicável permite o uso ou a referência, no seu relatório, dessa opinião ou conclusão com modificação ou desse relatório contendo parágrafo de ênfase com relação a tais fontes;\n(e) se as informações financeiras históricas da entidade nunca foram auditadas ou revisadas, determinar se ele pode obter entendimento suficiente da entidade e das suas práticas de divulgação de informações contábeis e financeiras para executar o trabalho (ver item A31);\n(f) se o evento ou a transação inclui uma aquisição e as informações financeiras históricas da adquirida nunca foram auditadas ou revisadas, determinar se ele pode obter entendimento suficiente da adquirida e de suas práticas de divulgação de informações contábeis e financeiras para executar o trabalho; e\n(g) obter a concordância da parte responsável de que ela reconhece e entende sua responsabilidade por (ver itens A11 e A12):\n(i) descrever e divulgar adequadamente os critérios aplicáveis aos usuários previstos, caso não estejam disponibilizados publicamente;\n(ii) compilar as informações financeiras pro forma com base nos critérios aplicáveis; e\n(iii) fornecer ao auditor independente:\na. acesso a todas as informações (incluindo, quando necessário para os fins do trabalho, informações da entidade adquirida na combinação de negócios), como registros, documentação e outro material relevante para avaliar se as informações financeiras pro forma foram compiladas, em todos os aspectos relevantes, com base nos critérios aplicáveis;\nb. informações adicionais que o auditor independente possa solicitar da parte responsável para fins dos trabalhos;\nc. acesso aos profissionais dentro da entidade e aos consultores da entidade para os quais o auditor independente determinar que seja necessário obter evidência relacionada com a avaliação sobre se as informações financeiras pro forma foram compiladas, em todos os aspectos relevantes, com base nos critérios aplicáveis; e\nd. quando necessário para fins dos trabalhos, acesso às pessoas apropriadas dentro da entidade adquirida na combinação de negócios."
+  },
+  {
+   "numero": "14",
+   "secao": "Determinação da adequação dos critérios aplicáveis (Alterado pela NBC TO 3420 (R1))",
+   "texto": "O auditor independente deve determinar a adequação dos critérios aplicáveis, conforme exigido pela NBC TO 3000, itens 24(b)(ii) e A45, e, em particular, deve determinar que eles incluam, no mínimo, que: (Alterado pela NBC TO 3420 (R1))\n(a) as informações financeiras históricas sejam extraídas de fonte apropriada (ver itens A4, A5 e A27);\n(b) os ajustes pro forma sejam:\n(i) diretamente atribuíveis ao evento ou à transação (ver item A13);\n(ii) baseados em ou suportados por fatos (ver item A14); e\n(iii) consistentes com a estrutura de relatório financeiro aplicável à entidade e suas políticas contábeis segundo a referida estrutura (ver itens A15 e A16); e\n(c) seja feita uma apresentação apropriada e sejam fornecidas divulgações para permitir que os usuários previstos entendam as informações apresentadas (ver itens A2, A3 e A42)."
+  },
+  {
+   "numero": "15",
+   "secao": "Determinação da adequação dos critérios aplicáveis (Alterado pela NBC TO 3420 (R1))",
+   "texto": "Além disso, o auditor independente deve avaliar se os critérios aplicáveis:\n(a) são consistentes e não conflitantes com leis e regulamentos; e\n(b) não apresentam probabilidade de resultar em informações financeiras pro forma que sejam enganosas."
+  },
+  {
+   "numero": "16",
+   "secao": "Materialidade",
+   "texto": "Ao planejar e executar os trabalhos, o auditor independente deve considerar a materialidade para avaliar se as informações financeiras pro forma foram compiladas, em todos os aspectos relevantes, com base nos critérios aplicáveis (ver itens A17 e A18).\nObtenção do entendimento sobre como a parte responsável compilou as informações financeiras pro forma e outras circunstâncias do trabalho"
+  },
+  {
+   "numero": "17",
+   "secao": "Materialidade",
+   "texto": "O auditor independente deve obter entendimento (ver item A19):\n(a) do evento ou da transação sobre a qual estão sendo compiladas informações financeiras pro forma;\n(b) de como a parte responsável compilou as informações financeiras pro forma (ver itens A20 e A21);\n(c) da natureza da entidade e de qualquer entidade adquirida ou alienada, incluindo (ver itens A22 e A23):\n(i) suas operações;\n(ii) seus ativos e passivos; e\n(iii) a maneira como elas são estruturadas e como são financiadas;\n(d) do setor aplicável, fatores legais e regulatórios, e outros fatores externos pertinentes à entidade e a qualquer adquirida ou alienada (ver itens A24 a A26); e\n(e) da estrutura de relatório financeiro aplicável e das práticas contábeis e de relatórios financeiros da entidade e de qualquer adquirida ou alienada, incluindo a seleção e a aplicação de políticas contábeis.\nObtenção de evidência sobre a adequação da fonte por meio da qual as informações financeiras históricas foram extraídas"
+  },
+  {
+   "numero": "18",
+   "secao": "Materialidade",
+   "texto": "O auditor independente deve determinar se a parte responsável extraiu as informações financeiras históricas de fonte apropriada (ver itens A27 e A28)."
+  },
+  {
+   "numero": "19",
+   "secao": "Materialidade",
+   "texto": "Se não houver relatório de auditoria ou de revisão sobre a fonte da qual as informações financeiras históricas foram extraídas, o auditor independente deve executar procedimentos para se satisfazer de que a fonte seja apropriada (ver itens A29 a A31)."
+  },
+  {
+   "numero": "20",
+   "secao": "Materialidade",
+   "texto": "O auditor independente deve determinar se a parte responsável extraiu adequadamente as informações financeiras históricas da fonte."
+  },
+  {
+   "numero": "21",
+   "secao": "Obtenção de evidência sobre a adequação dos ajustes pro forma",
+   "texto": "Ao avaliar se os ajustes pro forma são adequados, o auditor independente deve determinar se a parte responsável identificou os ajustes pro forma necessários para ilustrar o impacto do evento ou da transação na data ou no período selecionado (ver item A32)."
+  },
+  {
+   "numero": "22",
+   "secao": "Obtenção de evidência sobre a adequação dos ajustes pro forma",
+   "texto": "Ao determinar se os ajustes pro forma estão de acordo com os critérios aplicáveis, o auditor independente deve determinar se eles são:\n(a) diretamente atribuíveis ao evento ou à transação (ver item A13);\n(b) baseados em ou suportados por fatos. Se as informações financeiras da entidade adquirida ou alienada forem incluídas nos ajustes pro forma e não houver relatório de auditoria ou de revisão sobre a fonte da qual tais informações financeiras foram extraídas, o auditor independente deve executar procedimentos para se satisfazer de que as informações financeiras estejam suportadas por fatos (ver itens A14 e A33 a A38); e\n(c) consistentes com a estrutura de relatório financeiro aplicável à entidade e suas políticas contábeis segundo a referida estrutura (ver itens A15 e A16).\nOpinião de auditoria ou conclusão de revisão contendo modificação ou parágrafo de ênfase em relação à fonte da qual as informações financeiras históricas foram extraídas ou à fonte da qual as informações financeiras da adquirida ou da alienada foram extraídas"
+  },
+  {
+   "numero": "23",
+   "secao": "Obtenção de evidência sobre a adequação dos ajustes pro forma",
+   "texto": "Uma opinião de auditoria modificada ou conclusão de revisão modificada pode ter sido expressa em relação à fonte da qual as informações financeiras históricas foram extraídas ou à fonte da qual as informações financeiras da adquirida ou da alienada foram extraídas, ou pode ter sido emitido relatório contendo parágrafo de ênfase em relação a essa fonte. Nessas circunstâncias, se a lei ou o regulamento aplicável não proíbe o uso dessa fonte, o auditor independente deve avaliar:\n(a) a possível consequência sobre se as informações financeiras pro forma foram compiladas, em todos os aspectos relevantes, com base nos critérios aplicáveis (ver item A39);\n(b) quais medidas apropriadas adicionais devem ser tomadas (ver item A40); e\n(c) se há algum efeito sobre a capacidade dele emitir relatório de acordo com os termos da contratação, incluindo qualquer efeito sobre o seu relatório.\nFonte inadequada da qual as informações financeiras históricas foram extraídas ou ajustes pro forma não adequados"
+  },
+  {
+   "numero": "24",
+   "secao": "Obtenção de evidência sobre a adequação dos ajustes pro forma",
+   "texto": "Se, com base nos procedimentos executados, o auditor independente observar que a parte responsável:\n(a) fez uso de fonte não apropriada da qual extraiu as informações financeiras históricas; ou\n(b) omitiu ajuste pro forma que deveria ser incluído, aplicou ajuste pro forma que não esteja de acordo com os critérios aplicáveis ou de outra forma aplicou inadequadamente ajuste pro forma, o auditor independente deve discutir o assunto com a parte responsável. Se o auditor independente não concordar com a parte responsável sobre como o assunto deve ser resolvido, ele deve avaliar quais medidas adicionais devem ser tomadas (ver item A40)."
+  },
+  {
+   "numero": "25",
+   "secao": "Obtenção de evidência sobre os cálculos contidos nas informações financeiras pro forma",
+   "texto": "O auditor independente deve determinar se os cálculos nas informações financeiras pro forma são matematicamente precisos."
+  },
+  {
+   "numero": "26",
+   "secao": "Avaliar a apresentação das informações financeiras pro forma",
+   "texto": "O auditor independente deve avaliar a apresentação das informações financeiras pro forma. Essa avaliação deve considerar:\n(a) a apresentação geral e a estrutura de informações financeiras pro forma, incluindo se estão claramente identificadas para diferenciá-las das informações financeiras históricas e de outras informações financeiras (ver itens A2 e A3);\n(b) se as informações financeiras pro forma e suas correspondentes notas explicativas ilustram o impacto do evento ou da transação de forma não enganosa (ver item A41);\n(c) se são fornecidas divulgações apropriadas juntamente com as informações financeiras pro forma para permitir que os usuários previstos entendam as informações apresentadas (ver item A42); e\n(d) se o auditor independente tomou conhecimento de quaisquer eventos significativos posteriores à data da demonstração da qual as informações financeiras históricas foram extraídas que possam exigir referências ou divulgações nas informações financeiras pro forma (ver item A43)."
+  },
+  {
+   "numero": "27",
+   "secao": "Avaliar a apresentação das informações financeiras pro forma",
+   "texto": "O auditor independente deve ler as outras informações incluídas no prospecto que contém as informações financeiras pro forma para identificar inconsistências relevantes, se houver, com as informações financeiras pro forma ou com o relatório de asseguração. Se, ao ler as outras informações, o auditor independente identificar inconsistência relevante ou tomar conhecimento de distorção relevante de um fato nessas outras informações, o auditor independente deve discutir o assunto com a parte responsável. Se for necessário corrigir a informação e a parte responsável se recusar a corrigir, o auditor independente deve tomar medidas adicionais apropriadas (ver item A44). (Alterado pela NBC TO 3420 (R1))"
+  },
+  {
+   "numero": "28",
+   "secao": "Representações formais",
+   "texto": "O auditor independente deve solicitar que a parte responsável forneça representações formais de que:\n(a) ao compilar as informações financeiras pro forma, a parte responsável identificou todos os ajustes pro forma apropriados e necessários para ilustrar o impacto do evento ou da transação na data ou no período selecionado (ver item A45); e\n(b) as informações financeiras pro forma foram compiladas, em todos os aspectos relevantes, com base nos critérios aplicáveis."
+  },
+  {
+   "numero": "29",
+   "secao": "Formação da opinião",
+   "texto": "O auditor independente deve formar sua opinião sobre se as informações financeiras pro forma foram compiladas pela parte responsável, em todos os aspectos relevantes, com base nos critérios aplicáveis (ver itens A46 a A48)."
+  },
+  {
+   "numero": "30",
+   "secao": "Formação da opinião",
+   "texto": "Para formar essa opinião, o auditor independente deve concluir se obteve evidência apropriada e suficiente de que a compilação das informações financeiras pro forma não apresenta omissões relevantes, bem como o uso ou a aplicação inadequada de ajuste pro forma. Essa conclusão deve incluir uma avaliação sobre se a parte responsável descreveu e divulgou adequadamente os critérios aplicáveis na medida em que eles não estejam disponíveis publicamente (ver itens A49 e A50)."
+  },
+  {
+   "numero": "31",
+   "secao": "Opinião não modificada",
+   "texto": "O auditor independente deve expressar opinião não modificada quando concluir que as informações financeiras pro forma foram compiladas pela parte responsável, em todos os aspectos relevantes, com base nos critérios aplicáveis."
+  },
+  {
+   "numero": "32",
+   "secao": "Opinião modificada",
+   "texto": "Em muitas jurisdições, as leis ou os regulamentos aplicáveis proíbem a publicação de prospecto que contenha opinião modificada sobre a compilação das informações financeiras pro forma, com base nos critérios aplicáveis. Quando esse for o caso e o auditor independente concluir que uma opinião modificada é mesmo assim apropriada, de acordo com a NBC TO 3000, ele deve discutir o assunto com a parte responsável. Se a parte responsável não concordar em fazer as mudanças necessárias, o auditor independente deve:\n(a) não emitir o relatório;\n(b) retirar-se do trabalho; ou\n(c) buscar assessoria jurídica."
+  },
+  {
+   "numero": "33",
+   "secao": "Opinião modificada",
+   "texto": "Em algumas jurisdições, as leis ou os regulamentos aplicáveis podem não proibir a publicação de prospecto que contenha uma opinião modificada sobre a compilação das informações financeiras pro forma, com base nos critérios aplicáveis. Nessas jurisdições, se o auditor independente determinar que uma opinião modificada é apropriada de acordo com a NBC TO 3000, ele deve aplicar os requisitos da NBC TO 3000, item 74, referentes a opiniões modificadas. (Alterado pela NBC TO 3420 (R1))"
+  },
+  {
+   "numero": "34",
+   "secao": "Parágrafo de ênfase",
+   "texto": "Em algumas circunstâncias, o auditor independente pode considerar necessário chamar a atenção dos usuários para um assunto apresentado ou divulgado nas informações financeiras pro forma ou nas respectivas notas explicativas. Este seria o caso quando, na opinião do auditor independente, o assunto é de tal importância que é fundamental para o entendimento pelos usuários das informações financeiras pro forma. Nessas circunstâncias, o auditor independente deve incluir parágrafo de ênfase no seu relatório desde que ele tenha obtido evidência apropriada e suficiente de que o assunto não afeta a compilação das informações financeiras pro forma, em todos os aspectos relevantes, com base nos critérios aplicáveis. Esse parágrafo deve referir-se apenas a informações financeiras apresentadas ou divulgadas nas informações financeiras pro forma ou nas respectivas notas explicativas."
+  },
+  {
+   "numero": "35",
+   "secao": "Elaboração do relatório de asseguração",
+   "texto": "O relatório do auditor independente deve incluir, no mínimo, os seguintes elementos básicos (ver item A57): (Alterado pela NBC TO 3420 (R1))\n(a) título que indique claramente que o relatório é um relatório de asseguração independente (ver item A51);\n(b) destinatário, conforme exigido nos termos da contratação (ver item A52);\n(c) parágrafos introdutórios que identifiquem (ver item A53):\n(i) as informações financeiras pro forma;\n(ii) a fonte da qual as informações financeiras históricas foram extraídas, e se o relatório de auditoria ou de revisão sobre essa fonte foi ou não publicado;\n(iii) o período coberto pelas informações financeiras pro forma ou a data das informações financeiras pro forma; e\n(iv) referência aos critérios aplicáveis com base nos quais a parte responsável compilou as informações financeiras pro forma e à fonte dos critérios utilizados na compilação;\n(d) declaração de que a parte responsável é responsável pela compilação das informações financeiras, com base nos critérios aplicáveis;\n(e) descrição das responsabilidades do auditor independente, incluindo declarações que:\n(i) a responsabilidade do auditor independente é expressar opinião sobre se as informações financeiras pro forma foram compiladas pela parte responsável, em todos os aspectos relevantes, com base nos critérios aplicáveis;\n(ii) para os fins desse trabalho, o auditor independente não é responsável pela atualização ou reemissão de quaisquer relatórios ou opiniões sobre quaisquer informações financeiras históricas usadas na compilação das informações financeiras pro forma, tampouco realizar, no curso deste trabalho, uma auditoria ou revisão das informações financeiras usadas na compilação das informações financeiras pro forma; e\n(iii) a finalidade das informações financeiras pro forma incluídas em prospecto é a de exclusivamente ilustrar o impacto de evento ou de transação relevante sobre as informações financeiras históricas da entidade como se o evento ou a transação tivesse ocorrido em data anterior selecionada para propósito ilustrativo. Sendo assim, o auditor independente não fornece qualquer asseguração de que o resultado real do evento ou da transação naquela data teria sido conforme apresentado;\n(f) declaração de que o trabalho foi executado de acordo com a NBC TO 3420 – Trabalho de Asseguração sobre a Compilação de Informações Financeiras Pro Forma Incluídas em Prospecto, que requer que o auditor independente planeje e execute procedimentos para obter segurança razoável de que a parte responsável compilou, em todos os aspectos relevantes, as informações financeiras pro forma com base nos critérios aplicáveis; (Alterada pela NBC TO 3420 (R1))\n(g) declaração de que a firma, a qual o auditor independente é membro, adota a NBC PA 01, ou outros requerimentos profissionais, ou outras exigências de lei ou regulamento que são ao menos tão exigentes quanto a NBC PA 01; (Incluída pela NBC TO 3420 (R1))\n(h) declaração de que o auditor independente cumpre com a independência e outros requesitos éticos das NBCs PG 100, 200 e 300 e NBCs PA 290 e 291 ou outros requerimentos profissionais ou outras exigências impostas por lei ou regulamento, que são pelo menos tão exigentes quanto as NBCs PG 100 e 200 e a NBC PA 291, relacionadas a trabalhos de asseguração; (Incluída pela NBC TO 3420 (R1))\n(i) declarações de que: (Renumerada pela NBC TO 3420 (R1))\n(i) um trabalho de asseguração razoável sobre se as informações financeiras pro forma foram compiladas, em todos os aspectos relevantes, com base nos critérios aplicáveis, envolve a execução de procedimentos para avaliar se os critérios aplicáveis adotados pela parte responsável na compilação das informações financeiras pro forma oferecem base razoável para apresentação dos efeitos relevantes diretamente atribuíveis ao evento ou à transação e para obter evidência suficiente e apropriada sobre se:\n os correspondentes ajustes pro forma proporcionam efeito apropriado a esses critérios; e\n as informações financeiras pro forma refletem a aplicação adequada desses ajustes às informações financeiras históricas;\n(ii) os procedimentos selecionados dependem do julgamento do auditor independente, levando em consideração seu entendimento da natureza da entidade, do evento ou da transação com relação à qual as informações financeiras pro forma foram compiladas e outras circunstâncias relevantes do trabalho; e\n(iii) o trabalho envolve ainda a avaliação da apresentação geral das informações financeiras pro forma;\n(j) salvo se exigido de outra forma por lei ou regulamento, a opinião do auditor independente usando uma das frases a seguir, que são consideradas como equivalentes (ver itens A54 a A56): (Renumerada pela NBC TO 3420 (R1))\n(i) as informações financeiras pro forma foram compiladas, em todos os aspectos relevantes, com base nos [critérios aplicáveis]; ou\n(ii) as informações financeiras pro forma foram adequadamente compiladas de acordo com a base informada;\n(k) a assinatura do auditor independente; (Renumerada pela NBC TO 3420 (R1))\n(l) a data do relatório; e (Renumerada pela NBC TO 3420 (R1))\n(m) a localização na jurisdição onde o auditor independente atua. (Renumerada pela NBC TO 3420 (R1))"
+  },
+  {
+   "numero": "36",
+   "secao": "Vigência",
+   "texto": "Esta Norma entre em vigor na data de sua publicação."
+  },
+  {
+   "numero": "A1",
+   "secao": "Alcance (ver item 1)",
+   "texto": "Esta Norma não aborda circunstâncias nas quais as informações financeiras pro forma são fornecidas como parte das demonstrações contábeis da entidade de acordo com os requisitos da estrutura de relatório financeiro aplicável.\nFinalidade das informações financeiras pro forma incluídas em prospecto (ver itens 4, 11(c), 14(c) e 26(a))"
+  },
+  {
+   "numero": "A2",
+   "secao": "Alcance (ver item 1)",
+   "texto": "As informações financeiras pro forma são acompanhadas pelas correspondentes notas explicativas que frequentemente divulgam os assuntos especificados no item A42."
+  },
+  {
+   "numero": "A3",
+   "secao": "Alcance (ver item 1)",
+   "texto": "Diferentes apresentações de informações financeiras pro forma podem ser incluídas no prospecto dependendo da natureza do evento ou da transação e de como a parte responsável pretende ilustrar o impacto desse evento ou dessa transação sobre as informações financeiras históricas da entidade. Por exemplo, a entidade pode adquirir uma série de negócios antes da oferta pública inicial. Nesse caso, a parte responsável pode optar por demonstrar o balanço patrimonial pro forma para ilustrar o impacto das aquisições sobre a posição patrimonial e financeira da entidade e sobre índices importantes, como o índice de endividamento como se a entidade adquirida tivesse sido combinada com a entidade em data anterior. A parte responsável também pode optar por apresentar a demonstração do resultado pro forma para ilustrar como poderiam ter sido os resultados das operações para o período findo naquela data. Nesses casos, a natureza das informações financeiras pro forma pode ser descrita por títulos como “Balanço patrimonial pro forma em 31 de dezembro de 20X1” e “Demonstração do resultado pro forma para o exercício findo em 31 de dezembro de 20X1.”"
+  },
+  {
+   "numero": "A4",
+   "secao": "Informações financeiras históricas (ver itens 5, 11(f) e 14(a))",
+   "texto": "Em diversos casos, a fonte da qual as informações financeiras históricas foram extraídas devem ser as informações financeiras publicadas como demonstrações contábeis anuais ou intermediárias."
+  },
+  {
+   "numero": "A5",
+   "secao": "Informações financeiras históricas (ver itens 5, 11(f) e 14(a))",
+   "texto": "Dependendo de como a parte responsável escolhe ilustrar o impacto do evento ou da transação, as informações financeiras históricas podem incluir:\n um ou mais quadros das demonstrações contábeis, como o balanço patrimonial e a demonstração do resultado abrangente; ou\n informações financeiras apropriadamente condensadas a partir do conjunto completo de demonstrações contábeis, como, por exemplo, para demonstrar o balanço patrimonial."
+  },
+  {
+   "numero": "A6",
+   "secao": "Natureza do trabalho de asseguração razoável (ver item 6)",
+   "texto": "Nesta Norma, a descrição das informações financeiras pro forma como “adequadamente compiladas” significa que as informações financeiras pro forma foram compiladas pela parte responsável, em todos os aspectos relevantes, com base nos critérios aplicáveis."
+  },
+  {
+   "numero": "A7",
+   "secao": "Critérios aplicáveis (ver item 11(a))",
+   "texto": "Quando não existem critérios estabelecidos para a compilação das informações financeiras pro forma, a parte responsável pode desenvolver os critérios, por exemplo, com base em setor específico ou com base nos critérios da jurisdição que estabeleceu critérios e divulgou esse fato."
+  },
+  {
+   "numero": "A8",
+   "secao": "Critérios aplicáveis (ver item 11(a))",
+   "texto": "Os critérios aplicáveis para a compilação das informações financeiras pro forma são adequados nas circunstâncias se atenderem aos requerimentos especificados no item 14. (Alterado pela NBC TO 3420 (R1))"
+  },
+  {
+   "numero": "A9",
+   "secao": "Critérios aplicáveis (ver item 11(a))",
+   "texto": "As correspondentes notas explicativas podem incluir algumas informações adicionais sobre os critérios para descrever como eles ilustram os efeitos do evento ou da transação específica. Isso pode incluir, por exemplo:\n a data na qual o evento ou a transação é assumida como tendo ocorrido;\n a abordagem adotada para fins de alocação dos resultados, dos gastos gerais e dos ativos e passivos entre os respectivos negócios na alienação de investimento."
+  },
+  {
+   "numero": "A10",
+   "secao": "Capacitação e competência para executar o trabalho (ver item 13(a))",
+   "texto": "O Código de Ética Profissional do Contador requer que o auditor independente tenha conhecimento e habilidades profissionais apropriadas, inclusive consciência e compreensão dos acontecimentos técnicos, profissionais e de negócios relevantes para prestar serviço profissional competente. No contexto deste requisito do código, a capacitação e a competência relevantes para executar o trabalho também incluem questões como:\n conhecimento e experiência no setor em que a entidade atua;\n entendimento das leis e regulamentos de valores mobiliários aplicáveis e acontecimentos relacionados;\n entendimento dos requisitos relevantes de registro nas bolsas de valores e de operações do mercado de capitais, como fusões, aquisições e ofertas de títulos e valores mobiliários;\n familiaridade com o processo de elaboração de prospecto e registro de valores mobiliários na bolsa de valores; e\n conhecimento de estruturas de relatório financeiro usadas na elaboração das fontes das quais as informações financeiras históricas e, se aplicável, as informações financeiras da adquirida foram extraídas."
+  },
+  {
+   "numero": "A11",
+   "secao": "Responsabilidades da parte responsável (ver item 13(g))",
+   "texto": "O trabalho de acordo com esta Norma é conduzido com base no pressuposto de que a parte responsável reconheceu e entende que tem as responsabilidades especificadas no item 13(g). Em certas jurisdições, essas responsabilidades podem estar previstas em lei ou regulamentos. Em outras, pode haver pouca ou nenhuma definição legal ou regulatória dessas responsabilidades. O trabalho de asseguração para emitir relatório sobre se as informações financeiras pro forma foram compiladas, em todos os aspectos relevantes, com base nos critérios aplicáveis, é baseado na premissa de que:\n(a) o papel do auditor independente não envolve assumir responsabilidade pela compilação dessas informações; e\n(b) o auditor independente tem expectativa razoável de obter as informações necessárias para o trabalho.\nConsequentemente, essa premissa é fundamental para conduzir o trabalho. Para evitar mal-entendidos, obtém-se a concordância da parte responsável de que ela reconhece e entende que essas responsabilidades fazem parte do contrato com o registro dos termos do trabalho conforme exigido pela NBC TO 3000, item 27. (Alterado pela NBC TO 3420 (R1))"
+  },
+  {
+   "numero": "A12",
+   "secao": "Responsabilidades da parte responsável (ver item 13(g))",
+   "texto": "Se lei ou regulamento prevê com detalhes suficientes os termos do trabalho, o auditor independente precisa apenas registrar o fato de que essa lei ou regulamento é aplicável e que a parte responsável reconhece e entende suas responsabilidades conforme especificadas no item 13(g)."
+  },
+  {
+   "numero": "A13",
+   "secao": "Ajustes diretamente atribuíveis (ver itens 14(b)(i) e 22(a))",
+   "texto": "É necessário que os ajustes pro forma sejam diretamente atribuíveis ao evento ou à transação para evitar que as informações financeiras pro forma reflitam assuntos que não surgem apenas como resultado do evento ou que não é parte integrante da transação. Ajustes diretamente atribuíveis não incluem os ajustes relacionados a eventos futuros ou que dependam de medidas a serem tomadas quando a transação tiver sido concluída, mesmo que essas medidas sejam essenciais para que a entidade realize a transação (por exemplo, fechamento de locais de produção redundantes após a aquisição)."
+  },
+  {
+   "numero": "A14",
+   "secao": "Ajustes baseados em ou suportados por fatos (ver itens 14(b)(ii) e 22(b))",
+   "texto": "É necessário ainda que os ajustes pro forma sejam baseados em ou suportados por fatos para fornecer base confiável para as informações financeiras pro forma. Ajustes suportados por fatos são capazes de uma determinação objetiva. Fontes de fatos de suporte para os ajustes pro forma incluem, por exemplo:\n• contratos de compra e venda;\n• documentos de financiamento para o evento ou a transação, como contratos de dívida;\n• relatórios de avaliação independente;\n• outros documentos relacionados com o evento ou a transação;\n• demonstrações contábeis publicadas;\n• outras informações financeiras divulgadas no prospecto;\n• medidas legais ou regulatórias relevantes, como na área de tributação;\n• contratos de trabalho;\n• ações dos responsáveis pela governança.\nAjustes consistentes com a estrutura de relatório financeiro aplicável à entidade e suas políticas contábeis segundo a referida estrutura (ver itens 11(b)(ii), 14(b)(iii) e 22(c))"
+  },
+  {
+   "numero": "A15",
+   "secao": "Ajustes baseados em ou suportados por fatos (ver itens 14(b)(ii) e 22(b))",
+   "texto": "Para que as informações financeiras pro forma tenham significado e importância, é necessário que os ajustes pro forma sejam consistentes com a estrutura de relatório financeiro aplicável à entidade e suas políticas contábeis segundo essa estrutura. No contexto de combinação de negócios, por exemplo, a compilação de informações financeiras pro forma com base nos critérios aplicáveis envolve a consideração de assuntos como:\n• se existem diferenças entre as políticas contábeis da adquirida e as da entidade; e\n• se as políticas contábeis aplicadas pela adquirida para transações por ela conduzidas seriam também aplicadas pela entidade em transações similares que ela ainda não tenha celebrado, considerando a sua estrutura de relatório financeiro aplicável e as circunstâncias específicas da entidade."
+  },
+  {
+   "numero": "A16",
+   "secao": "Ajustes baseados em ou suportados por fatos (ver itens 14(b)(ii) e 22(b))",
+   "texto": "A consideração da adequação das políticas contábeis da entidade pode também ser necessária em algumas circunstâncias. Por exemplo, como parte do evento ou da transação, a entidade pode propor a emissão de instrumentos financeiros complexos pela primeira vez. Se for o caso, pode ser necessário considerar:\n• se a parte responsável selecionou políticas contábeis apropriadas para contabilização desses instrumentos financeiros de acordo com a sua estrutura de relatório financeiro aplicável; e\n• se a entidade aplicou adequadamente tais políticas na compilação das informações financeiras pro forma."
+  },
+  {
+   "numero": "A17",
+   "secao": "Materialidade (ver item 16)",
+   "texto": "A materialidade em relação a se as informações financeiras pro forma foram compiladas, em todos os aspectos relevantes, com base nos critérios aplicáveis, não depende de uma única medida quantitativa. Pelo contrário, ela depende da extensão e da natureza da omissão ou aplicação inadequada de elemento da compilação, conforme descrito no item A18, seja ou não intencional. O julgamento com relação a esses aspectos de extensão e natureza depende, por sua vez, de assuntos como:\n• contexto do evento ou da transação;\n• finalidade para a qual as informações financeiras pro forma estão sendo compiladas; e\n• respectivas circunstâncias do trabalho.\nO fator determinante pode ser a extensão ou a natureza do assunto ou a combinação de ambos."
+  },
+  {
+   "numero": "A18",
+   "secao": "Materialidade (ver item 16)",
+   "texto": "O risco das informações financeiras pro forma não serem consideradas compiladas, em todos os aspectos relevantes, de acordo com os critérios aplicáveis pode surgir quando, por exemplo, houver evidência de:\n uso de fonte não apropriada da qual se extraíram as informações financeiras históricas;\n extração incorreta das informações financeiras históricas de fonte apropriada;\n em relação aos ajustes, a aplicação incorreta de políticas contábeis ou a inconsistência dos ajustes com as políticas contábeis da entidade;\n a não realização de ajuste exigido pelos critérios aplicáveis;\n a realização de ajuste que não esteja de acordo com os critérios aplicáveis;\n erro matemático ou de outra natureza nos cálculos contidos nas informações financeiras pro forma;\n divulgações inadequadas, incorretas ou omitidas.\nObtenção do entendimento sobre como a parte responsável compilou as informações financeiras pro forma e outras circunstâncias do trabalho (ver item 17)"
+  },
+  {
+   "numero": "A19",
+   "secao": "Materialidade (ver item 16)",
+   "texto": "O auditor independente pode obter esse entendimento por meio da combinação dos seguintes procedimentos:\n questionar a parte responsável e outros empregados da entidade envolvidos na compilação das informações financeiras pro forma;\n questionar outras partes apropriadas, como, por exemplo, aquelas que são responsáveis pela governança e os consultores da entidade;\n ler documentos de apoio relevantes, tais como contratos ou acordos;\n ler atas de reuniões das pessoas responsáveis pela governança."
+  },
+  {
+   "numero": "A20",
+   "secao": "Como a parte responsável compilou as informações financeiras pro forma (ver item 17(b))",
+   "texto": "O auditor independente pode obter entendimento de como a parte responsável compilou as informações financeiras pro forma levando em consideração, por exemplo:\n a fonte da qual as informações financeiras históricas foram extraídas;\n os passos dados pela parte responsável para:\n• extrair as informações financeiras históricas da fonte;\n• identificar os ajustes pro forma adequados; por exemplo, como a parte responsável obteve informações financeiras da adquirida ao compilar as informações financeiras pro forma;\n a competência da parte responsável em compilar informações financeiras pro forma;\n a natureza e a extensão da supervisão, pela parte responsável, de outros empregados da entidade envolvidos na compilação das informações financeiras pro forma;\n a abordagem da parte responsável para identificar divulgações adequadas que sirvam de apoio às informações financeiras pro forma."
+  },
+  {
+   "numero": "A21",
+   "secao": "Como a parte responsável compilou as informações financeiras pro forma (ver item 17(b))",
+   "texto": "Na combinação de negócios ou na alienação de investimento, as áreas que podem gerar complexidade na compilação das informações financeiras pro forma incluem alocações dos resultados, dos gastos gerais e dos ativos e passivos entre os respectivos negócios. Sendo assim, é importante que o auditor independente entenda a abordagem e os critérios da parte responsável para essas alocações e que as notas explicativas que acompanham as informações financeiras pro forma divulguem esses critérios."
+  },
+  {
+   "numero": "A22",
+   "secao": "Natureza da entidade e de qualquer entidade adquirida ou alienada (ver item 17(c))",
+   "texto": "A adquirida pode ser uma entidade com personalidade jurídica ou um segmento de operação separadamente identificável sem personalidade jurídica dentro de outra entidade, como divisão, filial ou linha de negócios. A alienada pode ser uma entidade com personalidade jurídica, como subsidiária ou joint venture, ou uma operação separadamente identificável, sem personalidade jurídica dentro da entidade, como divisão, filial ou linha de negócios."
+  },
+  {
+   "numero": "A23",
+   "secao": "Natureza da entidade e de qualquer entidade adquirida ou alienada (ver item 17(c))",
+   "texto": "O auditor independente pode ter a totalidade ou parte do entendimento necessário da entidade e de qualquer entidade adquirida ou alienada, e de seus respectivos ambientes, caso ele tenha auditado ou revisado suas informações financeiras.\nFatores relevantes do setor, aspectos legais e regulatórios e outros fatores externos (ver item 17(d))"
+  },
+  {
+   "numero": "A24",
+   "secao": "Natureza da entidade e de qualquer entidade adquirida ou alienada (ver item 17(c))",
+   "texto": "Fatores relevantes do setor incluem condições do setor, como ambiente concorrencial, relações com fornecedores e clientes e desenvolvimentos tecnológicos. Exemplos de assuntos que o auditor independente pode considerar incluem:\n o mercado e a concorrência, incluindo demanda, capacidade e concorrência de preços;\n práticas de negócios comuns no setor;\n atividade cíclica ou sazonal;\n tecnologia de produto relativa aos produtos da entidade."
+  },
+  {
+   "numero": "A25",
+   "secao": "Natureza da entidade e de qualquer entidade adquirida ou alienada (ver item 17(c))",
+   "texto": "Fatores relevantes legais e regulatórios incluem o ambiente legal e regulatório. Eles incluem, entre outros assuntos, a estrutura de relatório financeiro aplicável de acordo com o qual a entidade ou, se aplicável, a adquirida elabora suas informações financeiras periódicas, e o ambiente legal e político. Exemplos de assuntos que o auditor independente pode considerar incluem:\n práticas contábeis específicas do setor;\n estrutura legal e regulatória para um setor regulamentado;\n legislação e regulamento que afetam significativamente as operações da entidade ou, se aplicável, da entidade adquirida ou da entidade alienada, incluindo atividades de supervisão direta;\n tributação;\n políticas governamentais que afetam atualmente a condução dos negócios da entidade ou, se aplicável, da adquirida ou da alienada, tais como políticas monetárias (incluindo controles de câmbio), políticas fiscais, incentivos financeiros (por exemplo, programas de ajuda governamental) e políticas tarifárias ou de restrição ao comércio;\n exigências ambientais que afetem o setor e os negócios da entidade ou da adquirida ou alienada."
+  },
+  {
+   "numero": "A26",
+   "secao": "Natureza da entidade e de qualquer entidade adquirida ou alienada (ver item 17(c))",
+   "texto": "Exemplos de outros fatores externos, que afetam a entidade e, se aplicável, a adquirida ou a alienada e que podem ser considerados pelo auditor independente, incluem as condições econômicas gerais, taxas de juros, disponibilidade de crédito, inflação ou variação cambial.\nObtenção de evidência sobre a adequação da fonte da qual as informações financeiras históricas foram extraídas"
+  },
+  {
+   "numero": "A27",
+   "secao": "Fatores relevantes a considerar (ver itens 14(a) e 18)",
+   "texto": "Fatores que afetam a adequação da fonte da qual as informações financeiras históricas foram extraídas incluem a existência de relatório de auditoria ou de revisão sobre a fonte e se a fonte:\n é permitida ou especificamente prevista pelas leis ou normas aplicáveis ou é permitida pelo órgão regulador do mercado de capitais junto ao qual o prospecto será arquivado, ou é utilizado como tal nos termos das práticas e dos costumes normais de mercado;\n é claramente identificável;\n representa um ponto de partida razoável para a compilação das informações financeiras pro forma no contexto do evento ou da transação, incluindo se está de acordo com as práticas contábeis da entidade e se está em data apropriada ou cobre período apropriado."
+  },
+  {
+   "numero": "A28",
+   "secao": "Fatores relevantes a considerar (ver itens 14(a) e 18)",
+   "texto": "O relatório de auditoria ou de revisão sobre a fonte da qual as informações financeiras históricas foram extraídas pode ter sido emitido por outro auditor independente. Mesmo nesse caso, permanece a necessidade, por parte do auditor independente que foi contratado para executar o trabalho de acordo com esta Norma, de obter entendimento da entidade e de suas práticas de emissão de relatórios contábeis e financeiros nos termos dos itens 17(c) e (e), para se satisfazer de que a fonte da qual as informações financeiras históricas foram extraídas é apropriada.\nInexistência de relatório de auditoria ou de revisão sobre a fonte da qual as informações financeiras históricas foram extraídas (ver item 19)"
+  },
+  {
+   "numero": "A29",
+   "secao": "Fatores relevantes a considerar (ver itens 14(a) e 18)",
+   "texto": "Quando não houver relatório de auditoria ou revisão sobre a fonte da qual as informações financeiras históricas foram extraídas, é necessário que o auditor independente execute procedimentos com relação à adequação dessa fonte. Fatores que podem afetar a natureza e a extensão desses procedimentos incluem, por exemplo:\n se o auditor independente auditou ou revisou anteriormente as informações financeiras históricas da entidade e o conhecimento sobre a entidade adquirido por ele a partir desse trabalho;\n se as informações financeiras históricas da entidade foram auditadas ou revisadas recentemente;\n se as informações financeiras da entidade estão sujeitas a revisão periódica pelo auditor independente, por exemplo, para fins de satisfação das exigências regulatórias de arquivamento."
+  },
+  {
+   "numero": "A30",
+   "secao": "Fatores relevantes a considerar (ver itens 14(a) e 18)",
+   "texto": "As demonstrações contábeis da entidade para o período imediatamente anterior àquele da fonte da qual as informações financeiras históricas foram extraídas provavelmente foram auditadas ou revisadas, ainda que a própria fonte da qual as informações financeiras históricas foram extraídas não o tenha sido. Por exemplo, a fonte da qual as informações financeiras históricas foram extraídas pode consistir em informações financeiras intermediárias que não foram auditadas ou revisadas, enquanto que as demonstrações contábeis da entidade para o exercício imediatamente anterior podem ter sido auditadas. Nesse caso, os procedimentos que o auditor independente pode executar, levando em consideração os fatores contidos no item A29, em relação à adequação da fonte da qual as informações financeiras históricas foram extraídas incluem:\n questionar a parte responsável sobre:\n• o processo pelo qual a fonte foi elaborada e a confiabilidade dos registros contábeis subjacentes em que se baseia a fonte ou com os quais foi conciliada;\n• se todas as transações foram registradas;\n• se a fonte foi elaborada de acordo com as políticas contábeis da entidade;\n• se houve quaisquer mudanças nas políticas contábeis em relação ao período auditado ou revisado mais recente e, em caso afirmativo, como se lidou com essas mudanças;\n• sua avaliação sobre o risco de que a fonte possa estar materialmente distorcida como resultado de fraude;\n• o efeito de mudanças nas operações e atividades de negócios da entidade;\n se o auditor independente auditou ou revisou as informações financeiras anuais ou intermediárias imediatamente anteriores, levando em consideração os resultados dessa auditoria ou revisão, e se esses resultados podem indicar quaisquer problemas com relação à elaboração da fonte da qual as informações financeiras históricas foram extraídas;\n corroborar as informações fornecidas pela parte responsável em resposta aos questionamentos do auditor independente quando as respostas parecem inconsistentes com o entendimento do auditor da entidade ou das circunstâncias do trabalho;\n comparar a fonte com as respectivas informações financeiras do período anterior e, conforme apropriado, com as informações financeiras anuais ou intermediárias imediatamente anteriores, e discutir mudanças significativas com a parte responsável.\nInformações financeiras históricas da entidade nunca auditadas ou revisadas (ver item 13(e))"
+  },
+  {
+   "numero": "A31",
+   "secao": "Fatores relevantes a considerar (ver itens 14(a) e 18)",
+   "texto": "Exceto no caso em que a entidade foi constituída para os fins da transação e que nunca conduziu qualquer atividade comercial, é improvável que lei ou regulamento aplicável permita que a entidade emita prospecto se as suas informações financeiras históricas nunca foram auditadas ou revisadas."
+  },
+  {
+   "numero": "A32",
+   "secao": "Identificação dos ajustes pro forma apropriados (ver item 21)",
+   "texto": "Uma vez que o auditor independente obteve o entendimento de como a parte responsável compilou as informações financeiras pro forma e de outras circunstâncias do trabalho, ele pode obter evidência sobre se a parte responsável identificou adequadamente os ajustes pro forma necessários por meio da combinação dos seguintes procedimentos:\n avaliar a razoabilidade da abordagem da parte responsável para identificar os ajustes pro forma adequados, por exemplo, o método usado para identificar alocações adequadas de resultados, dos gastos gerais e dos ativos e passivos entre os respectivos negócios;\n indagar às partes relevantes da adquirida sobre a sua abordagem para extrair as informações financeiras da adquirida;\n avaliar aspectos específicos dos contratos, acordos ou outros documentos relevantes;\n indagar aos consultores da entidade sobre aspectos específicos do evento ou da transação e dos respectivos contratos e acordos que sejam relevantes para a identificação dos ajustes adequados;\n avaliar as análises e planilhas relevantes elaboradas pela parte responsável e por outros empregados da entidade envolvidos na compilação das informações financeiras pro forma;\n obter evidência de supervisão, pela parte responsável, de outros empregados da entidade envolvidos na compilação das informações financeiras pro forma;\n executar procedimentos analíticos.\nSuporte por meio de fatos para as informações financeiras de qualquer entidade adquirida ou alienada incluídas nos ajustes pro forma (ver item 22(b))"
+  },
+  {
+   "numero": "A33",
+   "secao": "Informações financeiras da alienada",
+   "texto": "No caso de alienação, as informações financeiras da alienada são extraídas da fonte da qual as informações financeiras históricas foram extraídas, que são usualmente auditadas ou revisadas. A fonte da qual as informações financeiras históricas foram extraídas irão, portanto, fornecer a base para que o auditor independente determine se há suporte por meio de fatos para as informações financeiras da alienada. Nesse caso, as questões a considerar incluem, por exemplo, se as receitas e as despesas atribuíveis à alienada que estão contabilizadas no nível consolidado foram adequadamente refletidas nos ajustes pro forma."
+  },
+  {
+   "numero": "A34",
+   "secao": "Informações financeiras da alienada",
+   "texto": "Na medida em que a fonte, da qual as informações financeiras históricas foram extraídas, não foi auditada ou revisada, o auditor independente pode consultar a orientação contida nos itens A29 e A30 ao determinar se as informações financeiras da alienada tomam por base ou estão suportadas por fatos."
+  },
+  {
+   "numero": "A35",
+   "secao": "Informações financeiras da adquirida",
+   "texto": "A fonte da qual as informações financeiras da adquirida foram extraídas pode ter sido auditada ou revisada. Na medida em que a fonte, da qual as informações financeiras da adquirida foram extraídas, foi auditada ou revisada pelo auditor independente, as informações financeiras da adquirida devem estar, sujeitas a quaisquer implicações resultantes das circunstâncias abordadas no item 23, baseadas em ou suportadas por fatos."
+  },
+  {
+   "numero": "A36",
+   "secao": "Informações financeiras da adquirida",
+   "texto": "A fonte da qual as informações financeiras da adquirida foram extraídas pode ter sido auditada ou revisada por outro auditor independente. Nesse caso, a necessidade por parte do auditor independente, envolvido na emissão de relatórios de acordo com esta Norma, de obter entendimento da adquirida e de suas práticas de emissão de relatórios contábeis e financeiros nos termos dos itens 17(c) e (e), e para se satisfazer de que as informações financeiras da adquirida tomam por base ou estão suportadas por fatos, não é reduzida."
+  },
+  {
+   "numero": "A37",
+   "secao": "Informações financeiras da adquirida",
+   "texto": "Quando a fonte da qual as informações financeiras da adquirida foram extraídas não foi auditada ou revisada, é necessário que o auditor independente execute procedimentos com relação à adequação dessa fonte. Fatores que podem afetar a natureza e a extensão desses procedimentos incluem, por exemplo:\n se o auditor independente auditou ou revisou anteriormente as informações financeiras históricas da adquirida e o conhecimento dele sobre a adquirida obtido em decorrência desse trabalho anterior;\n há quanto tempo as informações financeiras históricas da adquirida foram auditadas ou revisadas;\n se as informações financeiras da adquirida estão sujeitas a revisão periódica pelo auditor independente, por exemplo, para fins de atendimento das exigências regulatórias de arquivamento."
+  },
+  {
+   "numero": "A38",
+   "secao": "Informações financeiras da adquirida",
+   "texto": "As demonstrações contábeis da adquirida para o período imediatamente anterior àquele da fonte da qual as informações financeiras da adquirida foram extraídas frequentemente terão sido auditadas ou revisadas, ainda que a própria fonte da qual as informações financeiras da adquirida foram extraídas não o tenha sido. Nesse caso, os procedimentos que o auditor independente pode realizar, levando em consideração os fatores contidos no item A37, em relação a se as informações financeiras da adquirida estão baseadas ou suportadas em fatos incluem:\n indagar à administração da adquirida sobre:\n• o processo de elaboração pelo qual a fonte da qual as informações financeiras da adquirida foram extraídas e a confiabilidade dos registros contábeis subjacentes em que se baseia a fonte ou com os quais foi conciliada;\n• se todas as transações foram registradas;\n• se a fonte da qual as informações financeiras da adquirida foram extraídas foi elaborada de acordo com as políticas contábeis da adquirida;\n• se houve quaisquer mudanças nas políticas contábeis em relação ao período auditado ou revisado mais recente e, em caso afirmativo, como se lidou com essas mudanças;\n• sua avaliação sobre o risco de que a fonte da qual as informações financeiras da adquirida foram extraídas possa estar materialmente distorcida como resultado de fraude;\n• o efeito de mudanças nas operações e atividades de negócios da adquirida;\n se o auditor independente auditou ou revisou as demonstrações contábeis anuais ou informações intermediárias imediatamente anteriores, levando em consideração os resultados dessa auditoria ou revisão, e se esses resultados podem indicar quaisquer problemas com relação à elaboração da fonte da qual as informações financeiras da adquirida foram extraídas;\n corroborar as informações fornecidas pela administração da adquirida em resposta aos questionamentos do auditor independente quando as respostas parecem inconsistentes com o entendimento do auditor independente da adquirida ou das circunstâncias do trabalho;\n comparar a fonte da qual as informações financeiras da adquirida foram extraídas com as respectivas informações financeiras do período anterior e, conforme apropriado, com as demonstrações contábeis anuais ou informações intermediárias imediatamente anteriores, e discutir mudanças significativas com a administração da adquirida.\nOpinião de auditoria modificada, conclusão de revisão ou parágrafo de ênfase em relação à fonte da qual as informações financeiras históricas foram extraídas ou à fonte da qual as informações financeiras da adquirida ou da alienada foram extraídas."
+  },
+  {
+   "numero": "A39",
+   "secao": "Potencial consequência (ver item 23(a))",
+   "texto": "Nem todas as opiniões de auditoria modificadas, conclusões de revisão contendo modificação ou parágrafos de ênfase em relação à fonte da qual as informações financeiras históricas foram extraídas ou à fonte da qual as informações financeiras da adquirida ou da alienada foram extraídas podem necessariamente afetar a compilação das informações financeiras pro forma, em todos os aspectos relevantes, com base nos critérios aplicáveis. Por exemplo, uma opinião de auditoria com ressalva pode ter sido expressa sobre as demonstrações contábeis da entidade em virtude da não divulgação da remuneração das pessoas responsáveis pela governança, conforme previsto na estrutura de relatório financeiro aplicável. Se esse for o caso, e essas demonstrações contábeis forem utilizadas como a fonte da qual as informações financeiras históricas foram extraídas, essa ressalva pode não ter qualquer consequência sobre se as demonstrações pro forma do balanço e do resultado foram compiladas, em todos os aspectos relevantes, com base nos critérios aplicáveis."
+  },
+  {
+   "numero": "A40",
+   "secao": "Medidas adicionais apropriadas (ver itens 23(b) e 24)",
+   "texto": "As medidas adicionais apropriadas que o auditor independente pode adotar incluem, por exemplo:\n com relação à exigência no item 23(b):\n• discutir a questão com a parte responsável;\n• quando possível nos termos da lei ou regulamento aplicável, fazer referência no relatório do auditor independente à opinião de auditoria modificada, à conclusão de revisão ou ao parágrafo de ênfase se, no julgamento profissional do auditor independente, a questão tiver relevância e importância suficientes para o entendimento das informações financeiras pro forma pelos usuários;\n em relação aos requerimentos do item 24 nos termos da lei ou regulamento, a modificação da opinião do auditor independente;\n quando possível nos termos da lei ou regulamento aplicável, o auditor não deve emitir seu relatório ou retirar-se do trabalho;\n buscar assessoria jurídica."
+  },
+  {
+   "numero": "A41",
+   "secao": "Evitar a associação com informações financeiras enganosas (ver item 26(b))",
+   "texto": "O Código de Ética Profissional do Contador prevê que o auditor independente não esteja intencionalmente associado a relatórios, declarações, comunicações ou outras informações que o auditor independente acredite:\n(a) conter declaração materialmente falsa ou enganosa;\n(b) conter declarações ou informações fornecidas de forma imprudente; ou\n(c) omitir ou obscurecer informações que devam ser incluídas, quando essa omissão ou obscuridade for enganosa."
+  },
+  {
+   "numero": "A42",
+   "secao": "Divulgações às informações financeiras pro forma (ver itens 14(c) e 26(c))",
+   "texto": "Divulgações apropriadas podem incluir assuntos como:\n a natureza e a finalidade das informações financeiras pro forma, incluindo a natureza do evento ou da transação, e a data na qual esse evento ou essa transação teria ocorrido;\n a fonte da qual as informações financeiras históricas foram extraídas, e se o relatório de auditoria ou de revisão sobre essa fonte foi ou não publicado;\n os ajustes pro forma, incluindo descrição e explicação de cada ajuste. Isto inclui, no caso de informações financeiras da adquirida ou alienada, a fonte da qual essas informações foram extraídas e se o relatório de auditoria ou de revisão sobre essa fonte foi ou não publicado;\n caso não esteja publicamente disponível, descrição dos critérios aplicáveis com base nos quais as informações financeiras pro forma foram compiladas; e\n declaração no sentido de que as informações financeiras pro forma foram compiladas somente para fins ilustrativos e de que, devido à sua natureza, elas não representam a posição patrimonial e financeira, o desempenho das operações ou o fluxo de caixa real da entidade.\nLei ou regulamento aplicável pode exigir essas ou outras divulgações específicas."
+  },
+  {
+   "numero": "A43",
+   "secao": "Consideração de eventos subsequentes relevantes (ver item 26(d))",
+   "texto": "Como o auditor independente não está emitindo relatório sobre a fonte da qual as informações financeiras históricas foram extraídas, não há nenhuma exigência para que ele execute procedimentos para identificar eventos após a data da fonte que exijam ajuste da fonte ou divulgação na fonte. No entanto, é necessário que o auditor independente determine se quaisquer eventos relevantes subsequentes à data da fonte da qual as informações financeiras históricas foram extraídas chegaram ao seu conhecimento e que possam requerer referência às, ou divulgação nas, notas explicativas às informações financeiras pro forma para evitar que essas informações financeiras pro forma sejam enganosas. Tal consideração se baseia na execução de procedimentos de acordo com esta Norma ou no conhecimento do auditor independente da entidade e das circunstâncias do trabalho. Por exemplo, após a data da fonte da qual as informações financeiras históricas foram extraídas, a entidade pode ter realizado operação de capital envolvendo a conversão de sua dívida conversível em ações, cuja não divulgação poderia tornar enganosas as informações financeiras pro forma."
+  },
+  {
+   "numero": "A44",
+   "secao": "Inconsistência relevante com outras informações (ver item 27)",
+   "texto": "Medidas adicionais apropriadas que o auditor independente pode tomar caso a parte responsável se recuse a alterar as informações financeiras pro forma ou as outras informações, conforme apropriado, incluem, por exemplo:\n quando possível nos termos da lei ou regulamento aplicável:\n• descrever, em seu relatório, a inconsistência relevante;\n• modificar a opinião do auditor independente;\n• reter o relatório ou retirar-se do trabalho;\n buscar assessoria jurídica."
+  },
+  {
+   "numero": "A45",
+   "secao": "Representações formais (ver item 28(a))",
+   "texto": "Em algumas circunstâncias, os tipos de transações envolvidas podem exigir que a parte responsável selecione políticas contábeis para os ajustes pro forma que a entidade não tenha tido que utilizar anteriormente porque não possuía transações em que tais políticas eram aplicáveis. Nesse caso, o auditor independente pode requerer que a parte responsável expanda as representações formais de modo a incluir a confirmação de que as políticas contábeis selecionadas correspondem às políticas adotadas da entidade para esses tipos de transações.\nFormação da opinião\nAsseguração sobre assuntos adicionais exigidos pelas leis ou normas aplicáveis (ver item 29)"
+  },
+  {
+   "numero": "A46",
+   "secao": "Representações formais (ver item 28(a))",
+   "texto": "Leis ou normas aplicáveis podem exigir que o auditor independente expresse uma opinião sobre questões que vão além de se as informações financeiras pro forma foram compiladas, em todos os aspectos relevantes, com base nos critérios aplicáveis. Em determinadas circunstâncias, pode não ser necessário que o auditor independente execute procedimentos adicionais. Leis ou normas aplicáveis podem, por exemplo, exigir que o auditor independente expresse uma opinião sobre se a base utilizada pela parte responsável para a compilação das informações financeiras pro forma é consistente com as políticas contábeis da entidade. O cumprimento dos requisitos previstos nos itens 18 e 22(c) desta Norma oferece base para a expressão dessa opinião."
+  },
+  {
+   "numero": "A47",
+   "secao": "Representações formais (ver item 28(a))",
+   "texto": "Em outras circunstâncias, o auditor independente pode ter que executar procedimentos adicionais. A natureza e a extensão desses procedimentos adicionais irão variar conforme a natureza dos outros assuntos sobre os quais lei ou norma aplicável exige que o auditor independente expresse uma opinião."
+  },
+  {
+   "numero": "A48",
+   "secao": "Declaração da responsabilidade do auditor independente pelo relatório",
+   "texto": "Lei ou norma aplicável pode exigir que o auditor independente inclua em seu relatório declaração expressa afirmando ou confirmando a sua responsabilidade pelo relatório. A inclusão dessa declaração legal ou normativa adicional no relatório do auditor independente não é incompatível com as exigências desta Norma."
+  },
+  {
+   "numero": "A49",
+   "secao": "Divulgação dos critérios aplicáveis (ver item 30)",
+   "texto": "A parte responsável não precisa repetir nas notas explicativas às informações financeiras pro forma quaisquer critérios que sejam previstos nas leis ou normas aplicáveis, ou promulgados por organização normatizadora autorizada ou reconhecida. Esses critérios estão disponíveis publicamente como parte do regime de divulgação de informações e estão, portanto, implícitas na compilação, pela parte responsável, das informações financeiras pro forma."
+  },
+  {
+   "numero": "A50",
+   "secao": "Divulgação dos critérios aplicáveis (ver item 30)",
+   "texto": "Quando a parte responsável tiver desenvolvido quaisquer critérios específicos, é necessário que esses critérios sejam divulgados, de modo que os usuários possam obter entendimento adequado de como as informações financeiras pro forma foram compiladas pela parte responsável."
+  },
+  {
+   "numero": "A51",
+   "secao": "Título (ver item 35(a))",
+   "texto": "Título indicando que o relatório é o relatório do auditor independente, como, por exemplo, Relatório de asseguração do auditor independente sobre a compilação de informações financeiras pro forma, atesta que o auditor independente atendeu todas as exigências éticas relevantes relacionadas à independência, conforme previstas na NBC TO 3000, item 20. Isso distingue o relatório do auditor independente de relatórios emitidos por outros profissionais. (Alterado pela NBC TO 3420 (R1))"
+  },
+  {
+   "numero": "A52",
+   "secao": "Destinatário (ver item 35(b))",
+   "texto": "Leis ou normas aplicáveis podem especificar o destinatário do relatório. Alternativamente, como parte do trabalho, o auditor independente pode estabelecer em conjunto com a entidade quem será o destinatário."
+  },
+  {
+   "numero": "A53",
+   "secao": "Parágrafos introdutórios (ver item 35(c))",
+   "texto": "Como as informações financeiras pro forma serão incluídas no prospecto que contém outras informações, o auditor independente pode considerar, se a forma de apresentação permitir, incluir referência que identifique a seção em que as informações financeiras pro forma são apresentadas. Isto ajuda os leitores a identificar as informações financeiras pro forma às quais se refere o relatório do auditor independente."
+  },
+  {
+   "numero": "A54",
+   "secao": "Opinião (ver itens 13(c) e 35(h))",
+   "texto": "A utilização da frase “as informações financeiras pro forma foram compiladas, em todos os aspectos relevantes, com base nos [critérios aplicáveis],” ou da frase “as informações financeiras pro forma foram adequadamente compiladas de acordo com a base informada” para expressar a opinião em qualquer jurisdição específica é determinada por lei ou norma que regula a divulgação de informações financeiras pro forma naquela jurisdição ou pela prática geralmente aceita naquela jurisdição."
+  },
+  {
+   "numero": "A55",
+   "secao": "Opinião (ver itens 13(c) e 35(h))",
+   "texto": "Leis ou normas aplicáveis em algumas jurisdições podem estabelecer o texto da opinião do auditor independente em termos diferentes daqueles especificados acima. Quando este for o caso, pode ser necessário que o auditor independente exerça julgamento para determinar se a execução dos procedimentos previstos nesta Norma lhe permitiria expressar a opinião no texto previsto na lei ou norma, ou se procedimentos adicionais seriam necessários."
+  },
+  {
+   "numero": "A56",
+   "secao": "Opinião (ver itens 13(c) e 35(h))",
+   "texto": "Quando o auditor independente concluir que a execução dos procedimentos previstos nesta Norma seria suficiente para lhe permitir expressar a opinião no texto previsto na lei ou norma, pode ser adequado considerar esse texto como sendo equivalente aos dois textos alternativos da opinião especificados nesta Norma."
+  },
+  {
+   "numero": "A57",
+   "secao": "Exemplo ilustrativo de relatório (ver item 35)",
+   "texto": "O relatório do auditor independente com opinião sem modificações é apresentado no Apêndice. Além da assinatura do auditor, em certas jurisdições, como requerido no Brasil pelo Conselho Federal de Contabilidade (CFC), pode ser que o auditor deva incluir no relatório de auditoria independente a sua qualificação profissional na área contábil. No Brasil, é requerido pelo CFC a identificação do auditor, tanto da firma como do sócio ou responsável técnico, pelo número de registro no Conselho Regional de Contabilidade na categoria de Contador, conforme consta no exemplo de relatório incluso no Apêndice.\nApêndice (ver item A57)\nExemplo de relatório de auditor independente com opinião sem modificações\nRELATÓRIO DE ASSEGURAÇÃO EMITIDO POR AUDITOR INDEPENDENTE SOBRE A COMPILAÇÃO DE INFORMAÇÕES FINANCEIRAS PRO FORMA INCLUÍDAS EM PROSPECTO.\nDestinatário\nConcluímos nosso trabalho de asseguração para emissão de relatório sobre a compilação de informações financeiras pro forma da Companhia ABC, elaborada sob responsabilidade de sua administração. As informações financeiras pro forma compreendem o balanço patrimonial pro forma em [data], a demonstração do resultado pro forma para o período findo em [data] e as respectivas notas explicativas, apresentados nas páginas xx a xx do prospecto emitido pela Companhia ABC. Os critérios aplicáveis com base nos quais a administração da Companhia compilou as informações financeiras pro forma estão especificados no CTG 06 do Conselho Federal de Contabilidade e estão sumariados na nota explicativa Y.\nAs informações financeiras pro forma foram compiladas pela administração da Companhia para ilustrar o impacto do [evento ou transação] apresentado na nota explicativa X sobre o balanço patrimonial da Companhia em [especificar a data] e sua demonstração do resultado para o período findo naquela data, como se o [evento ou transação] tivesse ocorrido em [especificar data]. Como parte desse processo, informações sobre a posição patrimonial e financeira e do desempenho operacional da Companhia foram extraídas pela administração da Companhia das demonstrações contábeis da Companhia para o período findo em [data], sobre as quais [especificar se foi emitido algum relatório de auditoria ou de revisão pelo próprio auditor ou por outro auditor independente, assim como no caso em que não foi emitido nenhum relatório de auditoria ou revisão]. Explicar, também, se o relatório conteve alguma modificação e se em consequência dessa modificação houve alguma descrição do seu impacto no prospecto.\nResponsabilidade da administração da companhia pelas informações financeiras pro forma\nA administração da Companhia é responsável pela compilação das informações financeiras pro forma com base nos [critérios aplicáveis].\nNossa independência e controle de qualidade (Incluído pela NBC TO 3420 (R1))\nCumprimos com a independência e outros requerimentos de ética das NBCs PG 100 e 200 e NBC PA 291, que são fundamentados nos princípios de integridade, objetividade e competência profissional e que, também, consideram o sigilo e o comportamento dos profissionais. (Incluído pela NBC TO 3420 (R1))\nAplicamos os padrões internacionais de controle de qualidade estabelecidos na NBC PA 01 e, dessa forma, mantemos apropriado sistema de controle de qualidade que inclui políticas e procedimentos relacionados ao cumprimento dos requerimentos de ética, padrões profissionais, exigências legais e requerimentos regulatórios. (Incluído pela NBC TO 3420 (R1))\nResponsabilidades do auditor independente\nNossa responsabilidade é expressar uma opinião, conforme requerido pela Comissão de Valores Mobiliários sobre se as informações financeiras pro forma foram compiladas pela administração da Companhia, em todos os aspectos relevantes, com base nos [critérios aplicáveis].\nConduzimos nosso trabalho de acordo com a NBC TO 3420 – Trabalho de Asseguração sobre a Compilação de Informações Financeiras Pro Forma Incluídas em Prospecto, emitida pelo Conselho Federal de Contabilidade, equivalente à Norma Internacional emitida pela Federação Internacional de Contadores ISAE 3420. Essas normas requerem que os auditores planejem e executem procedimentos de auditoria com o objetivo de obter segurança razoável de que a administração da Companhia compilou, em todos os aspectos relevantes, as informações financeiras pro forma com base nos [critérios aplicáveis]. (Alterado pela NBC TO 3420 (R1))\nPara os fins deste trabalho, não somos responsáveis pela atualização ou reemissão de quaisquer relatórios ou opiniões sobre quaisquer informações financeiras históricas usadas na compilação das informações financeiras pro forma, tampouco executamos, no curso deste trabalho, auditoria ou revisão das demonstrações contábeis e demais informações financeiras históricas usadas na compilação das informações financeiras pro forma.\nA finalidade das informações financeiras pro forma incluídas no prospecto é a de exclusivamente ilustrar o impacto do evento ou da transação relevante sobre as informações financeiras históricas da entidade, como se o evento ou a transação tivesse ocorrido na data anterior selecionada para propósito ilustrativo. Dessa forma, nós não fornecemos qualquer asseguração de que o resultado real do evento ou da transação em [especificar data] teria sido conforme apresentado.\nUm trabalho de asseguração razoável sobre se as informações financeiras pro forma foram compiladas, em todos os aspectos relevantes, com base nos critérios aplicáveis, envolve a execução de procedimentos para avaliar se os critérios aplicáveis adotados pela administração da Companhia na compilação das informações financeiras pro forma oferecem base razoável para apresentação dos efeitos relevantes diretamente atribuíveis ao evento ou à transação, e para obter evidência suficiente apropriada sobre se:\n os correspondentes ajustes pro forma proporcionam efeito apropriado a esses critérios; e\n as informações financeiras pro forma refletem a aplicação adequada desses ajustes às informações financeiras históricas.\nOs procedimentos selecionados dependem do julgamento do auditor independente, levando em consideração seu entendimento sobre a Companhia, sobre a natureza do evento ou da transação com relação à qual as informações financeiras pro forma foram compiladas, bem como outras circunstâncias relevantes do trabalho. O trabalho envolve ainda a avaliação da apresentação geral das informações financeiras pro forma.\nAcreditamos que a evidência obtida é suficiente e apropriada para fundamentar nossa opinião sobre a compilação das informações financeiras pro forma.\nOpinião\nEm nossa opinião, as informações financeiras pro forma foram compiladas, em todos os aspectos relevantes, com base nos [critérios aplicáveis]/[ou as informações financeiras pro forma foram adequadamente compiladas de acordo com a base informada em xx].\n[Local (localidade do escritório de auditoria que emitiu o relatório)]\n[Data do relatório do auditor independente]\n[Nome do auditor independente (pessoa física ou jurídica)]\n[Nome do profissional (sócio ou responsável técnico, no caso de o auditor ser pessoa jurídica)]\n[Números de registro no CRC da firma de auditoria e do profissional que assina o relatório]\n[Assinatura do auditor independente]"
+  }
+ ]
+}

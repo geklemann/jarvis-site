@@ -1,0 +1,138 @@
+{
+ "codigo": "NBC PA 13",
+ "codigoNoTexto": null,
+ "titulo": "Exame de Qualificação Técnica para Auditor",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPA13(R4).docx",
+  "pagina": null,
+  "arquivo": "NBCPA13(R4).docx",
+  "sha256": "50a88beae2a2e2f08131c94e2b9dc1b853627d99c853bb98944fbdcf71031bd7"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [],
+ "versao": "e0375dd8e293",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "O Exame de Qualificação Técnica (EQT) para auditor tem por objetivo aferir o nível de conhecimento e a competência técnico-profissional necessários do contador na área de Auditoria Independente."
+  },
+  {
+   "numero": "2",
+   "secao": null,
+   "texto": "As provas previstas de serem realizadas para atuação do contador em Auditoria Independente são as seguintes:\n(a) prova de Qualificação Técnica Geral (QTG) para ingresso no Cadastro Nacional de Auditores Independentes (CNAI);\n(b) prova específica para atuação em instituições reguladas pela Comissão de Valores Mobiliários (CVM);\n(c) prova específica para atuação em instituições autorizadas a funcionar pelo Banco Central do Brasil (BCB);\n(d) prova específica para atuação em sociedades supervisionadas pela Superintendência de Seguros Privados (Susep); e\n(e) prova específica para atuação em entidades supervisionadas pela Superintendência Nacional de Previdência Complementar (Previc)."
+  },
+  {
+   "numero": "3",
+   "secao": null,
+   "texto": "A aprovação na prova de Qualificação Técnica Geral (QTG) assegura ao contador o registro no Cadastro Nacional de Auditores Independentes (CNAI) do Conselho Federal de Contabilidade (CFC) e é pré-requisito para a realização das demais provas previstas nas alíneas (b), (c), (d) e (e) do item 2."
+  },
+  {
+   "numero": "4",
+   "secao": null,
+   "texto": "O contador, com registro profissional ativo, pode realizar, simultaneamente, todas as provas previstas no item 2, entretanto, nessa situação, as provas de que tratam as alíneas (b), (c), (d) e (e) do item 2, somente, serão corrigidas se o candidato for aprovado na prova de Qualificação Técnica Geral (QTG)."
+  },
+  {
+   "numero": "5",
+   "secao": "Administração",
+   "texto": "O Exame de Qualificação Técnica para Auditor é regido pelo CFC, que institui a Comissão Técnica do Exame - Auditoria, formada por contadores inscritos no CNAI, com experiência em Auditoria Independente, indicados pelo CFC, pelo Instituto dos Auditores Independentes do Brasil (Ibracon) e pelos órgãos reguladores interessados, relativos as provas específicas."
+  },
+  {
+   "numero": "6",
+   "secao": "Administração",
+   "texto": "Os membros da Comissão Técnica do Exame - Auditoria que desejarem realizar prova específica para atuar em outra área que ainda não esteja habilitado devem solicitar afastamento da comissão, com pelo menos 90 (noventa) dias de antecedência da publicação do edital."
+  },
+  {
+   "numero": "7",
+   "secao": "Administração",
+   "texto": "A Comissão Técnica do Exame - Auditoria deve se reunir, em conjunto ou separadamente, sempre que convocada pelo presidente CFC."
+  },
+  {
+   "numero": "8",
+   "secao": "Administração",
+   "texto": "O descumprimento, pelos integrantes da Comissão, do requisito disposto no item 9 caracteriza infração de natureza ética, sujeitando-se o infrator às penalidades previstas no Código de Ética Profissional do Contador do Conselho Federal de Contabilidade (CFC)."
+  },
+  {
+   "numero": "9",
+   "secao": "Forma e conteúdo das provas",
+   "texto": "O Exame de Qualificação Técnica para Auditor será realizado por meio de aplicação de provas no formato presencial ou digital, contemplando questões para respostas objetivas e/ou questões para respostas dissertativas, conforme regras previstas em edital."
+  },
+  {
+   "numero": "10",
+   "secao": "Forma e conteúdo das provas",
+   "texto": "As provas são aplicadas em ambientes físicos ou virtuais, a serem divulgados, por meio de edital, pelo CFC e pela empresa contratada."
+  },
+  {
+   "numero": "11",
+   "secao": "Forma e conteúdo das provas",
+   "texto": "Os conteúdos cobrados nas provas QTG, CVM, BCB, Susep e Previc estarão dispostos no edital de cada edição."
+  },
+  {
+   "numero": "12",
+   "secao": "Forma e conteúdo das provas",
+   "texto": "O CFC deve providenciar a divulgação em seu portal, na internet, do edital, com a antecedência mínima 60 (trinta) dias em relação à data do início da aplicação das provas."
+  },
+  {
+   "numero": "13",
+   "secao": "Aprovação e periodicidade",
+   "texto": "O candidato será aprovado se obtiver, no mínimo, 60% (sessenta por cento) dos pontos das questões objetivas e 60% (sessenta por cento) dos pontos da soma das questões dissertativas previstos para cada prova, conforme regras previstas no edital."
+  },
+  {
+   "numero": "14",
+   "secao": "Aprovação e periodicidade",
+   "texto": "As provas devem ser aplicadas, pelo menos uma vez em cada ano, conforme estabelecido em edital."
+  },
+  {
+   "numero": "15",
+   "secao": "Certidão de aprovação",
+   "texto": "O CFC disponibilizará em seu portal a Certidão de Aprovação no Exame, a partir da data de publicação do resultado final no Diário Oficial da União (DOU)."
+  },
+  {
+   "numero": "16",
+   "secao": "Recursos",
+   "texto": "O candidato inscrito no exame pode interpor recurso sobre o teor das provas objetivas e/ou dissertativas, sem efeito suspensivo, dentro dos prazos e instâncias definidos no edital."
+  },
+  {
+   "numero": "17",
+   "secao": "Impedimentos: preparação de candidatos e participação",
+   "texto": "O CFC e os CRCs, seus conselheiros efetivos e suplentes, seus funcionários, seus delegados e os integrantes da CAE não podem oferecer ou apoiar, a qualquer título, cursos preparatórios para os candidatos ao Exame de Qualificação Técnica para Auditor ou deles participar, exceto como aluno."
+  },
+  {
+   "numero": "18",
+   "secao": "Divulgação",
+   "texto": "O CFC deve desenvolver campanha no sentido de esclarecer e divulgar o Exame de Qualificação Técnica para Auditor e compartilhar com os CRCs, visando a divulgação no âmbito de sua jurisdição."
+  },
+  {
+   "numero": "19",
+   "secao": "Disposições finais",
+   "texto": "O profissional da contabilidade, registrado no CNAI, deve manter os seus dados cadastrais atualizados no Conselho Regional de Contabilidade (CRC) de sua jurisdição."
+  },
+  {
+   "numero": "20",
+   "secao": "Disposições finais",
+   "texto": "A permanência do profissional no CNAI é condicionada ao cumprimento do Programa de Educação Profissional Continuada (PEPC)."
+  },
+  {
+   "numero": "21",
+   "secao": "Disposições finais",
+   "texto": "Será excluído, de ofício, do CNAI o profissional que:\n(a) não comprovar o cumprimento do PEPC, nos termos das resoluções do CFC, esgotados os prazos recursais previstos na Norma que disciplina o Programa;\n(b) tiver o registro profissional baixado, cancelado ou cassado;\n(c) solicitar a baixa do CNAI."
+  },
+  {
+   "numero": "22",
+   "secao": "Disposições finais",
+   "texto": "Na aplicação das alíneas (a) e (c) do item 31, e quando houver o restabelecimento do registro baixado, o CNAI será restabelecido após a aprovação do profissional em novo Exame de Qualificação Técnica."
+  },
+  {
+   "numero": "23",
+   "secao": "Disposições finais",
+   "texto": "Ao CFC cabe adotar as providências necessárias ao atendimento do disposto na presente Norma, competindo ao seu Plenário interpretá-la, quando se fizer necessário."
+  },
+  {
+   "numero": "24",
+   "secao": "Vigência",
+   "texto": "Esta Norma entra em vigor na data de sua publicação, quando será revogada a NBC PA 13 (R3), publicada no DOU, Seção 1, de 20/08/2020."
+  }
+ ]
+}

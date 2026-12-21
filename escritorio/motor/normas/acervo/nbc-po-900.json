@@ -1,0 +1,1007 @@
+{
+ "codigo": "NBC PO 900",
+ "codigoNoTexto": null,
+ "titulo": "Independência para Trabalho de Asseguração Diferente de Auditoria e Revisão",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPO900.doc",
+  "pagina": null,
+  "arquivo": "NBCPO900.doc",
+  "sha256": "5951231dc0a3eb723402a462bd9e6b897d84760872ccec75e841bdce9765c775",
+  "secoes": true
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [
+  "Avisos de origem: o documento consolidado do CFC traz o item 950.8A1 duas vezes (a primeira redação, logo antes da que vale, fica como anterior)."
+ ],
+ "versao": "7365a883cd5a",
+ "itens": [
+  {
+   "numero": "900.1",
+   "secao": null,
+   "texto": "Esta Norma se aplica a trabalhos de asseguração diferentes de trabalhos de auditoria e revisão. Exemplos desses trabalhos incluem:\n▪ Asseguração dos principais indicadores de desempenho de uma entidade.\n▪ Asseguração de cumprimento de lei ou regulamento por uma entidade.\n▪ Asseguração de critérios de desempenho, tais como a relação custo-benefício, alcançados por um órgão do setor público.\n▪ Asseguração da eficácia do sistema de controles internos de uma entidade.\n▪ Asseguração da declaração de gases de efeito estufa de uma entidade.\n▪ Uma auditoria de elementos, contas ou itens específicos de uma demonstração financeira. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.2",
+   "secao": null,
+   "texto": "Nesta Norma, o termo “profissional da contabilidade” refere-se a contadores que prestam serviços (contadores externos) e suas firmas."
+  },
+  {
+   "numero": "900.3",
+   "secao": null,
+   "texto": "A NBC PA 01 requer que a firma desenhe, implemente e opere um sistema de gestão de qualidade para trabalhos de asseguração realizados pela firma. Como parte desse sistema de gestão de qualidade, a NBC PA 01 exige que a firma estabeleça objetivos de qualidade que abordem tratem o cumprimento das responsabilidades de acordo com os requisitos éticos relevantes, inclusive aqueles relacionados à independência. De acordo com a NBC PA 01, requisitos éticos relevantes são aqueles relacionados à firma, a seu pessoal e, quando aplicável, a terceiros sujeitos aos requisitos de independência aos quais a firma e os trabalhos da firma estão sujeitos. As NBCs TO estabelecem responsabilidades para os sócios dos trabalhos e para as equipes dos trabalhos no nível do trabalho. A alocação de responsabilidades na firma depende do seu porte, da sua estrutura e da sua organização. Muitas das disposições desta Norma não preveem a responsabilidade específica das pessoas na firma por atos relacionados com a independência e, em vez disso, referem-se à “firma” para facilitar a referência. As firmas atribuem a responsabilidade operacional pelo cumprimento dos requisitos de independência a um profissional(ais), de acordo com a NBC PA 01. Além disso, o profissional da contabilidade pessoa física continua responsável pelo cumprimento de quaisquer disposições que se aplicam às suas atividades, interesses ou relacionamentos. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.4",
+   "secao": null,
+   "texto": "A independência está vinculada aos princípios de objetividade e integridade. Ela compreende:\n(a) independência de pensamento – postura que permite a apresentação de conclusão que não sofra efeitos de influências que comprometam o julgamento profissional, permitindo que a pessoa atue com integridade, objetividade e ceticismo profissional;\n(b) aparência de independência – evitar fatos e circunstâncias que sejam tão significativos a ponto de que um terceiro informado e prudente provavelmente concluiria, ponderando todos os fatos e circunstâncias específicas que a integridade, a objetividade ou o ceticismo profissional da firma, ou de membro da equipe de auditoria ficaram comprometidos.\nNesta Norma, as menções ao fato de pessoa ou firma ser “independente” significam que a pessoa ou a firma cumpriu com as disposições desta Norma."
+  },
+  {
+   "numero": "900.5",
+   "secao": null,
+   "texto": "Na realização de trabalhos de asseguração, é requerido que as firmas cumpram com os princípios fundamentais e sejam independentes. Esta Norma descreve os requisitos específicos e o material de aplicação sobre a forma de aplicar a estrutura conceitual para manter a independência na realização de trabalhos de asseguração diferentes de trabalhos de auditoria e revisão. A estrutura conceitual descrita na Seção 120 da NBC PG 100 aplica-se à independência assim como aos princípios fundamentais descritos na Seção 110 da NBC PG 100. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.6",
+   "secao": null,
+   "texto": "Esta Norma descreve:\n(a) fatos e circunstâncias, incluindo atividades profissionais, interesses e relacionamentos, que criam ou podem criar ameaças à independência;\n(b) possíveis ações, incluindo salvaguardas, que podem ser apropriadas para tratar qualquer uma dessas ameaças; e\n(c) algumas situações nas quais as ameaças não podem ser eliminadas ou para as quais pode não haver salvaguardas que as reduzam a nível aceitável."
+  },
+  {
+   "numero": "900.7",
+   "secao": "Descrição de outros trabalhos de asseguração",
+   "texto": "Em um trabalho de asseguração, a firma tem como objetivo obter evidência suficiente e apropriada para expressar uma conclusão destinada a aumentar o grau de confiança dos usuários pretendidos, além da parte responsável, sobre as informações do objeto. A NBC TO 3000 descreve os elementos e objetivos de um trabalho de asseguração conduzido segundo essa Norma, e a Estrutura de Asseguração fornece uma descrição geral dos trabalhos de asseguração. Um trabalho de asseguração pode ser um trabalho de certificação ou um trabalho direto. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.8",
+   "secao": "Descrição de outros trabalhos de asseguração",
+   "texto": "Nesta Norma, o termo “trabalho de asseguração” refere-se a trabalhos de asseguração diferentes dos trabalhos de auditoria e revisão. (Alterado pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.9",
+   "secao": "Relatórios que incluem restrição de uso e de distribuição",
+   "texto": "O relatório de asseguração pode incluir restrição de uso e de distribuição. Se esse for o caso e as condições descritas na Seção 990 forem atendidas, então os requisitos de independência nesta Norma podem ser modificados, conforme disposto na Seção 990. (Renumerado de 900.12 para 900.9 pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.10",
+   "secao": "Trabalhos de auditoria e revisão",
+   "texto": "As normas de independência para trabalhos de auditoria e revisão estão descritas na NBC PA 400 – Independência para Trabalho de Auditoria e Revisão. Se a firma realiza trabalho de asseguração e trabalho de auditoria ou de revisão para o mesmo cliente, os requisitos na NBC PA 400 continuam aplicáveis à firma, à firma em rede e aos membros da equipe de auditoria ou de revisão. (Renumerado de 900.13 para 900.10 pela Revisão NBC 24)\n(b) (Excluído pela Revisão NBC 24)\nRelatórios que incluem restrição de uso e de distribuição\n(Renumerado de 900.12 para 900.9 pela Revisão NBC 24)\nTrabalhos de auditoria e revisão\n(Renumerado de 900.13 para 900.10 pela Revisão NBC 24)\nRequisitos e material de aplicação\nGeral\n. (Renumerado de 900.14 para 900.11 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "R900.11",
+   "secao": "Trabalhos de auditoria e revisão",
+   "texto": "A firma que realiza trabalho de asseguração deve ser independente do cliente de asseguração. (Renumerado de 900.14 para 900.11 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.11A1",
+   "secao": "Trabalhos de auditoria e revisão",
+   "texto": "Para os fins desta Norma, o cliente de asseguração em um trabalho de asseguração é a parte responsável e também, em um trabalho de certificação, a parte que assume a responsabilidade pelas informações do objeto (que pode ser a mesma que a parte responsável). (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.11A2",
+   "secao": "Trabalhos de auditoria e revisão",
+   "texto": "As funções das partes envolvidas em um trabalho de asseguração podem diferir e afetar a aplicação das disposições de independência nesta Norma. Na maioria dos trabalhos de certificação, a parte responsável e a parte que assume a responsabilidade pelas informações do objeto são as mesmas. Isso inclui aquelas circunstâncias em que a parte responsável envolve outra parte para medir ou avaliar o objeto subjacente em relação aos critérios (o medidor ou avaliador), em que a parte responsável assume a responsabilidade pelas informações do objeto, bem como pelo objeto subjacente. Contudo, a parte responsável ou a parte contratante pode nomear outra parte para preparar as informações do objeto com base no fato de que essa parte deve assumir a responsabilidade pelas informações do objeto. Nessa circunstância, a parte responsável e o responsável pelas informações do objeto são clientes de asseguração para os fins desta Norma. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.11A3",
+   "secao": "Trabalhos de auditoria e revisão",
+   "texto": "Além da parte responsável e, em um trabalho de asseguração, da parte que assume a responsabilidade pelas informações do objeto, pode haver outras partes em relação ao trabalho. Por exemplo, pode haver uma parte contratante separada ou uma parte que seja um medidor ou avaliador que não seja a parte que assume a responsabilidade pelas informações do objeto. Nessas circunstâncias, a aplicação da estrutura conceitual exige que o profissional da contabilidade identifique e avalie ameaças aos princípios fundamentais criados por quaisquer interesses ou relacionamentos com essas partes, incluindo se podem existir quaisquer conflitos de interesse conforme descrito na Seção 310. (Incluído pela Revisão NBC 24)\n(Renumerado de R900.15 para R900.12 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "R900.12",
+   "secao": "Trabalhos de auditoria e revisão",
+   "texto": "A firma deve aplicar a estrutura conceitual descrita na Seção 120 da NBC PG 100 para identificar, avaliar e tratar ameaças à independência em relação a trabalho de asseguração."
+  },
+  {
+   "numero": "R900.13",
+   "secao": "Proibição de Assunção de Responsabilidades da Administração",
+   "texto": "Uma firma não deverá assumir uma responsabilidade da administração relacionada ao objeto subjacente e, em um trabalho de asseguração, às informações sobre o objeto de um trabalho de asseguração fornecidas pela firma. Se a firma assumir uma responsabilidade da administração como parte de qualquer outro serviço prestado ao cliente de asseguração, ela deverá assegurar que a responsabilidade não está relacionada ao objeto subjacente e, em um trabalho de asseguração, às informações sobre o objeto do trabalho de asseguração fornecidas pela firma. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.13A1",
+   "secao": "Proibição de Assunção de Responsabilidades da Administração",
+   "texto": "As responsabilidades da administração envolvem controlar, liderar e dirigir uma entidade, incluindo a tomada de decisões relativas à aquisição, à implantação e ao controle de recursos humanos, financeiros, tecnológicos, físicos e intangíveis. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.13A2",
+   "secao": "Proibição de Assunção de Responsabilidades da Administração",
+   "texto": "Quando uma firma assume uma responsabilidade da administração relacionada ao objeto subjacente e, em um trabalho de asseguração, às informações sobre o objeto de um trabalho de asseguração, são criadas ameaças de autorrevisão, interesse próprio e familiaridade. Assumir uma responsabilidade de gestão pode criar uma ameaça de defesa, pois a firma fica muito alinhada às visões e aos interesses da administração. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.13A3",
+   "secao": "Proibição de Assunção de Responsabilidades da Administração",
+   "texto": "Determinar se uma atividade é uma responsabilidade da administração depende das circunstâncias e requer o exercício de julgamento profissional. Exemplos de atividades que seriam consideradas responsabilidade da administração incluem:\n• Definir políticas e direção estratégica.\n• Contratar ou demitir funcionários.\n• Dirigir e assumir a responsabilidade pelas ações dos funcionários com relação ao trabalho dos funcionários para a entidade.\n• Autorizar transações.\n• Controlar ou gerenciar contas bancárias ou investimentos.\n• Decidir quais recomendações da firma ou de terceiros implementar.\n• Reportar aos responsáveis pela governança em nome da administração.\n• Assumir a responsabilidade por projetar, implementar, monitorar e manter os controles internos. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.13A4",
+   "secao": "Proibição de Assunção de Responsabilidades da Administração",
+   "texto": "Sujeito ao cumprimento do item R900.14, fornecer assessoria e recomendações para auxiliar a administração de um cliente de asseguração no cumprimento de suas responsabilidades não é assumir uma responsabilidade da administração. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "R900.14",
+   "secao": "Proibição de Assunção de Responsabilidades da Administração",
+   "texto": "Ao executar uma atividade profissional para um cliente de asseguração relacionada a um objeto subjacente e, em um trabalho de asseguração, às informações sobre o objeto do trabalho de asseguração, a firma deverá estar satisfeita de que a administração do cliente realiza todos os julgamentos e decisões relacionados que são de responsabilidade própria da administração. Isso inclui garantir que a administração do cliente:\n(a) designe um profissional que possui habilidade, conhecimento e experiência adequados para ser responsável em todos os momentos pelas decisões do cliente e para supervisionar as atividades. Esse profissional, de preferência da alta administração, deve entender:\n(i) os objetivos, a natureza e os resultados das atividades; e\n(ii) as respectivas responsabilidades do cliente e da firma.\nNo entanto, o profissional não é obrigado a possuir conhecimentos para executar ou reexecutar as atividades.\n(b) supervisione as atividades e avalie a adequação dos resultados da atividade executada para os fins do cliente; e\n(c) aceite a responsabilidade pelas ações, se houver, a serem tomadas decorrentes dos resultados das atividades. (Incluído pela Revisão NBC 24)\nMúltiplas Partes Responsáveis e Partes que Assumem a Responsabilidade pelas Informações do Objeto"
+  },
+  {
+   "numero": "900.15A1",
+   "secao": "Proibição de Assunção de Responsabilidades da Administração",
+   "texto": "Em alguns trabalhos de asseguração, seja um trabalho de asseguração ou um trabalho direto, pode haver várias partes responsáveis ou, em um trabalho de asseguração, várias partes assumindo a responsabilidade pelas informações do objeto. Ao determinar se é necessário aplicar as disposições desta Norma a cada parte responsável individual ou a cada parte individual que assume a responsabilidade pelas informações do objeto nesses trabalhos, a firma pode levar em consideração determinadas questões. Essas questões incluem se um interesse ou relação entre a firma, ou um membro da equipe de asseguração, e uma parte responsável específica ou parte específica que assume a responsabilidade pelas informações do objeto criaria uma ameaça à independência que não seja trivial e inconsequente no contexto das informações sobre o objeto. Essa determinação levará em consideração fatores como:\n(a) a materialidade do objeto ou das informações do objeto para as quais a parte específica é responsável no contexto do trabalho de asseguração geral; e\n(b) o grau de interesse público associado ao trabalho de asseguração. (Incluído pela Revisão NBC 24)\nSe a firma determinar que a ameaça criada por qualquer interesse ou relacionamento com uma parte específica seria trivial e inconsequente, pode não ser necessário aplicar todas as disposições desta seção para essa parte."
+  },
+  {
+   "numero": "R900.16",
+   "secao": "Firmas em rede",
+   "texto": "Quando a firma tiver conhecimento ou motivo para acreditar que os interesses e os relacionamentos da firma em rede criam ameaça à independência da firma, ela deve avaliar e tratar essa ameaça. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.16A1",
+   "secao": "Firmas em rede",
+   "texto": "As firmas em rede estão discutidas nos itens de 400.50A1 a 400.54A1 da NBC PA 400."
+  },
+  {
+   "numero": "R900.17",
+   "secao": "Entidades relacionadas",
+   "texto": "Quando a equipe de asseguração sabe ou tem motivo para acreditar que uma relação ou uma circunstância que envolve entidade relacionada do cliente de asseguração é pertinente para a avaliação da independência da firma em relação ao cliente, a equipe de asseguração deve incluir essa entidade relacionada na identificação e na avaliação das ameaças à independência e na aplicação de salvaguardas.\n(c) (Excluído pela Revisão NBC 24)\n(b) (Excluído pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)\n(b) (Excluído pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)\n[Os itens de 900.18 a 900.29 foram intencionalmente deixados em branco]"
+  },
+  {
+   "numero": "R900.30",
+   "secao": "Período durante o qual a independência é exigida",
+   "texto": "A independência, conforme exigido por esta Norma, deve ser mantida durante:\n(a) o período de trabalho; e (Alterada pela Revisão NBC 24)\n(b) o período coberto pelas informações do objeto."
+  },
+  {
+   "numero": "900.30A1",
+   "secao": "Período durante o qual a independência é exigida",
+   "texto": "O período do trabalho se inicia quando a equipe de asseguração começa a executar os serviços de asseguração referentes ao trabalho específico. O período do trabalho termina quando o relatório de asseguração é emitido. Quando o trabalho é de natureza recorrente, ele termina com a notificação de qualquer uma das partes de que a relação profissional terminou ou com a emissão do relatório final de asseguração, o que ocorrer por último. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "R900.31",
+   "secao": "Período durante o qual a independência é exigida",
+   "texto": "Se a entidade se torna cliente de asseguração durante, ou após, o período coberto pelas informações do objeto sobre as quais a firma expressará uma conclusão, a firma deve determinar se alguma ameaça à independência é criada por:\n(a) relacionamentos financeiros ou comerciais com o cliente de asseguração durante ou após o período coberto pelas informações do objeto, mas antes da aceitação do trabalho de asseguração; ou\n(b) serviços prestados anteriormente para o cliente de asseguração."
+  },
+  {
+   "numero": "R900.32",
+   "secao": "Período durante o qual a independência é exigida",
+   "texto": "As ameaças à independência são criadas se o serviço que não é de asseguração foi prestado para cliente de asseguração durante, ou após, o período coberto pelas informações do objeto, mas antes de a equipe de asseguração começar a executar os serviços de asseguração, e o serviço não seria permitido durante o período de contratação. Nessas circunstâncias, a firma deve avaliar e tratar qualquer ameaça à independência criada pelo serviço. Se as ameaças não estão em nível aceitável, a firma somente deve aceitar o trabalho de asseguração se as ameaças forem reduzidas a nível aceitável."
+  },
+  {
+   "numero": "900.32A1",
+   "secao": "Período durante o qual a independência é exigida",
+   "texto": "Exemplos de ações que podem ser salvaguardas no tratamento dessas ameaças incluem:\n▪ usar profissionais que não são membros da equipe de asseguração para prestar o serviço.\n▪ revisão por revisor apropriado do trabalho de asseguração e do trabalho de não asseguração, conforme apropriado."
+  },
+  {
+   "numero": "R900.33",
+   "secao": "Período durante o qual a independência é exigida",
+   "texto": "Se o serviço de não asseguração que não seria permitido durante o período do trabalho não tiver sido concluído e não for prático concluir ou terminar o serviço antes do início dos serviços profissionais relacionados com o trabalho de asseguração, a firma somente deve aceitar o trabalho de asseguração se:\n(a) a firma estar satisfeita que:\n(i) o serviço de não asseguração será concluído em curto período de tempo; ou\n(ii) o cliente tem acordos adequados para passar o serviço para outro prestador em curto período de tempo;\n(b) a firma aplica salvaguardas quando necessário durante o período do serviço; e\n(c) a firma discute o assunto com a parte que contrata a firma ou com os responsáveis pela governança do cliente de asseguração. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.34A1",
+   "secao": "Período durante o qual a independência é exigida",
+   "texto": "Os itens R300.9 a 300.9 A2 estabelecem os requisitos e o material de aplicação relevantes para comunicações com uma parte que contrata a firma ou com os responsáveis pela governança do cliente de asseguração. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "900.34A2",
+   "secao": "Período durante o qual a independência é exigida",
+   "texto": "A comunicação com uma parte que contrata a firma ou com os responsáveis pela governança do cliente de asseguração pode ser apropriada quando são feitos julgamentos significativos e são alcançadas conclusões para tratar ameaças à independência com relação a um trabalho de asseguração, pois as informações sobre o objeto desse trabalho é o resultado de um serviço de não asseguração prestado anteriormente. (Incluído pela Revisão NBC 24)\nDocumentação geral de independência para trabalhos de asseguração diferentes de auditoria e revisão"
+  },
+  {
+   "numero": "R900.40",
+   "secao": "Período durante o qual a independência é exigida",
+   "texto": "A firma deve documentar as conclusões sobre o cumprimento desta Norma, e a essência de quaisquer discussões pertinentes que suportam essas conclusões. Especificamente:\n(a) quando são aplicadas salvaguardas para tratar uma ameaça, a firma deve documentar a natureza da ameaça e as salvaguardas existentes ou aplicadas; e\n(b) quando a ameaça exigiu uma análise significativa e a firma concluiu que a ameaça já estava em nível aceitável, a firma deve documentar a natureza da ameaça e a fundamentação para a conclusão."
+  },
+  {
+   "numero": "900.40A1",
+   "secao": "Período durante o qual a independência é exigida",
+   "texto": "A documentação fornece evidências dos julgamentos da firma na formação de conclusões sobre o cumprimento desta Norma. Entretanto, a ausência de documentação não determina se a firma considerou o assunto específico nem se ela é independente.\n[Os itens de 900.41 a 900.49 foram intencionalmente deixados em branco].\nViolação de disposição de independência para trabalhos de asseguração diferentes de auditoria e revisão"
+  },
+  {
+   "numero": "R900.50",
+   "secao": "Quando a firma identifica violação",
+   "texto": "Se a firma concluir que ocorreu violação de exigência desta Norma, ela deverá:\n(a) terminar, suspender ou eliminar o interesse ou a relação que gerou a violação;\n(b) avaliar a importância da violação e do seu impacto na objetividade e na capacidade da firma de emitir relatório de asseguração; e\n(c) determinar que medida pode ser tomada para tratar, de forma satisfatória, as consequências da violação.\nAo fazer essa determinação, a firma deve exercer julgamento profissional e levar em consideração se um terceiro informado e prudente provavelmente concluiria que a objetividade da firma ficaria comprometida e que, portanto, a firma ficaria impossibilitada de emitir relatório de asseguração."
+  },
+  {
+   "numero": "R900.51",
+   "secao": "Quando a firma identifica violação",
+   "texto": "Se a firma determinar que nenhuma medida pode ser tomada para tratar as consequências da violação de forma satisfatória, a firma deve informar a parte que contratou a firma ou os responsáveis pela governança assim que possível, conforme apropriado. A firma também deve tomar as providências necessárias para terminar o trabalho de asseguração em conformidade com os requisitos legais ou regulatórios pertinentes para o término do trabalho de asseguração."
+  },
+  {
+   "numero": "R900.52",
+   "secao": "Quando a firma identifica violação",
+   "texto": "Se a firma determinar que nenhuma medida pode ser tomada para tratar as consequências da violação de forma satisfatória, a firma deve discutir a violação e a medida que tomou ou propõe tomar em relação à parte que contratou a firma ou aos responsáveis pela governança, conforme apropriado. A firma deve discutir a violação e a medida proposta de maneira tempestiva, levando em consideração as circunstâncias do trabalho e a violação."
+  },
+  {
+   "numero": "R900.53",
+   "secao": "Quando a firma identifica violação",
+   "texto": "Se a parte que contratou a firma ou os responsáveis pela governança não concordarem que a medida proposta pela firma de acordo com o item R900.50(c) trata, de forma satisfatória, as consequências da violação, a firma deve tomar as providências necessárias para terminar o trabalho de asseguração em conformidade com os requisitos legais ou regulatórios pertinentes para o término do trabalho de asseguração."
+  },
+  {
+   "numero": "R900.54",
+   "secao": "Documentação",
+   "texto": "Ao cumprir com os requisitos nos itens de R900.50 a R900.53, a firma deve documentar:\n(a) a violação;\n(b) as ações tomadas;\n(c) as principais decisões tomadas; e\n(d) todos os assuntos discutidos com a parte que contratou a firma ou com os responsáveis pela governança."
+  },
+  {
+   "numero": "R900.55",
+   "secao": "Documentação",
+   "texto": "Se a firma continuar o trabalho de asseguração, ela deve documentar:\n(a) a conclusão de que, no julgamento profissional da firma, a objetividade não foi comprometida; e\n(b) a fundamentação pela qual a medida tomada tratou, de forma satisfatória, as consequências da violação de forma que a firma pudesse emitir o relatório de asseguração."
+  },
+  {
+   "numero": "905.1",
+   "secao": "Introdução",
+   "texto": "A firma deve cumprir com os princípios fundamentais, ser independente e aplicar a estrutura conceitual descrita na Seção 120 da NBC PG 100 para identificar, avaliar e tratar ameaças à independência."
+  },
+  {
+   "numero": "905.2",
+   "secao": "Introdução",
+   "texto": "Honorários e de outros tipos de remuneração podem criar ameaça de interesse próprio ou de intimidação. Esta Seção descreve os requisitos específicos e o material de aplicação pertinentes para a aplicação da estrutura conceitual para identificar, avaliar e tratar ameaças à independência decorrentes de honorários cobrados de clientes de asseguração nessas circunstâncias. (Alterado pela Revisão NBC 24)\nRequisitos e material de aplicação\nHonorários – Tamanho relativo\n(Renumerado de 905.3A1 para 905.10A1 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.3A1",
+   "secao": "Introdução",
+   "texto": "Quando os honorários são negociados e pagos por um cliente de asseguração, isso cria uma ameaça de interesse próprio e pode criar uma ameaça de intimidação à independência. (Alterado pela Revisão NBC 24)\n▪ (Renumerado de 905.3A2 para 905.10A4 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.3A2",
+   "secao": "Introdução",
+   "texto": "A aplicação da estrutura conceitual exige que antes de uma firma aceitar um trabalho de asseguração para um cliente de asseguração, ela determine se as ameaças à independência criadas pelos honorários propostos ao cliente estão em um nível aceitável. A aplicação da estrutura conceitual também exige que a firma reavalie essas ameaças quando os fatos e as circunstâncias mudam durante o período de trabalho. (Alterado pela Revisão NBC 24)\n(Renumerado de 905.3A3 para 905.10A5 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.3A3",
+   "secao": "Introdução",
+   "texto": "Os fatores relevantes na avaliação do nível de ameaças criadas quando honorários são pagos pelo cliente de asseguração incluem:\n• O nível dos honorários para o trabalho de asseguração e a extensão em que eles dizem respeito aos recursos necessários, levando em consideração as prioridades comerciais e de mercado da firma.\n• A extensão de qualquer dependência entre o nível dos honorários e o resultado do serviço.\n• O nível dos honorários no contexto do serviço a ser prestado pela firma ou por uma firma de rede.\n• A relevância do cliente para a firma ou sócio.\n• A natureza do cliente.\n• A natureza do trabalho de asseguração.\n• O envolvimento dos responsáveis pela governança na aprovação o acordo dedos honorários.\n• Se o nível dos honorários é definido por um terceiro independente, como um órgão regulador. (Alterado pela Revisão NBC 24)\n(Renumerado de 905.3A4 para 905.10A6 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.3A4",
+   "secao": "Introdução",
+   "texto": "As condições, as políticas e os procedimentos descritos no item 120.15A3 (particularmente a existência de um sistema de gestão de qualidade projetado e implementado pela firma, de acordo com as normas de gestão de qualidade emitidas pelo CFC), também podem impactar a avaliação quanto a se as ameaças à independência estão em um nível aceitável. (Alterado pela Revisão NBC 24)\n▪ (Renumerado de 905.3A5 para 905.10A8 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.3A5",
+   "secao": "Introdução",
+   "texto": "Os requisitos e o material de aplicação a seguir identificam as circunstâncias que podem precisar ser avaliados mais detalhadamente ao determinar se as ameaças estão em um nível aceitável. Para essas circunstâncias, o material de aplicação inclui exemplos de fatores adicionais que podem ser relevantes na avaliação das ameaças. (Alterado pela Revisão NBC 24)\n. (Renumerado de 905.4A1 para 905.8A1 pela Revisão NBC 24)\n▪ (Alterado e renumerado de 905.4A2 para 905.8A4 pela Revisão NBC 24)\n(b) (Renumerado de R905.5 para R905.9 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.4A1",
+   "secao": "Nível de Honorários para Trabalhos de Asseguração",
+   "texto": "Determinar os honorários a serem cobrados de um cliente de asseguração, seja para serviços de asseguração ou outros serviços, é uma decisão comercial da firma que leva em consideração os fatos e circunstâncias relevantes para esse trabalho específico, incluindo os requisitos de normas técnicas e profissionais. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.4A2",
+   "secao": "Nível de Honorários para Trabalhos de Asseguração",
+   "texto": "Os fatores relevantes na avaliação do nível de ameaças de interesse próprio e intimidação criadas pelo nível de honorários para um trabalho de asseguração quando pagos pelo cliente de asseguração incluem:\n• A justificativa comercial da firma para os honorários do trabalho de asseguração.\n• Se pressão indevida foi ou está sendo aplicada pelo cliente para reduzir os honorários do trabalho de asseguração. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.4A3",
+   "secao": "Nível de Honorários para Trabalhos de Asseguração",
+   "texto": "Exemplos de ações que podem ser salvaguardas para tratar essas ameaças incluem:\n• Ter um revisor apropriado que não participe do trabalho de asseguração para avaliar a razoabilidade dos honorários propostos, considerando o escopo e a complexidade do trabalho.\n• Ter um revisor apropriado, que não participou do trabalho de asseguração, para revisar o trabalho realizado. (Alterado pela Revisão NBC 24)\nHonorários contingentes\n. (Excluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.5A1",
+   "secao": "Nível de Honorários para Trabalhos de Asseguração",
+   "texto": "Honorários contingentes são os honorários calculados sobre uma base predeterminada relacionada com o resultado de transação ou com o resultado dos serviços prestados. Os honorários contingentes cobrados por intermediário são exemplos de honorários contingentes indiretos. Nesta Seção, os honorários não são considerados contingentes se forem estabelecidos por tribunal ou outra autoridade pública. (Renumerado de 905.6A1 para 905.5A1 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "R905.6",
+   "secao": "Nível de Honorários para Trabalhos de Asseguração",
+   "texto": "A firma não deve cobrar, direta ou indiretamente, honorários contingentes por trabalho de asseguração. (Renumerado de R905.7 para R905.6 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "R905.7",
+   "secao": "Nível de Honorários para Trabalhos de Asseguração",
+   "texto": "A firma não deve cobrar, direta ou indiretamente, honorários contingentes por um serviço que não é de asseguração prestado para cliente de asseguração se o resultado do serviço que não é de asseguração e, portanto, o valor desses honorários, depende de julgamento futuro ou atual relacionado com um assunto que é relevante para as informações do objeto do trabalho de asseguração. (Renumerado de R905.8 para R905.7 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.7A1",
+   "secao": "Nível de Honorários para Trabalhos de Asseguração",
+   "texto": "Os itens R905.6 e R905.7 impedem a firma de celebrar certos acordos de honorários contingentes com cliente de asseguração. Embora um acordo de honorários contingentes não seja impedido na prestação de serviço que não é de asseguração para cliente de asseguração, ele ainda pode impactar o nível da ameaça de interesse próprio. (Renumerado de 905.9A1 para 905.7A1 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.7A2",
+   "secao": "Nível de Honorários para Trabalhos de Asseguração",
+   "texto": "Os fatores que são relevantes na avaliação do nível dessa ameaça incluem:\n• O intervalo de opções de possíveis valores de honorários.\n• Se a autoridade competente determina o resultado do qual dependem os honorários contingentes.\n• A divulgação para os usuários pretendidos do trabalho realizado pela firma e a base de remuneração.\n• A natureza do serviço.\n• O efeito do evento ou da transação nas informações do objeto. (Renumerado de 905.9A2 para 905.7A2 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.7A3",
+   "secao": "Nível de Honorários para Trabalhos de Asseguração",
+   "texto": "Exemplos de ações que podem ser salvaguardas no tratamento dessa ameaça de interesse próprio incluem:\n• Revisor apropriado que não esteve envolvido na prestação do serviço que não é de asseguração revisar o trabalho de asseguração em questão.\n• Obter acordo antecipado por escrito com o cliente sobre a base de remuneração. (Renumerado de 905.9A3 para 905.7A3 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.8A1",
+   "secao": "Honorários totais – Honorários vencidos<0}",
+   "texto": "O nível da ameaça de interesse próprio pode ser afetado se os honorários a serem pagos pelo cliente de asseguração para o trabalho de asseguração ou outros serviços estiverem vencidos durante o período do trabalho de asseguração. (Alterado e renumerado de 905.4A1 para 905.8A1 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.8A2",
+   "secao": "Honorários totais – Honorários vencidos<0}",
+   "texto": "Geralmente, espera-se que a firma obtenha o pagamento desses honorários antes da emissão do relatório de asseguração. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.8A3",
+   "secao": "Honorários totais – Honorários vencidos<0}",
+   "texto": "Os fatores relevantes na avaliação do nível dessa ameaça de interesse próprio incluem:\n• A relevância dos honorários vencidos para a firma.\n• Há quanto tempo os honorários venceram.\n• A avaliação da firma sobre a capacidade e a disposição do cliente ou de outra parte relevante de pagar o honorário vencido. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.8A4",
+   "secao": "Honorários totais – Honorários vencidos<0}",
+   "texto": "Exemplos de ações que podem ser salvaguardas no tratamento dessa ameaça incluem:\n▪ obter o pagamento parcial dos honorários vencidos;\n▪ revisor apropriado que não participou do trabalho de asseguração revisar o trabalho realizado. (Alterado e renumerado de 905.4A2 para 905.8A4 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "R905.9",
+   "secao": "Honorários totais – Honorários vencidos<0}",
+   "texto": "Quando parte significativa dos honorários devidos por cliente de asseguração permanece não paga por longo período de tempo, a firma deve determinar:\n(a) se os honorários vencidos podem ser equivalentes a um empréstimo para o cliente, caso em que os requisitos e o material de aplicação estabelecidos na Seção 911 são aplicáveis; e\n(b) se é apropriado que a firma seja recontratada ou continue o trabalho de asseguração. (Alterado e renumerado de R905.5 para R905.9 pela Revisão NBC 24)\n(Renumerado de 905.9A1 para 905.7A1 pela Revisão NBC 24)\n▪ (Renumerado de 905.9A2 para 905.7A2 pela Revisão NBC 24)\n▪ (Renumerado de 905.9A3 para 905.7A3 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.10A1",
+   "secao": "Honorários Totais – Dependência de Honorários",
+   "texto": "Quando o total de honorários gerados de cliente de asseguração pela firma que expressa a conclusão em trabalho de asseguração representa grande proporção do total de honorários dessa firma, a dependência e a preocupação com a potencial perda dos honorários desse cliente que impactam o nível da ameaça de interesse próprio e cria uma ameaça de intimidação. (Renumerado de 905.3A1 para 905.10A1 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.10A2",
+   "secao": "Honorários Totais – Dependência de Honorários",
+   "texto": "Uma ameaça de interesse próprio e intimidação é criada nas circunstâncias descritas no item 905.10 A1, mesmo que o cliente de asseguração não seja responsável pela negociação ou pelo pagamento dos honorários para o trabalho de asseguração. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.10A3",
+   "secao": "Honorários Totais – Dependência de Honorários",
+   "texto": "Ao calcular os honorários totais da firma, ela pode usar informações financeiras disponíveis do exercício anterior e estimar a proporção com base nessas informações, se apropriado. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.10A4",
+   "secao": "Honorários Totais – Dependência de Honorários",
+   "texto": "Os fatores pertinentes na avaliação do nível dessas ameaças de interesse próprio e intimidação incluem:\n▪ a estrutura operacional da firma;\n▪ se a firma deva diversificar de tal forma que qualquer dependência do cliente de asseguração seja reduzida. (Alterado e renumerado de 905.3A2 para 905.10A4 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.10A5",
+   "secao": "Honorários Totais – Dependência de Honorários",
+   "texto": "Exemplo de medidas que podem ser salvaguarda no tratamento dessas ameaças incluem:\n• Reduzir a extensão de serviços diferentes de trabalhos de asseguração prestados ao cliente.\n• Aumentar a base de clientes da firma para reduzir a dependência no cliente de asseguração. (Alterado e renumerado de 905.3A3 para 905.10A5 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.10A6",
+   "secao": "Honorários Totais – Dependência de Honorários",
+   "texto": "A ameaça de interesse próprio ou de intimidação é também criada quando os honorários de cliente de asseguração gerados pela firma representam grande proporção da receita dos clientes de um único sócio. (Alterado e renumerado de 905.3A4 para 905.10A6 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "905.10A7",
+   "secao": "Honorários Totais – Dependência de Honorários",
+   "texto": "Os fatores relevantes na avaliação do nível dessas ameaças incluem:\n• A relevância qualitativa e quantitativa do cliente de asseguração para o sócio.\n• Até que ponto a remuneração do sócio depende dos honorários gerados do cliente."
+  },
+  {
+   "numero": "905.10A8",
+   "secao": "Honorários Totais – Dependência de Honorários",
+   "texto": "Exemplos de ações que podem ser salvaguardas no tratamento dessas ameaças de interesse próprio ou de intimidação incluem:\n▪ Ter um revisor apropriado, que não seja membro da equipe de asseguração, para revisar o trabalho.\n▪ Garantir que a remuneração do sócio não seja significativamente influenciada pelos honorários gerados do cliente de asseguração.\n▪ Aumentar a base de clientes do sócio para reduzir a dependência no cliente. (Renumerado de 905.3A5 para 905.10A8 pela Revisão NBC 24)"
+  },
+  {
+   "numero": "906.1",
+   "secao": "Introdução",
+   "texto": "A firma deve cumprir com os princípios fundamentais, ser independente e aplicar a estrutura conceitual descrita na Seção 120 da NBC PG 100 para identificar, avaliar e tratar ameaças à independência."
+  },
+  {
+   "numero": "906.2",
+   "secao": "Introdução",
+   "texto": "A aceitação de presentes e afins de cliente de asseguração pode criar uma ameaça de interesse próprio, de familiaridade ou de intimidação. Esta Seção descreve requisito específico e o material de aplicação pertinentes para a aplicação da estrutura conceitual nessas circunstâncias."
+  },
+  {
+   "numero": "R906.3",
+   "secao": "Requisitos e material de aplicação",
+   "texto": "A firma ou membro da equipe de asseguração não deve aceitar presentes e afins de cliente de asseguração, a menos que o valor seja trivial e inconsequente."
+  },
+  {
+   "numero": "906.3A1",
+   "secao": "Requisitos e material de aplicação",
+   "texto": "Quando a firma ou membro da equipe de asseguração oferece ou aceita incentivo para cliente de asseguração, os requisitos e o material de aplicação descritos na Seção 340 da NBC PG 300 se aplicam e a não conformidade com esses requisitos pode criar ameaças à independência."
+  },
+  {
+   "numero": "906.3A2",
+   "secao": "Requisitos e material de aplicação",
+   "texto": "Os requisitos descritos na Seção 340 da NBC PG 300 relacionados com a oferta ou a aceitação de incentivos não permitem que a firma ou membro da equipe de asseguração aceite presentes e afins quando a intenção é a de influenciar o comportamento de maneira inadequada, mesmo que o valor seja trivial e inconsequente."
+  },
+  {
+   "numero": "907.1",
+   "secao": "Introdução",
+   "texto": "A firma deve cumprir com os princípios fundamentais, ser independente e aplicar a estrutura conceitual descrita na Seção 120 da NBC PG 100 para identificar, avaliar e tratar ameaças à independência."
+  },
+  {
+   "numero": "907.2",
+   "secao": "Introdução",
+   "texto": "Quando ocorre litígio com cliente de asseguração, ou quando ele parece provável, são criadas ameaças de interesse próprio e de intimidação. Esta Seção descreve o material de aplicação específico pertinente para a aplicação da estrutura conceitual nessas circunstâncias."
+  },
+  {
+   "numero": "907.3A1",
+   "secao": "Geral",
+   "texto": "A relação entre a administração do cliente e os membros da equipe de asseguração deve ser caracterizada pela transparência completa e divulgação integral de todos os aspectos das operações do cliente. Posições contrárias podem resultar de litígios reais ou ameaças de litígio entre cliente de asseguração e a firma ou membro da equipe de asseguração. Essas posições contrárias podem afetar a disposição da administração para fazer divulgações completas e criar ameaças de interesse próprio e de intimidação."
+  },
+  {
+   "numero": "907.3A2",
+   "secao": "Geral",
+   "texto": "Os fatores relevantes na avaliação do nível dessas ameaças incluem:\n▪ a materialidade do litígio;\n▪ se o litígio refere-se ao trabalho de asseguração anterior."
+  },
+  {
+   "numero": "907.3A3",
+   "secao": "Geral",
+   "texto": "Se o litígio envolve membro da equipe de asseguração, um exemplo de medida que pode eliminar essas ameaças de interesse próprio e de intimidação é a remoção dessa pessoa da equipe de asseguração."
+  },
+  {
+   "numero": "907.3A4",
+   "secao": "Geral",
+   "texto": "Um exemplo de medida que pode ser salvaguarda no tratamento dessas ameaças de interesse próprio e de intimidação é o revisor apropriado revisar o trabalho realizado."
+  },
+  {
+   "numero": "910.1",
+   "secao": "Introdução",
+   "texto": "A firma deve cumprir com os princípios fundamentais, ser independente e aplicar a estrutura conceitual descrita na Seção 120 da NBC PG 100 para identificar, avaliar e tratar ameaças à independência."
+  },
+  {
+   "numero": "910.2",
+   "secao": "Introdução",
+   "texto": "A manutenção de interesse financeiro em cliente de auditoria pode criar ameaça de interesse próprio. Esta Seção descreve os requisitos específicos e o material de aplicação pertinentes para a aplicação da estrutura conceitual nessas circunstâncias."
+  },
+  {
+   "numero": "910.3A1",
+   "secao": "Geral",
+   "texto": "O interesse financeiro pode ser detido direta ou indiretamente por meio de intermediário, como veículo de investimento coletivo, espólio ou trust. Quando o usufrutuário tem controle sobre o intermediário ou a capacidade de influenciar suas decisões de investimento, esse interesse financeiro é definido como sendo direto. Por outro lado, quando o usufrutuário tem controle sobre o intermediário ou a capacidade de influenciar suas decisões de investimento, esse interesse financeiro é definido como sendo indireto."
+  },
+  {
+   "numero": "910.3A2",
+   "secao": "Geral",
+   "texto": "Esta Seção contém referências à “materialidade” de interesse financeiro. Para determinar se o interesse é material para a pessoa, o patrimônio líquido combinado da pessoa e dos familiares imediatos da pessoa pode ser levado em consideração."
+  },
+  {
+   "numero": "910.3A3",
+   "secao": "Geral",
+   "texto": "Os fatores relevantes na avaliação do nível de ameaça de interesse próprio criada pela manutenção de interesse financeiro em cliente de asseguração incluem:\n▪ o papel da pessoa que detém o interesse financeiro;\n▪ se o interesse financeiro é direto ou indireto;\n▪ a materialidade do interesse financeiro.\nInteresses financeiros detidos pela firma, por membros da equipe de asseguração e familiares imediatos"
+  },
+  {
+   "numero": "R910.4",
+   "secao": "Geral",
+   "texto": "O interesse financeiro direto ou o interesse financeiro indireto material no cliente de asseguração não deve ser detido:\n(a) pela firma; ou\n(b) por membro da equipe de asseguração ou qualquer familiar imediato dessa pessoa."
+  },
+  {
+   "numero": "R910.5",
+   "secao": "Interesses financeiros em entidade controladora de cliente de asseguração",
+   "texto": "Quando a entidade tem participação controladora em cliente de asseguração e o cliente é material para a entidade, nem a firma, nem membro da equipe de asseguração, nem nenhum familiar imediato dessa pessoa deve deter interesse financeiro direto ou interesse financeiro indireto material nessa entidade."
+  },
+  {
+   "numero": "R910.6",
+   "secao": "Interesses financeiros detidos como trustee",
+   "texto": "O item R910.4 também deve ser aplicado ao interesse financeiro em cliente de asseguração detido em trust para o qual a firma ou a pessoa atua como trustee, a menos que:\n(a) nenhum dos seguintes seja beneficiário do trust: o trustee, o membro da equipe de asseguração ou qualquer familiar imediato dessa pessoa ou a firma;\n(b) o interesse no cliente de asseguração detido pelo trust não seja material para o trust;\n(c) o trust não seja capaz de exercer influência significativa sobre o cliente de asseguração; e\n(d) nenhum dos seguintes possa influenciar significativamente qualquer decisão de investimento que envolva interesse financeiro no cliente de asseguração: o trustee, o membro da equipe de asseguração ou qualquer familiar imediato dessa pessoa ou a firma."
+  },
+  {
+   "numero": "R910.7",
+   "secao": "Interesses financeiros recebidos involuntariamente",
+   "texto": "Se a firma, membro da equipe de asseguração, ou qualquer familiar imediato dessa pessoa, recebe interesse financeiro direto ou interesse financeiro indireto material em cliente de asseguração por meio de herança, presente, ou em decorrência de fusão ou em circunstâncias semelhantes e esse interesse não seria de outra forma permitido nos termos desta Seção, então:\n(a) se o interesse é recebido pela firma, o interesse financeiro deve ser alienado imediatamente, ou a quantidade suficiente de interesse financeiro indireto deve ser alienada de modo que o interesse remanescente não seja mais material; ou\n(b) se o interesse é recebido por membro da equipe de asseguração, ou por qualquer familiar imediato dessa pessoa, a pessoa que recebeu o interesse financeiro deve alienar imediatamente o interesse financeiro, ou alienar a quantidade suficiente de interesse financeiro indireto de modo que o interesse remanescente não seja mais material."
+  },
+  {
+   "numero": "910.8A1",
+   "secao": "Familiares próximos",
+   "texto": "A ameaça de interesse próprio pode ser criada se membro da equipe de asseguração souber que familiar próximo tem interesse financeiro direto ou interesse financeiro indireto material no cliente de asseguração."
+  },
+  {
+   "numero": "910.8A2",
+   "secao": "Familiares próximos",
+   "texto": "Os fatores que são relevantes na avaliação do nível dessa ameaça incluem:\n▪ a natureza da relação entre o membro da equipe de asseguração e o familiar próximo;\n▪ se o interesse financeiro é direto ou indireto;\n▪ a materialidade do interesse financeiro para o familiar próximo."
+  },
+  {
+   "numero": "910.8A3",
+   "secao": "Familiares próximos",
+   "texto": "Exemplos de ações que podem eliminar essa ameaça de interesse próprio incluem:\n▪ alienação pelo familiar próximo, assim que praticável, de todo o interesse financeiro ou de parte suficiente de interesse financeiro indireto, de modo que o interesse remanescente não seja mais material;\n▪ remover a pessoa da equipe de asseguração."
+  },
+  {
+   "numero": "910.8A4",
+   "secao": "Familiares próximos",
+   "texto": "Um exemplo de medida que pode ser salvaguarda no tratamento dessa ameaça de interesse próprio é revisor apropriado revisar o trabalho do membro da equipe de asseguração."
+  },
+  {
+   "numero": "910.8A5",
+   "secao": "Outras pessoas",
+   "texto": "A ameaça de interesse próprio pode ser criada se membro da equipe de asseguração sabe que interesse financeiro é detido por pessoas que sejam:\n▪ sócios e profissionais da firma, exceto aqueles que especificamente não têm permissão para deter esses interesses financeiros de acordo com o item R910.4, ou seus familiares imediatos;\n▪ pessoas com relação pessoal próxima com membro da equipe de asseguração."
+  },
+  {
+   "numero": "910.8A6",
+   "secao": "Outras pessoas",
+   "texto": "Um exemplo de medida que pode eliminar essa ameaça de interesse próprio é a remoção do membro da equipe de asseguração que tem relacionamento pessoal."
+  },
+  {
+   "numero": "910.8A7",
+   "secao": "Outras pessoas",
+   "texto": "Exemplos de ações que podem ser salvaguardas no tratamento dessa ameaça de interesse próprio incluem:\n▪ exclusão do membro da equipe de asseguração de qualquer tomada de decisão significativa em relação ao trabalho de asseguração;\n▪ revisor apropriado revisar o trabalho do membro da equipe de asseguração."
+  },
+  {
+   "numero": "911.1",
+   "secao": "Introdução",
+   "texto": "A firma deve cumprir com os princípios fundamentais, ser independente e aplicar a estrutura conceitual descrita na Seção 120 da NBC PG 100 para identificar, avaliar e tratar ameaças à independência."
+  },
+  {
+   "numero": "911.2",
+   "secao": "Introdução",
+   "texto": "Empréstimo ou garantia de empréstimo com cliente de asseguração pode criar ameaça de interesse próprio. Esta Seção descreve os requisitos específicos e o material de aplicação pertinentes para a aplicação da estrutura conceitual nessas circunstâncias."
+  },
+  {
+   "numero": "911.3A1",
+   "secao": "Geral",
+   "texto": "Esta Seção contém referências à “materialidade” de empréstimo ou de garantia. Para determinar se o empréstimo ou a garantia é material para a pessoa, o patrimônio líquido combinado da pessoa e dos membros da família imediatos da pessoa pode ser levado em consideração."
+  },
+  {
+   "numero": "R911.4",
+   "secao": "Empréstimos e garantias com cliente de asseguração",
+   "texto": "A firma, membro da equipe de asseguração ou qualquer familiar imediato dessa pessoa não deve fazer ou garantir empréstimo para cliente de asseguração, a menos que o empréstimo ou a garantia seja imaterial para:\n(a) a firma ou a pessoa que concede o empréstimo ou a garantia, conforme aplicável; e\n(b) o cliente."
+  },
+  {
+   "numero": "R911.5",
+   "secao": "Empréstimos e garantias com cliente de asseguração que é banco ou instituição semelhante",
+   "texto": "A firma, membro da equipe de asseguração ou qualquer familiar imediato dessa pessoa não devem aceitar empréstimo ou garantia de empréstimo de cliente de asseguração que é banco ou instituição semelhante, a menos que o empréstimo ou a garantia sejam concedidos segundo procedimentos, prazos e condições normais de financiamento."
+  },
+  {
+   "numero": "911.5A1",
+   "secao": "Empréstimos e garantias com cliente de asseguração que é banco ou instituição semelhante",
+   "texto": "Exemplos de empréstimos incluem hipotecas residenciais, saques a descoberto, financiamentos de veículos e saldos de cartão de crédito."
+  },
+  {
+   "numero": "911.5A2",
+   "secao": "Empréstimos e garantias com cliente de asseguração que é banco ou instituição semelhante",
+   "texto": "Mesmo se a firma receber empréstimo de cliente de asseguração que é banco ou instituição semelhante, segundo procedimentos, prazos e condições normais de financiamento, o empréstimo pode criar ameaça de interesse próprio se for material para o cliente de asseguração ou para a firma que recebe o empréstimo."
+  },
+  {
+   "numero": "911.5A3",
+   "secao": "Empréstimos e garantias com cliente de asseguração que é banco ou instituição semelhante",
+   "texto": "Um exemplo de medida que pode ser salvaguarda no tratamento dessa ameaça de interesse próprio é ter o trabalho revisado por um revisor apropriado que não é membro da equipe de asseguração, de firma em rede que não é beneficiário do empréstimo."
+  },
+  {
+   "numero": "R911.6",
+   "secao": "Depósitos ou contas de corretagem",
+   "texto": "A firma, membro da equipe de asseguração ou qualquer familiar imediato dessa pessoa não deve manter depósitos ou conta de corretagem com cliente de asseguração que é banco, corretora ou instituição semelhante, a menos que o depósito ou a conta seja mantido em condições comerciais normais.\nEmpréstimos e garantias com cliente de asseguração que não é banco ou instituição semelhante"
+  },
+  {
+   "numero": "R911.7",
+   "secao": "Depósitos ou contas de corretagem",
+   "texto": "A firma, membro da equipe de asseguração ou qualquer familiar imediato dessa pessoa não deve aceitar empréstimo ou garantia de empréstimo de cliente de asseguração que não é banco ou instituição semelhante, a menos que o empréstimo ou a garantia seja imaterial para:\n(a) a firma ou a pessoa que recebe o empréstimo ou a garantia, conforme aplicável; e\n(b) o cliente."
+  },
+  {
+   "numero": "920.1",
+   "secao": "Introdução",
+   "texto": "A firma deve cumprir com os princípios fundamentais, ser independente e aplicar a estrutura conceitual descrita na Seção 120 da NBC PG 100 para identificar, avaliar e tratar ameaças à independência."
+  },
+  {
+   "numero": "920.2",
+   "secao": "Introdução",
+   "texto": "O relacionamento comercial próximo com cliente de asseguração ou sua administração pode criar ameaça de interesse próprio ou de intimidação. Esta Seção descreve os requisitos específicos e o material de aplicação pertinentes para a aplicação da estrutura conceitual nessas circunstâncias."
+  },
+  {
+   "numero": "920.3A1",
+   "secao": "Geral",
+   "texto": "Esta Seção contém referências à “materialidade” de interesse financeiro e à “importância” de relacionamento comercial. Para determinar se interesse financeiro é material para a pessoa, o patrimônio líquido combinado da pessoa e dos familiares imediatos da pessoa pode ser levado em consideração."
+  },
+  {
+   "numero": "920.3A2",
+   "secao": "Geral",
+   "texto": "Exemplos de relacionamento comercial próximo decorrente de relacionamento comercial ou interesse financeiro em comum incluem:\n▪ ter interesse financeiro em empreendimento conjunto com o cliente ou com o controlador, conselheiro, diretor ou outra pessoa que desempenha funções executivas para esse cliente;\n▪ celebrar acordos para combinar um ou mais serviços ou produtos da firma com um ou mais serviços ou produtos do cliente e para comercializar o pacote fazendo referência às duas partes;\n▪ celebrar acordos de distribuição ou comercialização segundo os quais a firma distribui ou comercializa os produtos ou serviços do cliente, ou o cliente distribui ou comercializa os produtos ou serviços da firma."
+  },
+  {
+   "numero": "R920.4",
+   "secao": "Relações comerciais da firma, de membro da equipe de asseguração ou de familiar imediato",
+   "texto": "A firma ou membro da equipe de asseguração não deve manter relacionamento comercial próximo com cliente de asseguração ou sua administração, a menos que qualquer interesse financeiro seja imaterial e o relacionamento comercial seja insignificante para o cliente ou sua administração e para a firma ou o membro da equipe de asseguração, conforme aplicável."
+  },
+  {
+   "numero": "920.4A1",
+   "secao": "Relações comerciais da firma, de membro da equipe de asseguração ou de familiar imediato",
+   "texto": "A ameaça de interesse próprio ou de intimidação pode ser criada se houver relacionamento comercial próximo entre o cliente de asseguração ou sua administração e o familiar imediato de membro da equipe de asseguração."
+  },
+  {
+   "numero": "920.5A1",
+   "secao": "Compra de produtos ou serviços",
+   "texto": "A compra de produtos e serviços de cliente de asseguração por firma, ou por membro da equipe de asseguração, ou por qualquer familiar imediato dessa pessoa geralmente não cria ameaça à independência desde que a transação esteja no curso normal dos negócios e os termos sejam equivalentes aos que prevalecem nas transações com partes independentes. Entretanto, essas transações podem ser de natureza ou magnitude tal que criam ameaça de interesse próprio."
+  },
+  {
+   "numero": "920.5A2",
+   "secao": "Compra de produtos ou serviços",
+   "texto": "Exemplos de ações que podem eliminar essa ameaça de interesse próprio incluem:\n▪ eliminar ou reduzir a magnitude da transação;\n▪ remover a pessoa da equipe de asseguração."
+  },
+  {
+   "numero": "921.1",
+   "secao": "Introdução",
+   "texto": "A firma deve cumprir com os princípios fundamentais, ser independente e aplicar a estrutura conceitual descrita na Seção 120 da NBC PG 100 para identificar, avaliar e tratar ameaças à independência."
+  },
+  {
+   "numero": "921.2",
+   "secao": "Introdução",
+   "texto": "Os relacionamentos familiares ou pessoais com o pessoal do cliente podem criar ameaça de interesse próprio, de familiaridade ou de intimidação. Esta Seção descreve os requisitos específicos e o material de aplicação pertinentes para a aplicação da estrutura conceitual nessas circunstâncias."
+  },
+  {
+   "numero": "921.3A1",
+   "secao": "Geral",
+   "texto": "A ameaça de interesse próprio, de familiaridade ou de intimidação pode ser criada por relacionamentos familiares ou pessoais entre membro da equipe de asseguração e conselheiro ou diretor ou, dependendo do seu papel, certos empregados do cliente de asseguração."
+  },
+  {
+   "numero": "921.3A2",
+   "secao": "Geral",
+   "texto": "Os fatores pertinentes na avaliação do nível dessas ameaças incluem:\n▪ as responsabilidades da pessoa na equipe de asseguração;\n▪ o papel do familiar ou outra pessoa no cliente e a proximidade do relacionamento."
+  },
+  {
+   "numero": "921.4A1",
+   "secao": "Familiar imediato de membro da equipe de asseguração",
+   "texto": "A ameaça de interesse próprio, de familiaridade ou de intimidação é criada quando familiar imediato de membro da equipe de asseguração é empregado em posição de exercer influência significativa sobre o objeto do trabalho."
+  },
+  {
+   "numero": "921.4A2",
+   "secao": "Familiar imediato de membro da equipe de asseguração",
+   "texto": "Os fatores pertinentes na avaliação do nível dessas ameaças incluem:\n▪ o cargo ocupado pelo familiar imediato;\n▪ o papel do membro da equipe de asseguração."
+  },
+  {
+   "numero": "921.4A3",
+   "secao": "Familiar imediato de membro da equipe de asseguração",
+   "texto": "Um exemplo de medida que pode eliminar essa ameaça de interesse próprio, de familiaridade ou de intimidação é a remoção da pessoa da equipe de asseguração."
+  },
+  {
+   "numero": "921.4A4",
+   "secao": "Familiar imediato de membro da equipe de asseguração",
+   "texto": "Um exemplo de medida que pode ser salvaguarda no tratamento dessa ameaça de interesse próprio, de familiaridade ou de intimidação é a estruturação das responsabilidades da equipe de asseguração de forma que o membro da equipe de asseguração não trate de assuntos que são de responsabilidade do familiar imediato."
+  },
+  {
+   "numero": "R921.5",
+   "secao": "Familiar imediato de membro da equipe de asseguração",
+   "texto": "A pessoa não deve participar como membro da equipe de asseguração quando qualquer familiar imediato dessa pessoa:\n(a) for conselheiro ou diretor do cliente de asseguração;\n(b) for empregado em posição de exercer influência significativa sobre as informações do objeto do trabalho de asseguração; ou\n(c) tiver estado nessa posição durante qualquer período coberto pelo trabalho ou pelas informações do objeto."
+  },
+  {
+   "numero": "921.6A1",
+   "secao": "Familiar próximo de membro da equipe de asseguração",
+   "texto": "A ameaça de interesse próprio, de familiaridade ou de intimidação é criada quando familiar próximo de membro da equipe de asseguração é:\n(a) conselheiro ou diretor do cliente de asseguração; ou\n(b) empregado em posição de exercer influência significativa sobre o objeto subjacente ou, em um trabalho de asseguração, um empregado em posição de exercer influência significativa sobre as informações do objeto do trabalho de asseguração. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "921.6A2",
+   "secao": "Familiar próximo de membro da equipe de asseguração",
+   "texto": "Os fatores que são relevantes na avaliação do nível dessas ameaças incluem:\n▪ a natureza do relacionamento entre o membro da equipe de asseguração e o familiar próximo;\n▪ o cargo ocupado pelo familiar próximo;\n▪ o papel do membro da equipe de asseguração."
+  },
+  {
+   "numero": "921.6A3",
+   "secao": "Familiar próximo de membro da equipe de asseguração",
+   "texto": "Um exemplo de medida que pode eliminar essa ameaça de interesse próprio, de familiaridade ou de intimidação é a remoção da pessoa da equipe de asseguração."
+  },
+  {
+   "numero": "921.6A4",
+   "secao": "Familiar próximo de membro da equipe de asseguração",
+   "texto": "Um exemplo de medida que pode ser salvaguarda no tratamento dessa ameaça de interesse próprio, de familiaridade ou de intimidação é a estruturação das responsabilidades da equipe de asseguração, de forma que o membro da equipe de asseguração não trate de assuntos que são de responsabilidade do familiar próximo."
+  },
+  {
+   "numero": "R921.7",
+   "secao": "Outros relacionamentos próximos de membro da equipe de asseguração",
+   "texto": "O membro da equipe de asseguração deve consultar, de acordo com as políticas e procedimentos da firma, se o membro da equipe de asseguração tem relacionamento próximo com pessoa que não é familiar imediato ou próximo, mas que é:\n(a) conselheiro ou diretor do cliente de asseguração; ou\n(b) empregado em posição de exercer influência significativa sobre o objeto subjacente ou, em um trabalho de asseguração, um empregado em posição de exercer influência significativa sobre as informações do objeto do trabalho de asseguração. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "921.7A1",
+   "secao": "Outros relacionamentos próximos de membro da equipe de asseguração",
+   "texto": "Os fatores que são relevantes na avaliação do nível de ameaça de interesse próprio, de familiaridade ou de intimidação criada por esses relacionamentos incluem:\n▪ a natureza da relação entre a pessoa e o membro da equipe de asseguração;\n▪ o cargo que a pessoa ocupa no cliente;\n▪ o papel do membro da equipe de asseguração."
+  },
+  {
+   "numero": "921.7A2",
+   "secao": "Outros relacionamentos próximos de membro da equipe de asseguração",
+   "texto": "Um exemplo de medida que pode eliminar essa ameaça de interesse próprio, de familiaridade ou de intimidação é a remoção da pessoa da equipe de asseguração."
+  },
+  {
+   "numero": "921.7A3",
+   "secao": "Outros relacionamentos próximos de membro da equipe de asseguração",
+   "texto": "Um exemplo de medida que pode ser salvaguarda no tratamento dessa ameaça de interesse próprio, de familiaridade ou de intimidação é a estruturação das responsabilidades da equipe de asseguração, de forma que o membro da equipe de asseguração não trate de assuntos que são de responsabilidade da pessoa com quem o membro da equipe de asseguração tem relacionamento próximo."
+  },
+  {
+   "numero": "921.8A1",
+   "secao": "Relações com sócios e empregados da firma",
+   "texto": "A ameaça de interesse próprio, de familiaridade ou de intimidação pode ser criada pelo relacionamento pessoal ou familiar entre:\n(a) sócio ou empregado da firma que não é membro da equipe de asseguração; e\n(b) qualquer um dos seguintes profissionais no cliente de asseguração:\n(i) diretor ou executivo; ou\n(ii) empregado em posição de exercer influência significativa sobre o objeto subjacente ou, em um trabalho de asseguração, profissional em posição de exercer influência significativa sobre as informações do objeto do trabalho de asseguração. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "921.8A2",
+   "secao": "Relações com sócios e empregados da firma",
+   "texto": "Os fatores que são relevantes na avaliação do nível dessas ameaças incluem:\n▪ a natureza do relacionamento entre o sócio ou empregado da firma e o conselheiro, diretor ou empregado do cliente;\n▪ o nível de interação entre o sócio ou empregado da firma e a equipe de asseguração;\n▪ o cargo do sócio ou do empregado na firma;\n▪ o papel da pessoa no cliente."
+  },
+  {
+   "numero": "921.8A3",
+   "secao": "Relações com sócios e empregados da firma",
+   "texto": "Exemplos de ações que podem ser salvaguardas no tratamento dessas ameaças de interesse próprio, de familiaridade ou de intimidação incluem:\n▪ estruturar as responsabilidades do sócio ou do empregado para reduzir qualquer influência possível sobre o trabalho de asseguração;\n▪ revisor apropriado revisar o trabalho de asseguração relevante realizado."
+  },
+  {
+   "numero": "922.1",
+   "secao": "Introdução",
+   "texto": "A firma deve cumprir com os princípios fundamentais, ser independente e aplicar a estrutura conceitual descrita na Seção 120 da NBC PG 100 para identificar, avaliar e tratar ameaças à independência."
+  },
+  {
+   "numero": "922.2",
+   "secao": "Introdução",
+   "texto": "Se membro da equipe de asseguração atuou recentemente como conselheiro ou diretor, ou empregado do cliente de asseguração, a ameaça de interesse próprio, de autorrevisão ou de familiaridade pode ser criada. Esta Seção descreve os requisitos específicos e o material de aplicação pertinentes para a aplicação da estrutura conceitual nessas circunstâncias."
+  },
+  {
+   "numero": "R922.3",
+   "secao": "Atuação durante o período coberto pelo relatório de asseguração",
+   "texto": "A equipe de asseguração não deve incluir pessoa que, durante o período coberto pelo relatório de asseguração:\n(a) tenha atuado como conselheiro ou diretor do cliente de asseguração; ou\n(b) atuou em posição de exercer influência significativa sobre o objeto subjacente ou, em um trabalho de asseguração, profissional em posição de exercer influência significativa sobre as informações do objeto do trabalho de asseguração. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "922.4A1",
+   "secao": "Atuação anterior ao período coberto pelo relatório de asseguração",
+   "texto": "A ameaça de interesse próprio, de autorrevisão ou de familiaridade pode ser criada se, antes do período coberto pelo relatório de asseguração, membro da equipe de asseguração:\n(a) tiver atuado como conselheiro ou diretor do cliente de asseguração; ou\n(b) atuou em posição de exercer influência significativa sobre o objeto subjacente ou, em um trabalho de asseguração, profissional em posição de exercer influência significativa sobre as informações do objeto do trabalho de asseguração. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "922.4A2",
+   "secao": "Atuação anterior ao período coberto pelo relatório de asseguração",
+   "texto": "Os fatores pertinentes na avaliação do nível dessas ameaças incluem:\n▪ o cargo ocupado pela pessoa no cliente;\n▪ o período de tempo desde que a pessoa desligou-se do cliente;\n▪ o papel do membro da equipe de asseguração."
+  },
+  {
+   "numero": "922.4A3",
+   "secao": "Atuação anterior ao período coberto pelo relatório de asseguração",
+   "texto": "Um exemplo de medida que pode ser salvaguarda no tratamento dessa ameaça de interesse próprio, de autorrevisão ou de familiaridade é fazer com que um revisor apropriado revise o trabalho do membro da equipe de asseguração."
+  },
+  {
+   "numero": "923.1",
+   "secao": "Introdução",
+   "texto": "A firma deve cumprir com os princípios fundamentais, ser independente e aplicar a estrutura conceitual descrita na Seção 120 da NBC PG 100 para identificar, avaliar e tratar ameaças à independência."
+  },
+  {
+   "numero": "923.2",
+   "secao": "Introdução",
+   "texto": "Atuar como conselheiro ou diretor de cliente de asseguração cria ameaças de autorrevisão e de interesse próprio. Esta Seção descreve os requisitos específicos e o material de aplicação pertinentes para a aplicação da estrutura conceitual nessas circunstâncias."
+  },
+  {
+   "numero": "R923.3",
+   "secao": "Função de conselheiro ou diretor",
+   "texto": "O sócio ou empregado da firma não deve atuar como conselheiro ou diretor de cliente de asseguração da firma."
+  },
+  {
+   "numero": "R923.4",
+   "secao": "Atuação como secretário",
+   "texto": "O sócio ou empregado da firma não deve atuar como secretário de cliente de asseguração da firma, a menos que:\n(a) essa prática seja especificamente permitida nos termos da legislação local ou das regras ou práticas profissionais;\n(b) a administração tome todas as decisões pertinentes; e\n(c) as funções e atividades realizadas sejam limitadas àquelas rotineiras e de natureza administrativa, como a preparação de atas e a manutenção de declarações estatutárias."
+  },
+  {
+   "numero": "923.4A1",
+   "secao": "Atuação como secretário",
+   "texto": "O cargo de secretário tem diferentes implicações em diferentes jurisdições. As funções podem variar de administrativas (como administração de pessoal e manutenção dos registros da empresa) a funções diversas, como assegurar que a empresa cumpra com os regulamentos ou prestar consultoria sobre assuntos de governança corporativa. Geralmente, considera-se que essa função implica relacionamento próximo com a entidade. Portanto, a ameaça é criada se o sócio ou o empregado da firma atuar como secretário de cliente de asseguração (Mais informações sobre a prestação de serviços que não são de asseguração para cliente de asseguração estão apresentadas na Seção 950.)."
+  },
+  {
+   "numero": "924.1",
+   "secao": "Introdução",
+   "texto": "A firma deve cumprir com os princípios fundamentais, ser independente e aplicar a estrutura conceitual descrita na Seção 120 da NBC PG 100 para identificar, avaliar e tratar ameaças à independência."
+  },
+  {
+   "numero": "924.2",
+   "secao": "Introdução",
+   "texto": "Vínculos empregatícios com cliente de asseguração podem criar ameaças de interesse próprio, de familiaridade ou de intimidação. Esta Seção descreve os requisitos específicos e o material de aplicação pertinentes para a aplicação da estrutura conceitual nessas circunstâncias."
+  },
+  {
+   "numero": "924.3A1",
+   "secao": "Geral",
+   "texto": "A ameaça de familiaridade ou de intimidação pode ser criada se qualquer uma das pessoas a seguir tiver sido membro da equipe de asseguração ou sócio da firma:\n▪ conselheiro ou diretor do cliente de asseguração;\n▪ empregado em posição de exercer influência significativa sobre o objeto subjacente ou, em um trabalho de asseguração, profissional em posição de exercer influência significativa sobre as informações do objeto do trabalho de asseguração. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "R924.4",
+   "secao": "Restrições a ex-sócio ou ex-membro da equipe de asseguração",
+   "texto": "Se o ex-sócio foi contratado por cliente de asseguração da firma ou ex-membro da equipe de asseguração foi contratado pelo cliente de asseguração como:\n(a) conselheiro ou diretor; ou\n(b) empregado em posição de exercer influência significativa sobre o objeto subjacente ou, em um trabalho de asseguração, profissional em posição de exercer influência significativa sobre as informações do objeto do trabalho de asseguração, a pessoa não deve continuar a participar das atividades comerciais ou profissionais da firma. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "924.4A1",
+   "secao": "Restrições a ex-sócio ou ex-membro da equipe de asseguração",
+   "texto": "Mesmo que uma das pessoas descritas no item R924.4 tenha sido contratada pelo cliente de asseguração em um desses cargos e não continue a participar das atividades comerciais ou profissionais da firma, a ameaça de familiaridade ou de intimidação ainda pode ser criada."
+  },
+  {
+   "numero": "924.4A2",
+   "secao": "Restrições a ex-sócio ou ex-membro da equipe de asseguração",
+   "texto": "A ameaça de familiaridade ou de intimação também pode ser criada se ex-sócio da firma foi contratado por entidade para um dos cargos descritos no item 924.3A1, e a entidade tornou-se, posteriormente, cliente de asseguração da firma."
+  },
+  {
+   "numero": "924.4A3",
+   "secao": "Restrições a ex-sócio ou ex-membro da equipe de asseguração",
+   "texto": "Os fatores pertinentes na avaliação do nível dessas ameaças incluem:\n▪ o cargo que a pessoa assumiu no cliente;\n▪ o envolvimento que a pessoa tem com a equipe de asseguração;\n▪ o período de tempo decorrido desde que a pessoa deixou de ser membro da equipe de asseguração ou sócio da firma;\n▪ o cargo anterior da pessoa na equipe de asseguração ou firma. Um exemplo é se a pessoa era responsável por manter o contato regular com a administração ou os responsáveis pela governança do cliente."
+  },
+  {
+   "numero": "924.4A4",
+   "secao": "Restrições a ex-sócio ou ex-membro da equipe de asseguração",
+   "texto": "Exemplos de ações que podem ser salvaguardas no tratamento dessa ameaça de familiaridade ou de intimidação incluem:\n▪ fazer acordos para que a pessoa não tenha direito a nenhum benefício ou pagamento da firma, a menos que eles sejam concedidos nos termos de acordos fixos predeterminados;\n▪ fazer acordos de forma que qualquer valor devido para a pessoa não seja material para a firma;\n▪ modificar o plano para o trabalho de asseguração;\n▪ designar pessoas para a equipe de asseguração com experiência suficiente em relação à pessoa que foi contratada pelo cliente.\n▪ revisão por revisor apropriado do trabalho do ex-membro da equipe de asseguração."
+  },
+  {
+   "numero": "R924.5",
+   "secao": "Membros da equipe de asseguração em negociações de emprego com cliente",
+   "texto": "A firma deve ter políticas e procedimentos que requerem que os membros da equipe de asseguração notifiquem a firma ao iniciarem negociações de emprego com cliente de asseguração."
+  },
+  {
+   "numero": "924.5A1",
+   "secao": "Membros da equipe de asseguração em negociações de emprego com cliente",
+   "texto": "A ameaça de interesse próprio é criada quando membro da equipe de asseguração participa do trabalho de asseguração sabendo que o membro da equipe de asseguração será contratado, ou pode ser contratado pelo cliente em algum momento no futuro."
+  },
+  {
+   "numero": "924.5A2",
+   "secao": "Membros da equipe de asseguração em negociações de emprego com cliente",
+   "texto": "Um exemplo de medida que pode eliminar essa ameaça de interesse próprio é a remoção da pessoa da equipe de asseguração."
+  },
+  {
+   "numero": "924.5A3",
+   "secao": "Membros da equipe de asseguração em negociações de emprego com cliente",
+   "texto": "Um exemplo de medida que pode ser salvaguarda no tratamento dessa ameaça de interesse próprio é a revisão por revisor apropriado de quaisquer julgamentos significativos feitos por esse membro da equipe de asseguração enquanto ele esteve na equipe."
+  },
+  {
+   "numero": "940.1",
+   "secao": "Introdução",
+   "texto": "A firma deve cumprir com os princípios fundamentais, ser independente e aplicar a estrutura conceitual descrita na Seção 120 da NBC PG 100 para identificar, avaliar e tratar ameaças à independência."
+  },
+  {
+   "numero": "940.2",
+   "secao": "Introdução",
+   "texto": "Quando a pessoa fica envolvida em trabalho de asseguração de natureza recorrente por longo período de tempo, ameaças de familiaridade e de interesse próprio podem ser criadas. Esta Seção descreve os requisitos e o material de aplicação pertinentes para a aplicação da estrutura conceitual nessas circunstâncias."
+  },
+  {
+   "numero": "940.3A1",
+   "secao": "Geral",
+   "texto": "A ameaça de familiaridade pode ser criada em decorrência da longa associação da pessoa com:\n(a) cliente de asseguração;\n(b) a alta administração do cliente de asseguração; ou\n(c) o objetou, em um trabalho de asseguração, as informações do objeto do trabalho de asseguração. (Alterada pela Revisão NBC 24)"
+  },
+  {
+   "numero": "940.3A2",
+   "secao": "Geral",
+   "texto": "A ameaça de interesse próprio pode ser criada em decorrência da preocupação da pessoa em perder o cliente de asseguração de longa data ou do interesse em manter relação pessoal próxima com membro da alta administração ou com os responsáveis pela governança. Essa ameaça pode influenciar o julgamento da pessoa de forma inapropriada."
+  },
+  {
+   "numero": "940.3A3",
+   "secao": "Geral",
+   "texto": "Os fatores pertinentes na avaliação do nível dessas ameaças de familiaridade ou de interesse próprio incluem:\n▪ a natureza do trabalho de asseguração;\n▪ há quanto tempo a pessoa é membro da equipe de asseguração, tempo de serviço da pessoa na equipe e a natureza dos papéis desempenhados, incluindo se essa relação existia quando a pessoa estava em outra firma;\n▪ até que ponto o trabalho da pessoa é orientado, revisado e supervisionado por pessoal em cargos superiores;\n▪ até que ponto a pessoa, em decorrência de seu tempo de serviço, tem capacidade de influenciar o resultado do trabalho de asseguração, como, por exemplo, tomando decisões chave ou orientando o trabalho de outros membros da equipe de asseguração;\n▪ a proximidade da relação pessoal da pessoa com o cliente de asseguração ou, se pertinente, com a alta administração;\n▪ a natureza, a frequência e a extensão da interação entre a pessoa e o cliente de asseguração;\n▪ se a natureza ou a complexidade do objeto subjacente ou das informações do objeto mudou;\n▪ se houve alguma mudança recente na pessoa ou nas pessoas do cliente de asseguração que são responsáveis pelo objeto subjacente ou, em um trabalho de asseguração, pelas informações sobre o objeto ou, se pertinente, na alta administração. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "940.3A4",
+   "secao": "Geral",
+   "texto": "A combinação de dois ou mais fatores pode aumentar ou reduzir o nível das ameaças. Por exemplo, as ameaças de familiaridade criadas ao longo do tempo em decorrência da relação cada vez mais próxima entre a pessoa membro da equipe de asseguração e um profissional do cliente de asseguração que está em uma posição de exercer influência significativa sobre o objeto subjacente ou, em um trabalho de asseguração, as informações sobre o objeto, seriam reduzidas pela saída dessa pessoa que é profissional do cliente. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "940.3A5",
+   "secao": "Geral",
+   "texto": "Um exemplo de medida que pode eliminar as ameaças de familiaridade e de interesse próprio em relação a trabalho específico seria rotação da pessoa da equipe de asseguração."
+  },
+  {
+   "numero": "940.3A6",
+   "secao": "Geral",
+   "texto": "Exemplos de ações que podem ser salvaguardas no tratamento dessas ameaças de familiaridade ou de interesse próprio incluem:\n▪ mudar o papel da pessoa na equipe de asseguração ou a natureza e a extensão das tarefas desempenhadas pela pessoa;\n▪ fazer com que um revisor apropriado que não era membro da equipe de asseguração revise o trabalho da pessoa;\n▪ realizar revisões periódicas e independentes de qualidade, internas ou externas, do trabalho."
+  },
+  {
+   "numero": "R940.4",
+   "secao": "Geral",
+   "texto": "Se a firma decide que o nível das ameaças criadas somente pode ser tratado mediante rotação da pessoa na equipe de auditoria, a firma deve determinar o período apropriado durante o qual a pessoa não deve:\n(a) ser membro da equipe de asseguração para o trabalho de asseguração;\n(b) realizar uma revisão da qualidade do trabalho de asseguração, ou uma revisão consistente com o objetivo de uma revisão da qualidade do trabalho asseguração, para o trabalho de asseguração; ou\n(c) exercer influência direta sobre o resultado do trabalho de asseguração.\nO período deve ter duração suficiente para permitir que as ameaças de familiaridade e de interesse próprio sejam tratadas. (Alterado pela Revisão NBC 24)\nSEÇÃO 950 – PRESTAÇÃO DE SERVIÇOS QUE NÃO SÃO DE ASSEGURAÇÃO PARA CLIENTES DE ASSEGURAÇÃO DIFERENTES DE CLIENTES DE AUDITORIA E REVISÃO"
+  },
+  {
+   "numero": "950.1",
+   "secao": "Introdução",
+   "texto": "A firma deve cumprir com os princípios fundamentais, ser independente e aplicar a estrutura conceitual descrita na Seção 120 da NBC PG 100 para identificar, avaliar e tratar ameaças à independência."
+  },
+  {
+   "numero": "950.2",
+   "secao": "Introdução",
+   "texto": "As firmas podem prestar uma gama de serviços que não são de asseguração para seus clientes de asseguração, de acordo com suas habilidades e especialização. A prestação de certos serviços que não são de asseguração para clientes de asseguração pode criar ameaças ao cumprimento dos princípios fundamentais e à independência. (Alterado pela Revisão NBC 24)\nRequisitos e material de aplicação\n(Excluído pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)\n▪ (Excluído pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)\n▪ (Excluído pela Revisão NBC 24)\n(Excluído pela Revisão NBC 24)\n(c) (Excluído pela Revisão NBC 24)\n(b) (Excluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "950.3",
+   "secao": "Introdução",
+   "texto": "Esta seção estabelece os requisitos e o material de aplicação relevantes para a aplicação da estrutura conceitual para identificar, avaliar e tratar ameaças à independência ao prestar serviços de não asseguração a clientes de asseguração. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "950.4",
+   "secao": "Introdução",
+   "texto": "As novas práticas empresariais, a evolução dos mercados financeiros e as mudanças na tecnologia são alguns dos desenvolvimentos que tornam impossível elaborar uma lista abrangente de serviços de não asseguração que as firmas podem prestar a um cliente de asseguração. A estrutura conceitual e as disposições gerais desta seção se aplicam quando uma firma propõe a um cliente a prestação de um serviço de não asseguração para o qual não existem requisitos específicos e material de aplicação. (Incluído pela Revisão NBC 24)\nDisposições Gerais\nRisco de Assumir Responsabilidades da Administração ao Prestar um Serviço de Não Asseguração"
+  },
+  {
+   "numero": "950.5",
+   "secao": "Introdução",
+   "texto": "Os requisitos e o material de aplicação desta seção se aplicam quando uma firma:\n(a) usa tecnologia para prestar um serviço de não asseguração a um cliente de asseguração; ou\n(b) fornece, vende, revende ou licencia tecnologia resultando na prestação de um serviço de não asseguração pela firma:\n(i) para um cliente de asseguração; ou\n(ii) para uma entidade que presta serviços usando essa tecnologia a clientes de asseguração da firma. (Incluído pela Revisão NBC 28)\n(Renumerado de 950.5A1 para 950.6A1 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "950.6A1",
+   "secao": "Introdução",
+   "texto": "Quando uma firma presta um serviço de não asseguração a um cliente de asseguração, existe o risco de uma firma assumir uma responsabilidade da administração em relação ao objeto subjacente e, em um trabalho de asseguração, às informações sobre o objeto do trabalho de asseguração, a menos que a firma esteja satisfeita de que os requisitos dos itens R900.13 e R900.14 foram cumpridos. (Renumerado de 950.5A1 para 950.6A1 pela Revisão NBC 28)\nAceitação de um Trabalho para Prestar um Serviço de Não Asseguração\n(Renumerado de R950.6 para R950.7 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "R950.7",
+   "secao": "Introdução",
+   "texto": "Antes de uma firma aceitar um trabalho para prestar um serviço de não asseguração a um cliente de asseguração, a firma deverá aplicar a estrutura conceitual para identificar, avaliar e tratar qualquer ameaça à independência que possa ser criada pela prestação desse serviço. (Renumerado de R950.6 para R950.7 pela Revisão NBC 28)\nIdentificação e Avaliação de Ameaças\n(Renumerado de 950.7A1 para 950.8A1 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "950.8A1#anterior",
+   "secao": "Introdução",
+   "texto": "Uma descrição das categorias de ameaças que podem surgir quando uma firma presta um serviço de não asseguração a um cliente de asseguração é apresentada no item 120.6 A3. (Renumerado de 950.7A1 para 950.8A1 pela Revisão NBC 28)\n▪ (Alterado e renumerado de 950.7A2 para 950.8A2 pela Revisão NBC 28)",
+   "anterior": true
+  },
+  {
+   "numero": "950.8A2",
+   "secao": "Introdução",
+   "texto": "Os fatores relevantes na identificação e na avaliação das diferentes ameaças que podem ser criadas pela prestação de um serviço de não asseguração a um cliente de asseguração incluem:\n▪ A a natureza, o escopo, o uso pretendido e a finalidade do trabalho;.\n▪ A a forma como o serviço será prestado, como o pessoal envolvido e sua localização;.\n▪ A a dependência do cliente em relação ao serviço, incluindo a frequência com que o serviço será prestado;.\n▪ O o ambiente legal e regulatório em que o serviço é prestado;.\n▪ Se se o cliente é uma entidade de interesse público;.\n▪ o nível de conhecimento da administração e dos funcionários do cliente em relação ao tipo de serviço prestado;.\n▪ Se se o resultado do serviço afetará o objeto subjacente e, em um trabalho de asseguração, os assuntos refletidos nas informações sobre o objeto do trabalho de asseguração e, em caso afirmativo:\n▪ A a extensão em que o resultado do serviço terá um efeito material sobre o objeto subjacente e, em um trabalho de asseguração, as informações sobre o objeto do trabalho de asseguração;.\n▪ A a extensão em que o cliente de asseguração determina questões significativas de julgamento (Ref: Par.Ver itens R900.13 a R900.14);.\n▪ oO grau de confiança que será depositado no resultado do serviço como parte do trabalho de asseguração; e.\n▪ O o honorário relativo à prestação do serviço de não asseguração. (Alterado e renumerado de 950.7A2 para 950.8A2 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "950.8A1",
+   "secao": "Materialidade Referente às Informações de um Cliente de Asseguração",
+   "texto": "A materialidade é um fator relevante na avaliação de ameaças criadas pela prestação de um serviço de não asseguração a um cliente de asseguração. O conceito de materialidade em relação a informações sobre o objeto de um cliente de asseguração é abordado na NBC TO 3000. A determinação da materialidade envolve o exercício de julgamento profissional e é impactada por fatores quantitativos e qualitativos. Também é afetada pelas percepções das necessidades de informações financeiras ou outras informações dos usuários. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "950.9A1",
+   "secao": "Múltiplos Serviços de Não Asseguração Prestados ao Mesmo Cliente de Asseguração",
+   "texto": "Uma firma pode prestar múltiplos serviços de não asseguração a um cliente de asseguração. Nessas circunstâncias, o efeito combinado das ameaças criadas pela prestação desses serviços é relevante para a avaliação das ameaças pela firma. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "950.10A1",
+   "secao": "Ameaças de Autorrevisão",
+   "texto": "Uma ameaça de autorrevisão pode ser criada se, em um trabalho de asseguração, a firma estiver envolvida na preparação de informações sobre o objeto que subsequentemente tornem-se as informações sobre o objeto de um trabalho de asseguração. Exemplos de serviços de não asseguração que podem criar essas ameaças de autorrevisão ao prestar serviços relacionados às informações sobre o objeto de um trabalho de asseguração incluem:\n(a) desenvolver e preparar informações prospectivas e posteriormente emitir um relatório de asseguração sobre essas informações; e\n(b) realizar uma avaliação relacionada ou que faça parte das informações sobre o objeto de um trabalho de asseguração. (Incluído pela Revisão NBC 24)"
+  },
+  {
+   "numero": "950.11A1",
+   "secao": "Ameaças de Autorrevisão",
+   "texto": "Uma ameaça de autorrevisão pode ser criada se, em um trabalho de asseguração, a firma estiver envolvida na preparação de informações sobre o objeto que subsequentemente tornem-se as informações sobre o objeto de um trabalho de asseguração. Exemplos de serviços de não asseguração que podem criar essas ameaças de autorrevisão ao prestar serviços relacionados às informações sobre o objeto de um trabalho de asseguração incluem:\n(a) desenvolver e preparar informações prospectivas e posteriormente emitir um relatório de asseguração sobre essas informações; e\n(b) realizar uma avaliação relacionada ou que faça parte das informações sobre o objeto de um trabalho de asseguração;\n(c) projetar, desenvolver, implementar, operar, manter, monitorar, atualizar ou fazer evolução dos sistemas de TI ou controles de TI e, subsequentemente, realizar um trabalho de asseguração de uma demonstração ou relatório preparado sobre os sistemas de TI ou controles de TI; e\n(d) projetar, desenvolver, implementar, operar, manter, monitorar, atualizar ou fazer upgrade dos sistemas de TI e, subsequentemente, emitir um relatório de asseguração sobre as informações sobre o objeto, tais como elementos de informações não financeiras, que são preparadas a partir informações geradas por esses sistemas de TI. (Alterado e renumerado de 950.10A1 para 950.11A1 pela Revisão NBC 28)\nClientes de asseguração que são entidades de interesse público\n(Renumerado de 950.11A1 para 950.12A1 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "950.12A1",
+   "secao": "Ameaças de Autorrevisão",
+   "texto": "As expectativas sobre a independência de uma firma são maiores quando um trabalho de asseguração é realizado por uma firma para uma entidade de interesse público e os resultados desse trabalho são:\n(a) disponibilizados publicamente, inclusive para acionistas e outros stakeholders; ou\n(b) fornecidos a uma entidade ou organização constituída por lei ou regulamento para supervisionar o funcionamento de um setor ou atividade comercial.\nA consideração dessas expectativas faz parte do teste de um terceiro razoável e informado, a ser aplicado ao determinar se um serviço de não asseguração deve ser prestado a um cliente de asseguração. (Renumerado de 950.11A1 para 950.12A1 pela Revisão NBC 28)\n(Alterado e renumerado de 950.11A2 para 950.12A2 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "950.12A2",
+   "secao": "Ameaças de Autorrevisão",
+   "texto": "Se existir uma ameaça de autorrevisão com relação a um trabalho realizado nas circunstâncias descritas no item 950.12A1 (b), a firma é incentivada a divulgar a existência dessa ameaça de autorrevisão e as medidas tomadas para tratá-la para a parte que contrata a firma ou os responsáveis pela governança do cliente de asseguração e para a entidade ou organização constituída por lei ou regulamento para supervisionar o funcionamento de um setor ou de uma atividade comercial para a qual serão fornecidos os resultados do trabalho. (Alterado e renumerado de 950.11A2 para 950.12A2 pela Revisão NBC 28)\nTratando Ameaças\n(Renumerado de 950.12A1 para 950.13A1 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "950.13A1",
+   "secao": "Ameaças de Autorrevisão",
+   "texto": "Os itens 120.10 a 120.10 A2 incluem um requisito e o material de aplicação relevantes ao tratarem ameaças à independência, incluindo uma descrição das salvaguardas(Renumerado de 950.12A1 para 950.13A1 pela Revisão NBC 28)\n(Renumerado de 950.12A2 para 950.13A2 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "950.13A2",
+   "secao": "Ameaças de Autorrevisão",
+   "texto": "Ameaças à independência criadas pela prestação de um serviço de não asseguração ou de múltiplos serviços a um cliente de asseguração variam, dependendo dos fatos e das circunstâncias do trabalho de asseguração e da natureza do serviço. Essas ameaças podem ser tratadas por meio da aplicação de salvaguardas ou do ajuste do escopo do serviço proposto. (Renumerado de 950.12A2 para 950.13A2 pela Revisão NBC 28)\n▪ (Renumerado de 950.12A3 para 950.13A3 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "950.13A3",
+   "secao": "Ameaças de Autorrevisão",
+   "texto": "Exemplos de ações que podem ser salvaguardas para tratar essas ameaças incluem:\n▪ Utilizar profissionais que não sejam membros da equipe de asseguração para realizar o serviço.\n▪ Ter um revisor apropriado, que não esteve envolvido na prestação do serviço, para revisar o trabalho ou serviço de asseguração realizado. (Renumerado de 950.12A3 para 950.13A3 pela Revisão NBC 28)\n(c) (Renumerado de 950.12A4 para 950.13A4 pela Revisão NBC 28)"
+  },
+  {
+   "numero": "950.13A4",
+   "secao": "Ameaças de Autorrevisão",
+   "texto": "As salvaguardas podem não estar disponíveis para reduzir a ameaça criada pela prestação de um serviço de não asseguração a um cliente de asseguração a um nível aceitável. Nessa situação, a aplicação da estrutura conceitual exige que a firma:\n(a) ajuste o escopo do serviço proposto para eliminar as circunstâncias que estão criando a ameaça;\n(b) recuse ou encerre o serviço que cria a ameaça que não pode ser eliminada ou reduzida a um nível aceitável; ou\n(c) encerre o trabalho de asseguração. (Renumerado de 950.12A4 para 950.13A4 pela Revisão NBC 28)\nSEÇÃO 990 – RELATÓRIOS QUE INCLUEM RESTRIÇÃO DE USO E DE DISTRIBUIÇÃO (TRABALHOS DE ASSEGURAÇÃO DIFERENTES DE AUDITORIA E REVISÃO)"
+  },
+  {
+   "numero": "990.1",
+   "secao": "Introdução",
+   "texto": "A firma deve cumprir com os princípios fundamentais, ser independente e aplicar a estrutura conceitual descrita na Seção 120 da NBC PG 100 para identificar, avaliar e tratar ameaças à independência."
+  },
+  {
+   "numero": "990.2",
+   "secao": "Introdução",
+   "texto": "Esta Seção descreve certas modificações nesta Norma que são permitidas em determinadas circunstâncias que envolvem trabalhos de asseguração em que o relatório inclui restrição ao uso e à distribuição. Nesta Seção, o trabalho para a emissão de relatório de asseguração de uso e distribuição restritos nas circunstâncias descritas no item R990.3 é denominado” trabalho de asseguração elegível”."
+  },
+  {
+   "numero": "R990.3",
+   "secao": "Geral",
+   "texto": "Quando a firma pretende emitir relatório sobre trabalho de asseguração que inclui restrição de uso e de distribuição, os requisitos de independência descritos nesta Norma devem ser elegíveis para as modificações que são permitidas por esta Seção, mas somente se:\n(a) a firma comunica aos usuários previstos do relatório os requisitos de independência modificados que devem ser aplicados na prestação do serviço; e\n(b) os usuários previstos do relatório entendem a finalidade, as informações do objeto e as limitações do relatório e concordam explicitamente com a aplicação das modificações."
+  },
+  {
+   "numero": "990.3A1",
+   "secao": "Geral",
+   "texto": "Os usuários previstos do relatório podem obter entendimento da finalidade, das informações do objeto e das limitações do relatório ao participar, diretamente ou indiretamente, por meio de representante com autoridade para atuar pelos usuários previstos, no estabelecimento da natureza e do alcance do trabalho. Em qualquer um dos casos, essa participação ajuda a firma a comunicar aos usuários previstos os assuntos relacionados com a independência, incluindo as circunstâncias que são pertinentes para a aplicação da estrutura conceitual. Ela também permite que a firma obtenha a concordância dos usuários previstos com os requisitos de independência modificados."
+  },
+  {
+   "numero": "R990.4",
+   "secao": "Geral",
+   "texto": "Quando os usuários previstos são uma classe de usuários que não são especificamente identificáveis por nome na época em que os termos do trabalho são estabelecidos, a firma deve, posteriormente, informar a esses usuários sobre os requisitos de independência modificados e acordados por seu representante."
+  },
+  {
+   "numero": "990.4A1",
+   "secao": "Geral",
+   "texto": "Por exemplo, quando os usuários previstos são uma classe de usuários como credores em acordo de empréstimo sindicalizado, a firma pode descrever os requisitos de independência modificados na carta de contratação para o representante dos credores. O representante pode então disponibilizar a carta de contratação da firma para os membros do grupo de credores para atender à exigência de que a firma informe esses usuários sobre os requisitos de independência modificados e acordados pelo representante."
+  },
+  {
+   "numero": "R990.5",
+   "secao": "Geral",
+   "texto": "Quando a firma realiza trabalho de asseguração elegível, quaisquer modificações nesta Norma devem ser limitadas àquelas descritas nos itens de R990.7 a R990.8."
+  },
+  {
+   "numero": "R990.6",
+   "secao": "Geral",
+   "texto": "Se a firma também emite relatório de asseguração que não inclui restrição de uso e de distribuição para o mesmo cliente, ela deve aplicar esta Norma a esse trabalho de asseguração.\nInteresses financeiros, empréstimos e garantias, relacionamentos comerciais, relacionamentos familiares e pessoais"
+  },
+  {
+   "numero": "R990.7",
+   "secao": "Geral",
+   "texto": "Quando a firma realiza trabalho de asseguração elegível:\n(a) as disposições pertinentes descritas nas Seções 910, 911, 920, 921, 922 e 924 precisam ser aplicadas somente aos membros da equipe de trabalho e seus familiares imediatos e próximos;\n(b) a firma deve identificar, avaliar e tratar quaisquer ameaças à independência criadas por interesses e relacionamentos, conforme descritos nas Seções 910, 911, 920, 921, 922 e 924, entre o cliente de asseguração e os membros da equipe de asseguração a seguir:\n(i) aqueles que prestam consultoria sobre assuntos técnicos ou assuntos específicos do setor, transações ou eventos; e\n(ii) aqueles que realizam uma revisão da qualidade do trabalho de asseguração, ou uma revisão consistente com o objetivo de uma revisão da qualidade do trabalho, para o trabalho de asseguração; e\n(c) a firma deve avaliar e tratar quaisquer ameaças que a equipe de asseguração tem motivo para acreditar que são criadas por interesses e relacionamentos entre o cliente de asseguração e outras pessoas da firma que podem influenciar diretamente o resultado do trabalho de asseguração, conforme descrito nas Seções 910, 911, 920, 921, 922 e 924. (Alterado pela Revisão NBC 24)"
+  },
+  {
+   "numero": "990.7A1",
+   "secao": "Geral",
+   "texto": "Outras pessoas na firma que podem influenciar diretamente o resultado do trabalho de asseguração incluem aqueles que recomendam a remuneração, ou que exercem a supervisão direta, a administração ou outra forma de monitoramento do sócio do trabalho de asseguração em relação à execução do trabalho de asseguração."
+  },
+  {
+   "numero": "R990.8",
+   "secao": "Geral",
+   "texto": "Quando a firma realiza trabalho de asseguração elegível, a firma não deve deter interesse financeiro direto ou interesse indireto relevante no cliente de asseguração."
+  }
+ ]
+}

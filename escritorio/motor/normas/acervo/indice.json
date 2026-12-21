@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18",
+ "atualizado": "2026-12-21",
  "normas": [
   {
    "codigo": "CPC 00",
@@ -2169,6 +2169,38 @@
    "ficticio": false
   },
   {
+   "codigo": "NBC TA 315",
+   "titulo": "Identificação e Avaliação dos Riscos de Distorção Relevante",
+   "arquivo": "nbc-ta-315.json",
+   "versao": "9b77328e532e",
+   "itens": 279,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA315(R2).pdf",
+    "pagina": null,
+    "arquivo": "NBCTA315(R2).pdf",
+    "sha256": "b8472136904c87a4710749207d532605767a3609b7c46851fdec88d95f42eca3"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 330",
+   "titulo": "Resposta do Auditor aos Riscos Avaliados",
+   "arquivo": "nbc-ta-330.json",
+   "versao": "8721984bd2c8",
+   "itens": 95,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA330(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCTA330(R1).doc",
+    "sha256": "960664ebcdf78b420b66f85d3dec82e04fbcb716a9e2cb933108aea3e3ec8e50"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
    "codigo": "NBC TA 530",
    "titulo": "Amostragem em Auditoria",
    "arquivo": "nbc-ta-530.json",
@@ -2199,6 +2231,22 @@
     "sha256": "23a021758dbb7935c6d46017181de02de84dfa96448aebafaf7a212838c11161"
    },
    "importadoEm": "2026-12-18",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 705",
+   "titulo": "Modificações na Opinião do Auditor Independente",
+   "arquivo": "nbc-ta-705.json",
+   "versao": "1df212cff80f",
+   "itens": 58,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA705.pdf",
+    "pagina": null,
+    "arquivo": "NBCTA705.pdf",
+    "sha256": "dea446893e40ad9db59d4b5f55886ea724388964c02be9b49b14deb3de4bd7f4"
+   },
+   "importadoEm": "2026-12-21",
    "ficticio": false
   },
   {

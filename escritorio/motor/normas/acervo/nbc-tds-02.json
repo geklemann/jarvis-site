@@ -1,0 +1,583 @@
+{
+ "codigo": "NBC TDS 02",
+ "codigoNoTexto": null,
+ "titulo": "Divulgações Relacionadas ao Clima",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTDS_02.doc",
+  "pagina": null,
+  "arquivo": "NBCTDS_02.doc",
+  "sha256": "e867bc95b41da4e8bcdec20d9460bc20ccfb7cb9718ed8ed20fdce481a6b329c"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [],
+ "versao": "863fa5ec83eb",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "O objetivo desta Norma é exigir que a entidade divulgue informações sobre seus riscos e oportunidades relacionados às mudanças climáticas que sejam relevantes aos principais usuários de relatórios financeiros para fins gerais ao tomar decisões relacionadas ao fornecimento de recursos à entidade.1"
+  },
+  {
+   "numero": "2",
+   "secao": null,
+   "texto": "Esta norma exige que a entidade divulgue informações sobre os riscos e oportunidades relacionados às mudanças climáticas para os quais há expectativa razoável de que poderiam afetar os fluxos de caixa da entidade, seu acesso a financiamento ou custo de capital no curto, médio ou longo prazo. Para os fins desta norma, esses riscos e oportunidades são conjuntamente referidos como “riscos e oportunidades relacionados às mudanças climáticas para os quais há expectativa razoável de que poderiam afetar as perspectivas da entidade”."
+  },
+  {
+   "numero": "3",
+   "secao": "Alcance",
+   "texto": "Esta norma aplica-se a:\n(a) riscos relacionados às mudanças climáticas aos quais a entidade está exposta, que são:\n(i) riscos físicos relacionados ao clima; e\n(ii) riscos de transição relacionados ao clima; e\n(b) oportunidades relacionadas ao clima disponíveis à entidade."
+  },
+  {
+   "numero": "4",
+   "secao": "Alcance",
+   "texto": "Riscos e oportunidades relacionados às mudanças climáticas que não tenham expectativa razoável de afetar as perspectivas da entidade estão fora do alcance desta norma."
+  },
+  {
+   "numero": "5",
+   "secao": "Governança",
+   "texto": "O objetivo das divulgações financeiras relacionadas ao clima sobre governança é permitir que os usuários de relatórios financeiros para fins gerais entendam os processos, controles e procedimentos de governança que a entidade utiliza para monitorar, gerenciar e supervisionar os riscos e oportunidades relacionados ao clima."
+  },
+  {
+   "numero": "6",
+   "secao": "Governança",
+   "texto": "Para atingir esse objetivo, a entidade deverá divulgar informações sobre:\n(a) o(s) órgão(s) de governança (que pode(m) incluir um conselho, comitê ou órgão equivalente responsável pela governança) ou indivíduo(s) responsável(is) pela supervisão dos riscos e oportunidades relacionados ao clima. Especificamente, a entidade deverá identificar esse(s) órgão(s) ou indivíduo(s) e divulgar informações sobre:\n(i) como as responsabilidades pelos riscos e oportunidades relacionados às mudanças climáticas são refletidas nos termos de referência, mandatos, descrições de funções e outras políticas correlatas aplicáveis a esse(s) órgão(s) ou indivíduo(s);\n(ii) como o(s) órgão(s) ou indivíduo(s) determina(m) se existem ou serão desenvolvidas habilidades e competências adequadas para supervisionar estratégias destinadas a responder aos riscos e oportunidades relacionados ao clima;\n(iii) como e com qual frequência o(s) órgãos(s) ou indivíduo(s) é(são) informado(s) sobre os riscos e oportunidades relacionados ao clima;\n(iv) como o(s) órgãos(s) ou indivíduo(s) leva(m) em consideração os riscos e oportunidades relacionados às mudanças climáticas ao supervisionar a estratégia da entidade, suas decisões sobre principais transações e seus processos de gestão de riscos e políticas correlatas, inclusive se o(s) órgão(s) ou indivíduo(s) considerou(aram) trade-offs associados a esses riscos e oportunidades; e\n(v) como o(s) órgãos(s) ou indivíduo(s) supervisiona(m) a definição de metas referentes aos riscos e oportunidades relacionados às mudanças climáticas e monitora(m) o progresso em relação a essas metas (ver itens 33–36), incluindo se e como as respectivas métricas de desempenho são incluídas nas políticas de remuneração (ver item 29(g)).\n(b) a função da administração nos processos, controles e procedimentos de governança utilizados para monitorar, gerenciar e supervisionar os riscos e oportunidades relacionados ao clima, incluindo informações sobre:\n(i) se a função é delegada a um cargo de nível executivo específico ou a um comitê executivo e como a supervisão é exercida sobre esse cargo ou comitê; e\n(ii) se a administração utiliza controles e procedimentos para apoiar a supervisão dos riscos e oportunidades relacionados às mudanças climáticas e, em caso afirmativo, como esses controles e procedimentos estão integrados com outras funções internas."
+  },
+  {
+   "numero": "7",
+   "secao": "Governança",
+   "texto": "Ao preparar as divulgações para cumprir os requisitos do item 6, a entidade deverá evitar duplicidade desnecessária de acordo com a NBC TDS 01 Requisitos Gerais para Divulgação de Informações Financeiras Relacionadas à Sustentabilidade (ver item B42(b) do NBC TDS 01). Por exemplo, embora a entidade deva fornecer as informações exigidas no item 6, se a supervisão dos riscos e oportunidades relacionados à sustentabilidade for gerenciada de forma integrada, a entidade evitaria duplicidade fornecendo divulgações integradas de governança em vez de divulgações separadas para cada risco e oportunidade relacionados à sustentabilidade."
+  },
+  {
+   "numero": "8",
+   "secao": "Estratégia",
+   "texto": "O objetivo das divulgações financeiras relacionadas ao clima sobre estratégia é permitir que usuários de relatórios financeiros para fins gerais entendam a estratégia da entidade para gerenciar os riscos e oportunidades relacionados ao clima."
+  },
+  {
+   "numero": "9",
+   "secao": "Estratégia",
+   "texto": "Especificamente, a entidade deverá divulgar informações para permitir que os usuários de relatórios financeiros para fins gerais entendam:\n(a) os riscos e oportunidades relacionados às mudanças climáticas para os quais há expectativa razoável de que poderiam afetar as perspectivas da entidade (ver itens 10–12);\n(b) os efeitos atuais e previstos desses riscos e oportunidades relacionados às mudanças climáticas no modelo de negócios e na cadeia de valor da entidade (ver item 13);\n(c) os efeitos desses riscos e oportunidades relacionados às mudanças climáticas na estratégia e na tomada de decisões da entidade, incluindo informações sobre seu plano de transição relacionado às mudanças climáticas (ver item 14);\n(d) os efeitos desses riscos e oportunidades relacionados às mudanças climáticas no balanço patrimonial, na demonstração do resultado e fluxos de caixa da entidade para o período de reporte e seus efeitos previstos no balanço patrimonial, na demonstração do resultado e fluxos de caixa da entidade no curto, médio e longo prazo, levando em consideração como esses riscos e oportunidades relacionados às mudanças climáticas foram considerados no planejamento financeiro da entidade (ver itens 15–21); e\n(e) a resiliência climática da estratégia da entidade e de seu modelo de negócios às mudanças, desenvolvimentos e incertezas relacionados ao clima, levando em consideração os riscos e oportunidades relacionados às mudanças climáticas identificados pela entidade (ver item 22)."
+  },
+  {
+   "numero": "10",
+   "secao": "Riscos e oportunidades relacionados ao clima",
+   "texto": "A entidade deverá divulgar informações que permitam aos usuários de relatórios financeiros para fins gerais entenderem os riscos e oportunidades relacionados às mudanças climáticas para os quais há expectativa razoável de que poderiam afetar as perspectivas da entidade. Especificamente, a entidade deverá:\n(a) descrever os riscos e oportunidades relacionados às mudanças climáticas para os quais há expectativa razoável de que poderiam afetar as perspectivas da entidade;\n(b) explicar, para cada risco relacionado às mudanças climáticas que a entidade tenha identificado, se a entidade considera o risco como um risco físico relacionado às mudanças climáticas ou um risco de transição relacionado às mudanças climáticas;\n(c) especificar, para cada risco e oportunidade relacionados às mudanças climáticas que a entidade tenha identificado, em quais horizontes de tempo – curto, médio ou longo prazo – os efeitos de cada risco e oportunidade relacionados às mudanças climáticas poderiam ter expectativa razoável de ocorrer; e\n(d) explicar como a entidade define ‘curto prazo’, ‘médio prazo’ e ‘longo prazo’ e como essas definições estão vinculadas aos horizontes de planejamento utilizados pela entidade para a tomada de decisões estratégicas."
+  },
+  {
+   "numero": "11",
+   "secao": "Riscos e oportunidades relacionados ao clima",
+   "texto": "Ao identificar os riscos e oportunidades relacionados às mudanças climáticas para os quais há expectativa razoável de que poderiam afetar as perspectivas da entidade, a entidade deverá utilizar todas as informações razoáveis e verificáveis disponíveis na data de relatório, sem demasiado custo ou esforço, incluindo informações sobre eventos passados, condições atuais e previsões de condições futuras."
+  },
+  {
+   "numero": "12",
+   "secao": "Riscos e oportunidades relacionados ao clima",
+   "texto": "Ao identificar os riscos e oportunidades relacionados às mudanças climáticas que poderiam ter expectativa razoável de afetar as perspectivas da entidade, a entidade deverá consultar e considerar a aplicabilidade dos tópicos de divulgação baseados no setor definidos na Orientação Baseada no Setor sobre a Implementação da NBC TDS 02."
+  },
+  {
+   "numero": "13",
+   "secao": "Modelo de negócios e cadeia de valor",
+   "texto": "A entidade deverá divulgar informações que permitam aos usuários de relatórios financeiros para fins gerais entender os efeitos atuais e previstos dos riscos e oportunidades relacionados às mudanças climáticas no modelo de negócios e na cadeia de valor da entidade. Especificamente, a entidade deverá divulgar:\n(a) uma descrição dos efeitos atuais e previstos dos riscos e oportunidades relacionados às mudanças climáticas no modelo de negócios e na cadeia de valor da entidade; e\n(b) uma descrição de onde se concentram os riscos e oportunidades relacionados às mudanças climáticas no modelo de negócios e na cadeia de valor da entidade (por exemplo, áreas geográficas, instalações e tipos de ativos)."
+  },
+  {
+   "numero": "14",
+   "secao": "Estratégia e tomada de decisões",
+   "texto": "A entidade deverá divulgar informações que permitam aos usuários de relatórios financeiros para fins gerais entenderem os efeitos dos riscos e oportunidades relacionados às mudanças climáticas em sua estratégia e tomada de decisões. Especificamente, a entidade deverá divulgar:\n(a) informações sobre como a entidade respondeu e planeja responder aos riscos e oportunidades relacionados às mudanças climáticas em sua estratégia e tomada de decisões, incluindo como a entidade planeja atingir quaisquer metas relacionadas ao clima que tenha estabelecido e quaisquer metas cujo cumprimento seja exigido por lei ou regulamento. Especificamente, a entidade deverá divulgar informações sobre:\n(i) alterações atuais e previstas ao modelo de negócios da entidade, incluindo sua alocação de recursos, para tratar os riscos e oportunidades relacionados às mudanças climáticas (por exemplo, essas alterações poderiam incluir planos de gestão ou desativação de operações com uso intensivo de carbono, energia ou água; alocações de recursos resultantes de mudanças na demanda ou na cadeia de fornecimento; alocações de recursos decorrentes do desenvolvimento comercial por meio de investimentos em bens de capital (CAPEX) ou desembolsos adicionais com pesquisa e desenvolvimento; e aquisições ou desinvestimentos);\n(ii) esforços diretos de mitigação e adaptação, atuais e previstos (por exemplo, por meio de alterações em processos de produção ou equipamentos, mudança das instalações, ajustes na força de trabalho e alterações nas especificações dos produtos);\n(iii) esforços indiretos de mitigação e adaptação, atuais e previstos (por exemplo, por meio de trabalho com clientes e cadeias de fornecimento);\n(iv) qualquer plano de transição relacionado às mudanças climáticas que a entidade tenha, incluindo informações sobre as principais premissas utilizadas no desenvolvimento de seu plano de transição, e dependências nas quais o plano de transição da entidade se baseia; e\n(v) como a entidade planeja atingir quaisquer metas relacionadas ao clima, incluindo quaisquer metas de emissões de gases de efeito estufa, descritas de acordo com os itens 33–36.\n(b) informações sobre como a entidade está disponibilizando, e planeja disponibilizar, recursos para as atividades divulgadas de acordo com o item 14(a).\n(c) informações quantitativas e qualitativas sobre o progresso dos planos divulgados em relatórios de períodos anteriores, de acordo com o item 14(a)."
+  },
+  {
+   "numero": "15",
+   "secao": "Balanço patrimonial, demonstração do resultado e fluxos de caixa",
+   "texto": "A entidade deverá divulgar informações que permitam aos usuários de relatórios financeiros para fins gerais entenderem:\n(a) os efeitos dos riscos e oportunidades relacionados às mudanças climáticas no balanço patrimonial, demonstração do resultado e fluxos de caixa da entidade para o período de reporte (efeitos financeiros atuais); e\n(b) os efeitos previstos dos riscos e oportunidades relacionados às mudanças climáticas no balanço patrimonial, demonstração do resultado e fluxos de caixa da entidade no curto, médio e longo prazo, levando em consideração a forma como os riscos e oportunidades relacionados às mudanças climáticas são incluídos no planejamento financeiro da entidade (efeitos financeiros previstos)."
+  },
+  {
+   "numero": "16",
+   "secao": "Balanço patrimonial, demonstração do resultado e fluxos de caixa",
+   "texto": "Especificamente, a entidade deverá divulgar informações quantitativas e qualitativas sobre:\n(a) como os riscos e oportunidades relacionados às mudanças climáticas afetaram seu balanço patrimonial, demonstração do resultado e fluxos de caixa para o período de reporte;\n(b) os riscos e oportunidades relacionados às mudanças climáticas identificados no item 16(a) para os quais exista um risco significativo de ajuste material nos valores contábeis de ativos e passivos nas demonstrações contábeis anuais do período seguinte;\n(c) como a entidade espera que seu balanço patrimonial mude no curto, médio e longo prazo, dada a sua estratégia de gestão de riscos e oportunidades relacionados ao clima, levando em consideração:\n(i) seus planos de investimento e alienação (por exemplo, planos de investimentos em bens de capital, importantes aquisições e desinvestimentos, joint ventures, transformação de negócios, inovação, novas áreas de negócios e desmobilizações de ativos), incluindo os planos com os quais a entidade não esteja contratualmente comprometida; e\n(ii) suas fontes de financiamento planejadas para implementar sua estratégia; e\n(d) como a entidade espera que sua demonstração do resultado e fluxos de caixa mudem no curto, médio e longo prazo, dada a sua estratégia de gestão de riscos e oportunidades relacionados às mudanças climáticas (por exemplo, aumento das receitas provenientes de produtos e serviços alinhado com uma economia de baixo carbono; custos decorrentes de danos físicos a ativos devido a eventos climáticos; e despesas associadas à adaptação ou mitigação do clima)."
+  },
+  {
+   "numero": "17",
+   "secao": "Balanço patrimonial, demonstração do resultado e fluxos de caixa",
+   "texto": "Ao fornecer informações quantitativas, a entidade pode divulgar um único valor ou um intervalo de valores."
+  },
+  {
+   "numero": "18",
+   "secao": "Balanço patrimonial, demonstração do resultado e fluxos de caixa",
+   "texto": "Ao preparar as divulgações sobre os efeitos financeiros previstos de um risco ou oportunidade relacionado às mudanças climáticas, a entidade deverá:\n(a) utilizar todas as informações razoáveis e verificáveis disponíveis na data de relatório, sem demasiado custo ou esforço; e\n(b) utilizar uma abordagem compatível com as habilidades, capacidades e recursos disponíveis para preparar essas divulgações."
+  },
+  {
+   "numero": "19",
+   "secao": "Balanço patrimonial, demonstração do resultado e fluxos de caixa",
+   "texto": "A entidade não precisa fornecer informações quantitativas sobre os efeitos financeiros atuais ou previstos de um risco ou oportunidade relacionado às mudanças climáticas, se a entidade determinar que:\n(a) esses efeitos não são identificáveis separadamente; ou\n(b) o nível de incerteza na mensuração envolvido para estimar esses efeitos é tão alto que a informação quantitativa resultante não seria útil."
+  },
+  {
+   "numero": "20",
+   "secao": "Balanço patrimonial, demonstração do resultado e fluxos de caixa",
+   "texto": "Além disso, a entidade não precisa fornecer informações quantitativas sobre os efeitos financeiros previstos de um risco ou oportunidade relacionado às mudanças climáticas, se a entidade não tiver as habilidades, capacidades ou recursos para fornecê-las."
+  },
+  {
+   "numero": "21",
+   "secao": "Balanço patrimonial, demonstração do resultado e fluxos de caixa",
+   "texto": "Se a entidade determinar que não precisa fornecer informações quantitativas sobre os efeitos financeiros atuais ou previstos de um risco ou oportunidade relacionado às mudanças climáticas aplicando os critérios estabelecidos nos itens 19–20, a entidade deverá:\n(a) explicar por qual razão não forneceu informações quantitativas;\n(b) fornecer informações qualitativas sobre esses efeitos financeiros, incluindo a identificação de rubricas, totais e subtotais, dentro das respectivas demonstrações contábeis, que provavelmente serão afetados, ou tenham sido afetados, por esse risco ou oportunidade relacionado às mudanças climáticas; e\n(c) fornecer informações quantitativas sobre os efeitos financeiros desse risco ou oportunidade relacionados às mudanças climáticas combinados com outros riscos ou oportunidades relacionadas às mudanças climáticas e outros fatores, a menos que a entidade determine que as informações quantitativas sobre os efeitos financeiros combinados não seriam úteis."
+  },
+  {
+   "numero": "22",
+   "secao": "Resiliência climática",
+   "texto": "A entidade deverá divulgar informações que permitam aos usuários de relatórios financeiros para fins gerais entenderem a resiliência da estratégia e do modelo de negócios da entidade às mudanças, desenvolvimentos e incertezas relacionados ao clima, levando em consideração os riscos e oportunidades da entidade relacionados às mudanças climáticas identificados. A entidade deverá utilizar a análise de cenários relacionados às mudanças climáticas para avaliar sua resiliência climática utilizando uma abordagem compatível com suas circunstâncias (ver itens B1–B18). Ao fornecer informações quantitativas, a entidade pode divulgar um único valor ou um intervalo de valores. Especificamente, a entidade deverá divulgar:\n(a) a avaliação pela entidade de sua resiliência climática na data de relatório, o que permitirá aos usuários de relatórios financeiros para fins gerais entenderem:\n(i) as implicações, se houver, da avaliação feita pela entidade de sua estratégia e modelo de negócios, incluindo a forma como a entidade teria de responder aos efeitos identificados na análise de cenários relacionados ao clima;\n(ii) as áreas significativas de incerteza consideradas na avaliação pela entidade de sua resiliência climática;\n(iii) a capacidade da entidade de ajustar ou adaptar sua estratégia e modelo de negócios às mudanças climáticas no curto, médio e longo prazo, incluindo;\n(1) a disponibilidade e flexibilidade dos recursos financeiros existentes na entidade para responder aos efeitos identificados na análise de cenários relacionados ao clima, incluindo para endereçarem os riscos relacionados às mudanças climáticas e aproveitar as oportunidades relacionadas ao clima;\n(2) a capacidade da entidade de redirecionar, reaproveitar, atualizar ou desativar ativos existentes; e\n(3) o efeito dos investimentos atuais e previstos da entidade na mitigação, adaptação e oportunidades relacionadas ao clima para a resiliência climática; e\n(b) como e quando foi realizada a análise de cenários relacionados ao clima, incluindo:\n(i) informações sobre os dados que a entidade utilizou, incluindo:\n(1) quais cenários relacionados às mudanças climáticas a entidade utilizou para a análise e as fontes desses cenários;\n(2) se a análise incluiu uma gama diversificada de cenários relacionados ao clima;\n(3) se os cenários relacionados às mudanças climáticas utilizados para a análise estão associados a riscos de transição ou a riscos físicos relacionados às mudanças climáticas;\n(4) se a entidade utilizou, entre seus cenários, um cenário relacionado às mudanças climáticas alinhado ao último acordo internacional sobre mudanças climáticas;\n(5) por que razão a entidade decidiu que os seus cenários relacionados às mudanças climáticas escolhidos são relevantes para avaliar sua resiliência às mudanças, desenvolvimentos ou incertezas relacionadas ao clima;\n(6) os horizontes de tempo que a entidade utilizou na análise; e\n(7) que escopo de operações a entidade utilizou na análise (por exemplo, os locais de operação e as unidades de negócios utilizados na análise);\n(ii) as principais premissas adotadas pela entidade na análise, incluindo premissas sobre:\n(1) políticas relacionadas ao clima nas jurisdições em que a entidade opera;\n(2) tendências macroeconômicas;\n(3) variáveis em nível nacional ou regional (por exemplo, padrões climáticos locais, demografia, uso de terra, infraestrutura e disponibilidade de recursos naturais);\n(4) uso de energia e o mix energético; e\n(5) desenvolvimentos em tecnologia; e\n(iii) o período de reporte em que foi realizada a análise de cenários relacionados às mudanças climáticas (ver item B18)."
+  },
+  {
+   "numero": "23",
+   "secao": "Resiliência climática",
+   "texto": "Ao preparar as divulgações para cumprir os requisitos dos itens 13–22, a entidade deverá consultar e considerar a aplicabilidade de categorias métricas intersetoriais, conforme descrito no item 29, e métricas baseadas nos setores associados a tópicos de divulgação definidos na Orientação Baseada no Setor sobre a Implementação da NBC TDS 02, conforme descrito no item 32."
+  },
+  {
+   "numero": "24",
+   "secao": "Gerenciamento de riscos",
+   "texto": "O objetivo das divulgações financeiras relacionadas ao clima sobre gerenciamento de riscos é permitir que usuários de relatórios financeiros para fins gerais entendam os processos da entidade para identificar, avaliar, priorizar e monitorar os riscos e oportunidades relacionados ao clima, incluindo se e como esses processos estão integrados e informam o processo geral de gerenciamento de riscos da entidade."
+  },
+  {
+   "numero": "25",
+   "secao": "Gerenciamento de riscos",
+   "texto": "Para atingir esse objetivo, a entidade deverá divulgar informações sobre:\n(a) os processos e políticas correlatas que a entidade utiliza para identificar, avaliar, priorizar e monitorar os riscos relacionados ao clima, incluindo informações sobre:\n(i) os dados e parâmetros que a entidade utiliza (por exemplo, informações sobre as fontes de dados e o escopo das operações abrangidas nos processos);\n(ii) se e como a entidade utiliza a análise de cenários relacionados às mudanças climáticas para informar sua identificação dos riscos relacionados ao clima;\n(iii) como a entidade avalia a natureza, a probabilidade e a magnitude dos efeitos desses riscos (por exemplo, se a entidade considera fatores qualitativos, limites quantitativos ou outros critérios);\n(iv) se e como a entidade prioriza os riscos relacionados às mudanças climáticas em relação a outros tipos de risco;\n(v) como a entidade monitora os riscos relacionados ao clima; e\n(vi) se e como a entidade alterou os processos que utiliza em comparação com o período de reporte anterior;\n(b) os processos que a entidade utiliza para identificar, avaliar, priorizar e monitorar as oportunidades relacionadas ao clima, incluindo informações sobre se e como a entidade utiliza a análise de cenários relacionados às mudanças climáticas para informar sua identificação das oportunidades relacionadas ao clima; e\n(c) em que medida e como os processos para identificar, avaliar, priorizar e monitorar os riscos e oportunidades relacionados às mudanças climáticas estão integrados e informam o processo geral de gerenciamento de riscos da entidade."
+  },
+  {
+   "numero": "26",
+   "secao": "Gerenciamento de riscos",
+   "texto": "Ao preparar as divulgações para cumprir os requisitos do item 25, a entidade deverá evitar duplicidade desnecessária de acordo com a NBC TDS 01 (ver item B42(b) da NBC TDS 01). Por exemplo, embora a entidade deva fornecer as informações exigidas no item 25, se a supervisão dos riscos e oportunidades relacionados à sustentabilidade for gerenciada de forma integrada, a entidade evitaria duplicidade fornecendo divulgações integradas de gerenciamento de riscos em vez de divulgações separadas para cada risco e oportunidade relacionados à sustentabilidade."
+  },
+  {
+   "numero": "27",
+   "secao": "Métricas e metas",
+   "texto": "O objetivo das divulgações financeiras relacionadas ao clima sobre métricas e metas é permitir que usuários de relatórios financeiros para fins gerais entendam o desempenho da entidade em relação a seus riscos e oportunidades relacionados ao clima, incluindo o progresso em relação a quaisquer metas relacionadas ao clima que tenha estabelecido e quaisquer metas cujo cumprimento seja exigido por lei ou regulamento."
+  },
+  {
+   "numero": "28",
+   "secao": "Métricas e metas",
+   "texto": "Para atingir esse objetivo, a entidade deverá divulgar:\n(a) informações relevantes para as categorias métricas intersetoriais (ver itens 29–31);\n(b) as métricas baseadas no setor associadas a determinados modelos de negócios, atividades ou outras caraterísticas comuns da participação em um setor (ver item 32); e\n(c) as metas estabelecidas pela entidade, e quaisquer metas cujo cumprimento seja exigido por lei ou regulamento, para mitigar ou adaptar-se aos riscos relacionados às mudanças climáticas ou aproveitar as oportunidades relacionadas ao clima, incluindo métricas utilizadas pelo órgão de governança ou pela administração para medir o progresso em relação a essas metas (ver itens 33–37)."
+  },
+  {
+   "numero": "29",
+   "secao": "Métricas relacionadas ao clima",
+   "texto": "A entidade deverá divulgar informações relevantes para as categorias métricas intersetoriais de:\n(a) gases de efeito estufa – a entidade deverá:\n(i) divulgar suas emissões brutas absolutas de gases de efeito estufa geradas durante o exercício de relatório, expressas em toneladas métricas de CO2 equivalente (ver itens B19–B22), classificadas como:\n(1) Emissões de gases de efeito estufa de Escopo 1;\n(2) Emissões de gases de efeito estufa de Escopo 2; e\n(3) Emissões de gases de efeito estufa de Escopo 3;\n(ii) medir suas emissões de gases de efeito estufa em conformidade com o Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (2004), a menos que seja requerida por uma autoridade jurisdicional ou uma bolsa na qual a entidade esteja listada a utilizar um método diferente para medir suas emissões de gases de efeito estufa (ver itens B23–B25);\n(iii) divulgar a abordagem que utiliza para medir suas emissões de gases de efeito estufa (ver itens B26–B29), incluindo:\n(1) a abordagem de mensuração, os dados e as premissas que a entidade utiliza para medir suas emissões de gases de efeito estufa;\n(2) a razão pela qual a entidade escolheu a abordagem de mensuração, os dados e as premissas que utiliza para medir suas emissões de gases de efeito estufa; e\n(3) quaisquer alterações que a entidade tenha feito à abordagem de mensuração, aos dados e às premissas durante o exercício de relatório e os motivos dessas alterações;\n(iv) para as emissões de gases de efeito estufa de Escopo 1 e Escopo 2, divulgadas em conformidade com o item 29(a)(i)(1)–(2), desagregar as emissões entre:\n(1) o grupo consolidado para fins contábeis (este grupo seria composto pela controladora e suas subsidiárias consolidadas); e\n(2) outras investidas excluídas do item 29(a)(iv)(1) (estas investidas incluiriam coligadas, joint ventures e subsidiárias não consolidadas);\n(v) para as emissões de gases de efeito estufa de Escopo 2 divulgadas em conformidade com o item 29(a)(i)(2), divulgar suas emissões de gases de efeito estufa de Escopo 2 por localidade e fornecer informações sobre quaisquer instrumentos contratuais, necessários informar para o entendimento dos usuários, sobre as emissões de gases de efeito estufa de Escopo 2 da entidade (ver itens B30–B31); e\n(vi) para emissões de gases de efeito estufa de Escopo 3 divulgadas em conformidade com o item 29(a)(i)(3), e com referência aos itens B32–B57, divulgar:\n(1) as categorias incluídas na mensuração das emissões de gases de efeito estufa de Escopo 3 da entidade, de acordo com as categorias do Escopo 3 descritas no Greenhouse Gas Protocol Corporate Value Chain (Scope 3) Accounting and Reporting Standard (2011); e\n(2) informações adicionais sobre as emissões de gases de efeito estufa de Categoria 15 da entidade ou aquelas associadas a seus investimentos (emissões financiadas), se as atividades da entidade incluírem gestão de ativos (asset management), banco comercial ou seguros (ver itens B58–B63);\n(b) riscos de transição relacionados às mudanças climáticas – o valor e a porcentagem de ativos ou atividades de negócios vulneráveis a riscos de transição relacionados ao clima;\n(c) riscos físicos relacionados às mudanças climáticas – o valor e a porcentagem de ativos ou atividades de negócios vulneráveis a riscos físicos relacionados ao clima;\n(d) oportunidades relacionadas ao clima – o valor e a porcentagem de ativos ou atividades de negócios alinhados às oportunidades relacionadas ao clima;\n(e) alocação de capital – o montante de investimentos em bens de capital, financiamento ou investimento alocado para riscos e oportunidades relacionados ao clima;\n(f) preços internos de carbono – a entidade deverá divulgar:\n(i) uma explicação sobre se e como a entidade está aplicando o preço de carbono na tomada de decisões (por exemplo, decisões de investimento, preços de transferência e análise de cenários); e\n(ii) o preço de cada tonelada métrica de emissões de gases de efeito estufa que a entidade utiliza para avaliar os custos de suas emissões de gases de efeito estufa;\n(g) remuneração – a entidade deverá divulgar:\n(i) uma descrição de se e como as considerações relacionadas ao clima são levadas em consideração na remuneração dos executivos (consulte também o item 6(a)(v)); e\n(ii) a porcentagem de remuneração da administração executiva reconhecida no período atual que está vinculada a considerações relacionadas ao clima."
+  },
+  {
+   "numero": "30",
+   "secao": "Métricas relacionadas ao clima",
+   "texto": "Ao preparar as divulgações para cumprir os requisitos do item 29(b)–(d), a entidade deverá utilizar todas as informações razoáveis e verificáveis disponíveis na data de relatório, sem demasiado custo ou esforço."
+  },
+  {
+   "numero": "31",
+   "secao": "Métricas relacionadas ao clima",
+   "texto": "Ao preparar as divulgações para cumprir os requisitos do item 29(b)–(g), a entidade deverá consultar os itens B64–B65."
+  },
+  {
+   "numero": "32",
+   "secao": "Métricas relacionadas ao clima",
+   "texto": "A entidade deverá divulgar as métricas baseadas no setor associadas a um ou mais modelos de negócios, atividades ou outras caraterísticas comuns específicas da participação em um setor. Ao determinar as métricas baseadas no setor que a entidade divulga, a entidade deverá consultar e considerar a aplicabilidade das métricas baseadas no setor associadas aos tópicos de divulgação descritos na Orientação Baseada no Setor sobre a Implementação da NBC TDS 02."
+  },
+  {
+   "numero": "33",
+   "secao": "Metas relacionadas ao clima",
+   "texto": "A entidade deverá divulgar as metas quantitativas e qualitativas relacionadas ao clima que estabeleceu para monitorar o progresso para atingir seus objetivos estratégicos, e quaisquer metas cujo cumprimento seja exigido por lei ou regulamento, incluindo quaisquer metas de emissões de gases de efeito de estufa. Para cada meta, a entidade deverá divulgar:\n(a) a métrica utilizada para definir a meta (ver itens B66–B67);\n(b) o objetivo da meta (por exemplo, mitigação, adaptação ou conformidade com iniciativas baseadas na ciência);\n(c) a parte da entidade à qual a meta se aplica (por exemplo, se a meta se aplica a toda a entidade ou apenas a uma parte dela, como uma unidade de negócios específica ou uma região geográfica específica);\n(d) o período durante o qual a meta é aplicável;\n(e) o período base a partir do qual se mede o progresso;\n(f) quaisquer marcos e metas intermediárias;\n(g) se a meta for quantitativa, se é uma meta absoluta ou uma meta de intensidade; e\n(h) como o último acordo internacional sobre mudanças climáticas, incluindo os compromissos jurisdicionais decorrentes desse acordo, informou a meta."
+  },
+  {
+   "numero": "34",
+   "secao": "Metas relacionadas ao clima",
+   "texto": "A entidade deverá divulgar informações sobre sua abordagem para definir e revisar cada meta e como ela monitora o progresso em relação a cada meta, incluindo:\n(a) se a meta e a metodologia para definir a meta foram validadas por terceiros;\n(b) os processos da entidade para revisar a meta;\n(c) as métricas utilizadas para monitorar o progresso para atingir a meta; e\n(d) quaisquer alterações à meta e uma explicação dessas alterações."
+  },
+  {
+   "numero": "35",
+   "secao": "Metas relacionadas ao clima",
+   "texto": "A entidade deverá divulgar informações sobre seu desempenho referente a cada meta relacionada ao clima e uma análise de tendências ou mudanças no desempenho da entidade."
+  },
+  {
+   "numero": "36",
+   "secao": "Metas relacionadas ao clima",
+   "texto": "Para cada meta de emissões de gases de efeito de estufa divulgada em conformidade com os itens 33–35, a entidade deverá divulgar:\n(a) quais gases de efeito estufa são abrangidos pela meta.\n(b) se as emissões de gases de efeito estufa de Escopo 1, Escopo 2 ou Escopo 3 são abrangidas pela meta.\n(c) se a meta é uma meta bruta de emissões de gases de efeito estufa ou uma meta líquida de emissões de gases de efeito estufa. Se a entidade divulgar uma meta líquida de emissões de gases de efeito estufa, ela também deverá divulgar separadamente sua meta bruta de emissões de gases de efeito estufa associada (ver itens B68–B69).\n(d) se a meta foi obtida com a utilização de uma abordagem de descarbonização setorial.\n(e) o uso planejado, pela entidade, de créditos de carbono para compensar as emissões de gases de efeito estufa a fim de atingir qualquer meta líquida de emissões de gases de efeito estufa. Ao explicar seu uso planejado de créditos de carbono, a entidade deverá divulgar informações incluindo, e com referência aos itens B70–B71:\n(i) em que medida e como o cumprimento de qualquer meta líquida de emissões de gases de efeito estufa depende do uso de créditos de carbono;\n(ii) qual(is) programa(s) de terceiros verificará(ão) ou certificará(ão) os créditos de carbono;\n(iii) o tipo de crédito de carbono, incluindo se a compensação será baseada na natureza ou em remoções tecnológicas de carbono, e se a compensação é obtida por meio da redução ou remoção de carbono; e\n(iv) quaisquer outros fatores necessários para que os usuários de relatórios financeiros para fins gerais entendam a credibilidade e a integridade dos créditos de carbono que a entidade planeja usar (por exemplo, premissas relativas à permanência da compensação de carbono)."
+  },
+  {
+   "numero": "37",
+   "secao": "Metas relacionadas ao clima",
+   "texto": "Ao identificar e divulgar as métricas utilizadas para definir e monitorar o progresso para atingir uma meta descrita nos itens 33–34, a entidade deverá consultar e considerar a aplicabilidade das métricas intersetoriais (ver item 29) e das métricas baseadas no setor (ver item 32), incluindo aquelas descritas em uma NBC TDS aplicável, ou das métricas que de outra maneira cumpram os requisitos da NBC TDS 01."
+  },
+  {
+   "numero": "B1",
+   "secao": "Resiliência climática (item 22)",
+   "texto": "O item 22 exige que a entidade utilize a análise de cenários relacionados às mudanças climáticas para avaliar sua resiliência climática utilizando uma abordagem compatível com as suas circunstâncias. 2 A entidade deverá utilizar uma abordagem para a análise de cenários relacionados às mudanças climáticas que lhe permita considerar todas as informações razoáveis e verificáveis disponíveis na data de relatório, sem demasiado custo ou esforço. Os itens B2–B18 fornecem orientação sobre como a entidade utiliza a análise de cenários para avaliar sua resiliência climática. Especificamente:\n(a) os itens B2–B7 estabelecem os fatores que a entidade deverá considerar ao avaliar suas circunstâncias;\n(b) os itens B8–B15 estabelecem os fatores que a entidade deverá considerar ao determinar uma abordagem adequada à análise de cenários relacionados ao clima; e\n(c) os itens B16–B18 estabelecem fatores adicionais a serem considerados pela entidade ao determinar sua abordagem para a análise de cenários relacionados às mudanças climáticas ao longo do tempo."
+  },
+  {
+   "numero": "B2",
+   "secao": "Avaliação das circunstâncias",
+   "texto": "A entidade deverá utilizar uma abordagem para a análise de cenários relacionados às mudanças climáticas que seja compatível com as suas circunstâncias na época em que realiza sua análise de cenários relacionados às mudanças climáticas (ver item B3). Para avaliar suas circunstâncias, a entidade deverá considerar:\n(a) a exposição da entidade aos riscos e oportunidades relacionados às mudanças climáticas (ver itens B4–B5); e\n(b) as habilidades, capacidades e recursos disponíveis à entidade para a análise de cenários relacionados às mudanças climáticas (ver itens B6–B7)."
+  },
+  {
+   "numero": "B3",
+   "secao": "Avaliação das circunstâncias",
+   "texto": "A entidade deverá avaliar suas circunstâncias sempre que realizar sua análise de cenários relacionados ao clima. Por exemplo, a entidade que realiza sua análise de cenários relacionados às mudanças climáticas a cada três anos para se alinhar com seu ciclo de planejamento estratégico (ver item B18) teria que reconsiderar, para esse fim, sua exposição a riscos e oportunidades relacionados às mudanças climáticas e as habilidades, capacidades e recursos disponíveis na época."
+  },
+  {
+   "numero": "B4",
+   "secao": "Exposição a riscos e oportunidades relacionados ao clima",
+   "texto": "A entidade deverá considerar sua exposição a riscos e oportunidades relacionados às mudanças climáticas na avaliação de suas circunstâncias e ao determinar a abordagem a ser utilizada para sua análise de cenários relacionados ao clima. Essa consideração proporciona um contexto essencial para o entendimento dos potenciais benefícios de utilizar uma abordagem específica para a análise de cenários relacionados ao clima. Por exemplo, se a entidade tiver um alto grau de exposição a riscos relacionados ao clima, uma abordagem mais quantitativa ou tecnicamente sofisticada para a análise de cenários relacionados às mudanças climáticas seria de maior benefício para a entidade e os usuários de relatórios financeiros para fins gerais. Os usuários de relatórios financeiros para fins gerais teriam menos probabilidade de se beneficiar de uma análise quantitativa ou tecnicamente sofisticada dos cenários relacionados às mudanças climáticas se a entidade estiver exposta a poucos ou relativamente menos riscos e oportunidades relacionados ao clima. Isso significa que – com todos os demais sendo iguais – quanto maior a exposição da entidade aos riscos ou oportunidades relacionados ao clima, maior é a probabilidade de a entidade determinar que uma forma mais tecnicamente sofisticada de análise de cenários relacionados às mudanças climáticas é necessária."
+  },
+  {
+   "numero": "B5",
+   "secao": "Exposição a riscos e oportunidades relacionados ao clima",
+   "texto": "Esta norma exige que a entidade identifique os riscos e oportunidades relacionados às mudanças climáticas aos quais está exposta (ver item 10) e divulgue informações sobre o processo que a entidade utiliza para identificar, avaliar, priorizar e monitorar esses riscos e oportunidades (ver item 25). As informações que a entidade divulga de acordo com os itens 10 e 25 podem informar a consideração da entidade sobre sua exposição a riscos e oportunidades relacionados ao clima."
+  },
+  {
+   "numero": "B6",
+   "secao": "Habilidades, capacidades e recursos disponíveis",
+   "texto": "A entidade deverá considerar as habilidades, capacidades e recursos disponíveis ao determinar uma abordagem adequada a ser utilizada para sua análise de cenários relacionados ao clima. Essas habilidades, capacidades e recursos podem incluir tanto habilidades, capacidades e recursos internos quanto externos. As habilidades, capacidades e recursos disponíveis da entidade proporcionam um contexto para informar sua consideração sobre o custo potencial e o nível de esforço exigido por uma abordagem específica para a análise de cenários relacionados ao clima. Por exemplo, se a entidade começou a explorar o uso da análise de cenários relacionados às mudanças climáticas para avaliar sua resiliência climática, ela pode ser incapaz de utilizar uma abordagem quantitativa ou tecnicamente sofisticada para a análise de cenários relacionados às mudanças climáticas sem custo ou esforço excessivo. Para evitar dúvidas, se recursos estiverem disponíveis para a entidade, ela será capaz de investir na obtenção ou no desenvolvimento das habilidades e capacidades necessárias."
+  },
+  {
+   "numero": "B7",
+   "secao": "Habilidades, capacidades e recursos disponíveis",
+   "texto": "A análise de cenários relacionados às mudanças climáticas pode ser intensiva em recursos e pode – por meio de um processo de aprendizagem iterativo – ser desenvolvida e refinada ao longo de vários ciclos de planejamento. À medida que a entidade repete a análise de cenários relacionados ao clima, é provável que desenvolva habilidades e capacidades que lhe permitirão fortalecer sua abordagem para a análise de cenários relacionados às mudanças climáticas ao longo do tempo. Por exemplo, se a entidade ainda não utilizou a análise de cenários relacionados às mudanças climáticas ou se participar de um setor em que a análise de cenários relacionados às mudanças climáticas não é comumente utilizada, a entidade pode precisar de mais tempo para desenvolver suas habilidades e capacidades. Por outro lado, espera-se que a entidade em um setor em que a análise de cenários relacionados às mudanças climáticas seja uma prática estabelecida – como extração e processamento mineral – tenha fortalecido suas habilidades e capacidades por meio de sua experiência."
+  },
+  {
+   "numero": "B8",
+   "secao": "Determinação da abordagem adequada",
+   "texto": "A entidade deverá determinar uma abordagem para a análise de cenários relacionados às mudanças climáticas que lhe permita considerar todas as informações razoáveis e verificáveis disponíveis na data de relatório, sem demasiado custo ou esforço. A determinação da abordagem será informada pelas avaliações da exposição da entidade aos riscos e oportunidades relacionados às mudanças climáticas (ver itens B4–B5) e por suas habilidades, capacidades e recursos disponíveis (ver itens B6–B7). Fazer essa determinação envolve:\n(a) selecionar dados para a análise de cenários relacionados às mudanças climáticas (ver itens B11–B13); e\n(b) fazer escolhas analíticas sobre como realizar a análise de cenários relacionados às mudanças climáticas (ver itens B14–B15)."
+  },
+  {
+   "numero": "B9",
+   "secao": "Determinação da abordagem adequada",
+   "texto": "Informações razoáveis e verificáveis incluem informações sobre eventos passados, condições atuais e previsões de condições futuras. Também inclui informações quantitativas ou qualitativas e informações obtidas de uma fonte externa ou possuídas ou desenvolvidas internamente."
+  },
+  {
+   "numero": "B10",
+   "secao": "Determinação da abordagem adequada",
+   "texto": "A entidade precisará se basear em julgamento para determinar a combinação de dados e escolhas analíticas que lhe permitirão considerar todas as informações razoáveis e verificáveis disponíveis na data de relatório, sem demasiado custo ou esforço. O grau de julgamento necessário depende da disponibilidade de informações detalhadas. À medida que o horizonte de tempo aumenta e a disponibilidade de informações detalhadas diminui, o grau de julgamento necessário aumenta."
+  },
+  {
+   "numero": "B11",
+   "secao": "Seleção de dados",
+   "texto": "Quando a entidade seleciona os dados a serem utilizados em sua análise de cenários relacionados ao clima, ela deverá considerar todas as informações razoáveis e verificáveis – incluindo cenários, variáveis e outros dados – disponíveis na data de relatório, sem demasiado custo ou esforço. Os dados utilizados na análise de cenários podem incluir informações qualitativas ou quantitativas, obtidas de uma fonte externa ou desenvolvidas internamente. Por exemplo, cenários relacionados às mudanças climáticas disponíveis publicamente – de fontes oficiais – que descrevem tendências futuras e uma série de caminhos para resultados plausíveis são considerados disponíveis à entidade sem demasiado custo ou esforço."
+  },
+  {
+   "numero": "B12",
+   "secao": "Seleção de dados",
+   "texto": "Ao selecionar cenários, variáveis e outros dados a serem utilizados na análise de cenários relacionados ao clima, a entidade pode, por exemplo, utilizar um ou mais cenários relacionados às mudanças climáticas – incluindo cenários internacionais e regionais – que estão pública e livremente disponíveis de fontes oficiais. A entidade deverá ter uma base razoável e sustentável para utilizar um determinado cenário ou conjunto de cenários. Por exemplo, a entidade com operações concentradas em uma jurisdição onde as emissões são regulamentadas – ou provavelmente devam ser regulamentadas no futuro – pode determinar como sendo adequado realizar sua análise utilizando um cenário consistente com uma transição ordenada para uma economia de baixo carbono ou consistente com compromissos relevantes da jurisdição com o último acordo internacional sobre mudanças climáticas. Em outros lugares, por exemplo, a entidade com maior exposição a riscos físicos relacionados às mudanças climáticas pode determinar como sendo adequado realizar sua análise utilizando um cenário localizado relacionado às mudanças climáticas que leve em consideração as políticas vigentes."
+  },
+  {
+   "numero": "B13",
+   "secao": "Seleção de dados",
+   "texto": "Ao considerar se os dados selecionados são razoáveis e verificáveis, a entidade deverá considerar o objetivo do item 22, que exige que a entidade divulgue informações que permitam aos usuários de relatórios financeiros para fins gerais entender a resiliência da estratégia e do modelo de negócios da entidade às mudanças, desenvolvimentos e incertezas relacionados ao clima, levando em consideração os riscos e oportunidades relacionados às mudanças climáticas identificados pela entidade. Isso significa que os dados para a análise de cenários relacionados às mudanças climáticas da entidade deverão ser relevantes para as circunstâncias da entidade, por exemplo, para as atividades específicas que a entidade realiza e para a localização geográfica dessas atividades."
+  },
+  {
+   "numero": "B14",
+   "secao": "Escolhas analíticas",
+   "texto": "A avaliação da resiliência da entidade será informada não apenas pelos dados individuais para sua análise de cenários relacionados ao clima, mas também pelas informações que desenvolve ao combinar esses dados para a realização da análise. A entidade deverá priorizar as escolhas analíticas (por exemplo, se utilizará a análise qualitativa ou a modelagem quantitativa) que lhe permitirá considerar todas as informações razoáveis e verificáveis disponíveis na data de relatório, sem demasiado custo ou esforço. Por exemplo, se a entidade for capaz – sem demasiado custo ou esforço – de incorporar várias vias de preço do carbono associadas a um determinado resultado (por exemplo, um resultado de 1,5 graus Celsius), essa análise provavelmente fortalecerá a avaliação de resiliência da entidade, assumindo que essa abordagem é justificada pela exposição ao risco da entidade."
+  },
+  {
+   "numero": "B15",
+   "secao": "Escolhas analíticas",
+   "texto": "As informações quantitativas geralmente permitirão que a entidade realize uma avaliação mais robusta de sua resiliência climática. No entanto, informações qualitativas (incluindo narrativas de cenários), isoladamente ou combinadas com dados quantitativos, também podem fornecer uma base razoável e sustentável para a avaliação da resiliência da entidade."
+  },
+  {
+   "numero": "B16",
+   "secao": "Considerações adicionais",
+   "texto": "A análise de cenários relacionados às mudanças climáticas é uma prática em evolução e, portanto, a abordagem que a entidade utiliza provavelmente mudará ao longo do tempo. Conforme descrito nos itens B2–B7, a entidade deverá determinar sua abordagem para a análise de cenários relacionados às mudanças climáticas com base em suas circunstâncias específicas, incluindo a exposição da entidade aos riscos e oportunidades relacionados às mudanças climáticas e as habilidades, capacidades e recursos disponíveis para a análise de cenários. Essas circunstâncias também devem mudar ao longo do tempo. Portanto, a abordagem da entidade para a análise de cenários relacionados às mudanças climáticas não precisa ser o mesmo, de um período de reporte ou ciclo de planejamento estratégico, para o próximo (ver item B18)."
+  },
+  {
+   "numero": "B17",
+   "secao": "Considerações adicionais",
+   "texto": "A entidade pode utilizar uma abordagem mais simples para a análise de cenários relacionados ao clima, como narrativas de cenários qualitativos, se essa abordagem for adequada às circunstâncias da entidade. Por exemplo, se atualmente a entidade não tem as habilidades, capacidades ou recursos para realizar análises quantitativas de cenários relacionados ao clima, mas tem um alto grau de exposição a riscos relacionados ao clima, ela pode inicialmente utilizar uma abordagem mais simples para a análise de cenários relacionados ao clima, mas desenvolveria suas capacidades por meio da experiência e, portanto, aplicaria uma abordagem quantitativa mais avançada para a análise de cenários relacionados às mudanças climáticas ao longo do tempo. A entidade com alto grau de exposição a riscos e oportunidades relacionados ao clima, e com acesso às habilidades, capacidades ou recursos necessários, deverá aplicar uma abordagem quantitativa mais avançada para a análise de cenários relacionados ao clima."
+  },
+  {
+   "numero": "B18",
+   "secao": "Considerações adicionais",
+   "texto": "Embora o item 22 exija que a entidade divulgue informações sobre sua resiliência climática em cada data de reporte, a entidade poderá realizar sua análise de cenários relacionados às mudanças climáticas de acordo com seu ciclo de planejamento estratégico, incluindo um ciclo de planejamento estratégico plurianual (por exemplo, a cada três a cinco anos). Portanto, em alguns períodos de relatório, as divulgações da entidade de acordo com o item 22(b) podem permanecer inalteradas em relação ao período de reporte anterior se a entidade não realizar uma análise de cenários anualmente. A entidade deverá – no mínimo – atualizar sua análise de cenários relacionados às mudanças climáticas de acordo com seu ciclo de planejamento estratégico. No entanto, uma avaliação da resiliência da entidade deverá ser realizada anualmente para refletir uma visão atualizada das implicações da incerteza climática para o modelo de negócios e a estratégia da entidade. Dessa forma, a divulgação da entidade de acordo com o item 22(a) – ou seja, os resultados da avaliação de resiliência da entidade – será atualizada a cada período de reporte.\nGases de efeito estufa (item 29(a))\nEmissões de gases de efeito estufa\nPermissão para utilizar informações de um período de reporte diferente do exercício de relatório da entidade, em circunstâncias específicas"
+  },
+  {
+   "numero": "B19",
+   "secao": "Considerações adicionais",
+   "texto": "A entidade pode ter um período de reporte diferente de algumas ou todas as entidades em sua cadeia de valor. Essa diferença significa que as informações sobre as emissões de gases de efeito estufa provenientes dessas entidades em sua cadeia de valor para o período de reporte da entidade podem não estar prontamente disponíveis para a entidade utilizar para sua própria divulgação. Nessas circunstâncias, a entidade está autorizada a medir suas emissões de gases de efeito estufa, nos termos do item 29(a)(i), utilizando informações para períodos de reporte diferentes de seu exercício de relatório, se essas informações forem obtidas de entidades de sua cadeia de valor com períodos de reporte diferentes do exercício de relatório da entidade, desde que:\n(a) a entidade utilize os dados mais recentes disponíveis dessas entidades em sua cadeia de valor sem demasiado custo ou esforço para mensurar e divulgar suas emissões de gases de efeito estufa;\n(b) a duração dos períodos de reporte seja a mesma; e\n(c) a entidade divulgue os efeitos de eventos significativos e mudanças significativas nas circunstâncias (relevantes para suas emissões de gases de efeito estufa) que ocorram entre as datas de relatório das entidades de sua cadeia de valor e a data dos relatórios financeiros para fins gerais da entidade.\nAgregação de gases de efeito estufa em CO2 equivalente utilizando valores potenciais de aquecimento global"
+  },
+  {
+   "numero": "B20",
+   "secao": "Considerações adicionais",
+   "texto": "O item 29(a) exige que a entidade divulgue suas emissões brutas absolutas de gases de efeito estufa geradas durante o período de reporte, expressas em toneladas métricas de CO2 equivalente. Para cumprir esse requisito, a entidade deverá agregar os sete gases de efeito estufa constituintes em valores de CO2 equivalente."
+  },
+  {
+   "numero": "B21",
+   "secao": "Considerações adicionais",
+   "texto": "Se a entidade utilizar mensuração direta para medir suas emissões de gases de efeito estufa, ela deverá converter os sete gases de efeito estufa constituintes em valor de CO2 equivalente utilizando valores potenciais de aquecimento global baseados em um horizonte de tempo de 100 anos, a partir da última avaliação do Painel Intergovernamental sobre Mudanças Climáticas disponível na data de relatório."
+  },
+  {
+   "numero": "B22",
+   "secao": "Considerações adicionais",
+   "texto": "Se a entidade utilizar fatores de emissão para estimar suas emissões de gases de efeito estufa, ela deverá utilizar – como base para medir suas emissões de gases de efeito estufa – os fatores de emissão que melhor representem a atividade da entidade (ver item B29). Se esses fatores de emissão já tiverem convertido os gases constituintes em valores de CO2 equivalente, a entidade não precisará recalcular os fatores de emissão utilizando valores potenciais de aquecimento global com base em um horizonte de tempo de 100 anos a partir da última avaliação do Painel Intergovernamental sobre Mudanças Climáticas disponível na data do relatório. No entanto, se a entidade utilizar fatores de emissão que não sejam convertidos em valores de CO2equivalente, a entidade deverá utilizar os valores potenciais de aquecimento global com base em um horizonte de tempo de 100 anos a partir da última avaliação do Painel Intergovernamental sobre Mudanças Climáticas disponível na data de relatório."
+  },
+  {
+   "numero": "B23",
+   "secao": "Protocolo de Gases de Efeito Estufa (Greenhouse Gas Protocol)",
+   "texto": "O item 29(a)(ii) exige que a entidade divulgue suas emissões de gases de efeito estufa medidas em conformidade com o Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (2004). Para evitar dúvidas, a entidade deverá aplicar os requisitos do Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (2004) apenas na medida em que não entrem em conflito com os requisitos desta norma. Por exemplo, o Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (2004) não exige que a entidade divulgue suas emissões de gases de efeito estufa de Escopo 3, no entanto, a entidade é requerida a divulgar as emissões de gases de efeito estufa de Escopo 3 em conformidade com o item 29(a)."
+  },
+  {
+   "numero": "B24",
+   "secao": "Protocolo de Gases de Efeito Estufa (Greenhouse Gas Protocol)",
+   "texto": "A entidade deverá utilizar o Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (2004), a menos que ela seja requerida por uma autoridade jurisdicional ou uma bolsa na qual esteja listada a utilizar um método diferente para medir suas emissões de gases de efeito estufa. Se a entidade for requerida por uma autoridade jurisdicional ou uma bolsa na qual esteja listada a utilizar um método diferente para medir suas emissões de gases de efeito estufa, ela é autorizada a utilizar esse método em vez de utilizar o Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (2004) enquanto o requisito jurisdicional ou de bolsa se aplicar à entidade."
+  },
+  {
+   "numero": "B25",
+   "secao": "Protocolo de Gases de Efeito Estufa (Greenhouse Gas Protocol)",
+   "texto": "Em algumas circunstâncias, a entidade pode estar sujeita a um requisito na jurisdição em que opera para divulgar suas emissões de gases de efeito estufa para uma parte específica da entidade ou para algumas de suas emissões de gases de efeito estufa (por exemplo, apenas para emissões de gases de efeito estufa de Escopo 1 e Escopo 2). Nessas circunstâncias, o requisito jurisdicional não isenta a entidade da aplicação dos requisitos desta norma para divulgar as emissões de gases de efeito estufa de Escopo1, Escopo 2 e Escopo 3 da entidade como um todo."
+  },
+  {
+   "numero": "B26",
+   "secao": "Abordagem de mensuração, dados e premissas",
+   "texto": "O item 29(a)(iii) exige que a entidade divulgue a abordagem de mensuração, os dados e as premissas que utiliza para medir suas emissões de gases de efeito estufa. Como parte deste requisito, a entidade deverá incluir informações sobre:\n(a) a abordagem de mensuração que a entidade utiliza em conformidade com o Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (2004) (ver item B27);\n(b) o método aplicável se a entidade não estiver utilizando o Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (2004) e a abordagem de mensuração que a entidade utiliza (ver item B28); e\n(c) os fatores de emissão que a entidade utiliza (ver item B29)."
+  },
+  {
+   "numero": "B27",
+   "secao": "A abordagem de mensuração estabelecida no Greenhouse Gas Protocol",
+   "texto": "O Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (2004) inclui diferentes abordagens de mensuração que a entidade pode utilizar ao medir suas emissões de gases de efeito estufa. Ao divulgar informações em conformidade com o item 29(a)(iii), a entidade deverá divulgar informações sobre a abordagem de mensuração que utiliza. Por exemplo, ao divulgar suas emissões de gases de efeito estufa medidas de acordo com o Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (2004), a entidade deverá utilizar a abordagem de participação acionária ou controle. Especificamente, a entidade deverá divulgar:\n(a) a abordagem que utiliza para determinar suas emissões de gases de efeito estufa (por exemplo, a abordagem de participação acionária ou controle no Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (2004); e\n(b) a razão, ou as razões, da escolha pela entidade da abordagem de mensuração e a forma como essa abordagem se refere ao objetivo de divulgação previsto no item 27."
+  },
+  {
+   "numero": "B28",
+   "secao": "Outros métodos e abordagens de mensuração",
+   "texto": "Ao divulgar suas emissões de gases de efeito estufa medidas de acordo com outro método, aplicando os itens 29(a)(ii), B24–B25 ou C4(a), a entidade deverá divulgar:\n(a) o método e a abordagem de mensuração aplicáveis que a entidade utiliza para determinar suas emissões de gases de efeito estufa; e\n(b) a razão, ou as razões, da escolha pela entidade do método e da abordagem de mensuração e a forma como essa abordagem se refere ao objetivo de divulgação previsto no item 27."
+  },
+  {
+   "numero": "B29",
+   "secao": "Fatores de emissão",
+   "texto": "Como parte da divulgação da abordagem de mensuração, dados e premissas da entidade, a entidade deverá divulgar informações para permitir que usuários de relatórios financeiros para fins gerais entendam quais fatores de emissão ela utiliza na mensuração de suas emissões de gases de efeito estufa. Esta norma não especifica os fatores de emissão que a entidade deverá utilizar na mensuração de suas emissões de gases de efeito estufa. Em vez disso, esta norma exige que a entidade utilize os fatores de emissão que melhor representem a atividade da entidade como base para medir suas emissões de gases de efeito estufa."
+  },
+  {
+   "numero": "B30",
+   "secao": "Emissões de gases de efeito estufa de Escopo 2",
+   "texto": "O item 29(a)(v) exige que a entidade divulgue suas emissões de gases de efeito estufa de Escopo 2 baseadas em localidade e forneça informações sobre quaisquer instrumentos contratuais que a entidade tenha celebrado que possam informar o entendimento dos usuários sobre as emissões de gases de efeito estufa de Escopo 2 da entidade. Para evitar dúvidas, a entidade deverá divulgar suas emissões de gases de efeito estufa de Escopo 2 utilizando uma abordagem baseada em localidade e fornecer informações sobre instrumentos contratuais apenas se esses instrumentos existirem e as informações sobre eles forem necessárias para o entendimento dos usuários sobre as emissões de gases de efeito estufa de Escopo 2 da entidade."
+  },
+  {
+   "numero": "B31",
+   "secao": "Emissões de gases de efeito estufa de Escopo 2",
+   "texto": "Instrumentos contratuais são qualquer tipo de contrato entre a entidade e outra parte para a compra e venda de energia agrupada com atributos sobre a geração de energia ou para reivindicações de atributos de energia não agrupada (reivindicações de atributos de energia não agrupada referem-se à compra e venda de energia separada e distinta dos instrumentos contratuais de atributos de gases de efeito estufa). Vários tipos de instrumentos contratuais estão disponíveis em diferentes mercados e a entidade pode divulgar informações sobre suas emissões de gases de efeito estufa de Escopo 2 baseadas em mercado como parte de sua divulgação."
+  },
+  {
+   "numero": "B32",
+   "secao": "Emissões de gases de efeito estufa de Escopo 3",
+   "texto": "Em conformidade com o item 29(a)(vi), a entidade deverá divulgar informações sobre suas emissões de gases de efeito estufa de Escopo 3 para permitir aos usuários de relatórios financeiros para fins gerais entenderem a fonte dessas emissões. A entidade deverá considerar toda a sua cadeia de valor (entradas e saídas) e deverá considerar todas as 15 categorias de emissões de gases de efeito estufa de Escopo 3, conforme descrito no Greenhouse Gas Protocol Corporate Value Chain (Scope 3) Accounting and Reporting Standard (2011). De acordo com o item 29(a)(vi), a entidade deverá divulgar quais dessas categorias estão incluídas em suas divulgações de emissões de gases de efeito estufa de Escopo 3."
+  },
+  {
+   "numero": "B33",
+   "secao": "Emissões de gases de efeito estufa de Escopo 3",
+   "texto": "Para evitar dúvidas, independentemente do método que a entidade utiliza para medir suas emissões de gases de efeito estufa, ela deverá divulgar as categorias incluídas em sua mensuração de emissões de gases de efeito estufa de Escopo 3, conforme descrito no item 29(a)(vi)(1)."
+  },
+  {
+   "numero": "B34",
+   "secao": "Emissões de gases de efeito estufa de Escopo 3",
+   "texto": "Em conformidade com o item B11 da NBC TDS 01, na ocorrência de um evento significativo ou de uma mudança significativa nas circunstâncias, a entidade deverá reavaliar o escopo de todos os riscos e oportunidades relacionados às mudanças climáticas afetados ao longo de sua cadeia de valor, inclusive reavaliar quais categorias do Escopo 3 e quais entidades em toda a sua cadeia de valor deverão ser incluídas na mensuração de suas emissões de gases de efeito estufa de Escopo3. Um evento significativo ou uma mudança significativa nas circunstâncias pode ocorrer sem que a entidade esteja envolvida nesse evento ou mudança nas circunstâncias ou como resultado de uma mudança no que a entidade avalia ser importante para os usuários de relatórios financeiros para fins gerais. Por exemplo, esses eventos significativos ou mudanças significativas nas circunstâncias podem incluir:\n(a) uma mudança significativa na cadeia de valor da entidade (por exemplo, um fornecedor da cadeia de valor da entidade faz uma mudança que altera significativamente suas emissões de gases de efeito estufa);\n(b) uma mudança significativa no modelo de negócios, atividades ou estrutura corporativa da entidade (por exemplo, uma fusão ou aquisição que expanda a cadeia de valor da entidade); e\n(c) uma mudança significativa na exposição da entidade aos riscos e oportunidades relacionados às mudanças climáticas (por exemplo, um fornecedor da cadeia de valor da entidade é afetado pela introdução de um regulamento relativo a emissões que a entidade não tinha previsto)."
+  },
+  {
+   "numero": "B35",
+   "secao": "Emissões de gases de efeito estufa de Escopo 3",
+   "texto": "A entidade está autorizada, mas não é requerida, a reavaliar o escopo de qualquer risco ou oportunidade relacionado às mudanças climáticas em toda a sua cadeia de valor com mais frequência do que o exigido pelo item B11 da NBC TDS 01."
+  },
+  {
+   "numero": "B36",
+   "secao": "Emissões de gases de efeito estufa de Escopo 3",
+   "texto": "Em conformidade com o item B6(b) da NBC TDS 01, para determinar o escopo da cadeia de valor, que inclui sua amplitude e composição, a entidade deverá utilizar todas as informações razoáveis e verificáveis disponíveis na data de relatório, sem demasiado custo ou esforço."
+  },
+  {
+   "numero": "B37",
+   "secao": "Emissões de gases de efeito estufa de Escopo 3",
+   "texto": "A entidade que participe de uma ou mais atividades financeiras associadas à gestão de ativos, bancos comerciais e seguros deverão divulgar informações adicionais sobre as emissões financiadas associadas a essas atividades como parte da divulgação da entidade de suas emissões de gases de efeito estufa de Escopo 3 (ver itens B58–B63)."
+  },
+  {
+   "numero": "B38",
+   "secao": "Estrutura de mensuração de Escopo 3",
+   "texto": "A mensuração de emissões de gases de efeito estufa de Escopo 3 da entidade provavelmente incluirá a utilização de estimativa, em vez de incluir apenas a mensuração direta. Ao medir emissões de gases de efeito estufa de Escopo 3, a entidade deverá utilizar uma abordagem de mensuração, dados e premissas que resultem em uma representação fidedigna dessa mensuração. A estrutura de mensuração descrita nos itens B40–B54 fornece orientações a serem utilizadas pela entidade na preparação de suas divulgações de emissões de gases de efeito estufa de Escopo 3."
+  },
+  {
+   "numero": "B39",
+   "secao": "Estrutura de mensuração de Escopo 3",
+   "texto": "A entidade deverá utilizar todas as informações razoáveis e verificáveis disponíveis na data de relatório, sem demasiado custo ou esforço, ao selecionar a abordagem de mensuração, dados e premissas que utiliza na mensuração de emissões de gases de efeito estufa de Escopo 3."
+  },
+  {
+   "numero": "B40",
+   "secao": "Estrutura de mensuração de Escopo 3",
+   "texto": "A mensuração de emissões de gases de efeito estufa de Escopo 3 da entidade depende de uma série de dados. Esta norma não especifica os dados que a entidade deverá utilizar para medir suas emissões de gases de efeito estufa de Escopo 3, mas exige que a entidade priorize os dados e premissas utilizando as seguintes caraterísticas de identificação (que não estão listadas em nenhuma ordem específica):\n(a) dados baseados em mensuração direta (itens B43–B45);\n(b) dados de atividades específicas dentro da cadeia de valor da entidade (itens B46–B49);\n(c) dados tempestivos que representem fidedignamente a jurisdição e a tecnologia utilizada para a atividade da cadeia de valor e suas emissões de gases de efeito estufa (itens B50–B52); e\n(d) dados que tenham sido verificados (itens B53–B54)."
+  },
+  {
+   "numero": "B41",
+   "secao": "Estrutura de mensuração de Escopo 3",
+   "texto": "A entidade deverá aplicar a estrutura de mensuração de Escopo 3 para priorizar dados e premissas mesmo quando for requerida por uma autoridade jurisdicional ou uma bolsa na qual esteja listada a utilizar um método diferente do Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (2004) para medir suas emissões de gases de efeito estufa (ver itens B24–B25) ou se a entidade utilizar a isenção de transição descrita no item C4(A)."
+  },
+  {
+   "numero": "B42",
+   "secao": "Estrutura de mensuração de Escopo 3",
+   "texto": "A priorização pela entidade da abordagem de mensuração, dados e premissas e das considerações da entidade sobre trade-offs associados – com base nas caraterísticas descritas no item B40 – exige que a administração aplique julgamento. Por exemplo, a entidade pode precisar considerar os trade-offs entre dados tempestivos e dados que são mais representativos da jurisdição e tecnologia utilizada para a atividade da cadeia de valor e suas emissões. Dados mais recentes podem fornecer menos detalhes sobre a atividade específica, incluindo a tecnologia utilizada na cadeia de valor e o local dessa atividade. Por outro lado, dados mais antigos publicados com pouca frequência podem ser considerados mais representativos da atividade específica e de suas emissões de gases de efeito estufa."
+  },
+  {
+   "numero": "B43",
+   "secao": "Dados baseados em mensuração direta",
+   "texto": "Dois métodos são utilizados para quantificar as emissões de gases de efeito estufa de Escopo 3: mensuração direta e estimativa. Desses dois métodos – e com todos os demais sendo iguais – a entidade deverá priorizar a mensuração direta."
+  },
+  {
+   "numero": "B44",
+   "secao": "Dados baseados em mensuração direta",
+   "texto": "“Mensuração direta” refere-se ao monitoramento direto das emissões de gases de efeito estufa e, em teoria, fornece as evidências mais precisas. No entanto, espera-se que os dados de emissões de gases de efeito estufa de Escopo 3 incluam estimativas devido aos desafios associados à mensuração direta das emissões de gases de efeito estufa de Escopo 3."
+  },
+  {
+   "numero": "B45",
+   "secao": "Dados baseados em mensuração direta",
+   "texto": "A estimativa das emissões de gases de efeito estufa de Escopo 3 envolve cálculos aproximados de dados com base em premissas e dados apropriados. A entidade que mede suas emissões de gases de efeito estufa de Escopo 3 por meio de estimativa provavelmente utilizará dois tipos de dados:\n(a) dados que representem a atividade da entidade que resulta em emissões de gases de efeito estufa (dados de atividade). Por exemplo, a entidade pode utilizar distâncias percorridas como dados de atividade para representar o transporte de mercadorias dentro de sua cadeia de valor.\n(b) fatores de emissão que convertem dados de atividade em emissões de gases de efeito estufa. Por exemplo, a entidade converterá a distância percorrida (dados de atividade) em dados de emissões de gases de efeito estufa utilizando fatores de emissão."
+  },
+  {
+   "numero": "B46",
+   "secao": "Dados de atividades específicas dentro da cadeia de valor da entidade",
+   "texto": "A mensuração pela entidade de suas emissões de gases de efeito estufa de Escopo 3 deverá ser baseada em dados obtidos diretamente de atividades específicas dentro da cadeia de valor da entidade (dados primários), dados não obtidos diretamente de atividades dentro da cadeia de valor da entidade (dados secundários), ou uma combinação de ambos."
+  },
+  {
+   "numero": "B47",
+   "secao": "Dados de atividades específicas dentro da cadeia de valor da entidade",
+   "texto": "Ao medir as emissões de gases de efeito estufa de Escopo 3 da entidade, é mais provável que os dados primários sejam representativos da atividade da cadeia de valor da entidade e de suas emissões de gases de efeito estufa do que os dados secundários. Portanto, a entidade deverá priorizar – com todos os demais sendo iguais – o uso de dados primários."
+  },
+  {
+   "numero": "B48",
+   "secao": "Dados de atividades específicas dentro da cadeia de valor da entidade",
+   "texto": "Dados primários referentes as emissões de gases de efeito estufa de Escopo 3 incluem dados fornecidos por fornecedores ou outras entidades da cadeia de valor relacionados com atividades específicas da cadeia de valor da entidade. Por exemplo, dados primários podem ser obtidos a partir de leituras de medidores, contas de serviços públicos ou outros métodos que representam atividades específicas da cadeia de valor da entidade. Dados primários podem ser coletados internamente (por exemplo, por meio de registros próprios da entidade) ou externamente de fornecedores e outros parceiros da cadeia de valor (por exemplo, fatores de emissão específicos do fornecedor para bens ou serviços adquiridos). Dados de atividades específicas dentro da cadeia de valor da entidade fornecem uma representação mais precisa das atividades específicas da cadeia de valor da entidade e, portanto, fornecerão uma melhor base para medir as emissões de gases de efeito estufa de Escopo 3 da entidade."
+  },
+  {
+   "numero": "B49",
+   "secao": "Dados de atividades específicas dentro da cadeia de valor da entidade",
+   "texto": "Dados secundários referentes a emissões de gases de efeito estufa de Escopo 3 são dados que não são obtidos diretamente de atividades específicas dentro da cadeia de valor da entidade. Dados secundários são geralmente fornecidos por outros fornecedores de dados e incluem dados médios do setor (por exemplo, a partir de bases de dados publicadas, estatísticas governamentais, estudos de literatura e associações do setor). Dados secundários incluem dados utilizados para aproximar os fatores de atividade ou de emissão. Além disso, dados secundários incluem dados primários de uma atividade específica (dados proxy) utilizados para estimar as emissões de gases de efeito estufa de outra atividade. Se a entidade utilizar dados secundários para medir suas emissões de gases de efeito estufa de Escopo 3, ela deverá considerar em que medida os dados representam fidedignamente as atividades da entidade.\nDados tempestivos que representam fidedignamente a jurisdição e a tecnologia utilizada para a atividade da cadeia de valor e suas emissões de gases de efeito estufa"
+  },
+  {
+   "numero": "B50",
+   "secao": "Dados de atividades específicas dentro da cadeia de valor da entidade",
+   "texto": "Se a entidade utilizar dados secundários, ela deverá priorizar o uso de dados de atividade ou de emissões que se baseiem ou representem a tecnologia utilizada na atividade da cadeia de valor que os dados pretendem representar. Por exemplo, a entidade pode obter dados primários de suas atividades (por exemplo, o modelo específico da aeronave, a distância percorrida e a classe de viagem utilizada pelos funcionários durante a viagem) e então utilizar dados secundários que representem as emissões de gases de efeito estufa decorrentes dessas atividades para converter os dados primários em uma estimativa de suas emissões de gases de efeito estufa provenientes das viagens aéreas."
+  },
+  {
+   "numero": "B51",
+   "secao": "Dados de atividades específicas dentro da cadeia de valor da entidade",
+   "texto": "Se a entidade utilizar dados secundários, ela deverá priorizar dados de atividade ou de emissões que se baseiem ou representem a jurisdição em que a atividade ocorreu. Por exemplo, a entidade deverá priorizar os fatores de emissão relacionados à jurisdição em que a entidade opera ou em que a atividade tenha ocorrido."
+  },
+  {
+   "numero": "B52",
+   "secao": "Dados de atividades específicas dentro da cadeia de valor da entidade",
+   "texto": "Se a entidade utilizar dados secundários, ela deverá priorizar dados de atividade ou de emissões que sejam tempestivos e representativos da atividade da cadeia de valor da entidade durante o exercício de relatório. Em algumas jurisdições, e para algumas tecnologias, dados secundários são coletados anualmente e, portanto, os dados provavelmente serão representativos da prática atual da entidade. No entanto, algumas fontes de dados secundários dependem de informações coletadas em um exercício de relatório diferente do exercício de relatório da própria entidade."
+  },
+  {
+   "numero": "B53",
+   "secao": "Dados verificados",
+   "texto": "A entidade deverá priorizar os dados verificados de emissões de gases de efeito estufa de Escopo 3. A verificação pode fornecer aos usuários de relatórios financeiros para fins gerais a confiança de que as informações são completas, neutras e precisas."
+  },
+  {
+   "numero": "B54",
+   "secao": "Dados verificados",
+   "texto": "Dados verificados podem incluir dados que foram verificados interna ou externamente. A verificação pode ocorrer de várias maneiras, incluindo verificação no local, revisão de cálculos ou verificação cruzada de dados com outras fontes. No entanto, em alguns casos, a entidade pode não conseguir verificar suas emissões de gases de efeito estufa de Escopo 3 sem demasiado custo ou esforço. Por exemplo, a entidade pode ser impedida de obter um conjunto completo de dados verificados devido ao volume de dados ou porque os dados são obtidos de entidades da cadeia de valor separadas por muitos níveis da entidade que reporta, ou seja, entidades com as quais a entidade que reporta não interage diretamente. Nesses casos, a entidade pode precisar utilizar dados não verificados."
+  },
+  {
+   "numero": "B55",
+   "secao": "Divulgação de dados para as emissões de gases de efeito estufa de Escopo 3",
+   "texto": "A entidade deverá divulgar informações sobre a abordagem de mensuração, dados e premissas que utiliza para medir as emissões de gases de efeito estufa de Escopo 3, em conformidade com o item 29(a)(iii). Essa divulgação deverá incluir informações sobre as caraterísticas dos dados introduzidos, conforme descrito no item B40. O objetivo dessa divulgação é fornecer aos usuários de relatórios financeiros para fins gerais informações sobre como a entidade priorizou os dados da mais alta qualidade disponíveis, que representam fidedignamente a atividade da cadeia de valor e suas emissões de gases de efeito estufa de Escopo 3. Essa divulgação também ajuda os usuários de relatórios financeiros para fins gerais a entender por que razão a abordagem de mensuração, dados e premissas que a entidade utiliza para estimar suas emissões de gases de efeito estufa de Escopo 3 são relevantes."
+  },
+  {
+   "numero": "B56",
+   "secao": "Divulgação de dados para as emissões de gases de efeito estufa de Escopo 3",
+   "texto": "Como parte do requisito previsto no item 29(a)(iii), e para refletir como a entidade prioriza os dados do Escopo 3 de acordo com a estrutura de mensuração estabelecida nos itens B40–B54, a entidade deverá divulgar informações que permitam aos usuários de relatórios financeiros para fins gerais entender:\n(a) até que ponto as emissões de gases de efeito estufa de Escopo 3 da entidade são medidas utilizando dados de atividades específicas dentro da cadeia de valor da entidade; e\n(b) até que ponto as emissões de gases de efeito estufa de Escopo 3 da entidade são medidas utilizando dados verificados."
+  },
+  {
+   "numero": "B57",
+   "secao": "Divulgação de dados para as emissões de gases de efeito estufa de Escopo 3",
+   "texto": "Esta norma inclui o pressuposto de que as emissões de gases de efeito estufa de Escopo 3 podem ser estimadas de forma confiável utilizando dados secundários e médias do setor. Nos raros casos em que a entidade determina como sendo impraticável estimar suas emissões de gases de efeito estufa de Escopo 3, ela deverá divulgar a forma como está gerenciando suas emissões de gases de efeito estufa de Escopo 3. A aplicação de um requisito é impraticável quando a entidade não puder aplicá-lo depois de empreender todos os esforços razoáveis para tanto."
+  },
+  {
+   "numero": "B58",
+   "secao": "Emissões financiadas",
+   "texto": "As entidades que participam de atividades financeiras enfrentam riscos e oportunidades relacionados às emissões de gases de efeito estufa associadas a essas atividades. Contrapartes, tomadores de empréstimos ou investidas com maiores emissões de gases de efeito estufa pode ser suscetíveis a riscos associados a mudanças tecnológicas, mudanças na oferta e demanda e mudança de política, que por sua vez podem afetar a instituição financeira que presta serviços financeiros a essas entidades. Esses riscos e oportunidades podem surgir sob a forma de risco de crédito, risco de mercado, risco de reputação e outros riscos financeiros e operacionais. Por exemplo, o risco de crédito pode surgir com relação ao financiamento de clientes afetados por impostos de carbono, regulamentos de eficiência de combustível ou outras políticas cada vez mais rigorosas; o risco de crédito também pode surgir por meio de mudanças tecnológicas. O risco de reputação pode surgir do financiamento de projetos de combustíveis fósseis. Entidades que participam de atividades financeiras, incluindo bancos comerciais e de investimento, gestores de ativos e seguradoras, estão cada vez mais monitorando e gerenciando esses riscos por meio da mensuração de suas emissões financiadas. Essa mensuração serve como um indicador da exposição da entidade aos riscos e oportunidades relacionados às mudanças climáticas e de como a entidade pode precisar adaptar suas atividades financeiras ao longo do tempo."
+  },
+  {
+   "numero": "B59",
+   "secao": "Emissões financiadas",
+   "texto": "O Item 29 (a)(i)(3) exige que a entidade divulgue suas emissões brutas absolutas de gases de efeito estufa de Escopo 3 geradas durante o período de reporte, incluindo as emissões de entradas e saídas. A entidade que participa de uma ou mais das seguintes atividades financeiras deverá divulgar informações adicionais e específicas sobre suas emissões de Categoria 15 ou sobre emissões associadas a seus investimentos, que também são conhecidas como “emissões financiadas”:\n(a) gestão de ativos (ver item B61);\n(b) banco comercial (ver item B62); e\n(c) seguro (ver item B63)."
+  },
+  {
+   "numero": "B60",
+   "secao": "Emissões financiadas",
+   "texto": "A entidade deverá aplicar os requisitos de divulgação de emissões de gases de efeito estufa nos termos do item 29(a) ao divulgar informações sobre suas emissões financiadas."
+  },
+  {
+   "numero": "B61",
+   "secao": "Gestão de ativos (asset management)",
+   "texto": "A entidade que participa em atividades de gestão de ativos deverá divulgar:\n(a) suas emissões brutas absolutas financiadas, desagregadas por emissões de gases de efeito estufa de Escopo 1, Escopo 2 e Escopo 3.\n(b) para cada um dos itens desagregados no item B61, o valor total dos ativos sob gestão (assets under management - AUM) incluído na divulgação de emissões financiadas, expresso na moeda de apresentação das demonstrações contábeis da entidade.\n(c) a porcentagem do AUM total da entidade incluída no cálculo de emissões financiadas. Se a porcentagem for inferior a 100%, a entidade deverá divulgar informações que expliquem as exclusões, incluindo tipos de ativos e valor associado de AUM.\n(d) a metodologia utilizada para calcular as emissões financiadas, incluindo o método de alocação que a entidade utilizou para atribuir sua parcela de emissões em relação à dimensão dos investimentos."
+  },
+  {
+   "numero": "B62",
+   "secao": "Banco comercial",
+   "texto": "A entidade que participa de atividades bancárias comerciais deverá divulgar:\n(a) suas emissões financiadas brutas absolutas, desagregadas por emissões de gases de efeito estufa de Escopo 1, Escopo 2 e Escopo 3 para cada setor por classe de ativos. Ao desagregar por:\n(i) setor – a entidade deverá utilizar o código de nível industrial de 6 dígitos do Padrão Global de Classificação Industrial (GICS) para classificar as contrapartes, refletindo a versão mais recente do sistema de classificação disponível na data de relatório.\n(ii) classe de ativos – a divulgação deverá incluir empréstimos, financiamento de projetos, títulos, investimentos de capital e compromissos de empréstimos não sacados. Se a entidade calcular e divulgar emissões financiadas para outras classes de ativos, ela deverá incluir uma explicação do motivo pelo qual a inclusão dessas classes de ativos adicionais fornece informações relevantes aos usuários de relatórios financeiros para fins gerais.\n(b) sua exposição bruta para cada setor por classe de ativos, expressa na moeda de apresentação das demonstrações contábeis da entidade. Para:\n(i) valores financiados – a exposição bruta deverá ser calculada como os valores contábeis financiados (antes de subtrair a provisão para perdas, quando aplicável), de acordo com as normas, interpretações e comunicados do CFC.\n(ii) compromissos de empréstimo não sacados – a entidade deverá divulgar o valor total do compromisso separadamente da parte sacada dos compromissos de empréstimos.\n(c) a porcentagem da exposição bruta da entidade incluída no cálculo de emissões financiadas. A entidade deverá:\n(i) se a porcentagem da exposição bruta da entidade incluída no cálculo de emissões financiadas for inferior a 100%, divulgar informações que expliquem as exclusões, incluindo o tipo de ativos excluídos.\n(ii) para valores financiados, excluir da exposição bruta todos os impactos dos atenuantes de risco, se aplicável.\n(iii) divulgar separadamente a porcentagem de seus compromissos de empréstimos não sacados incluídos no cálculo de emissões financiadas.\n(d) a metodologia utilizada pela entidade para calcular suas emissões financiadas, incluindo o método de alocação que a entidade utilizou para atribuir a sua parcela de emissões com relação à dimensão de sua exposição bruta."
+  },
+  {
+   "numero": "B63",
+   "secao": "Seguro",
+   "texto": "A entidade que participa de atividades financeiras associadas ao setor de seguros deverá divulgar:\n(a) suas emissões financiadas brutas absolutas, desagregadas por emissões de gases de efeito estufa de Escopo 1, Escopo 2 e Escopo 3 para cada setor por classe de ativos. Ao desagregar por:\n(i) setor – a entidade deverá utilizar o código de nível industrial de 6 dígitos do Padrão Global de Classificação Industrial (GICS) para classificar as contrapartes, refletindo a versão mais recente do sistema de classificação disponível na data de relatório.\n(ii) classe de ativos – a divulgação deverá incluir empréstimos, obrigações e investimentos de capital, bem como compromissos de empréstimo não sacados. Se a entidade calcular e divulgar emissões financiadas de outras classes de ativos, ela deverá incluir uma explicação do motivo pelo qual a inclusão dessas classes de ativos adicionais fornece informações relevantes aos usuários de relatórios financeiros para fins gerais.\n(b) a exposição bruta de cada setor por classe de ativos, expressa na moeda de apresentação das demonstrações contábeis da entidade. Para:\n(i) valores financiados – a exposição bruta deverá ser calculada como os valores contábeis financiados (antes de subtrair a provisão para perdas, quando aplicável), de acordo com as normas, interpretações e comunicados do CFC.\n(ii) compromissos de empréstimo não sacados – a entidade deverá divulgar o valor total do compromisso separadamente da parte sacada dos compromissos de empréstimos.\n(c) a porcentagem da exposição bruta da entidade incluída no cálculo de emissões financiadas. A entidade deverá:\n(i) se a porcentagem da exposição bruta da entidade incluída no cálculo de emissões financiadas for inferior a 100%, divulgar informações que expliquem as exclusões, incluindo o tipo de ativos excluídos.\n(ii) divulgar separadamente a porcentagem de seus compromissos de empréstimo não sacados incluídos no cálculo de emissões financiadas.\n(d) a metodologia utilizada pela entidade para calcular suas emissões financiadas, incluindo o método de alocação que a entidade utilizou para atribuir a sua parcela de emissões com relação à dimensão de sua exposição bruta."
+  },
+  {
+   "numero": "B64",
+   "secao": "Categorias métricas intersetoriais (item 29(b)–(g))",
+   "texto": "Além de informações sobre as emissões de gases de efeito estufa da entidade, a entidade deverá divulgar informações relevantes para as categorias métricas intersetoriais estabelecidas no item 29(b)–(g)."
+  },
+  {
+   "numero": "B65",
+   "secao": "Categorias métricas intersetoriais (item 29(b)–(g))",
+   "texto": "Ao preparar as divulgações para cumprir os requisitos previstos no item 29(b)–(g), a entidade deverá:\n(a) considerar os horizontes de tempo sobre os quais os efeitos dos riscos e oportunidades relacionados às mudanças climáticas podem ter expectativa razoável de ocorrer, descritos nos termos do item 10.\n(b) considerar se, no modelo de negócios e na cadeia de valor da entidade, estão concentrados os riscos e oportunidades relacionados às mudanças climáticas (por exemplo, áreas geográficas, instalações ou tipos de ativos) (ver item 13).\n(c) considerar as informações divulgadas em conformidade com o item 16(a)–(b) com relação aos efeitos dos riscos e oportunidades relacionados às mudanças climáticas no balanço patrimonial, demonstração do resultado e fluxos de caixa da entidade para o exercício de relatório.\n(d) considerar se as métricas baseadas no setor, conforme descrito no item 32 – incluindo as definidas em uma NBC TDS aplicável ou aquelas que de outra forma cumprem os requisitos da IFRS S1 – podem ser utilizadas para satisfazer os requisitos no todo ou em parte.\n(e) considerar as conexões entre as informações divulgadas para cumprir os requisitos previstos no item 29(b)–(g) com as informações divulgadas nas respectivas demonstrações contábeis, nos termos do item 21(b)(ii) da NBC TDS 02. Essas conexões incluem a consistência nos dados e premissas utilizados – na medida do possível – e as ligações entre os valores divulgados nos termos do item 29(b)–(g) e os valores reconhecidos e divulgados nas demonstrações contábeis. Por exemplo, a entidade consideraria se o valor contábil dos ativos utilizados é consistente com os valores incluídos nas demonstrações contábeis e explicaria as conexões entre as informações nessas divulgações e os valores nas demonstrações contábeis."
+  },
+  {
+   "numero": "B66",
+   "secao": "Caraterísticas de uma meta relacionada ao clima",
+   "texto": "O item 33 exige que a entidade divulgue as metas quantitativas ou qualitativas relacionadas ao clima que estabeleceu, e qualquer uma cujo cumprimento seja exigido por lei ou regulamento, incluindo quaisquer metas de emissões de gases de efeito estufa. Ao divulgar essas metas relacionadas ao clima, a entidade deverá divulgar informações sobre as caraterísticas dessas metas, conforme descrito no item 33(a)–(h). Se a meta relacionada ao clima for quantitativa, a entidade deverá descrever se a meta é uma meta absoluta ou uma meta de intensidade. Uma meta absoluta é definida como um valor total de uma medida ou uma mudança no valor total de uma medida, enquanto uma meta de intensidade é definida como um índice de uma medida, ou uma mudança no índice de uma medida, para uma métrica de negócios."
+  },
+  {
+   "numero": "B67",
+   "secao": "Caraterísticas de uma meta relacionada ao clima",
+   "texto": "Ao identificar e divulgar a métrica utilizada para definir uma meta relacionada ao clima e medir o progresso, a entidade deverá considerar as métricas intersetoriais e as métricas baseadas no setor. Se a métrica tiver sido desenvolvida pela entidade para medir o progresso em relação a uma meta, a entidade deverá divulgar informações sobre essa métrica de acordo com o item 50 da NBC TDS 01."
+  },
+  {
+   "numero": "B68",
+   "secao": "Metas brutas e líquidas de emissões de gases de efeito estufa",
+   "texto": "Se a entidade tiver uma meta de emissões de gases de efeito estufa, ela deverá especificar se a meta é uma meta bruta de emissões de gases de efeito estufa ou uma meta líquida de emissões de gases de efeito estufa. Metas brutas de emissões de gases de efeito estufa refletem as mudanças totais nas emissões de gases de efeito estufa planejadas dentro da cadeia de valor da entidade. Metas líquidas de emissões de gases de efeito estufa são as emissões brutas de gases de efeito estufa da meta da entidade menos quaisquer esforços planejados de compensação (por exemplo, o uso planejado da entidade de créditos de carbono para compensar suas emissões de gases de efeito estufa)."
+  },
+  {
+   "numero": "B69",
+   "secao": "Metas brutas e líquidas de emissões de gases de efeito estufa",
+   "texto": "O item 36(c) especifica que, se a entidade tiver uma meta líquida de emissões de gases de efeito estufa, ela deverá divulgar também uma meta bruta de emissões de gases de efeito estufa. Para evitar dúvidas, se a entidade divulgar uma meta líquida de emissões de gases de efeito estufa, essa meta não pode ocultar informações sobre suas metas brutas de emissões de gases de efeito estufa."
+  },
+  {
+   "numero": "B70",
+   "secao": "Créditos de carbono",
+   "texto": "O item 36(e) exige que a entidade descreva seu uso planejado de créditos de carbono – que são instrumentos transferíveis ou negociáveis – para compensar as emissões a fim de atingir quaisquer metas líquidas de emissões de gases de efeito estufa que a entidade tenha estabelecido, ou qualquer uma cujo cumprimento seja exigido por lei ou regulamento. Quaisquer informações sobre o uso planejado de créditos de carbono deverão demonstrar claramente até que ponto esses créditos de carbono são usados para atingir as metas líquidas de emissões de gases de efeito estufa."
+  },
+  {
+   "numero": "B71",
+   "secao": "Créditos de carbono",
+   "texto": "Em conformidade com o item 36(e), a entidade deverá divulgar apenas o uso planejado de créditos de carbono. No entanto, como parte dessa divulgação, a entidade também pode incluir informações sobre créditos de carbono já comprados que ela está planejando usar para cumprir sua meta líquida de emissões de gases de efeito estufa, se as informações permitirem que os usuários de relatórios financeiros para fins gerais entendam a meta de emissões de gases de efeito estufa da entidade.\nApêndice C\nData de vigência e transição\nEste apêndice constitui parte integrante da NBC TDS 02 e tem a mesma autoridade que as outras partes desta norma."
+  },
+  {
+   "numero": "C1",
+   "secao": "Data de vigência",
+   "texto": "A entidade deverá aplicar esta norma para períodos de relatório anual iniciados a partir de 1º de janeiro de 2024. A aplicação antecipada é permitida. Se a entidade aplicar esta norma antecipadamente, ela deverá divulgar esse fato e aplicar a NBC TDS 01 Requisitos Gerais para Divulgação de Informações Financeiras Relacionadas à Sustentabilidade ao mesmo tempo."
+  },
+  {
+   "numero": "C2",
+   "secao": "Data de vigência",
+   "texto": "Para efeitos da aplicação dos itens C3–C5, a data de aplicação inicial é o início do exercício de relatório anual em que a entidade aplica esta norma pela primeira vez."
+  },
+  {
+   "numero": "C3",
+   "secao": "Transição",
+   "texto": "A entidade não é requerida a fornecer as divulgações especificadas nesta norma para qualquer exercício anterior à data da aplicação inicial. Consequentemente, a entidade não é requerida a divulgar informações comparativas no primeiro exercício de relatório anual em que aplica esta norma."
+  },
+  {
+   "numero": "C4",
+   "secao": "Transição",
+   "texto": "No primeiro exercício de relatório anual em que a entidade aplica esta norma, a entidade está autorizada a utilizar uma ou ambas destas isenções:\n(a) se, no exercício de relatório anual imediatamente anterior à data de aplicação inicial desta norma, a entidade utilizar outro método para medir suas emissões de gases de efeito estufa que não o Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (2004), ela estará autorizada a continuar utilizando esse outro método; e\n(b) a entidade não é requerida a divulgar suas emissões de gases de efeito estufa de Escopo 3 (ver item 29(a)), o que inclui, se a entidade participar de atividades de gestão de ativos, banco comercial ou seguros, as informações adicionais sobre suas emissões financiadas (ver item 29(a)(vi)(2) e itens B58–B63)."
+  },
+  {
+   "numero": "C5",
+   "secao": "Transição",
+   "texto": "Se a entidade utilizar a isenção prevista no item C4(a) ou no item c4(b), ela estará autorizada a continuar utilizando essa isenção para efeitos de apresentação dessas informações como informações comparativas nos períodos de relatório subsequentes.\nAPÊNDICE D"
+  }
+ ]
+}

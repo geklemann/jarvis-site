@@ -2153,10 +2153,106 @@
    "ficticio": false
   },
   {
+   "codigo": "NBC TA 200",
+   "titulo": "Objetivos Gerais do Auditor Independente e a Condução da Auditoria em Conformidade com Normas de Auditoria",
+   "arquivo": "nbc-ta-200.json",
+   "versao": "31c47c17b9df",
+   "itens": 102,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA200(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCTA200(R1).doc",
+    "sha256": "f39b1a249ccbac3ae0d93fd74683274cf19212da81a84c9baa7e5966b534e536"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 210",
+   "titulo": "Concordância com os Termos do Trabalho de Auditoria",
+   "arquivo": "nbc-ta-210.json",
+   "versao": "8ad3c82dbf45",
+   "itens": 60,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA210(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCTA210(R1).doc",
+    "sha256": "484c258c5c8a6472906fbf246656db4feda44814064363c9541bba2e70efecc1"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 220",
+   "titulo": "Gestão de Qualidade da Auditoria de Demonstrações Contábeis",
+   "arquivo": "nbc-ta-220.json",
+   "versao": "14750c20c251",
+   "itens": 162,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA220%20(R3).doc",
+    "pagina": null,
+    "arquivo": "NBCTA220 (R3).doc",
+    "sha256": "b72fd78f9fb551c006d294cde5fec95aaa14a4ab95a83cbc021e3edd5b8f7c0f"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 230",
+   "titulo": "Documentação de Auditoria",
+   "arquivo": "nbc-ta-230.json",
+   "versao": "12b45895b77b",
+   "itens": 40,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA230(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCTA230(R1).doc",
+    "sha256": "9bbf95cf1682084e4c2c8568d619add37cb69267e19aea3ffcee9ab707c99bd8"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 240",
+   "titulo": "Responsabilidade do Auditor em Relação a Fraude, no Contexto da Auditoria de Demonstrações Contábeis",
+   "arquivo": "nbc-ta-240.json",
+   "versao": "b5abcee1e93a",
+   "itens": 274,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA240(R2).docx",
+    "pagina": null,
+    "arquivo": "NBCTA240(R2).docx",
+    "sha256": "5df9eae9bc45c240d14b07d4940fed58916b1c69abeb5744a512dac3b36f35e0"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 250",
+   "titulo": "Consideração de Leis e Regulamentos na Auditoria de Demonstrações Contábeis",
+   "arquivo": "nbc-ta-250.json",
+   "versao": "17a52044ff25",
+   "itens": 66,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA250.doc",
+    "pagina": null,
+    "arquivo": "NBCTA250.doc",
+    "sha256": "6e41ee9181539389de62de28e75bd54997945d5cd288e1593a18e767b259b2ec"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
    "codigo": "NBC TA 260",
    "titulo": "Comunicação com os Responsáveis pela Governança",
    "arquivo": "nbc-ta-260.json",
-   "versao": "77496887946c",
+   "versao": "46467048a509",
    "itens": 80,
    "correlacao": null,
    "fonte": {
@@ -2165,14 +2261,46 @@
     "arquivo": "NBCTA260-R2-2.pdf",
     "sha256": "12c0ad6f56dbfdbe00dcacc70c75d3ccfffc22f9f58ec9b7cdf832c707a5f3ae"
    },
-   "importadoEm": "2026-12-18",
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 265",
+   "titulo": "Comunicação de Deficiências de Controle Interno",
+   "arquivo": "nbc-ta-265.json",
+   "versao": "90f7bcce1ccb",
+   "itens": 41,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/Res_1210.doc",
+    "pagina": null,
+    "arquivo": "Res_1210.doc",
+    "sha256": "81c5f079e27169e3f326776cc90ffeca30806f3d24c18497eef9c31c4bbbd699"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 300",
+   "titulo": "Planejamento da Auditoria de Demonstrações Contábeis",
+   "arquivo": "nbc-ta-300.json",
+   "versao": "7b17374d5837",
+   "itens": 35,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA300(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCTA300(R1).doc",
+    "sha256": "9e46ff2c850248e74842e0d9e380005a1a697eb1344a2f7bc7fbaa3e112cbb95"
+   },
+   "importadoEm": "2026-12-21",
    "ficticio": false
   },
   {
    "codigo": "NBC TA 315",
    "titulo": "Identificação e Avaliação dos Riscos de Distorção Relevante",
    "arquivo": "nbc-ta-315.json",
-   "versao": "9b77328e532e",
+   "versao": "57155dfd91d7",
    "itens": 279,
    "correlacao": null,
    "fonte": {
@@ -2185,10 +2313,26 @@
    "ficticio": false
   },
   {
+   "codigo": "NBC TA 320",
+   "titulo": "Materialidade no Planejamento e na Execução da Auditoria",
+   "arquivo": "nbc-ta-320.json",
+   "versao": "fb9f65d6bce0",
+   "itens": 28,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA320(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCTA320(R1).doc",
+    "sha256": "018b4c9e23555a66fcbaf78275f034648450438278a3249d56a5cb6f983955ae"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
    "codigo": "NBC TA 330",
    "titulo": "Resposta do Auditor aos Riscos Avaliados",
    "arquivo": "nbc-ta-330.json",
-   "versao": "8721984bd2c8",
+   "versao": "148c0dcb4da2",
    "itens": 95,
    "correlacao": null,
    "fonte": {
@@ -2196,6 +2340,102 @@
     "pagina": null,
     "arquivo": "NBCTA330(R1).doc",
     "sha256": "960664ebcdf78b420b66f85d3dec82e04fbcb716a9e2cb933108aea3e3ec8e50"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 402",
+   "titulo": "Considerações de Auditoria para a Entidade que Utiliza Organização Prestadora de Serviços",
+   "arquivo": "nbc-ta-402.json",
+   "versao": "4b66e2c4cf7a",
+   "itens": 66,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/Res_1215.doc",
+    "pagina": null,
+    "arquivo": "Res_1215.doc",
+    "sha256": "337b414a44b4ca6202cee6bc7f9bd39fef62fd137e27adf972dab393fe946b28"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 450",
+   "titulo": "Avaliação das Distorções Identificadas durante a Auditoria",
+   "arquivo": "nbc-ta-450.json",
+   "versao": "330dfff20efd",
+   "itens": 45,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA450(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCTA450(R1).doc",
+    "sha256": "0ea602cef2cad2f21f77adb6e109ae79f70d81bd0aae831eac4b715ebab6c847"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 501",
+   "titulo": "Evidência de Auditoria – Considerações Específicas para Itens Selecionados",
+   "arquivo": "nbc-ta-501.json",
+   "versao": "e8e8c4cc2e5c",
+   "itens": 40,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/Res_1218.doc",
+    "pagina": null,
+    "arquivo": "Res_1218.doc",
+    "sha256": "35fc0ee6241664ba10cf6982e55ae7975dd0a974430f69ee8363c7819b7b50e7"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 505",
+   "titulo": "Confirmações Externas",
+   "arquivo": "nbc-ta-505.json",
+   "versao": "f4a3823e9677",
+   "itens": 41,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/Res_1219.doc",
+    "pagina": null,
+    "arquivo": "Res_1219.doc",
+    "sha256": "d375e608241c8cef5c550e108376eb0dadc450e4bb055cc4af625324368261ba"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 510",
+   "titulo": "Trabalhos Iniciais – Saldos Iniciais",
+   "arquivo": "nbc-ta-510.json",
+   "versao": "fe6584519be0",
+   "itens": 22,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA510(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCTA510(R1).doc",
+    "sha256": "b4952baac6b241751f1bf176b9392a8a323628a2d9f0efdd5c0ff04162097533"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 520",
+   "titulo": "Procedimentos Analíticos",
+   "arquivo": "nbc-ta-520.json",
+   "versao": "5d5eddec7edd",
+   "itens": 28,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/Res_1221.doc",
+    "pagina": null,
+    "arquivo": "Res_1221.doc",
+    "sha256": "934e9fe4c53f170ef2d22b4af6271631a8f03769e76e9206e03f229f160c988e"
    },
    "importadoEm": "2026-12-21",
    "ficticio": false
@@ -2218,10 +2458,138 @@
    "ficticio": false
   },
   {
+   "codigo": "NBC TA 540",
+   "titulo": "Auditoria de Estimativas Contábeis, Inclusive do Valor Justo, e Divulgações Relacionadas",
+   "arquivo": "nbc-ta-540.json",
+   "versao": "5079b088a48b",
+   "itens": 191,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA540(R2).doc",
+    "pagina": null,
+    "arquivo": "NBCTA540(R2).doc",
+    "sha256": "ec93996f0793b7f340ab1790a8bd11d7193d5aae5bfcb1cf3173f6809764479c"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 550",
+   "titulo": "Partes Relacionadas",
+   "arquivo": "nbc-ta-550.json",
+   "versao": "24e5a7fbbeca",
+   "itens": 78,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/Res_1224.doc",
+    "pagina": null,
+    "arquivo": "Res_1224.doc",
+    "sha256": "4d773679847e92e66699f6eee630c69a427b43fcb6109f85d48a67590edf4899"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 560",
+   "titulo": "Eventos Subsequentes",
+   "arquivo": "nbc-ta-560.json",
+   "versao": "9f7585ad36b8",
+   "itens": 37,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA560(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCTA560(R1).doc",
+    "sha256": "12a85c426f7e6b22f00c7899652f68f38fd05cdb803609795e8fd853294fc36f"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 570",
+   "titulo": "Continuidade Operacional",
+   "arquivo": "nbc-ta-570.json",
+   "versao": "2bcf0aa3aca5",
+   "itens": 149,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA570(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTA570(R1).docx",
+    "sha256": "3cef06aa7f2f110ed85154894163c257809c7d6a204642391a0408453a49079b"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 580",
+   "titulo": "Representações Formais",
+   "arquivo": "nbc-ta-580.json",
+   "versao": "87e830c2eeae",
+   "itens": 47,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA580(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCTA580(R1).doc",
+    "sha256": "82dd752f34952ba4723cb5d7c5d0a5dc73d301121eacc1028749fe21ac6c977d"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 600",
+   "titulo": "Considerações Especiais – Auditorias de Demonstrações Contábeis de Grupos, Incluindo o Trabalho dos Auditores dos Componentes",
+   "arquivo": "nbc-ta-600.json",
+   "versao": "fc9c4474df3c",
+   "itens": 240,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBC%20TA%20600%20(R2).doc",
+    "pagina": null,
+    "arquivo": "NBC TA 600 (R2).doc",
+    "sha256": "09ef508fd951882aa492d4cea93409c41613b6ace9da33f032f6f7b9ced7c11f"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 610",
+   "titulo": "Utilização do Trabalho de Auditoria Interna",
+   "arquivo": "nbc-ta-610.json",
+   "versao": "bda0d57d344c",
+   "itens": 79,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA610.doc",
+    "pagina": null,
+    "arquivo": "NBCTA610.doc",
+    "sha256": "c850f257e1be6580fef50ed8fe4353213db4c8498564d1b2070a1d6a9b0322ab"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 620",
+   "titulo": "Utilização do Trabalho de Especialistas",
+   "arquivo": "nbc-ta-620.json",
+   "versao": "d6aa5579bafe",
+   "itens": 57,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/Res_1230.doc",
+    "pagina": null,
+    "arquivo": "Res_1230.doc",
+    "sha256": "bdbae112c9f0bb6c4458d54aeb4348a6c306c3281a87a1971c2a8501b363d944"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
    "codigo": "NBC TA 700",
    "titulo": "Formação da Opinião e Emissão do Relatório do Auditor Independente sobre as Demonstrações Contábeis",
    "arquivo": "nbc-ta-700.json",
-   "versao": "e601c8bdb9f8",
+   "versao": "a20943d0876f",
    "itens": 149,
    "correlacao": null,
    "fonte": {
@@ -2230,14 +2598,30 @@
     "arquivo": "NBCTA700.pdf",
     "sha256": "23a021758dbb7935c6d46017181de02de84dfa96448aebafaf7a212838c11161"
    },
-   "importadoEm": "2026-12-18",
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 701",
+   "titulo": "Comunicação dos Principais Assuntos de Auditoria no Relatório do Auditor Independente",
+   "arquivo": "nbc-ta-701.json",
+   "versao": "afd30c3c731c",
+   "itens": 82,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA701.doc",
+    "pagina": null,
+    "arquivo": "NBCTA701.doc",
+    "sha256": "b5539632ebd137603624f28e8d7db7085b56e803fe79ae78fd433a9d8fcd4523"
+   },
+   "importadoEm": "2026-12-21",
    "ficticio": false
   },
   {
    "codigo": "NBC TA 705",
    "titulo": "Modificações na Opinião do Auditor Independente",
    "arquivo": "nbc-ta-705.json",
-   "versao": "1df212cff80f",
+   "versao": "955030dc06df",
    "itens": 58,
    "correlacao": null,
    "fonte": {
@@ -2253,7 +2637,7 @@
    "codigo": "NBC TA 706",
    "titulo": "Parágrafos de Ênfase e Parágrafos de Outros Assuntos no Relatório do Auditor Independente",
    "arquivo": "nbc-ta-706.json",
-   "versao": "c121e5a84b97",
+   "versao": "3cc7a53f15c5",
    "itens": 30,
    "correlacao": null,
    "fonte": {
@@ -2262,7 +2646,135 @@
     "arquivo": "NBC-TA-706.pdf",
     "sha256": "047eadedbd2d04c4d4b1a5b845863ab9a9d8996151931f6102528b2a7b766ac4"
    },
-   "importadoEm": "2026-12-18",
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 710",
+   "titulo": "Informações Comparativas – Valores Correspondentes e Demonstrações Contábeis Comparativas",
+   "arquivo": "nbc-ta-710.json",
+   "versao": "89f1f1d25351",
+   "itens": 32,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA710(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCTA710(R1).doc",
+    "sha256": "6b1ff3437dbe4c6a7c3c5bdc433394744fb5b25c83be0a9c0c450a89b5f32b51"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 720",
+   "titulo": "Responsabilidade do Auditor em Relação a Outras Informações",
+   "arquivo": "nbc-ta-720.json",
+   "versao": "cc6e730c8181",
+   "itens": 84,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA720.doc",
+    "pagina": null,
+    "arquivo": "NBCTA720.doc",
+    "sha256": "d585a3badb7aba3374f9dfc44161ee116d4432b26a4fb224b464639cf4bc3bdc"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 800",
+   "titulo": "Considerações Especiais – Auditorias de Demonstrações Contábeis Elaboradas de Acordo com Estruturas Conceituais de Contabilidade para Propósitos Especiais",
+   "arquivo": "nbc-ta-800.json",
+   "versao": "4ef0407d7328",
+   "itens": 35,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA800.doc",
+    "pagina": null,
+    "arquivo": "NBCTA800.doc",
+    "sha256": "90ef951048620b3a3e4d085b58fb8360975930006294b63c13c0cf11b9e98384"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 805",
+   "titulo": "Considerações Especiais – Auditoria de Quadros Isolados das Demonstrações Contábeis e de Elementos, Contas ou Itens Específicos das Demonstrações Contábeis",
+   "arquivo": "nbc-ta-805.json",
+   "versao": "8c7582051f73",
+   "itens": 45,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA805.doc",
+    "pagina": null,
+    "arquivo": "NBCTA805.doc",
+    "sha256": "918b311dac96e103c3ae56e25a1e716abbddf82fb68afa2b939ea189678a48f4"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TA 810",
+   "titulo": "Trabalhos para a Emissão de Relatório sobre Demonstrações Contábeis Condensadas",
+   "arquivo": "nbc-ta-810.json",
+   "versao": "eee34d591203",
+   "itens": 54,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA810.doc",
+    "pagina": null,
+    "arquivo": "NBCTA810.doc",
+    "sha256": "9de6a09caf3070bb4aef5cd07ffda77c98df87556b82972412346d1b0842ef3d"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TAS 5000",
+   "titulo": "Asseguração de Relatórios de Sustentabilidade, Relato Integrado e correlatos, convergidas aos padrões internacionais",
+   "arquivo": "nbc-tas-5000.json",
+   "versao": "b2de21220c61",
+   "itens": 829,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTAS5000.docx",
+    "pagina": null,
+    "arquivo": "NBCTAS5000.docx",
+    "sha256": "a0f262eb2a3c0890eed6a6114d88edc33694ef80bdd82791df4fa20781c6cf8b"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TDS 01",
+   "titulo": "Requisitos Gerais para Divulgação de Informações Financeiras Relacionadas à Sustentabilidade",
+   "arquivo": "nbc-tds-01.json",
+   "versao": "4ecb95ac646f",
+   "itens": 187,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTDS_01.doc",
+    "pagina": null,
+    "arquivo": "NBCTDS_01.doc",
+    "sha256": "4103afbba3d3024d33114fca8fced175f38bce3c4054861023da158815337085"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TDS 02",
+   "titulo": "Divulgações Relacionadas ao Clima",
+   "arquivo": "nbc-tds-02.json",
+   "versao": "863fa5ec83eb",
+   "itens": 113,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTDS_02.doc",
+    "pagina": null,
+    "arquivo": "NBCTDS_02.doc",
+    "sha256": "e867bc95b41da4e8bcdec20d9460bc20ccfb7cb9718ed8ed20fdce481a6b329c"
+   },
+   "importadoEm": "2026-12-21",
    "ficticio": false
   },
   {

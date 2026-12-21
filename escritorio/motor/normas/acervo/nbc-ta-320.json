@@ -1,0 +1,158 @@
+{
+ "codigo": "NBC TA 320",
+ "codigoNoTexto": null,
+ "titulo": "Materialidade no Planejamento e na Execução da Auditoria",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA320(R1).doc",
+  "pagina": null,
+  "arquivo": "NBCTA320(R1).doc",
+  "sha256": "018b4c9e23555a66fcbaf78275f034648450438278a3249d56a5cb6f983955ae"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [],
+ "versao": "fb9f65d6bce0",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "Esta Norma trata da responsabilidade do auditor independente de aplicar o conceito de materialidade no planejamento e na execução de auditoria de demonstrações contábeis. A NBC TA 450 – Avaliação das Distorções Identificadas durante a Auditoria explica como a materialidade é aplicada na avaliação do efeito de distorções identificadas durante a auditoria e de distorções não corrigidas, se houver, nas demonstrações contábeis."
+  },
+  {
+   "numero": "2",
+   "secao": "Materialidade no contexto de auditoria",
+   "texto": "A estrutura de relatórios financeiros freqüentemente discute o conceito de materialidade no contexto da elaboração e apresentação de demonstrações contábeis. Embora a estrutura de relatórios financeiros discuta materialidade em termos diferentes, ela em geral explica que:\n• distorções, incluindo omissões, são consideradas relevantes quando for razoavelmente esperado que essas possam, individualmente ou em conjunto, influenciar as decisões econômicas de usuários tomadas com base nas demonstrações contábeis;\n• julgamentos sobre materialidade são feitos à luz das circunstâncias envolvidas, e são afetados pela magnitude e natureza das distorções, ou a combinação de ambos; e\n• julgamentos sobre quais assuntos são relevantes para usuários das demonstrações contábeis são baseados em considerações sobre as necessidades de informações financeiras comuns a usuários como um grupo. Não é considerado o possível efeito de distorções sobre usuários individuais específicos, cujas necessidades podem variar significativamente.\nA NBC TG ESTRUTURA CONCEITUAL – Estrutura Conceitual para a Elaboração e Apresentação de Demonstrações Contábeis indica que, para entidade com fins lucrativos, considerando que são os investidores que fornecem o capital de risco para o empreendimento, o fornecimento de demonstrações contábeis que atendam suas necessidades atendem, também, a maioria das necessidades dos outros usuários das demonstrações contábeis."
+  },
+  {
+   "numero": "3",
+   "secao": "Materialidade no contexto de auditoria",
+   "texto": "Esse tipo de discussão, quando presente na estrutura de relatório financeiro aplicável, fornece um referencial para o auditor na determinação da materialidade para a auditoria. Se a estrutura de relatório financeiro aplicável não incluir uma discussão sobre o conceito de materialidade, as características mencionadas no item 2 fornecem esse referencial ao auditor. A NBC TG ESTRUTURA CONCEITUAL inclui a definição de materialidade."
+  },
+  {
+   "numero": "4",
+   "secao": "Materialidade no contexto de auditoria",
+   "texto": "A determinação de materialidade pelo auditor é uma questão de julgamento profissional e é afetada pela percepção do auditor das necessidades de informações financeiras dos usuários das demonstrações contábeis. Neste contexto, é razoável que o auditor assuma que os usuários:\n(a) possuem conhecimento razoável de negócios, atividades econômicas, de contabilidade e a disposição de estudar as informações das demonstrações contábeis com razoável diligência;\n(b) entendem que as demonstrações contábeis são elaboradas, apresentadas e auditadas considerando níveis de materialidade;\n(c) reconhecem as incertezas inerentes à mensuração de valores baseados no uso de estimativas, julgamento e a consideração sobre eventos futuros; e\n(d) tomam decisões econômicas razoáveis com base nas informações das demonstrações contábeis."
+  },
+  {
+   "numero": "5",
+   "secao": "Materialidade no contexto de auditoria",
+   "texto": "O conceito de materialidade é aplicado pelo auditor no planejamento e na execução da auditoria, e na avaliação do efeito de distorções identificadas na auditoria e de distorções não corrigidas, se houver, sobre as demonstrações contábeis e na formação da opinião no relatório do auditor independente (ver item A1)."
+  },
+  {
+   "numero": "6",
+   "secao": "Materialidade no contexto de auditoria",
+   "texto": "Ao planejar a auditoria, o auditor exerce julgamento sobre as distorções que são consideradas relevantes. Esses julgamentos fornecem a base para: (Alterado pela NBC TA 320 (R1))\n(a) determinar a natureza, a época e a extensão de procedimentos de avaliação de risco;\n(b) identificar e avaliar os riscos de distorção relevante; e\n(c) determinar a natureza, a época e a extensão de procedimentos adicionais de auditoria.\nA materialidade determinada no planejamento da auditoria não estabelece necessariamente um valor abaixo do qual as distorções não corrigidas, individualmente ou em conjunto, serão sempre avaliadas como não relevantes. As circunstâncias relacionadas a algumas distorções podem levar o auditor a avaliá-las como relevantes mesmo que estejam abaixo do limite de materialidade. Não é praticável definir procedimentos de auditoria para detectar todas as distorções que poderiam ser relevantes somente por sua natureza. No entanto, a consideração da natureza das potenciais distorções nas divulgações é relevante para o planejamento dos procedimentos de auditoria para tratar os riscos de distorção relevante (ver itens A134 e A135 da NBC TA 315 – Identificação e Avaliação dos Riscos de Distorção Relevante por meio do Entendimento da Entidade e de seu Ambiente). Adicionalmente, ao avaliar o efeito de todas as distorções não corrigidas sobre as demonstrações contábeis, o auditor deve considerar não apenas a magnitude, mas, também, a natureza de distorções não corrigidas, e as circunstâncias específicas de sua ocorrência (NBC TA 450, item A21) (ver item A2). (Alterado pela NBC TA 320 (R1))"
+  },
+  {
+   "numero": "7",
+   "secao": "Data de vigência",
+   "texto": "Esta Norma é aplicável a auditoria de demonstrações contábeis para períodos iniciados em ou após 1º de janeiro de 2010."
+  },
+  {
+   "numero": "8",
+   "secao": "Objetivo",
+   "texto": "O objetivo do auditor é aplicar o conceito de materialidade adequadamente no planejamento e na execução da auditoria."
+  },
+  {
+   "numero": "9",
+   "secao": "Definição",
+   "texto": "Para fins das Normas, os seguintes termos têm os significados atribuídos a seguir:\n(a) materialidade de desempenho o valor ou valores definidos pelo auditor como menor do que a materialidade das demonstrações contábeis como um todo a fim de reduzir o risco de agregação a um nível adequadamente. Se aplicável, a materialidade de desempenho também se refere ao valor ou valores definidos pelo auditor em um nível inferior ao nível ou níveis de materialidade de classes específicas de transações, saldos contábeis ou divulgações.\n(b) Risco de agregação – A probabilidade de que o agregado de distorções não corrigidas e não detectadas exceda a materialidade das demonstrações contábeis como um todo."
+  },
+  {
+   "numero": "10",
+   "secao": "Determinação da materialidade no planejamento e para a execução da auditoria",
+   "texto": "Ao estabelecer a estratégia global de auditoria, o auditor deve determinar a materialidade para as demonstrações contábeis como um todo. Se, nas circunstâncias específicas da entidade, houver uma ou mais classes específicas de transações, saldos contábeis ou divulgação para as quais se poderia razoavelmente esperar que distorções de valores menores que a materialidade para as demonstrações contábeis como um todo influenciem as decisões econômicas dos usuários tomadas com base nas demonstrações contábeis, o auditor deve determinar, também, o nível ou níveis de materialidade a serem aplicados a essas classes específicas de transações, saldos contábeis e divulgações (ver itens A3 a A12)."
+  },
+  {
+   "numero": "11",
+   "secao": "Determinação da materialidade no planejamento e para a execução da auditoria",
+   "texto": "O auditor deve determinar a materialidade para execução da auditoria com o objetivo de avaliar os riscos de distorções relevantes e determinar a natureza, a época e a extensão de procedimentos adicionais de auditoria (ver item A13)."
+  },
+  {
+   "numero": "12",
+   "secao": "Revisão no decorrer da auditoria",
+   "texto": "O auditor deve revisar a materialidade para as demonstrações contábeis como um todo (e, se aplicável, o nível ou níveis de materialidade para classes específicas de transações, saldos contábeis ou divulgação) no caso de tomar conhecimento de informações durante a auditoria que teriam levado o auditor a determinar inicialmente um valor (ou valores) diferente (ver item A14)."
+  },
+  {
+   "numero": "13",
+   "secao": "Revisão no decorrer da auditoria",
+   "texto": "Se o auditor concluir que é apropriada a materialidade mais baixa para as demonstrações contábeis tomadas em conjunto (e, se aplicável, o nível ou níveis de materialidade para classes específicas de transações, saldos contábeis ou divulgação) do que inicialmente determinado, o auditor deve determinar se é necessário revisar a materialidade para execução da auditoria e se a natureza, a época e a extensão dos procedimentos adicionais de auditoria continuam apropriados."
+  },
+  {
+   "numero": "14",
+   "secao": "Documentação",
+   "texto": "O auditor deve incluir na documentação de auditoria os seguintes valores e fatores considerados em sua determinação (NBC TA 230 – Documentação de Auditoria. itens 8 a 11 e A6):\n(a) materialidade para as demonstrações contábeis como um todo (item 10);\n(b) se aplicável, o nível ou níveis de materialidade para classes específicas de transações, saldos contábeis ou divulgação (item 10);\n(c) materialidade para execução da auditoria (item 11); e\n(d) qualquer revisão de (a) a (c) com o andamento da auditoria (itens 12 e13)."
+  },
+  {
+   "numero": "A1",
+   "secao": "Materialidade e risco de auditoria (ver item 5)",
+   "texto": "Ao conduzir a auditoria de demonstrações contábeis, os objetivos globais do auditor são obter segurança razoável de que as demonstrações contábeis como um todo estão livres de distorções relevantes, devido a fraude ou erro, possibilitando dessa maneira ao auditor expressar uma opinião sobre se as demonstrações contábeis foram elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável, assim como, reportar os assuntos identificados (NBC TA 200, item 11). O auditor obtém segurança razoável mediante a obtenção de evidência de auditoria suficiente e apropriada para reduzir o risco de auditoria a um nível aceitavelmente baixo (NBC TA 200, item 17). Risco de auditoria é o risco de o auditor expressar uma opinião de auditoria inadequada quando as demonstrações contábeis apresentam distorções relevantes. O risco de auditória é derivado da combinação entre os riscos de distorção relevante e de detecção (NBC TA 200, item 13(c)). A materialidade e os riscos de auditoria são levados em consideração durante a auditoria, especialmente na:\n(a) identificação e avaliação dos riscos de distorção relevante (NBC TA 315 – Identificação e Avaliação dos Riscos de Distorção Relevante por meio do Entendimento da Entidade e de seu Ambiente);\n(b) determinação da natureza, época e extensão de procedimentos adicionais de auditoria (NBC TA 330 – Resposta do Auditor aos Riscos Avaliados); e\n(c) avaliação do efeito de distorções não corrigidas, se houver, sobre as demonstrações contábeis (NBC TA 450) e na formação da opinião no relatório do auditor independente (NBC TA 700 – Formação da Opinião e Emissão do Relatório do Auditor Independente sobre as Demonstrações Contábeis)."
+  },
+  {
+   "numero": "A2",
+   "secao": "Materialidade no contexto de auditoria (ver item 6)",
+   "texto": "A identificação e a avaliação dos riscos de distorção relevante, nos termos do item 25 da NBC TA 315, envolve o uso de julgamento profissional para identificar as classes de transações, os saldos contábeis e as divulgações, incluindo divulgações qualitativas, cuja distorção pode ser relevante (ou seja, em geral, distorções são consideradas relevantes se puder ser razoavelmente esperado que elas influenciem as decisões econômicas de usuários tomadas com base nas demonstrações contábeis como um todo). Ao considerar se distorções em divulgações qualitativas podem ser relevantes, o auditor pode identificar fatores relevantes, tais como:\n• as circunstâncias da entidade para o período (por exemplo, a entidade pode ter se envolvido na combinação de negócios significativa durante o período);\n• a estrutura de relatório financeiro aplicável, incluindo mudanças nessa estrutura (por exemplo, nova norma para apresentação de relatório financeiro pode exigir novas divulgações qualitativas que sejam significativas para a entidade);\n• divulgações qualitativas que são importantes para os usuários das demonstrações contábeis devido à natureza da entidade (por exemplo, divulgações de risco de liquidez podem ser importantes para os usuários das demonstrações contábeis de instituição financeira). (Incluído pela NBC TA 320 (R1))"
+  },
+  {
+   "numero": "A3",
+   "secao": "Considerações específicas sobre entidade do setor público (ver item 10)",
+   "texto": "No caso de entidade do setor público, os legisladores e reguladores são freqüentemente os principais usuários das demonstrações contábeis. Além disso, as demonstrações contábeis podem ser utilizadas para se tomar outras decisões que não sejam econômicas. A determinação da materialidade para as demonstrações contábeis como um todo (e, se aplicável, o nível ou níveis de materialidade para classes específicas de transações, saldos contábeis ou divulgação) em uma auditoria das demonstrações contábeis de entidade do setor público é, portanto, influenciada por lei, regulamentação ou outra autoridade e pelas necessidades de informações financeiras de legisladores e do público em relação a programas do setor público.\nUso de referenciais (benchmarks) na determinação da materialidade para as demonstrações contábeis como um todo (ver item 10)"
+  },
+  {
+   "numero": "A4",
+   "secao": "Considerações específicas sobre entidade do setor público (ver item 10)",
+   "texto": "A determinação da materialidade para o planejamento envolve o exercício de julgamento profissional. Aplica-se freqüentemente uma porcentagem a um referencial selecionado como ponto de partida para determinar a materialidade para as demonstrações contábeis como um todo. Os fatores que podem afetar a identificação de referencial apropriado incluem:\n(a) os elementos das demonstrações contábeis (por exemplo, ativo, passivo, patrimônio líquido, receita, despesa);\n(b) se há itens que tendem a atrair a atenção dos usuários das demonstrações contábeis da entidade específica (por exemplo, com o objetivo de avaliar o desempenho das operações, os usuários tendem a focar sua atenção em lucro, receita ou patrimônio líquido);\n(c) a natureza da entidade, a fase do seu ciclo de vida, o seu setor e o ambiente econômico em que atua;\n(d) a estrutura societária da entidade e como ela é financiada (por exemplo, se a entidade é financiada somente por dívida em vez de capital próprio, os usuários dão mais importância a informações sobre os ativos, e processos que os envolvam, do que nos resultados da entidade); e\n(e) a volatilidade relativa do referencial."
+  },
+  {
+   "numero": "A5",
+   "secao": "Considerações específicas sobre entidade do setor público (ver item 10)",
+   "texto": "Exemplos de referenciais que podem ser apropriados, dependendo das circunstâncias da entidade, incluem categorias de resultado informado como lucro antes do imposto, receita total, lucro bruto e total de despesa, total do patrimônio líquido ou ativos líquidos. O lucro antes do imposto de operações em continuidade é freqüentemente usado para entidades com fins lucrativos. Quando o lucro antes do imposto de operações em continuidade é volátil, outros referenciais podem ser mais apropriados, como lucro bruto ou receita total."
+  },
+  {
+   "numero": "A6",
+   "secao": "Considerações específicas sobre entidade do setor público (ver item 10)",
+   "texto": "Em relação ao referencial escolhido, os dados relevantes normalmente incluem resultados e posições financeiras de períodos anteriores e do período corrente, acumulados até o último mês disponível e orçamentos ou previsões para o período corrente, ajustados pelas mudanças significativas nas circunstâncias da entidade (por exemplo, uma aquisição significativa) e mudanças relevantes das condições no setor ou ambiente econômico em que a entidade atua. Por exemplo, quando, como ponto de partida, a materialidade para as demonstrações contábeis no seu conjunto é determinada para uma entidade em particular como uma porcentagem do lucro das atividades continuadas antes de impostos, as circunstâncias que geram uma redução ou um aumento excepcional nesse lucro podem levar o auditor a concluir que a materialidade para as demonstrações contábeis como um todo é determinada de forma mais apropriada usando um valor normalizado de lucro antes do imposto baseado em resultados anteriores."
+  },
+  {
+   "numero": "A7",
+   "secao": "Considerações específicas sobre entidade do setor público (ver item 10)",
+   "texto": "A materialidade refere-se às demonstrações contábeis sobre as quais o auditor está emitindo um relatório. Quando as demonstrações contábeis são elaboradas para período de apresentação de mais ou menos doze meses, como seria o caso de nova entidade ou mudança no período de apresentação, a materialidade refere-se às demonstrações contábeis elaboradas para aquele período de apresentação."
+  },
+  {
+   "numero": "A8",
+   "secao": "Considerações específicas sobre entidade do setor público (ver item 10)",
+   "texto": "A determinação da porcentagem a ser aplicada ao referencial selecionado envolve o exercício de julgamento profissional. Existe uma relação entre a porcentagem e o referencial escolhido de modo que a porcentagem aplicada ao lucro das atividades continuadas antes do imposto de operações será normalmente maior que a porcentagem aplicada à receita total. Por exemplo, o auditor pode considerar 5% do lucro das atividades continuadas antes do imposto apropriado para entidade com fins lucrativos no setor de manufatura, e considerar 1% da receita total ou do total de despesa apropriado para entidade sem fins lucrativos. Entretanto, porcentagens mais altas ou mais baixas podem ser consideradas apropriadas nas circunstâncias."
+  },
+  {
+   "numero": "A9",
+   "secao": "Considerações específicas para entidades de pequeno porte",
+   "texto": "Quando o lucro das atividades continuadas antes do imposto é consistentemente baixo, como seria o caso de negócio administrado pelo proprietário, onde o proprietário retira parte do lucro antes do imposto na forma de remuneração, o lucro antes da remuneração e do imposto pode ser um referencial mais relevante."
+  },
+  {
+   "numero": "A10",
+   "secao": "Considerações específicas para entidades do setor público",
+   "texto": "Na auditoria de entidade do setor público, o custo total ou custo líquido (despesas menos receita ou gastos menos recebimentos) podem ser referenciais apropriados. Quando a entidade do setor público possui custódia de bens públicos, o ativo pode ser um referencial apropriado.\nNível ou níveis de materialidade para classes específicas de transações, saldos contábeis ou divulgação (ver item 10)"
+  },
+  {
+   "numero": "A11",
+   "secao": "Considerações específicas para entidades do setor público",
+   "texto": "Fatores que podem indicar a existência de uma ou mais de uma classe de transações, saldos contábeis ou divulgação para os quais se poderia razoavelmente esperar que distorção, de valores menores que a materialidade para demonstrações contábeis como um todo, influenciem as decisões econômicas dos usuários tomadas com base nas demonstrações contábeis incluem:\n• se leis, regulamentos ou a estrutura de relatório financeiro aplicável afetam as expectativas dos usuários em relação à mensuração ou divulgação de certos itens (por exemplo, transações com partes relacionadas, a remuneração da administração e dos responsáveis pela governança) e análise de sensibilidade das estimativas contábeis do valor justo que apresentam alta incerteza). (Alterado pela NBC TA 320 (R1))\n• as principais divulgações referentes ao setor em que a entidade atua (por exemplo, custos de pesquisa e desenvolvimento para empresa farmacêutica);\n• se a atenção está focada em aspecto específico do negócio da entidade que é divulgado separadamente nas demonstrações contábeis (por exemplo, divulgações sobre segmentos ou combinação de negócios significativa). (Alterado pela NBC TA 320 (R1))"
+  },
+  {
+   "numero": "A12",
+   "secao": "Considerações específicas para entidades do setor público",
+   "texto": "Ao considerar, nas circunstâncias específicas da entidade, se essas classes de transações, saldos contábeis ou divulgação existem, o auditor pode achar útil obter entendimento dos pontos de vista e das expectativas dos responsáveis pela governança e da administração."
+  },
+  {
+   "numero": "A13",
+   "secao": "Materialidade para execução de auditoria (ver item 11)",
+   "texto": "O planejamento da auditoria somente para detectar distorções individualmente relevantes ignora o fato de que o agregado de distorções individualmente irrelevantes pode fazer com que as demonstrações contábeis apresentem distorções relevantes e não deixa margem para possíveis distorções não detectadas. A materialidade de desempenho (que, conforme definido, é um ou mais valores) é definida como menor do que a materialidade das demonstrações contábeis como um todo a fim de reduzir o risco de agregação a um nível adequadamente baixo. Da mesma forma, a materialidade de desempenho relacionada a um nível de materialidade determinado para uma certa classe de transações, saldo contábil ou divulgação é definida a fim de reduzir para um nível adequadamente baixo a probabilidade de que o agregado de distorções não corrigidas e não detectadas nessa classe específica de transações, saldo contábil ou divulgação exceda o nível de materialidade para essa classe específica de transações, saldo contábil ou divulgação. A determinação da materialidade de desempenho não é um cálculo mecânico simples e envolve o exercício de julgamento profissional. Ela é afetada pelo entendimento do auditor sobre a entidade, atualizado durante a execução dos procedimentos de avaliação de riscos, e pela natureza e extensão das distorções identificadas em auditorias anteriores e, portanto, pelas expectativas do auditor em relação a distorções no período atual.(Alterado pela Revisão NBC 20)"
+  },
+  {
+   "numero": "A14",
+   "secao": "Revisão no decorrer da auditoria (ver item 12)",
+   "texto": "A materialidade das demonstrações contábeis como um todo (e, se aplicável, o nível ou níveis de materialidade para classes específicas de transações, saldos contábeis ou divulgação) pode precisar ser revista em decorrência de mudança nas circunstâncias que ocorreram durante a auditoria (por exemplo, decisão de alienar grande parte dos negócios da entidade), novas informações, ou mudança no entendimento do auditor sobre a entidade e suas operações em decorrência da execução de procedimentos adicionais de auditoria. Por exemplo, se durante a auditoria existem indícios de que o resultado efetivo será substancialmente diferente do resultado previsto para o final do período, que foi usado inicialmente para determinar a materialidade para as demonstrações contábeis como um todo, o auditor deve revisar essa materialidade."
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "codigo": "NBC TA 510",
+ "codigoNoTexto": null,
+ "titulo": "Trabalhos Iniciais – Saldos Iniciais",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA510(R1).doc",
+  "pagina": null,
+  "arquivo": "NBCTA510(R1).doc",
+  "sha256": "b4952baac6b241751f1bf176b9392a8a323628a2d9f0efdd5c0ff04162097533"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [],
+ "versao": "fe6584519be0",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "Esta Norma trata da responsabilidade do auditor independente em relação aos saldos iniciais em um trabalho de auditoria inicial (primeira auditoria). Além dos valores das demonstrações contábeis, saldos iniciais incluem assuntos que precisam ser divulgados e que existiam no início do período, tais como contingências e compromissos. Quando as demonstrações contábeis incluem informações comparativas, as exigências e orientações da NBC TA 710 se aplicam. A NBC TA 300 inclui exigências e orientações adicionais referentes a atividades antes de começar uma auditoria inicial."
+  },
+  {
+   "numero": "2",
+   "secao": "Data de vigência",
+   "texto": "Esta Norma é aplicável a auditoria de demonstrações contábeis para períodos iniciados em ou após 1º de janeiro de 2010."
+  },
+  {
+   "numero": "3",
+   "secao": "Objetivo",
+   "texto": "Ao conduzir um trabalho de auditoria inicial, o objetivo do auditor com relação a saldos iniciais é obter evidência de auditoria apropriada e suficiente sobre se:\n(a) os saldos iniciais contêm distorções que afetam de forma relevante as demonstrações contábeis do período corrente; e\n(b) as políticas contábeis apropriadas refletidas nos saldos iniciais foram aplicadas de maneira uniforme nas demonstrações contábeis do período corrente, ou as mudanças nessas políticas contábeis estão devidamente registradas e adequadamente apresentadas e divulgadas de acordo com a estrutura de relatório financeiro aplicável."
+  },
+  {
+   "numero": "4",
+   "secao": "Definições",
+   "texto": "Para fins desta Norma, os termos a seguir possuem os seguintes significados a eles atribuídos:\n(a) Trabalho de auditoria inicial é um trabalho em que:\n(i) as demonstrações contábeis do período anterior não foram auditadas; ou\n(ii) as demonstrações contábeis do período anterior foram auditadas por auditor independente antecessor.\n(b) Saldos iniciais são os saldos contábeis existentes no início do período. Os saldos iniciais baseiam-se nos saldos finais do período anterior e refletem os efeitos de transações e eventos de períodos anteriores e políticas contábeis aplicadas no período anterior. Os saldos iniciais incluem, também, assuntos existentes no início do período, que precisam ser divulgados, tais como contingências e compromissos.\n(c) Auditor independente antecessor é o auditor anterior (pessoa física ou jurídica diferente), que auditou as demonstrações contábeis de uma entidade no período anterior e foi substituído pelo auditor atual."
+  },
+  {
+   "numero": "5",
+   "secao": "Saldos iniciais",
+   "texto": "O auditor deve ler as demonstrações contábeis mais recentes e o respectivo relatório do auditor independente antecessor, se houver, para informações relevantes sobre saldos iniciais, incluindo divulgações."
+  },
+  {
+   "numero": "6",
+   "secao": "Saldos iniciais",
+   "texto": "O auditor deve obter evidência de auditoria apropriada e suficiente sobre se os saldos iniciais contêm distorções que afetam de forma relevante as demonstrações contábeis do período corrente por meio de (ver itens A1 e A2):\n(a) determinação se os saldos finais do período anterior foram corretamente transferidos para o período corrente ou, quando apropriado, se foram corrigidos;\n(b) determinação se os saldos iniciais refletem a aplicação de políticas contábeis apropriadas; e\n(c) realização de um ou mais dos seguintes procedimentos (ver itens A3 a A7):\n(i) no caso de as demonstrações contábeis do exercício anterior terem sido auditadas, revisar os papéis de trabalho do auditor independente antecessor para obter evidência com relação aos saldos iniciais;\n(ii) avaliar se os procedimentos de auditoria executados no período corrente fornecem evidência relevante para os saldos iniciais; ou\n(iii) executar procedimentos de auditoria específicos para obter evidência com relação aos saldos iniciais."
+  },
+  {
+   "numero": "7",
+   "secao": "Saldos iniciais",
+   "texto": "Se o auditor obtém evidência de auditoria de que os saldos iniciais contêm distorções que poderiam afetar de forma relevante as demonstrações contábeis do período corrente, o auditor deve executar procedimentos adicionais de auditoria que forem apropriados nas circunstâncias para determinar o efeito sobre as demonstrações contábeis no período corrente. Se o auditor concluir que existem distorções nas demonstrações contábeis do período atual, o auditor deve comunicar as distorções para o nível apropriado de administração e aos responsáveis pela governança de acordo com a NBC TA 450, itens 8 e 12."
+  },
+  {
+   "numero": "8",
+   "secao": "Uniformidade de políticas contábeis",
+   "texto": "O auditor deve obter evidência de auditoria apropriada e suficiente sobre se as políticas contábeis apropriadas refletidas nos saldos iniciais foram aplicadas de maneira uniforme nas demonstrações contábeis do período corrente e se as mudanças nas políticas contábeis foram devidamente registradas e adequadamente apresentadas e divulgadas de acordo com a estrutura de relatório financeiro aplicável."
+  },
+  {
+   "numero": "9",
+   "secao": "Informações relevantes no relatório do auditor independente antecessor",
+   "texto": "Se as demonstrações contábeis do período anterior foram auditadas por auditor independente antecessor e o relatório desse auditor continha uma opinião com modificação, o auditor deve avaliar o efeito desse assunto na sua avaliação de riscos de distorção relevante nas demonstrações contábeis do período corrente de acordo com a NBC TA 315."
+  },
+  {
+   "numero": "10",
+   "secao": "Saldos iniciais",
+   "texto": "Se o auditor não conseguir obter evidência de auditoria apropriada e suficiente com relação aos saldos iniciais, ele deve expressar a opinião com ressalva ou abstenção de opinião sobre as demonstrações contábeis, conforme apropriado, de acordo com a NBC TA 705 (ver item A8)."
+  },
+  {
+   "numero": "11",
+   "secao": "Saldos iniciais",
+   "texto": "Se o auditor concluir que os saldos iniciais contêm distorção que afeta de forma relevante as demonstrações contábeis do período corrente e, se o efeito da distorção não é devidamente registrado ou adequadamente apresentado ou divulgado, o auditor deve expressar a opinião com ressalva ou opinião adversa, conforme apropriado, de acordo com a NBC TA 705."
+  },
+  {
+   "numero": "12",
+   "secao": "Uniformidade de política contábil",
+   "texto": "O auditor deve expressar uma opinião com ressalva ou adversa, conforme apropriado, de acordo com a NBC TA 705, se ele concluir que:\n(a) as políticas contábeis do período corrente não estão aplicadas de maneira uniforme em relação aos saldos iniciais de acordo com a estrutura de relatório financeiro aplicável; ou\n(b) uma mudança nas políticas contábeis não está devidamente registrada, adequadamente apresentada ou divulgada, de acordo com a estrutura de relatório financeiro aplicável."
+  },
+  {
+   "numero": "13",
+   "secao": "Relatório do auditor independente antecessor com modificação",
+   "texto": "Se a opinião do auditor independente antecessor, com relação às demonstrações contábeis do período anterior, incluiu modificação no seu relatório, que continua relevante e significativa para as demonstrações contábeis do período corrente, o relatório do auditor atual sobre as demonstrações contábeis do período corrente deve, também, incluir modificação, de acordo com a NBC TA 705 e a NBC TA 710 (ver item A9)."
+  },
+  {
+   "numero": "A1",
+   "secao": "Considerações específicas para entidade do setor público (ver item 6)",
+   "texto": "No setor público, pode haver limitações legais ou regulamentares nas informações que o auditor independente atual pode obter do auditor independente antecessor. Por exemplo, se a entidade do setor público anteriormente auditada por um auditor independente designado estatutariamente (p.ex., auditor público estabelecido pelo governo, ou outra pessoa adequadamente qualificada nomeada em nome do auditor público) é privatizada, o grau de acesso aos papéis de trabalho ou outras informações que o auditor designado estatutariamente pode fornecer ao auditor independente recém-contratado pode ser limitado por leis ou regulamentos de privacidade ou confidencialidade. Em situações onde essas comunicações são restritas, pode ser necessário obter evidência de auditoria por outros meios e, se não for possível obter evidência de auditoria apropriada e suficiente, considerar o efeito na opinião do auditor."
+  },
+  {
+   "numero": "A2",
+   "secao": "Considerações específicas para entidade do setor público (ver item 6)",
+   "texto": "Se o auditor independente designado estatutariamente subcontratar a auditoria de uma entidade do setor público a uma firma de auditoria do setor privado e o auditor independente designado estatutariamente designar uma firma de auditoria que não a firma que examinou as demonstrações contábeis da entidade do setor público no período anterior, isso geralmente não é considerado mudança de auditores para o auditor independente designado estatutariamente. Dependendo da natureza do acordo de subcontratação, entretanto, a contratação da auditoria pode ser considerada um trabalho inicial pela perspectiva do auditor do setor privado com relação ao cumprimento de suas responsabilidades e, portanto, esta Norma se aplica."
+  },
+  {
+   "numero": "A3",
+   "secao": "Saldos iniciais (ver item 6(c))",
+   "texto": "A natureza e a extensão dos procedimentos de auditoria necessários para obter evidência de auditoria apropriada e suficiente com relação aos saldos iniciais dependem de assuntos como:\n• políticas contábeis seguida pela entidade;\n• natureza dos saldos contábeis, classes de transações e divulgações, assim como os riscos de distorção relevante nas demonstrações contábeis do período corrente;\n• significância dos saldos iniciais em relação às demonstrações contábeis do período corrente;\n• se as demonstrações contábeis do período anterior foram auditadas e, em caso afirmativo, se a opinião do auditor independente antecessor foi modificada."
+  },
+  {
+   "numero": "A4",
+   "secao": "Saldos iniciais (ver item 6(c))",
+   "texto": "Se as demonstrações contábeis do período anterior foram auditadas por auditor independente antecessor, o auditor pode conseguir obter evidência de auditoria apropriada e suficiente com relação aos saldos iniciais revisando os papéis de trabalho do auditor independente antecessor. Se essa revisão fornece evidência de auditoria apropriada e suficiente ou não, é influenciada pela competência profissional e independência do auditor independente antecessor."
+  },
+  {
+   "numero": "A5",
+   "secao": "Saldos iniciais (ver item 6(c))",
+   "texto": "Exigências éticas e profissionais relevantes regem a comunicação do auditor independente atual com o auditor independente antecessor."
+  },
+  {
+   "numero": "A6",
+   "secao": "Saldos iniciais (ver item 6(c))",
+   "texto": "Para ativos e passivos correntes, alguma evidência de auditoria sobre saldos iniciais pode ser obtida como parte dos procedimentos de auditoria do período corrente. Por exemplo, recebimentos (contas a receber) ou pagamentos (contas a pagar) durante o período corrente referente aos saldos de abertura, fornecem alguma evidência de auditoria de suas existências, direitos e obrigações, integridade e valorização no início do período. No caso de estoques, entretanto, os procedimentos de auditoria do período corrente para o saldo de estoque final fornecem pouca evidência de auditoria com relação ao estoque disponível no início do período. Portanto, podem ser necessários procedimentos adicionais de auditoria, e um ou mais dos procedimentos abaixo podem fornecer evidência de auditoria apropriada e suficiente:\n• acompanhamento do inventário físico mais recente e sua conciliação com as quantidades do estoque inicial;\n• execução de procedimentos de auditoria na valorização dos itens do estoque inicial;\n• execução de procedimentos de auditoria sobre o lucro bruto e procedimentos de corte."
+  },
+  {
+   "numero": "A7",
+   "secao": "Saldos iniciais (ver item 6(c))",
+   "texto": "Para ativos e passivos não correntes, como imobilizado, investimentos e dívida de longo prazo, alguma evidência de auditoria sobre saldos iniciais pode ser obtida examinando os registros contábeis e outras informações que suportam os saldos iniciais. Em certos casos, o auditor pode conseguir obter alguma evidência de auditoria com relação aos saldos iniciais mediante confirmação de terceiros, por exemplo, para dívida de longo prazo e investimento. Em outros casos, o auditor pode precisar executar procedimentos adicionais de auditoria."
+  },
+  {
+   "numero": "A8",
+   "secao": "Saldos iniciais (ver item 10)",
+   "texto": "A NBC TA 705 estabelece exigências e orienta sobre circunstâncias que podem resultar em uma modificação do relatório do auditor independente sobre as demonstrações contábeis, o tipo de opinião apropriada nas circunstâncias e o conteúdo do seu relatório quando a opinião do auditor contém modificação. A impossibilidade do auditor de obter evidência de auditoria apropriada e suficiente com relação aos saldos iniciais pode resultar em uma das seguintes modificações no relatório do auditor independente:\n(a) opinião com ressalva ou abstenção de opinião, conforme apropriado nas circunstâncias; ou\n(b) a menos que proibido por legislação ou regulamentação, opinião com ressalva ou abstenção de opinião, conforme apropriado, com relação aos resultados das operações e fluxos de caixa, quando relevante, e não modificada com relação à posição patrimonial e financeira.\nExemplos de relatório de auditoria independente estão incluídos no Apêndice."
+  },
+  {
+   "numero": "A9",
+   "secao": "Relatório do auditor independente antecessor contendo modificação (ver item 13)",
+   "texto": "Em algumas situações, a modificação contida no relatório do auditor independente antecessor pode não ser relevante e significativa para a opinião do auditor atual sobre as demonstrações contábeis do período corrente. Esse pode ser o caso quando, por exemplo, há uma limitação de alcance no período anterior, mas o assunto que deu origem à limitação de alcance foi resolvido no período corrente."
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "codigo": "NBC TA 501",
+ "codigoNoTexto": null,
+ "titulo": "Evidência de Auditoria – Considerações Específicas para Itens Selecionados",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/Res_1218.doc",
+  "pagina": null,
+  "arquivo": "Res_1218.doc",
+  "sha256": "35fc0ee6241664ba10cf6982e55ae7975dd0a974430f69ee8363c7819b7b50e7"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [],
+ "versao": "e8e8c4cc2e5c",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "Esta Norma trata das considerações específicas do auditor para obter evidência de auditoria apropriada e suficiente, em conformidade com a NBC TA 330, NBC TA 500 e outras normas relevantes com relação a certos aspectos da conta “Estoque” do ativo, assim como aos litígios e reclamações, envolvendo a entidade, e informações por segmentos na auditoria das demonstrações contábeis."
+  },
+  {
+   "numero": "2",
+   "secao": "Data de vigência",
+   "texto": "Esta Norma é aplicável a auditorias de demonstrações contábeis para períodos iniciados em ou após 1º. de janeiro de 2010."
+  },
+  {
+   "numero": "3",
+   "secao": "Objetivo",
+   "texto": "O objetivo do auditor é obter evidência de auditoria apropriada e suficiente com relação a:\n(a) existência e condições do estoque;\n(b) totalidade dos litígios e reclamações envolvendo a entidade; e\n(c) apresentação e divulgação de informações por segmentos em conformidade com a estrutura de relatório financeiro aplicável."
+  },
+  {
+   "numero": "4",
+   "secao": "Estoque",
+   "texto": "Se o estoque for relevante para as demonstrações contábeis, o auditor deve obter evidência de auditoria apropriada e suficiente com relação a existência e as condições do estoque mediante:\n(a) acompanhamento da contagem física dos estoques, a não ser que seja impraticável, para (ver itens A1 a A3):\n(i) avaliar as instruções e os procedimentos da administração para registrar e controlar os resultados da contagem física dos estoques da entidade (ver item A4);\n(ii) observar a realização dos procedimentos de contagem pela administração (ver item A5);\n(iii) inspecionar o estoque (ver item A6); e\n(iv) executar testes de contagem (ver itens A7 e A8); e\n(b) execução de procedimentos de auditoria nos registros finais de estoque da entidade para determinar se refletem com precisão os resultados reais da contagem de estoque."
+  },
+  {
+   "numero": "5",
+   "secao": "Estoque",
+   "texto": "Se a contagem física dos estoques for realizada em outra data que não a data das demonstrações contábeis, o auditor deve, além dos procedimentos exigidos pelo item 4, executar procedimentos para obter evidência de auditoria de que as variações no estoque entre a data da contagem e a data das demonstrações contábeis estão adequadamente registradas (ver itens A9 a A11)."
+  },
+  {
+   "numero": "6",
+   "secao": "Estoque",
+   "texto": "Se o auditor não puder estar presente na contagem física dos estoques, devido a imprevistos, ele deve efetuar ou observar algumas contagens físicas, em uma data alternativa, e executar procedimentos de auditoria sobre transações ocorridas entre as duas datas."
+  },
+  {
+   "numero": "7",
+   "secao": "Estoque",
+   "texto": "Se o acompanhamento da contagem física dos estoques for impraticável, o auditor deve aplicar procedimentos alternativos de auditoria para obter evidência de auditoria apropriada e suficiente com relação à existência e às condições do estoque. Se isso não for possível, o auditor deve modificar a opinião no seu relatório de auditoria, de acordo com a NBC TA 705 que trata das modificações no relatório do auditor (ver também itens A12 a A14 desta Norma)."
+  },
+  {
+   "numero": "8",
+   "secao": "Estoque",
+   "texto": "Se o estoque custodiado e controlado por terceiros for relevante para as demonstrações contábeis, o auditor deve obter evidência de auditoria apropriada e suficiente com relação à existência e as condições do estoque executando uma ou as duas possibilidades a seguir:\n(a) solicitar confirmação do terceiro quanto às quantidades e condições do estoque mantido por esse terceiro em nome da entidade (ver item A15);\n(b) executar inspeção ou outro procedimento de auditoria apropriado nas circunstâncias (ver item A16)."
+  },
+  {
+   "numero": "9",
+   "secao": "Litígios e reclamações",
+   "texto": "O auditor deve definir e executar os procedimentos de auditoria de modo a identificar litígios e reclamações envolvendo a entidade, que possam gerar um risco de distorção relevante, incluindo (ver itens A17 a A19):\n(a) indagação à administração e, conforme o caso, a outros dentro da entidade, incluindo consultores jurídicos internos;\n(b) revisão das atas de reuniões dos responsáveis pela governança e correspondência entre a entidade e os seus consultores jurídicos externos; e\n(c) revisão das contas de despesas legais (ver item A20)."
+  },
+  {
+   "numero": "10",
+   "secao": "Litígios e reclamações",
+   "texto": "Se o auditor identifica um risco de distorção relevante com relação a litígios ou reclamações identificados, ou quando os procedimentos de auditoria executados indicam que outros litígios ou reclamações poderiam existir, o auditor deve, além dos procedimentos requeridos pelas outras normas de auditoria, comunicar-se diretamente com os consultores jurídicos externos da entidade. O auditor deve fazer isso por meio de circularização (carta de indagação aos advogados), elaborada pela administração e enviada pelo auditor, solicitando aos consultores jurídicos externos da entidade que se comuniquem diretamente com o auditor. Se a lei, o regulamento, ou o respectivo órgão jurídico proibir que a consultoria jurídica externa da entidade comunique-se diretamente com o auditor, o auditor deve executar procedimentos alternativos de auditoria (ver itens A21 a A25)."
+  },
+  {
+   "numero": "11",
+   "secao": "Litígios e reclamações",
+   "texto": "De acordo com a NBC TA 705, o auditor deve modificar a opinião no seu relatório de auditoria, se:\n(a) administração recusa dar permissão ao auditor para se comunicar ou se reunir com a consultoria jurídica externa da entidade, ou a consultoria jurídica externa da entidade recusa-se a responder apropriadamente à carta de indagação, ou é proibida de responder; e\n(b) o auditor não consegue obter evidência de auditoria apropriada e suficiente ao executar procedimentos alternativos de auditoria."
+  },
+  {
+   "numero": "12",
+   "secao": "Representações formais",
+   "texto": "O auditor deve solicitar que a administração e, quando apropriado, os responsáveis pela governança forneçam representações formais de que todos os reais ou possíveis litígios e reclamações conhecidos, cujos efeitos devem ser levados em consideração durante a elaboração das demonstrações contábeis, foram divulgados para o auditor, assim como contabilizados e divulgados de acordo com a estrutura de relatório financeiro aplicável."
+  },
+  {
+   "numero": "13",
+   "secao": "Informações por segmento",
+   "texto": "O auditor deve obter evidência de auditoria apropriada e suficiente com relação à apresentação e à divulgação de informações por segmento, de acordo com a estrutura de relatório financeiro aplicável mediante (ver item A26):\n(a) obtenção de entendimento dos métodos utilizados pela administração para determinar as informações por segmento e (ver item A27):\n(i) avaliação se esses métodos resultam na divulgação de acordo com a estrutura de relatório financeiro aplicável; e\n(ii) quando for apropriado, testar a aplicação desses métodos; e\n(b) execução de procedimentos analíticos ou outro procedimento de auditoria apropriado nas circunstâncias."
+  },
+  {
+   "numero": "A1",
+   "secao": "Acompanhamento da contagem física dos estoques (ver item 4(a))",
+   "texto": "A administração normalmente define os procedimentos, segundo os quais o estoque é contado fisicamente, ao menos uma vez por ano, para servir de base para a elaboração das demonstrações contábeis e, quando aplicável, para determinar a confiabilidade do sistema de controle permanente de estoque da entidade."
+  },
+  {
+   "numero": "A2",
+   "secao": "Acompanhamento da contagem física dos estoques (ver item 4(a))",
+   "texto": "O acompanhamento da contagem física dos estoques envolve:\n• inspeção do estoque para determinar a existência e avaliar as condições e execução de teste de contagem;\n• observação do cumprimento das instruções da administração e da execução de procedimentos para registrar e controlar os resultados da contagem física dos estoques; e\n• obtenção de evidência de auditoria quanto à confiabilidade dos procedimentos de contagem da administração.\nEsses procedimentos podem servir como teste de controle ou de procedimentos substantivos, dependendo da avaliação de riscos do auditor, da abordagem planejada e dos procedimentos específicos realizados."
+  },
+  {
+   "numero": "A3",
+   "secao": "Acompanhamento da contagem física dos estoques (ver item 4(a))",
+   "texto": "Assuntos relevantes no planejamento da participação na contagem de física dos estoques (ou no planejamento e na execução de procedimentos de auditoria conforme os itens 4 a 8 desta norma) incluem, por exemplo:\n• Os riscos de distorção relevante relacionados aos estoques.\n• A natureza do controle interno relativo aos estoques.\n• Se é previsto que procedimentos adequados serão estabelecidos e instruções apropriadas serão emitidas para a contagem física dos estoques.\n• A época da contagem física dos estoques.\n• Se a entidade mantém um sistema perpétuo de contagem dos estoques.\n• Os locais onde se realiza a contagem, incluindo a materialidade dos estoques e os riscos de distorção relevante em locais diferentes, ao decidir em que locais a participação é adequada.\n• Se há necessidade da assistência de um especialista do auditor. A NBC TA 620 trata da utilização de um especialista do auditor para ajudar o auditor a obter evidência de auditoria apropriada e suficiente. (Alterado pela Revisão NBC 20)"
+  },
+  {
+   "numero": "A4",
+   "secao": "Avaliação das instruções e dos procedimentos da administração (ver item 4(a)(i))",
+   "texto": "Assuntos relevantes para a avaliação das instruções e dos procedimentos da administração para o registro e o controle da contagem física do estoque incluem se eles tratam, por exemplo:\n◦ da aplicação de controles apropriados, como coleta de registros de contagem física de estoque utilizados, contabilização de registros de contagem física de estoque não utilizados e procedimentos de contagem e recontagem; (Alterado pela Revisão NBC 11)\n• a cuidadosa identificação do estágio em que se encontra o produto em processo, assim como, de itens sem movimentação, obsoletos ou danificados e estoques de propriedade de terceiros, por exemplo, produtos em consignação;\n• os procedimentos usados para estimar quantidades físicas, quando aplicável, como, por exemplo, pode ser necessário para avaliar a quantidade física de uma pilha de carvão;\n• controle do movimento do estoque entre áreas e o envio/ recebimento de estoque antes e depois da data de corte.\nObservação da realização dos procedimentos da contagem da administração (ver item 4(a)(ii))"
+  },
+  {
+   "numero": "A5",
+   "secao": "Avaliação das instruções e dos procedimentos da administração (ver item 4(a)(i))",
+   "texto": "A observação da realização dos procedimentos da contagem da administração, por exemplo, aqueles relativos ao controle do movimento do estoque antes, durante e depois da contagem, ajuda o auditor a obter evidência de auditoria de que as instruções da administração e os procedimentos de contagem estão adequadamente definidos e implementados. Além disso, o auditor pode obter cópias de informação de corte, como, por exemplo, detalhes da movimentação do estoque, para ajudar o auditor a realizar procedimentos de auditoria sobre a contabilização dessa movimentação em data posterior."
+  },
+  {
+   "numero": "A6",
+   "secao": "Inspeção do estoque (ver item 4(a)(iii))",
+   "texto": "A inspeção do estoque, ao acompanhar sua contagem física, ajuda o auditor a averiguar a existência do estoque (embora não necessariamente a sua propriedade), e a identificar, por exemplo, estoques obsoletos, danificados ou sem movimentação."
+  },
+  {
+   "numero": "A7",
+   "secao": "Execução de testes de contagem (ver item 4(a)(iv))",
+   "texto": "Executar testes de contagem, por exemplo, mediante o rastreamento de itens selecionados dos registros de contagem da administração para o estoque físico e o rastreamento de itens selecionados do estoque físico para os registros de contagem da administração, fornece evidência de auditoria quanto à integridade e a precisão desses registros."
+  },
+  {
+   "numero": "A8",
+   "secao": "Execução de testes de contagem (ver item 4(a)(iv))",
+   "texto": "Além de registrar os testes de contagem do auditor, a obtenção de cópias completas dos registros da administração de contagem física do estoque, ajuda o auditor a executar os procedimentos subsequentes de auditoria para determinar se os registros finais de estoque da entidade refletem com precisão os resultados reais da contagem de estoque.\nContagem física dos estoques realizada em data diferente da data das demonstrações contábeis (ver item 5)"
+  },
+  {
+   "numero": "A9",
+   "secao": "Execução de testes de contagem (ver item 4(a)(iv))",
+   "texto": "Por motivos práticos, a contagem física dos estoques pode ser realizada em data ou datas diferentes da data das demonstrações contábeis. Isso pode ser feito independentemente do fato da administração determinar quantidades de estoque mediante contagem física dos estoques ou pela manutenção de sistema de controle permanente de estoque. Nos dois casos, a eficácia da definição, da implementação e da manutenção dos controles das variações no estoque determina se a realização da contagem física dos estoques em outra data, ou datas, que não a data das demonstrações contábeis é apropriada para fins de auditoria. A NBC TA 330 determina os requisitos e fornece orientação para os procedimentos substantivos executados em uma data intermediária (ver itens 22 e 23 da NBC TA 330)."
+  },
+  {
+   "numero": "A10",
+   "secao": "Execução de testes de contagem (ver item 4(a)(iv))",
+   "texto": "Quando um sistema de controle permanente de estoque é mantido, a administração pode executar contagens físicas, ou outros testes, para determinar a confiabilidade da informação sobre a quantidade do estoque incluída nesses registros. Em alguns casos, a administração ou o auditor pode identificar as diferenças entre os registros do controle permanente e as quantidades reais do estoque físico disponível; isso pode indicar que os controles das variações no estoque não estejam operando de maneira efetiva."
+  },
+  {
+   "numero": "A11",
+   "secao": "Execução de testes de contagem (ver item 4(a)(iv))",
+   "texto": "Assuntos relevantes a serem considerados ao definir os procedimentos de auditoria para obter evidência de auditoria sobre se as variações nas quantidades do estoque entre a data ou datas de contagem e os registros finais de estoque estão apropriadamente registradas incluem:\n• se os registros de controle de estoque permanente estão adequadamente ajustados;\n• confiabilidade nos registros do controle de estoque permanente da entidade;\n• razões das diferenças significativas entre as informações obtidas durante a contagem física e os registros de controle do estoque permanente."
+  },
+  {
+   "numero": "A12",
+   "secao": "Acompanhamento da contagem física dos estoques é impraticável (ver item 7)",
+   "texto": "Em alguns casos, o acompanhamento da contagem física dos estoques pode ser impraticável. Isso pode acontecer devido a fatores como a natureza e a localização do estoque, por exemplo, quando o estoque fica em um local que pode apresentar alguma ameaça à segurança do auditor. O assunto de inconveniência geral para o auditor, contudo, não é suficiente para fundamentar a decisão do auditor de que o acompanhamento é impraticável. Além disso, conforme explicado na NBC TA 200, item A48, o assunto de dificuldade, tempo ou custo envolvido, por si só, não constituem base válida para o auditor omitir um procedimento de auditoria para o qual não há alternativa, ou para ficar satisfeito com uma evidência de auditoria que não seja totalmente convincente."
+  },
+  {
+   "numero": "A13",
+   "secao": "Acompanhamento da contagem física dos estoques é impraticável (ver item 7)",
+   "texto": "Em alguns casos, onde o acompanhamento é impraticável, procedimentos alternativos de auditoria, por exemplo, inspeção da documentação da venda subsequente de itens específicos do estoque adquiridos ou comprados antes da contagem física dos estoques pode fornecer evidência de auditoria apropriada e suficiente quanto à existência e condição do estoque."
+  },
+  {
+   "numero": "A14",
+   "secao": "Acompanhamento da contagem física dos estoques é impraticável (ver item 7)",
+   "texto": "Em outros casos, contudo, pode não ser possível obter evidência de auditoria apropriada e suficiente, com relação à existência e condição do estoque, mediante a execução de procedimentos alternativos de auditoria. Em tais casos, a NBC TA 705, item 13, requer que o auditor modifique a opinião no relatório de auditoria como resultado de limitação de alcance."
+  },
+  {
+   "numero": "A15",
+   "secao": "Confirmação (ver item 8(a))",
+   "texto": "A NBC TA 505 estabelece requisitos e fornece orientação para a execução de procedimentos de confirmação externa."
+  },
+  {
+   "numero": "A16",
+   "secao": "Outros procedimentos de auditoria (ver item 8(b))",
+   "texto": "Dependendo das circunstâncias, por exemplo, quando as informações obtidas geram dúvidas quanto à integridade e objetividade do terceiro, o auditor pode considerar apropriado executar outros procedimentos de auditoria substituindo ou acrescentando à confirmação com o terceiro. Exemplos de outros procedimentos de auditoria incluem:\n• acompanhar, ou providenciar para que outro auditor acompanhe a contagem física dos estoques de terceiros, se praticável;\n• obter relatório do outro auditor, ou relatório do auditor do custodiante sobre a adequação do controle interno do terceiro, para se assegurar que o estoque seja devidamente contado e adequadamente protegido;\n• inspecionar a documentação relacionada com o estoque mantido por terceiros, como por exemplo, os recibos de almoxarifado;\n• solicitar confirmação de outras partes, quando o estoque tiver sido penhorado como garantia."
+  },
+  {
+   "numero": "A17",
+   "secao": "Totalidade de litígios e reclamações (ver item 9)",
+   "texto": "Litígios e reclamações envolvendo a entidade podem ter efeito relevante sobre as demonstrações contábeis e, assim, pode-se requerer que sejam divulgados ou contabilizados nas demonstrações contábeis."
+  },
+  {
+   "numero": "A18",
+   "secao": "Totalidade de litígios e reclamações (ver item 9)",
+   "texto": "Além dos procedimentos identificados no item 9, outros procedimentos relevantes incluem, por exemplo, o uso de informações obtidas mediante procedimentos de avaliação de risco realizados como parte do processo para o entendimento da entidade e de seu ambiente, para ajudar o auditor a conhecer litígios e reclamações que envolvam a entidade."
+  },
+  {
+   "numero": "A19",
+   "secao": "Totalidade de litígios e reclamações (ver item 9)",
+   "texto": "A evidência de auditoria obtida com a finalidade de identificar litígios e reclamações que possam dar lugar a um risco de distorção relevante também pode fornecer evidência de auditoria com relação a outras considerações relevantes, como por exemplo, avaliação ou medição relacionadas com litígios e reclamações. A NBC TA 540 estabelece requisitos e fornece orientação relevante para a consideração do auditor sobre litígios e reclamações que exigem estimativas contábeis ou divulgações relacionadas nas demonstrações contábeis."
+  },
+  {
+   "numero": "A20",
+   "secao": "Revisão das contas de despesas de natureza legal (ver item 9(c))",
+   "texto": "Dependendo das circunstâncias, o auditor pode julgar apropriado examinar documentos-fonte relacionados, como, por exemplo, faturas relacionadas com despesas de natureza legal como parte da sua revisão dessas contas de despesas legais."
+  },
+  {
+   "numero": "A21",
+   "secao": "Comunicação com a consultoria jurídica externa da entidade (ver itens 10 e 11)",
+   "texto": "A comunicação direta com a consultoria jurídica externa da entidade ajuda o auditor a obter evidência de auditoria apropriada e suficiente sobre se os litígios e reclamações, potencialmente relevantes, são conhecidos e se as estimativas da administração sobre as implicações financeiras, incluindo custos, são razoáveis."
+  },
+  {
+   "numero": "A22",
+   "secao": "Comunicação com a consultoria jurídica externa da entidade (ver itens 10 e 11)",
+   "texto": "Em alguns casos, o auditor pode buscar comunicação direta com a consultoria jurídica externa da entidade, por meio de carta de indagação genérica. Para esse fim, a carta de indagação genérica solicita à consultoria jurídica externa da entidade que informe o auditor sobre quaisquer litígios e reclamações de que a consultoria tem conhecimento, juntamente com a avaliação do resultado dos litígios e das reclamações, e a estimativa das implicações financeiras, incluindo os custos envolvidos."
+  },
+  {
+   "numero": "A23",
+   "secao": "Comunicação com a consultoria jurídica externa da entidade (ver itens 10 e 11)",
+   "texto": "Se for considerado improvável que a consultoria jurídica externa da entidade responda de modo apropriado à carta de indagação genérica, por exemplo, se o órgão profissional ao qual o assessor jurídico externo pertence proibir que essa carta seja respondida, o auditor pode buscar comunicação direta por meio de carta de indagação específica. Para esse fim, a carta de indagação específica inclui:\n(a) lista de litígios e reclamações;\n(b) quando disponível, a avaliação da administração sobre o resultado de cada um dos litígios e das reclamações identificadas e a estimativa das implicações financeiras, incluindo os custos envolvidos; e\n(c) solicitação para que o assessor jurídico externo da entidade confirme se as avaliações da administração são razoáveis e forneça para o auditor mais informações, se a lista for considerada pelo assessor jurídico externo da entidade como incompleta ou incorreta."
+  },
+  {
+   "numero": "A24",
+   "secao": "Comunicação com a consultoria jurídica externa da entidade (ver itens 10 e 11)",
+   "texto": "Em certas circunstâncias, o auditor também pode julgar necessário reunir-se com o assessor jurídico externo da entidade para discutir sobre o resultado provável dos litígios ou das reclamações. Esse pode ser o caso, por exemplo, quando:\n• o auditor determina que o assunto é um risco significativo;\n• o assunto é complexo;\n• existe desacordo entre a administração e o assessor jurídico externo da entidade.\nNormalmente, essas reuniões requerem a permissão da administração e são realizadas com a presença de representante da administração."
+  },
+  {
+   "numero": "A25",
+   "secao": "Comunicação com a consultoria jurídica externa da entidade (ver itens 10 e 11)",
+   "texto": "Em conformidade com a NBC TA 700, item 42, o auditor não deve emitir e datar o seu relatório de auditoria independente antes da data em que ele obter evidência de auditoria apropriada e suficiente para fundamentar sua opinião sobre as demonstrações contábeis. A evidência de auditoria quanto ao estágio dos litígios e das reclamações até a data do relatório do auditor independente pode ser obtida mediante indagação à administração, incluindo assessores jurídicos internos, responsáveis pelos assuntos relevantes. Em algumas circunstâncias, o auditor pode precisar obter informação atualizada sobre a consultoria jurídica externa da entidade."
+  },
+  {
+   "numero": "A26",
+   "secao": "Informações por segmento (ver item 13)",
+   "texto": "Dependendo da estrutura de relatório financeiro aplicável, pode ser que a entidade deva ou tenha permissão de divulgar informações por segmento nas demonstrações contábeis. A responsabilidade do auditor com relação à apresentação e à divulgação das informações por segmento está relacionada às demonstrações contábeis como um todo. Consequentemente, não é exigido do auditor a execução de procedimentos de auditoria que seriam necessários para expressar uma opinião sobre as informações por segmento apresentadas isoladamente."
+  },
+  {
+   "numero": "A27",
+   "secao": "Entendimento dos métodos utilizados pela administração (ver item 13(a))",
+   "texto": "Dependendo das circunstâncias, exemplos de assuntos que podem ser relevantes na obtenção de entendimento dos métodos usados pela administração para determinar as informações por segmento e se é provável que tais métodos resultem em divulgação de acordo com a estrutura de relatório financeiro aplicável incluem:\n• vendas, transferências e encargos entre segmentos, assim como a eliminação de valores entre segmentos;\n• comparações com orçamentos e outros resultados esperados, por exemplo, lucros operacionais como porcentagem das vendas;\n• alocação de ativos e custos entre os segmentos;\n• consistência com períodos anteriores e a adequação das divulgações com relação às inconsistências."
+  }
+ ]
+}

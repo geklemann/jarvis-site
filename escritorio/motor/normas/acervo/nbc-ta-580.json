@@ -1,0 +1,253 @@
+{
+ "codigo": "NBC TA 580",
+ "codigoNoTexto": null,
+ "titulo": "Representações Formais",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA580(R1).doc",
+  "pagina": null,
+  "arquivo": "NBCTA580(R1).doc",
+  "sha256": "82dd752f34952ba4723cb5d7c5d0a5dc73d301121eacc1028749fe21ac6c977d"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [],
+ "versao": "87e830c2eeae",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "Esta Norma trata da responsabilidade do auditor na obtenção de representações formais (por escrito) da administração e, quando apropriado, dos responsáveis pela governança, na auditoria de demonstrações contábeis."
+  },
+  {
+   "numero": "2",
+   "secao": null,
+   "texto": "O Apêndice 1 relaciona outras normas de auditoria que apresentam exigências específicas por assunto para representações formais. As exigências específicas para representações formais de outras normas de auditoria não limitam a aplicação desta Norma."
+  },
+  {
+   "numero": "3",
+   "secao": "Representações formais como evidência de auditoria",
+   "texto": "Evidência de auditoria é a informação usada pelo auditor para chegar às conclusões nas quais se baseia o seu relatório de auditoria (NBC TA 500 – Evidência de Auditoria, item 5c). As representações formais são informações necessárias que o auditor exige relativamente à auditoria das demonstrações contábeis da entidade. Portanto, similarmente às respostas às indagações, as representações formais são evidências de auditoria (ver A1)."
+  },
+  {
+   "numero": "4",
+   "secao": "Representações formais como evidência de auditoria",
+   "texto": "Embora forneçam evidência de auditoria necessária, as representações formais, sozinhas, não fornecem evidência de auditoria apropriada e suficiente a respeito de nenhum dos assuntos dos quais tratam. Além disso, o fato de que a administração forneceu representações formais confiáveis não afeta a natureza ou extensão de outras evidências de auditoria que o auditor obtenha a respeito da responsabilidade da administração ou de afirmações específicas."
+  },
+  {
+   "numero": "5",
+   "secao": "Data de vigência",
+   "texto": "Esta Norma é aplicável a auditoria de demonstrações contábeis para períodos iniciados em ou após 1º de janeiro de 2010."
+  },
+  {
+   "numero": "6",
+   "secao": "Objetivo",
+   "texto": "Os objetivos do auditor são:\n(a) obter representações formais da administração, e quando apropriado, dos responsáveis pela governança, de que eles cumpriram com suas responsabilidades pela elaboração das demonstrações contábeis e pela integridade das informações fornecidas ao auditor;\n(b) dar suporte a outras evidências de auditoria relevantes para as demonstrações contábeis ou para afirmações específicas nas demonstrações contábeis por meio de representações formais, se o auditor determinar que estas são necessárias ou se forem exigidas por outras normas de auditoria; e\n(c) reagir apropriadamente às representações formais fornecidas pela administração e (quando apropriado dos responsáveis pela governança) ou se a administração (e quando apropriado, os responsáveis pela governança) não fornecer as representações solicitadas pelo auditor."
+  },
+  {
+   "numero": "7",
+   "secao": "Definições",
+   "texto": "Para fins das normas de auditoria, representação formal é uma declaração escrita pela administração, fornecida ao auditor, para confirmar certos assuntos ou suportar outra evidência de auditoria. Representações formais, neste contexto, não incluem as demonstrações contábeis, as afirmações nelas contidas ou livros e registros comprobatórios."
+  },
+  {
+   "numero": "8",
+   "secao": "Definições",
+   "texto": "Para os fins desta norma, referências à “administração” devem ser lidas como “a própria administração e, quando apropriado, inclui, também, os responsáveis pela governança”. Além disso, no caso de uma estrutura de apresentação adequada, a administração é responsável pela elaboração e apresentação adequada das demonstrações contábeis, em conformidade com a estrutura de relatório financeiro."
+  },
+  {
+   "numero": "9",
+   "secao": "Membros da administração aos quais são solicitadas representações formais",
+   "texto": "O auditor deve solicitar representações formais dos membros da administração com responsabilidades apropriadas pelas demonstrações contábeis e conhecimento dos assuntos envolvidos (ver itens A2 a A6)."
+  },
+  {
+   "numero": "10",
+   "secao": "Elaboração das Demonstrações Contábeis",
+   "texto": "O auditor deve solicitar à administração que forneça representação formal de que ela cumpriu a sua responsabilidade pela elaboração das demonstrações contábeis de acordo com a estrutura de relatório financeiro aplicável, incluindo quando relevante a adequada apresentação, como estabelecido nos termos do trabalho de auditoria (NBC TA 210 – Concordância com os Termos do Trabalho de Auditoria) (ver itens A7 a A9, A14 e A22)."
+  },
+  {
+   "numero": "11",
+   "secao": "Informações fornecidas e integridade das transações",
+   "texto": "O auditor deve solicitar à administração que forneça representação formal no sentido de que:\n(a) forneceu ao auditor todas as informações e permitiu os acessos necessários conforme entendimentos nos termos do trabalho de auditoria (NBC TA 210, item 6(b)(ii)); e\n(b) todas as transações foram registradas e estão refletidas nas demonstrações contábeis (ver A7 a A19, A14 e A22)."
+  },
+  {
+   "numero": "12",
+   "secao": "Descrição da responsabilidade da administração nas representações formais",
+   "texto": "A responsabilidade da administração deve ser descrita nas representações formais exigidas pelos itens 10 e 11 da maneira como esta responsabilidade é descrita nos termos do trabalho de auditoria."
+  },
+  {
+   "numero": "13",
+   "secao": "Outras representações formais",
+   "texto": "Outras normas de auditoria exigem que o auditor solicite representações formais. Se, além das citadas representações exigidas, o auditor determinar que é necessário obter uma ou mais representações formais para corroborar outras evidências de auditoria relevantes para as demonstrações contábeis ou para uma ou mais afirmações específicas nas demonstrações contábeis, o auditor deve solicitar tais representações formais (ver itens A10 a A13, A14 e A22)."
+  },
+  {
+   "numero": "14",
+   "secao": "Data e período abrangido pelas representações formais",
+   "texto": "A data das representações formais deve ser tão próxima quanto praticável, mas não posterior à data do relatório do auditor sobre as demonstrações contábeis. As representações formais devem ser para todas as demonstrações contábeis e período(s) mencionado(s) no relatório do auditor (ver A15 a A18)."
+  },
+  {
+   "numero": "15",
+   "secao": "Forma das representações formais",
+   "texto": "As representações formais devem ter a forma de carta de representação dirigida ao auditor. Se lei ou regulamento exigir que a administração faça representações públicas formais a respeito de suas responsabilidades e o auditor determinar que tais representações fornecem alguma ou todas as representações requeridas pelos itens 10 e 11, os assuntos relevantes abrangidos por tais representações não precisam ser incluídas na carta de representação (ver itens A19 a A21).\nDúvida quanto à confiabilidade das representações formais e representações solicitadas e não fornecidas"
+  },
+  {
+   "numero": "16",
+   "secao": "Dúvida quanto à confiabilidade das representações formais",
+   "texto": "Se o auditor tem preocupação a respeito da competência, integridade, valores éticos ou diligência da administração ou do seu comprometimento com estes ou com sua aplicação, ele deve determinar o efeito que tais preocupações podem ter sobre a confiabilidade das representações (verbais ou escritas) e da evidência de auditoria em geral (ver itens A24 e A25)."
+  },
+  {
+   "numero": "17",
+   "secao": "Dúvida quanto à confiabilidade das representações formais",
+   "texto": "Em particular, se as representações formais forem incompatíveis com outras evidências de auditoria, o auditor deve executar procedimentos de auditoria para tentar solucionar o assunto. Se o assunto não for solucionado, o auditor deve reconsiderar a avaliação da competência, integridade, valores éticos ou diligência da administração, ou do seu compromisso com estes e com a sua aplicação, e deve determinar o efeito que isso pode ter sobre a confiabilidade das representações (verbais ou escritas) e da evidência de auditoria em geral (ver item A23)."
+  },
+  {
+   "numero": "18",
+   "secao": "Dúvida quanto à confiabilidade das representações formais",
+   "texto": "Se o auditor concluir que as representações formais não são confiáveis, ele deve tomar ações apropriadas, inclusive determinar o possível efeito na sua opinião no relatório de auditoria, em conformidade com a NBC TA 705 – Modificações na Opinião do Auditor Independente, considerando a exigência do item 20 desta Norma."
+  },
+  {
+   "numero": "19",
+   "secao": "Representações solicitadas e não fornecidas",
+   "texto": "Se a administração não fornecer uma ou mais das representações formais solicitadas, o auditor deve:\n(a) discutir o assunto com a administração;\n(b) reavaliar a integridade da administração e avaliar o efeito que isso pode ter sobre a confiabilidade das representações (verbais ou escritas) e da evidência de auditoria em geral; e\n(c) tomar ações apropriadas, inclusive determinar o possível efeito sobre a sua opinião no relatório de auditoria, em conformidade com a NBC TA 705 considerando a exigência do item 20 desta Norma."
+  },
+  {
+   "numero": "20",
+   "secao": "Representações formais sobre as responsabilidades da administração",
+   "texto": "O auditor deve abster-se de emitir opinião no relatório sobre as demonstrações contábeis em conformidade com a NBC TA 705 se (ver A26 e A27): (Retificação publicada no D.O.U. de 4.11.10, Seção I, pág. 185)\n(a) o auditor concluir que há dúvida suficiente a respeito da integridade da administração, de tal modo que as representações formais exigidas pelos itens 10 e 11 não sejam confiáveis; ou\n(b) a administração não fornecer as representações formais exigidas pelos itens 10 e 11."
+  },
+  {
+   "numero": "A1",
+   "secao": "Representações formais como evidência de auditoria (ver item 3)",
+   "texto": "As representações formais são importantes fontes de evidência de auditoria. Se a administração modificar ou não fornecer as representações formais solicitadas, isso pode alertar o auditor quanto à possibilidade de que possam existir um ou mais problemas. Além disso, a solicitação de representações formais ao invés de verbais pode levar a administração a considerar tais assuntos mais rigorosamente, aumentando com isso a qualidade das representações."
+  },
+  {
+   "numero": "A2",
+   "secao": "Membros da administração aos quais são solicitadas representações formais (ver item 9)",
+   "texto": "São solicitadas representações formais dos responsáveis pela elaboração e apresentação das demonstrações contábeis. Estas pessoas podem variar dependendo da estrutura de governança da entidade e de lei ou regulamento relevante; contudo, a administração (e não os responsáveis pela governança), é frequentemente a parte responsável. Podem, portanto, ser solicitadas representações formais do diretor executivo e do diretor financeiro da entidade ou outras pessoas equivalentes nas entidades que não usam tais títulos. Em algumas circunstâncias, porém, outras pessoas, tais como os responsáveis pela governança, também são responsáveis pela elaboração e apresentação das demonstrações contábeis."
+  },
+  {
+   "numero": "A3",
+   "secao": "Membros da administração aos quais são solicitadas representações formais (ver item 9)",
+   "texto": "Devido à sua responsabilidade pela elaboração e apresentação das demonstrações contábeis e de suas responsabilidades pela condução dos negócios da entidade, espera-se que a administração tenha conhecimento suficiente do processo seguido pela entidade na elaboração e apresentação das demonstrações contábeis e das afirmações destas nas quais se baseiam as representações formais."
+  },
+  {
+   "numero": "A4",
+   "secao": "Membros da administração aos quais são solicitadas representações formais (ver item 9)",
+   "texto": "Em alguns casos, a administração pode decidir fazer indagações junto a outros que participam da elaboração e apresentação das demonstrações contábeis e das afirmações destas, inclusive indivíduos que possuam conhecimento especializado relativo a assuntos a respeito dos quais são solicitadas representações formais. Tais indivíduos podem incluir:\n• um atuário responsável por estimativas contábeis determinadas de forma atuarial;\n• engenheiro da companhia que possam ter responsabilidade e conhecimento especializado sobre mensuração de passivos ambientais;\n• departamento jurídico que possa fornecer informações essenciais para provisões para ações judiciais."
+  },
+  {
+   "numero": "A5",
+   "secao": "Membros da administração aos quais são solicitadas representações formais (ver item 9)",
+   "texto": "Em alguns casos, a administração pode incluir nas representações formais uma linguagem qualificadora, no sentido de que as representações são feitas com base no seu melhor conhecimento e crença. É razoável que o auditor aceite tal redação se estiver convencido de que as representações estão sendo feitas pelos que têm responsabilidades e conhecimento apropriados dos assuntos incluídos nas representações."
+  },
+  {
+   "numero": "A6",
+   "secao": "Membros da administração aos quais são solicitadas representações formais (ver item 9)",
+   "texto": "Para reforçar a necessidade de que a administração faça representações informativas, o auditor pode solicitar que a administração inclua nas representações formais a confirmação de que fez as indagações que considerou apropriadas para colocar-se em posição de poder fazer as representações formais solicitadas. Não se espera que tais indagações normalmente exijam um processo interno formal além daqueles estabelecidos pela entidade."
+  },
+  {
+   "numero": "A7",
+   "secao": "Representações formais sobre a responsabilidade da administração (ver itens 10 e 11)",
+   "texto": "Evidência de auditoria, obtida durante o exame, de que a administração cumpriu com as responsabilidades referidas nos itens 10 e 11, não é suficiente sem que se obtenha confirmação da administração de que ela crê ter cumprido essas responsabilidades. Isto porque o auditor não é capaz de julgar, apenas com base na evidência de auditoria, se a administração elaborou e apresentou as demonstrações contábeis e forneceu informações ao auditor com base no reconhecimento e entendimento acordados de sua responsabilidade. Por exemplo, o auditor não poderia concluir que a administração forneceu ao auditor todas as informações sobre as quais se chegou a um acordo nos termos do trabalho de auditoria sem lhe perguntar e sem receber confirmação de que tais informações foram fornecidas."
+  },
+  {
+   "numero": "A8",
+   "secao": "Representações formais sobre a responsabilidade da administração (ver itens 10 e 11)",
+   "texto": "As representações formais exigidas pelos itens 10 e 11 valem-se do reconhecimento e entendimento acordados com a administração quanto às suas responsabilidades nos termos do trabalho de auditoria solicitando a confirmação de que ela os cumpriu. O auditor também pode pedir à administração que reconfirme o seu conhecimento e entendimento dessas responsabilidades em representações formais. É particularmente apropriado quando:\n• os que assinaram os termos do trabalho de auditoria em nome da entidade já não têm mais responsabilidades relevantes;\n• os termos do trabalho de auditoria foram elaborados no ano anterior;\n• há qualquer indicação de que a administração entendeu erroneamente essas responsabilidades; ou\n• mudanças nas circunstâncias tornam isso necessário.\nEm conformidade com a exigência da NBC TA 210, item 6(b), tal re-confirmação do conhecimento e entendimento pela administração das suas responsabilidades não é condicionada ao melhor conhecimento e crença da administração (como discutido no item A7 desta Norma)."
+  },
+  {
+   "numero": "A9",
+   "secao": "Considerações específicas para entidade do setor público",
+   "texto": "Os mandatos para auditorias das demonstrações contábeis de entidades do setor público podem ser mais amplos do que os de outras entidades. Como resultado, a premissa, relativa às responsabilidades da administração, com base na qual é conduzida a auditoria das demonstrações contábeis de entidade do setor público, pode dar origem a representações formais adicionais. Essas podem incluir representações formais confirmando que as transações e eventos foram executados em conformidade com a legislação, regulamento ou outra autoridade."
+  },
+  {
+   "numero": "A10",
+   "secao": "Representações formais adicionais sobre as demonstrações contábeis",
+   "texto": "Além da representação formal exigida pelo item 10, o auditor pode considerar necessário solicitar outras representações formais sobre as demonstrações contábeis. Tais representações formais podem suplementar, mas não fazer parte da representação formal exigida pelo item 10. Elas podem incluir representações sobre o seguinte:\n• se a seleção e aplicação das políticas contábeis são apropriadas; e\n• se assuntos como os seguintes, quando forem relevantes sob a estrutura de relatório financeiro aplicável, foram reconhecidos, mensurados, apresentados ou divulgados em conformidade com essa estrutura:\n◦ planos ou intenções que possam afetar o valor contábil ou classificação dos ativos e passivos;\n• passivos efetivos e contingentes;\n• titularidade ou controle sobre ativos, os gravames ou ônus sobre os ativos, assim como ativos oferecidos como garantia; e\n◦ aspectos de leis, regulamentos e acordos contratuais que possam afetar as demonstrações contábeis, inclusive o não cumprimento desses aspectos."
+  },
+  {
+   "numero": "A11",
+   "secao": "Representações formais adicionais sobre as informações fornecidas ao auditor",
+   "texto": "Além da representação formal exigida pelo item 11, o auditor pode considerar necessário solicitar à administração que forneça declaração formal no sentido de que ela comunicou ao auditor todas as deficiências no controle interno de que a administração tenha conhecimento."
+  },
+  {
+   "numero": "A12",
+   "secao": "Representações formais sobre afirmações específicas",
+   "texto": "Ao obter evidências sobre ou avaliar julgamentos e intenções, o auditor pode considerar um ou mais dos seguintes aspectos:\n• o histórico da entidade no cumprimento de suas intenções estabelecidas;\n• as razões da entidade para escolher um curso de ação específico;\n• a capacidade da entidade de perseguir um curso de ação específico;\n• a existência ou ausência de quaisquer outras informações que poderiam ter sido obtidas durante o curso da auditoria e que possam ser incompatíveis com o julgamento ou intenção da administração."
+  },
+  {
+   "numero": "A13",
+   "secao": "Representações formais sobre afirmações específicas",
+   "texto": "Além disso, o auditor pode considerar necessário solicitar à administração que forneça representações formais a respeito de afirmações específicas nas demonstrações contábeis, em particular, para documentar o entendimento que o auditor obteve de outras evidências de auditoria do julgamento ou intenção da administração em relação a uma afirmação específica ou à sua integridade. Por exemplo, se a intenção da administração é importante para a base de avaliação dos investimentos, pode não ser possível obter evidência de auditoria apropriada e suficiente sem uma representação formal da administração a respeito de suas intenções. Embora tais representações formais forneçam a evidência de auditoria necessária, elas, por si só, não fornecem evidência de auditoria apropriada e suficiente para essa afirmação."
+  },
+  {
+   "numero": "A14",
+   "secao": "Comunicação de valor limite (ver itens 10, 11 e 13)",
+   "texto": "A NBC TA 450 – Avaliação das Distorções Identificadas durante a Auditoria, item 5, requer que o auditor acumule distorções identificadas durante a auditoria, que não sejam claramente triviais. O auditor pode determinar um limite acima do qual as distorções não podem ser consideradas como claramente triviais. Da mesma maneira, o auditor pode considerar comunicar à administração um limite para os fins das representações formais solicitadas."
+  },
+  {
+   "numero": "A15",
+   "secao": "Data e período abrangido pelas representações formais",
+   "texto": "Como as representações formais são evidências de auditoria necessárias, a opinião do auditor não pode ser expressa e o relatório não pode ser datado, antes da data das representações formais. Além disso, como o auditor está interessado em eventos que ocorram até a data do seu relatório e que possam exigir ajuste ou divulgação nas demonstrações contábeis, as representações formais são datadas o mais próximo possível da data do seu relatório sobre as demonstrações contábeis, mas não após a data do relatório."
+  },
+  {
+   "numero": "A16",
+   "secao": "Data e período abrangido pelas representações formais",
+   "texto": "Em algumas circunstâncias pode ser apropriado que o auditor obtenha representação formal sobre afirmação específica das demonstrações contábeis durante o curso da auditoria. Quando for este o caso, pode ser necessário solicitar uma representação formal atualizada."
+  },
+  {
+   "numero": "A17",
+   "secao": "Data e período abrangido pelas representações formais",
+   "texto": "As representações formais são para todos os períodos mencionados no relatório do auditor, porque a administração precisa reafirmar que as representações formais que fez anteriormente a respeito dos períodos precedentes continuam apropriadas. O auditor e a administração podem concordar com uma forma de representação formal que atualize representações fornecidas anteriormente referentes aos períodos passados, averiguando se existem mudanças em tais representações formais e, se houverem, quais são elas."
+  },
+  {
+   "numero": "A18",
+   "secao": "Data e período abrangido pelas representações formais",
+   "texto": "Podem surgir situações em que a administração não esteve presente durante todos os períodos mencionados no relatório do auditor. Tais pessoas podem afirmar que não estão em posição de fornecer algumas ou todas as representações formais porque não estavam presentes durante o período. Este fato, porém, não diminuiu a responsabilidade de tais pessoas pelas demonstrações contábeis como um todo. Portanto, ainda se aplica a exigência de que o auditor solicite delas representações formais que abranjam todos os períodos apresentados e cobertos no seu relatório."
+  },
+  {
+   "numero": "A19",
+   "secao": "Forma das representações formais (ver item 15)",
+   "texto": "Exige-se que as representações formais sejam incluídas em carta de representação dirigida ao auditor. Eventualmente, porém, a lei ou o regulamento pode exigir que a administração faça um pronunciamento público escrito a respeito de suas responsabilidades. Embora tal comunicado seja uma representação aos usuários das demonstrações contábeis ou às autoridades regulatórias relevantes, o auditor pode determinar que é uma forma apropriada de representação formal no que se refere a algumas ou todas as representações formais exigidas pelos itens 10 e 11. Consequentemente, os assuntos relevantes abrangidos por tal comunicado não precisam ser incluídos na carta de representação. Fatores que podem afetar a determinação do auditor incluem:\n• se a declaração inclui a confirmação do cumprimento das responsabilidades referidas nos itens 10 e 11;\n• se a declaração foi feita ou aprovada por aqueles a quem o auditor solicita as representações formais relevantes;\n• se cópia da declaração é fornecida ao auditor tão perto quanto praticável da data do relatório do auditor sobre as demonstrações contábeis, mas não após esta (ver item 14)."
+  },
+  {
+   "numero": "A20",
+   "secao": "Forma das representações formais (ver item 15)",
+   "texto": "Uma declaração formal de conformidade com lei ou regulamento ou de aprovação das demonstrações contábeis pode não conter informações suficientes para que o auditor se convença de que todas as representações necessárias foram feitas conscientemente. A expressão das responsabilidades da administração na lei ou regulamento tampouco substitui as representações formais solicitadas."
+  },
+  {
+   "numero": "A21",
+   "secao": "Forma das representações formais (ver item 15)",
+   "texto": "O Apêndice 2 fornece um exemplo ilustrativo de carta de representação."
+  },
+  {
+   "numero": "A22",
+   "secao": "Comunicação com os responsáveis pela governança (ver itens 10, 11 e 13)",
+   "texto": "A NBC TA 260 – Comunicação com os Responsáveis pela Governança exige que o auditor comunique aos responsáveis pela governança as representações formais que o auditor solicitou da administração.\nDúvida quanto à confiabilidade das representações formais e representações solicitadas e não fornecidas"
+  },
+  {
+   "numero": "A23",
+   "secao": "Dúvida quanto à confiabilidade das representações formais (ver itens 16 e 17)",
+   "texto": "No caso de incompatibilidades identificadas entre uma ou mais representações formais e a evidência de auditoria obtida de outra fonte, o auditor pode considerar se a avaliação dos riscos continua apropriada e, se não continuar, rever a avaliação de riscos e determinar a natureza, época e extensão de procedimentos adicionais de auditoria para responder aos riscos avaliados."
+  },
+  {
+   "numero": "A24",
+   "secao": "Dúvida quanto à confiabilidade das representações formais (ver itens 16 e 17)",
+   "texto": "Preocupações com a competência, integridade, valores éticos ou diligência da administração, ou com o seu compromisso com estes e com a sua aplicação, podem fazer o auditor concluir que o risco de representação errônea da administração nas demonstrações contábeis é tal que a auditoria não pode ser conduzida. Em tal caso, o auditor pode considerar retirar-se do trabalho, quando essa retirada for possível de acordo com lei ou regulamento aplicável, a menos que os responsáveis pela governança tenham adotado medidas corretivas. Tais medidas, porém, podem não ser suficientes para possibilitar ao auditor a emissão de relatório de auditoria sem modificações."
+  },
+  {
+   "numero": "A25",
+   "secao": "Dúvida quanto à confiabilidade das representações formais (ver itens 16 e 17)",
+   "texto": "A NBC TA 230 – Documentação de Auditoria, itens 8(c) e 10, exige que o auditor documente assuntos significativos surgidos durante a auditoria, as conclusões obtidas a respeito e julgamentos profissionais significativos exercidos para a obtenção dessas conclusões. O auditor pode ter identificado assuntos relevantes relacionados à competência, integridade, valores éticos ou diligência da administração, ou ao seu compromisso com estas em sua aplicação, mas, mesmo assim, ter concluído que as representações formais são confiáveis. Em tal caso, este assunto significativo é documentado em conformidade com a NBC TA 230."
+  },
+  {
+   "numero": "A26",
+   "secao": "Representações formais sobre a responsabilidade da administração (ver item 20)",
+   "texto": "Como explicado no item A7, o auditor não é capaz de julgar apenas com base em outras evidências de auditoria se a administração cumpriu com as responsabilidades referidas nos itens 10 e 11. Portanto, se, como descrito no item 20(a), o auditor concluir que as representações formais sobre esses assuntos não são confiáveis, ou se a administração não fornecer essas representações formais, o auditor não tem condição de obter evidência de auditoria apropriada e suficiente. Os possíveis efeitos sobre as demonstrações contábeis de tal limitação não se limitam a elementos, contas ou itens específicos das demonstrações contábeis e, portanto, estão disseminados. A NBC TA 705, item 9, exige que o auditor se abstenha de opinar sobre as demonstrações contábeis em tais circunstâncias."
+  },
+  {
+   "numero": "A27",
+   "secao": "Representações formais sobre a responsabilidade da administração (ver item 20)",
+   "texto": "Uma representação formal que foi modificada a partir daquela solicitada pelo auditor não significa necessariamente que a administração não forneceu a representação formal. Contudo, a razão subjacente para tal modificação pode afetar a opinião no relatório do auditor. Por exemplo:\n• A representação formal sobre o cumprimento pela administração de sua responsabilidade pela elaboração e apresentação das demonstrações contábeis pode afirmar que a administração acredita que, exceto por não conformidade com uma exigência específica relevante da estrutura de relatório financeiro aplicável, as demonstrações contábeis foram elaboradas e apresentadas de acordo com essa estrutura. A exigência no item 20 não se aplica porque o auditor concluiu que a administração forneceu representações confiáveis formais. Contudo, exige-se que o auditor considere o efeito da não conformidade na opinião do relatório do auditor de acordo com a NBC TA 705.\n• A representação formal sobre a responsabilidade da administração de fornecer ao auditor todas as informações relevantes acordadas nos termos do trabalho de auditoria pode afirmar que a administração acredita que, exceto por informações destruídas em um incêndio, ela forneceu ao auditor todas as demais informações. A exigência no item 20 não se aplica porque o auditor concluiu que a administração forneceu representações formais confiáveis. Contudo, exige-se que o auditor considere os efeitos generalizados das informações destruídas no incêndio sobre as demonstrações contábeis e o efeito disso na opinião no relatório do auditor, em conformidade com a NBC TA 705.\nApêndice 1 (ver item 2)\nLista de normas de auditoria que contêm requisitos para representações formais\nEste apêndice identifica os itens de outras normas de auditoria que exigem representações formais específicas por assunto. A lista não substitui a consideração dos requisitos e da aplicação relacionada ou de outros materiais explicativos em normas de auditoria.\n• NBC TA 240 – Responsabilidade do Auditor em Relação a Fraude, no Contexto da Auditoria de Demonstrações Contábeis, item 39;\n• NBC TA 250 – Consideração de Leis e Regulamentos na Auditoria de Demonstrações Contábeis, item 16;\n• NBC TA 450 – Avaliação das Distorções Identificadas durante a Auditoria, item 14;\n• NBC TA 501 – Evidência de Auditoria – Considerações Específicas para Itens Selecionados, item 12;\n• NBC TA 540 – Auditoria de Estimativas Contábeis e Divulgações Relacionadas, item 37;\n• NBC TA 550 – Partes Relacionadas, item 26;\n• NBC TA 560 – Eventos Subsequentes, item 9;\n• NBC TA 570 – Continuidade Operacional, item 16(e);\n• NBC TA 710 – Informações Comparativas – Valores Correspondentes e Demonstrações Contábeis Comparativas, item 9;\nNBC TA 720 – Responsabilidade do Auditor em Relação a Outras Informações – item 13(c). (Alterado pela Revisão NBC 3)\nApêndice 2 (ver item A21)\nExemplo de carta de representação\nO seguinte exemplo inclui representações formais que são exigidas por esta e outras normas de auditoria. Presume-se nesse exemplo que a estrutura de relatório financeiro aplicável seja as Normas Internacionais de Relatório Financeiro (IFRS), que o requisito da NBC TA 570 – Continuidade Operacional de obter representação formal não seja relevante, e que não haja exceções às representações formais solicitadas. Caso tenha havido exceções, as representações devem ser modificadas para refletir as exceções.\n(Papel timbrado da entidade, no exemplo, Cia ABC)\nDestinatário (Nome do auditor)\nEsta carta de representação é fornecida em conexão com a sua auditoria das demonstrações contábeis da Companhia ABC para o ano findo em 31 de dezembro de 20XX(1), com o objetivo de expressar uma opinião se as demonstrações contábeis foram apresentadas adequadamente, em todos os aspectos relevantes, em conformidade com as práticas contábeis adotadas no Brasil.\nPara fins de identificação, as demonstrações contábeis examinadas por V.Sas. apresentam os seguintes valores básicos:\nX1 $ / X2 $\nTotal do ativo\nTotal das exigibilidades\nPatrimônio Líquido\nLucro líquido do exercício findo em\nConfirmamos que (com base em nosso melhor entendimento e opinião, depois de feitas as indagações que consideramos necessárias para o fim de nos informarmos apropriadamente):\nDemonstrações contábeis\n• Cumprimos nossas responsabilidades como definidas nos termos do trabalho de auditoria datado de [inserir data], pela elaboração das demonstrações contábeis, de acordo com as práticas contábeis adotadas no Brasil e, em particular, que as demonstrações contábeis foram apresentadas adequadamente em conformidade com essas práticas.\n• Os métodos, os dados e as premissas significativas utilizados na elaboração das estimativas contábeis e de suas divulgações relacionadas são apropriados para alcançar o reconhecimento, a mensuração ou a divulgação que seja razoável no contexto da estrutura de relatório financeiro aplicável (NBC TA 540).\n• As relações e transações com partes relacionadas foram apropriadamente contabilizados e divulgadas em conformidade com as práticas contábeis adotadas no Brasil (ver também NBC TA 550 – Partes Relacionadas).\n• Todos os eventos subsequentes à data das demonstrações contábeis e para os quais as práticas contábeis adotadas no Brasil exigem ajuste ou divulgação foram ajustados ou divulgados (ver também NBC TA 560 – Eventos Subsequentes).\n• Os efeitos das distorções não corrigidas são irrelevantes, individual e agregadamente para as demonstrações contábeis como um todo. Uma lista das distorções não corrigidas está anexa a esta carta de representação (ver também NBC TA 450).\n• [Quaisquer outros assuntos que o auditor possa considerar apropriados (ver item A10)].\nInformações fornecidas\n• Nós lhes fornecemos(2):\n• acesso a todas as informações das quais estamos cientes que são relevantes para a elaboração das demonstrações contábeis, tais como registros e documentação e outros;\n• informações adicionais que V.Sas. nos solicitaram para o propósito da auditoria; e\n• acesso irrestrito a pessoas dentro da entidade das quais V.Sas. determinaram necessário obter evidência de auditoria.\n• Todas as transações foram registradas na contabilidade e estão refletidas nas demonstrações contábeis.\n• Divulgamos a V.Sas. os resultados de nossa avaliação do risco de que as demonstrações contábeis possam ter distorção relevante como resultado de fraude (NBC TA 240).\n• Divulgamos a V.Sas. todas as informações relativas a fraude ou suspeita de fraude de que temos conhecimento e que afetem a entidade e envolvam:\n• administração;\n• empregados com funções significativas no controle interno; ou\n• outros em que a fraude poderia ter efeito relevante sobre as demonstrações contábeis (NBC TA 240).\n• Divulgamos a V.Sas. todas as informações relativas a alegações de fraude ou suspeita de fraude que afetem as demonstrações contábeis da entidade, comunicadas por empregados, antigos empregados, analistas, reguladores ou outros (NBC TA 240).\n• Divulgamos a V.Sas. todos os casos conhecidos de não conformidade ou suspeita de não conformidade com leis e regulamentos, cujos efeitos devem ser considerados na elaboração de demonstrações contábeis (NBC TA 250).\n• Divulgamos aos senhores a identidade das partes relacionadas e todos os relacionamentos e transações com partes relacionadas das quais temos conhecimento (NBC TA 550).\n• [Quaisquer outros assuntos que o auditor possa considerar necessário (ver item A11)].\nAssinaturas (presidente (ou principal executivo), diretor financeiro e contador)\n(1) Adaptar no caso de incluir mais de um período.\n(2) Se o auditor incluiu na carta de contratação outros assuntos relacionados com as responsabilidades da administração em conformidade com NBC TA 210, ele pode considerar incluir esses assuntos nas representações formais da administração ou dos responsáveis pela governança.\n(alterado pela Revisão NBC 3)"
+  }
+ ]
+}

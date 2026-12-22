@@ -1,0 +1,270 @@
+{
+ "codigo": "NBC TSP 04",
+ "codigoNoTexto": null,
+ "titulo": "Estoques",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP04(R1).docx",
+  "pagina": null,
+  "arquivo": "NBCTSP04(R1).docx",
+  "sha256": "8b4e0b5a065551d1579e3ac33163ed752675f7957560888cfdde7d62b74803fe"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [
+  "NBC TSP 04 (R1), de 13 de novembro de 2025 (DOU 17/03/2026): aplica-se aos exercícios iniciados a partir de 1º de janeiro de 2027; até lá vale a NBC TSP 04 anterior."
+ ],
+ "versao": "dfa64e0c1768",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "O objetivo desta Norma é estabelecer o tratamento contábil para estoques. A questão fundamental na contabilização dos estoques é quanto ao valor do custo a ser reconhecido como ativo e mantido nos registros até que as respectivas receitas sejam reconhecidas. Esta Norma objetiva orientar sobre a determinação do valor de custo dos estoques e sobre o seu subsequente reconhecimento como despesa no resultado, incluindo qualquer redução ao valor realizável líquido. Também fornece orientação sobre o método e os critérios usados para atribuir custos aos estoques."
+  },
+  {
+   "numero": "2",
+   "secao": "Alcance",
+   "texto": "A entidade que elabora e apresenta as suas demonstrações contábeis no regime de competência deve aplicar esta Norma na contabilização de todos os estoques, com exceção dos seguintes:\n(a) (eliminado);\n(b) instrumentos financeiros (ver NBCTSP 30 - Instrumentos Financeiros: Apresentação e NBCTSP 31 – Instrumentos Financeiros – Reconhecimento e Mensuração);\n(c) ativos biológicos relacionados com a atividade agrícola e o produto agrícola no ponto da colheita (Ver NBCTSP 26 – Ativos Biológicos); e\n(d) serviços em andamento proporcionados sem custos ou por valor irrisório cobrado diretamente do beneficiário."
+  },
+  {
+   "numero": "3",
+   "secao": "Alcance",
+   "texto": "Esta Norma não se aplica à mensuração de estoques mantidos por:\n(a) Produtos agrícolas e florestais, produtos agrícolas pós-colheita e minerais e produtos minerais, na medida em que sejam mensurados pelo valor realizável líquido, de acordo com práticas consolidadas nesses setores. Quando tais estoques são mensurados pelo valor realizável líquido, as variações nesse valor são reconhecidas no resultado do período.\nb) Os operadores (broker-Traders) de commodities que mensuram seus estoques pelo valor justo menos custos de venda. Quando tais estoques são mensurados pelo valor justo menos custos de venda, as variações no valor justo menos custos de venda são reconhecidas no resultado do período em que ocorrem."
+  },
+  {
+   "numero": "4",
+   "secao": "Alcance",
+   "texto": "(Eliminado)."
+  },
+  {
+   "numero": "5",
+   "secao": "Alcance",
+   "texto": "(Eliminado)."
+  },
+  {
+   "numero": "6",
+   "secao": "Alcance",
+   "texto": "Os estoques referidos no item 2(d) não são abordados nesta Norma porque envolvem questões específicas do setor público que exigem considerações adicionais."
+  },
+  {
+   "numero": "7",
+   "secao": "Alcance",
+   "texto": "Os estoques referidos no item 3(a) devem ser mensurados pelo valor realizável líquido em determinadas fases de produção. Isso ocorre, por exemplo, quando as culturas agrícolas tenham sido colhidas ou os minerais tenham sido extraídos e a venda esteja assegurada pelos termos de contrato futuro ou por garantia governamental ou quando exista mercado ativo e haja baixo risco de fracasso de venda. Esses estoques devem ser excluídos apenas dos requisitos de mensuração desta Norma."
+  },
+  {
+   "numero": "8",
+   "secao": "Alcance",
+   "texto": "Os operadores de commodities são aqueles que compram ou vendem commodities para outros ou por sua própria conta. Os estoques referidos no item 3(b) são essencialmente adquiridos com a finalidade de venda no futuro próximo e de gerar lucro com base nas variações dos preços ou na margem dos operadores. Quando esses estoques são mensurados pelo valor justo menos os custos de venda, eles devem ser excluídos apenas dos requisitos de mensuração desta Norma."
+  },
+  {
+   "numero": "9",
+   "secao": "Definições",
+   "texto": "Os termos a seguir são usados nesta Norma com os significados específicos:\nCusto corrente de reposição é o custo que a entidade incorreria para adquirir o ativo na data da demonstração contábil.\nEstoques são ativos:\n(a) na forma de materiais ou suprimentos a serem consumidos no processo de produção;\n(b) na forma de materiais ou suprimentos a serem consumidos ou distribuídos na prestação de serviços;\n(c) mantidos para venda ou distribuição no curso normal das operações; ou\n(d) em processo de produção para venda ou distribuição.\nValor realizável líquido é o preço estimado de venda no curso normal das operações, menos os custos estimados para a conclusão e os gastos estimados necessários para ocorrer a venda, a troca ou a distribuição.\nTransações sem troca são transações em que uma entidade recebe valor de outra entidade sem fornecer diretamente um valor equivalente em troca ou fornece valor a outra entidade sem receber diretamente um valor equivalente em troca.\nOs termos definidos em outras NBCs TSP são usados ​​nesta Norma com o mesmo significado que naquelas normas e são reproduzidos no Glossário de Termos Definidos publicado separadamente."
+  },
+  {
+   "numero": "10",
+   "secao": "Valor realizável líquido",
+   "texto": "O valor realizável líquido refere-se à quantia líquida que a entidade espera realizar com a venda do estoque no curso normal das operações. O valor justo reflete a quantia pela qual o mesmo estoque poderia ser trocado entre compradores e vendedores bem-informados e dispostos a isso, em ambiente de mercado. O primeiro é o valor específico para a entidade, ao passo que o segundo já não é. Por isso, o valor realizável líquido dos estoques pode não ser equivalente ao valor justo deduzido dos gastos necessários para vender."
+  },
+  {
+   "numero": "11",
+   "secao": "Estoques",
+   "texto": "Os estoques compreendem bens adquiridos e mantidos para revenda, incluindo, por exemplo, mercadorias compradas para revenda ou terrenos e outros imóveis para venda. Os estoques também compreendem produtos acabados e produtos em processo de produção. Estoques também incluem matérias-primas e materiais aguardando utilização no processo de produção e bens adquiridos ou produzidos pela entidade para distribuição a terceiros, gratuitamente ou por valor irrisório, como, por exemplo, livros didáticos produzidos por autoridades de saúde para doação a escolas. Em muitas entidades do setor público, os estoques estão relacionados com a prestação de serviços, e não com as mercadorias compradas e mantidas para revenda ou os bens produzidos para venda. No caso de prestador de serviços, os estoques incluem os custos do serviço, tal como descrito no item 28, para o qual a entidade ainda não tenha reconhecido a respectiva receita conforme NBC TSP 39 – Receita."
+  },
+  {
+   "numero": "12",
+   "secao": "Estoques",
+   "texto": "Estoques no setor público podem incluir:\n(a) munição;\n(b) material de consumo;\n(c) material de manutenção e expediente; (d) peças de reposição para instalações industriais e equipamentos, exceto aquelas tratadas pelas normas de ativos imobilizados;\n(e) estoques estratégicos (por exemplo, reservas de energia);\n(f) estoques de moeda não emitida;\n(g) materiais de serviço postal mantidos para venda (por exemplo, selos);\n(h) serviços em andamento, incluindo\n(i) materiais educacionais (didáticos) ou para treinamento;\n(ii) serviços a clientes (por exemplo, serviços de consultoria e informática), que são vendidos a preços de mercado em transação sem favorecimento; e\n(i) terrenos e propriedades para venda."
+  },
+  {
+   "numero": "13",
+   "secao": "Estoques",
+   "texto": "Onde o governo controla os direitos para criar e emitir vários ativos, incluindo selos postais e moeda, esses itens de estoques devem ser reconhecidos como tal para fins desta Norma. Esses ativos não são contabilizados a seu valor de face, mas mensurados de acordo com o item 15, ou seja, sob custo de impressão ou de cunhagem."
+  },
+  {
+   "numero": "14",
+   "secao": "Estoques",
+   "texto": "Quando o governo mantém vários estoques estratégicos, tal como reservas de energia (por exemplo, petróleo), para uso em emergência ou em outras situações (por exemplo, desastres naturais ou outras emergências de defesa civil), esses ativos devem ser reconhecidos como estoques para fins desta Norma e devidamente tratados como tais. Mensuração de estoques.\n14A.Os estoques militares consistem em itens de uso único, como munição, mísseis, foguetes e bombas lançados por armas ou sistemas de armas. No entanto, alguns tipos de mísseis podem ser contabilizados de acordo com a NBCTSP 37 - Ativo Imobilizado, se eles satisfizerem os critérios para serem classificados nessa norma."
+  },
+  {
+   "numero": "15",
+   "secao": "Mensuração de Estoques",
+   "texto": "Os estoques objeto desta Norma deve ser mensurados pelo valor de custo ou pelo valor realizável líquido, dos dois o menor, exceto quando o disposto nos itens 16 ou 17, se aplicar."
+  },
+  {
+   "numero": "16",
+   "secao": "Mensuração de Estoques",
+   "texto": "Quando os estoques tiverem sido adquiridos por meio de transação sem contraprestação, o custo deve ser mensurado pelo seu valor justo na data do seu recebimento."
+  },
+  {
+   "numero": "17",
+   "secao": "Mensuração de Estoques",
+   "texto": "Estoques devem ser mensurados pelo menor valor entre o custo e o custo corrente de reposição quando são mantidos para:\n(a) distribuição gratuita ou por valor irrisório; ou\n(b) consumo no processo de produção de bens a serem distribuídos gratuitamente ou por valor irrisório."
+  },
+  {
+   "numero": "18",
+   "secao": "Custo dos estoques",
+   "texto": "O valor de custo dos estoques deve incluir todos os custos de aquisição e de transformação, bem como outros custos incorridos para trazer os estoques à sua condição e localização atuais."
+  },
+  {
+   "numero": "19",
+   "secao": "Custo de aquisição",
+   "texto": "O custo de aquisição dos estoques compreende o preço de compra, os impostos de importação e outros tributos (exceto os recuperáveis no Fisco), bem como os custos de transporte, seguro, manuseio e outros diretamente atribuíveis à aquisição de produtos acabados, materiais e suprimentos. Descontos comerciais, abatimentos e outros itens semelhantes devem ser deduzidos na determinação do custo de aquisição."
+  },
+  {
+   "numero": "20",
+   "secao": "Custo de transformação",
+   "texto": "Os custos de transformação de estoques em elaboração para estoques de produtos acabados são incorridos principalmente no ambiente de produção. Os custos de transformação de estoques incluem os custos diretamente relacionados com as unidades produzidas, tais como mão de obra direta. Também incluem a alocação sistemática de custos indiretos de produção, fixos e variáveis, que sejam incorridos para transformar os materiais em produtos acabados. Os custos indiretos de produção fixos são aqueles que permanecem relativamente constantes independentemente de:\n(a) o volume de produção, tais como depreciação e manutenção de edifícios e instalações fabris, máquinas e equipamentos: e\n(b) custos de administração da fábrica. Os custos indiretos de produção variáveis são aqueles que variam diretamente, ou quase diretamente, com o volume de produção, tais como materiais indiretos e certos tipos de mão de obra indireta."
+  },
+  {
+   "numero": "21",
+   "secao": "Custo de transformação",
+   "texto": "A alocação de custos fixos indiretos de fabricação às unidades produzidas é baseada na capacidade normal de produção. Capacidade normal é a produção média que se espera atingir ao longo de vários períodos em circunstâncias normais, levando-se em consideração, para a determinação dessa capacidade normal, a parcela da capacidade total não utilizada por causa de manutenção preventiva, de férias coletivas e de outros eventos semelhantes considerados normais para a entidade. O nível real de produção pode ser usado se aproximar-se da capacidade normal. O valor do custo fixo alocado a cada unidade produzida não pode ser aumentado por causa do baixo volume de produção ou ociosidade. Os custos fixos não alocados aos produtos devem ser reconhecidos diretamente como despesa no período em que são incorridos. Em períodos de alto volume anormal de produção, o valor de custo fixo alocado a cada unidade produzida deve ser diminuído, de maneira que os estoques não sejam mensurados acima do custo. Os custos indiretos de produção variáveis são alocados a cada unidade produzida com base no uso real dos insumos variáveis de produção."
+  },
+  {
+   "numero": "22",
+   "secao": "Custo de transformação",
+   "texto": "Por exemplo, a alocação dos custos fixos e variáveis incorridos na melhoria de terrenos sem benfeitorias” mantidos para a venda em empreendimentos comerciais ou residenciais pode incluir custos relacionados ao paisagismo, drenagem, assentamento de tubulação para conexão das instalações etc."
+  },
+  {
+   "numero": "23",
+   "secao": "Custo de transformação",
+   "texto": "Um processo de produção pode resultar em mais de um produto fabricado simultaneamente. Esse é, por exemplo, o caso quando se fabricam produtos em conjunto ou quando há o produto principal e um ou mais subprodutos. Quando os custos de transformação de cada produto não são separadamente identificáveis, eles devem ser atribuídos aos produtos, em base racional e consistente. Essa alocação pode ser baseada, por exemplo, no valor relativo da receita de venda de cada produto, seja na fase do processo de produção em que os produtos se tornem separadamente identificáveis, seja no final da produção, conforme o caso. A maior parte dos subprodutos, em razão de sua natureza, geralmente é imaterial. Quando for esse o caso, eles são muitas vezes mensurados pelo valor realizável líquido, e esse valor é deduzido do custo do produto principal. Como resultado, o valor contábil do produto principal não é materialmente diferente do seu custo"
+  },
+  {
+   "numero": "24",
+   "secao": "Outros custos",
+   "texto": "Outros custos que não de aquisição nem de transformação devem ser incluídos nos custos dos estoques somente à medida que sejam incorridos para colocar os estoques no seu local e na sua condição atuais. Por exemplo, pode ser apropriado incluir, no custo dos estoques, gastos gerais que não sejam da produção ou custos do projeto de produtos para clientes específicos."
+  },
+  {
+   "numero": "25",
+   "secao": "Outros custos",
+   "texto": "Exemplos de itens não incluídos no custo dos estoques e reconhecidos como despesa do período em que são incorridos:\n(a) valor anormal de desperdício de materiais, mão de obra ou outros insumos de produção;\n(b) gastos de armazenamento, a menos que sejam necessários ao processo produtivo, como entre uma ou outra fase de produção;\n(c) despesas administrativas que não contribuem para trazer os estoques ao seu local e condição atuais; e\n(d) despesas de comercialização."
+  },
+  {
+   "numero": "26",
+   "secao": "Outros custos",
+   "texto": "A NBCTSP 14 - Custos de Empréstimos identifica circunstâncias limitadas em que os custos de empréstimos são incluídos no custo dos estoques."
+  },
+  {
+   "numero": "27",
+   "secao": "Outros custos",
+   "texto": "A entidade pode comprar estoques com condição para pagamento a prazo. Quando a negociação contém efetivamente elemento de financiamento, por exemplo, a diferença entre o preço de aquisição em condição normal de pagamento e o valor pago deve ser reconhecida como despesa de juros durante o período do financiamento."
+  },
+  {
+   "numero": "28",
+   "secao": "Outros custos",
+   "texto": "(Eliminado)."
+  },
+  {
+   "numero": "29",
+   "secao": "Custo dos produtos agrícolas obtidos a partir de ativos biológicos",
+   "texto": "De acordo com a NBCTP 26 – Ativos Biológicos e Produtos Agrícolas, os estoques que compreendem produtos agrícolas que uma entidade colheu de seus ativos biológicos devem ser mensurados no reconhecimento inicial pelo seu valor justo menos custos de venda no ponto da colheita. Esse é o custo dos estoques naquela data para aplicação desta Norma."
+  },
+  {
+   "numero": "30",
+   "secao": "Outras formas para a mensuração do custo",
+   "texto": "Outras formas para mensuração do custo de estoques, tais como o custo-padrão ou o método de varejo, podem ser usadas por conveniência se os resultados se aproximarem do custo. O custo-padrão leva em consideração os níveis normais de utilização dos materiais e suprimentos, mão de obra, eficiência e utilização da capacidade produtiva. Elas devem ser regularmente revisadas à luz das condições correntes."
+  },
+  {
+   "numero": "31",
+   "secao": "Outras formas para a mensuração do custo",
+   "texto": "Estoques podem ser transferidos à entidade por meio de transações sem contraprestação. Por exemplo, agência de ajuda internacional pode doar medicamentos para hospital público como consequência de desastre natural. Nessas circunstâncias, o custo do estoque é o seu valor justo na data de seu recebimento."
+  },
+  {
+   "numero": "32",
+   "secao": "Critérios de mensuração de estoques",
+   "texto": "O custo dos estoques de itens que não são normalmente intercambiáveis e de bens ou serviços produzidos e segregados para projetos específicos deve ser atribuído por meio da identificação específica dos seus custos individuais."
+  },
+  {
+   "numero": "33",
+   "secao": "Critérios de mensuração de estoques",
+   "texto": "A identificação específica do custo significa que são atribuídos custos específicos a itens identificados do estoque. Esse é o tratamento apropriado para os itens que sejam segregados para projeto específico, independentemente de eles terem sido comprados ou produzidos. Porém, quando há grandes quantidades de itens de estoque que sejam normalmente intercambiáveis, a identificação específica de custos não é apropriada. Em tais circunstâncias, o critério de valoração dos itens que permanecem nos estoques deve ser usado para se obter os efeitos predeterminados no resultado do período."
+  },
+  {
+   "numero": "34",
+   "secao": "Critérios de mensuração de estoques",
+   "texto": "Ao se aplicar o item 33, a entidade deve usar o mesmo critério de valoração para todos os estoques que possuam a mesma natureza e uso para a entidade. Para estoques com diferentes naturezas ou usos (por exemplo, certas commodities usadas em um segmento e o mesmo tipo de commodities usadas em outro segmento), o uso de critérios de valoração diferentes pode se justificar. A diferença na localização geográfica dos estoques (e nas respectivas regras fiscais), por si só, não é suficiente para justificar o uso de diferentes critérios de mensuração do estoque."
+  },
+  {
+   "numero": "35",
+   "secao": "Critérios de mensuração de estoques",
+   "texto": "O custo dos estoques, que não sejam os tratados no item 32, deve ser atribuído pelo uso do critério primeiro a entrar, primeiro a sair (PEPS); ou pelo critério do custo médio ponderado. A entidade deve usar o mesmo critério de valoração para todos os estoques que tenham natureza e uso semelhantes para a entidade. Para os estoques que tenham outra natureza ou uso, podem justificar-se diferentes critérios de valoração."
+  },
+  {
+   "numero": "36",
+   "secao": "Critérios de mensuração de estoques",
+   "texto": "Por exemplo, os estoques usados em um segmento podem ter, para a entidade, uso diferente do mesmo tipo de estoques usados em outro segmento. Porém, a diferença na localização geográfica dos estoques, por si só, não é suficiente para justificar o uso de diferentes critérios de valoração dos estoques."
+  },
+  {
+   "numero": "37",
+   "secao": "Critérios de mensuração de estoques",
+   "texto": "O critério PEPS pressupõe que os itens de estoque que foram comprados ou produzidos primeiro sejam vendidos em primeiro lugar e, consequentemente, os itens que permanecerem em estoque no fim do período sejam os mais recentemente comprados ou produzidos. Pelo critério do custo médio ponderado, o custo de cada item é determinado a partir da média ponderada do custo de itens semelhantes no começo do período e do custo dos mesmos itens comprados ou produzidos durante o período. A média pode ser determinada em base periódica ou à medida que cada lote seja recebido, dependendo das circunstâncias da entidade."
+  },
+  {
+   "numero": "38",
+   "secao": "Valor realizável líquido",
+   "texto": "O custo dos estoques pode não ser recuperável se esses estoques estiverem danificados; caso se tornem total ou parcialmente obsoletos; ou se os seus preços de venda tiverem diminuído. O custo dos estoques pode também não ser recuperável se os custos estimados de conclusão ou as despesas estimadas a serem incorridas para realizar a venda, a troca ou a distribuição tiverem aumentado. A prática de reduzir o valor de custo dos estoques para o valor realizável líquido é consistente com o ponto de vista de que os ativos não devem ser reconhecidos por quantias superiores aos benefícios econômicos futuros ou potencial de serviços que se espera que sejam realizadas por meio da venda, da troca, da distribuição ou do uso."
+  },
+  {
+   "numero": "39",
+   "secao": "Valor realizável líquido",
+   "texto": "Os estoques devem ser reduzidos para o seu valor realizável líquido item a item. Em algumas circunstâncias, porém, pode ser apropriado agrupar unidades semelhantes ou relacionadas, pode ser o caso dos itens de estoque relacionados com a mesma linha de produtos que tenham finalidades ou usos semelhantes, que sejam produzidos e comercializados na mesma área geográfica e não possam ser avaliados separadamente de outros itens dessa linha de produtos. Não é apropriado reduzir o valor dos estoques com base na classificação de estoques, como, por exemplo, produtos acabados, ou em todos os estoques de determinado setor ou segmento geográfico. Os prestadores de serviços normalmente acumulam custos relacionados a cada serviço para o qual será cobrado preço de venda específico. Portanto, cada um desses serviços deve ser tratado como item em separado."
+  },
+  {
+   "numero": "40",
+   "secao": "Valor realizável líquido",
+   "texto": "As estimativas do valor realizável líquido também devem levar em consideração a finalidade para a qual o estoque é mantido. Por exemplo, o valor realizável líquido da quantidade de estoque mantido para atender a contratos de venda ou de prestação de serviços de valor fixo é baseado no preço do contrato. Se os contratos de venda dizem respeito a quantidades inferiores às quantidades de estoque possuídas, o valor realizável líquido do excesso baseia-se em preços gerais de venda. Orientações sobre o tratamento de provisões ou passivos contingentes, tais como aqueles que surgem de contratos de venda a valor fixo com quantidades superiores àquelas mantidas em estoques e contratos de compra a valor fixo podem ser encontradas na NBC TSP 03 – Provisões, Passivos Contingentes e Ativos Contingentes."
+  },
+  {
+   "numero": "41",
+   "secao": "Valor realizável líquido",
+   "texto": "Os materiais e outros bens de consumo mantidos para uso na produção de estoques não devem ser reduzidos abaixo do custo se for previsível que os produtos acabados em que eles devem ser incorporados sejam vendidos, trocados ou distribuídos pelo custo ou acima do custo. Porém, quando a diminuição no preço dos produtos acabados indicar que o custo de elaboração desses produtos exceda seu valor realizável líquido, os materiais devem ser reduzidos ao valor realizável líquido. Em tais circunstâncias, o custo de reposição dos materiais pode ser a melhor mensuração disponível do seu valor realizável líquido."
+  },
+  {
+   "numero": "42",
+   "secao": "Valor realizável líquido",
+   "texto": "Em cada período subsequente, é feita nova avaliação do valor realizável líquido. Quando as circunstâncias que anteriormente provocaram a redução dos estoques abaixo do custo deixarem de existir ou quando houver clara evidência do aumento no valor realizável líquido devido à alteração nas circunstâncias econômicas, a quantia da redução deve ser revertida (a reversão é limitada à quantia da redução original) de modo que o novo valor registrado dos estoques seja o menor valor entre o custo e o valor realizável líquido revisto. Isso ocorre, por exemplo, com item de estoque registrado pelo valor realizável líquido, porque o seu preço de venda havia sido reduzido, que ainda está no estoque em período posterior e o seu preço de venda aumentou."
+  },
+  {
+   "numero": "43",
+   "secao": "Distribuição de bens gratuitamente ou por valor irrisório",
+   "texto": "A entidade do setor público pode manter estoques dos quais seus benefícios econômicos futuros ou potencial de serviços não estejam diretamente relacionados à sua capacidade de gerar entradas de caixa. Esses tipos de estoques podem surgir quando o governo determina a distribuição de certos bens gratuitamente ou por valor irrisório. Nesses casos, os benefícios econômicos futuros ou potencial de serviços para fins de elaboração e divulgação das demonstrações contábeis devem ser refletidos pelo valor que a entidade precisaria pagar para adquiri-los se eles fossem necessários para alcançar os objetivos da entidade. Quando os benefícios econômicos ou potencial de serviços não puderem ser adquiridos no mercado, a estimativa do custo de reposição deve ser realizada. Se o propósito pelo qual o estoque é mantido se alterar, então esse estoque deve ser avaliado usando-se o disposto no item 15."
+  },
+  {
+   "numero": "44",
+   "secao": "Reconhecimento no resultado",
+   "texto": "Quando os estoques são vendidos, trocados ou distribuídos, o valor contábil desses itens deve ser reconhecido como despesa do período em que a respectiva receita é reconhecida. Se não houver nenhuma receita, a despesa deve ser reconhecida quando as mercadorias são distribuídas ou o serviço é prestado. A quantia de qualquer redução dos estoques para o valor realizável líquido e de todas as perdas de estoques deve ser reconhecida como despesa do período em que a redução ou a perda ocorrer. A quantia de qualquer reversão de redução de estoques deve ser registrada, no período em que a reversão ocorrer, como redução do item reconhecido como despesa no período em que a reversão ocorreu."
+  },
+  {
+   "numero": "45",
+   "secao": "Reconhecimento no resultado",
+   "texto": "Para o prestador de serviços, o momento em que os estoques devem ser reconhecidos como despesa normalmente ocorre quando os serviços são prestados ou mediante o faturamento dos serviços."
+  },
+  {
+   "numero": "46",
+   "secao": "Reconhecimento no resultado",
+   "texto": "Alguns itens de estoques podem ser transferidos para outras contas do ativo, como, por exemplo, estoques usados como componentes de ativos imobilizados produzidos internamente. Os estoques alocados a outro ativo devem ser reconhecidos como despesa durante a vida útil desse ativo."
+  },
+  {
+   "numero": "47",
+   "secao": "Divulgação",
+   "texto": "A entidade deve divulgar nas demonstrações contábeis:\n(a) as políticas contábeis adotadas na mensuração dos estoques, incluindo critérios de valoração utilizados;\n(b) o valor total contabilizado em estoques e o valor classificado em outras contas específicas da entidade;\n(c) o valor de estoques contabilizados pelo valor justo menos as despesas de venda; (d) o valor de estoques reconhecido como despesa durante o período;\n(e) o valor de qualquer redução de estoques reconhecido como despesa no resultado do período, de acordo com o item 42;\n(f) o valor de qualquer reversão de redução do valor dos estoques reconhecido no resultado do período, de acordo com o item 42;\n(g) as circunstâncias ou acontecimentos que conduziram à reversão da redução de estoques, de acordo com o item 42; e\n(h) o valor contabilizado de estoques dados como garantia a passivos."
+  },
+  {
+   "numero": "48",
+   "secao": "Divulgação",
+   "texto": "A informação relativa a valores contábeis reconhecidos nas diferentes classificações de estoques e a extensão das alterações nesses ativos é útil para os usuários das demonstrações contábeis. As classificações comuns de estoques são: mercadorias, bens de consumo de produção, materiais, produtos em elaboração e produtos acabados. Os estoques de prestador de serviços devem ser classificados como estoques em elaboração."
+  },
+  {
+   "numero": "49",
+   "secao": "Divulgação",
+   "texto": "O valor do estoque reconhecido como despesa durante o período consiste nos custos que estavam incluídos na mensuração do estoque que foi vendido, trocado ou distribuído, e nos custos indiretos de produção não alocados aos produtos e montantes anormais de custos de produção dos estoques. Em determinadas circunstâncias, a entidade também pode admitir a inclusão de outros valores, tais como custos de distribuição."
+  },
+  {
+   "numero": "50",
+   "secao": "Divulgação",
+   "texto": "Algumas entidades adotam um formato para a demonstração do resultado que resulta na divulgação de valores que não sejam os custos dos estoques reconhecidos como despesa durante o período. De acordo com esse formato, a entidade apresenta uma análise usando uma classificação baseada na natureza das despesas. Nesse caso, a entidade deve divulgar os custos reconhecidos como despesa para matérias-primas e outros materiais, mão de obra e outros custos de transformação, em conjunto com a variação líquida nos estoques no período.\n51 a 53 (Não convergidos)."
+  }
+ ]
+}

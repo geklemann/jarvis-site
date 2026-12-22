@@ -1,0 +1,725 @@
+{
+ "codigo": "NBC TSP 21",
+ "codigoNoTexto": null,
+ "titulo": "Combinações No Setor Público",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP21(R1).docx",
+  "pagina": null,
+  "arquivo": "NBCTSP21(R1).docx",
+  "sha256": "47c48884a871f34829962932f6cc091e15d637dd383ff2d16f344f1413d8e7b9"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [
+  "NBC TSP 21 (R1), de 13 de novembro de 2025 (DOU 17/03/2026): aplica-se aos exercícios iniciados a partir de 1º de janeiro de 2027; até lá vale a NBC TSP 21 anterior."
+ ],
+ "versao": "a4b57c7dabbb",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "O objetivo desta Norma é aprimorar a relevância, a representação fidedigna e a comparabilidade das informações que a entidade que reporta apresenta em suas demonstrações contábeis sobre combinação no setor público (doravante denominada de combinação) e seus efeitos. Para esse fim, esta Norma estabelece princípios e exigências, tais como:\n(a) a entidade que reporta a informação contábil (doravante denominada entidade que reporta) classifica a combinação como fusão ou aquisição;\n(b) a entidade resultante da fusão deve reconhecer e mensurar, nas suas demonstrações contábeis, os ativos identificáveis recebidos, os passivos assumidos e qualquer participação de não controladores na fusão;\n(c) a entidade resultante da fusão deve reconhecer e mensurar componentes do patrimônio líquido e outros ajustes reconhecidos na fusão;\n(d) a adquirente deve reconhecer e mensurar, nas suas demonstrações contábeis, os ativos identificáveis adquiridos, os passivos assumidos e qualquer participação de não controladores na adquirida;\n(e) a adquirente deve reconhecer e mensurar o ágio por expectativa de rentabilidade futura (goodwill) adquirido, o ganho ou a perda, decorrente da aquisição; e\n(f) a entidade que reporta determina quais informações devem ser divulgadas para permitir aos usuários das demonstrações contábeis avaliarem a natureza e os efeitos financeiros da combinação."
+  },
+  {
+   "numero": "2",
+   "secao": "Alcance",
+   "texto": "A entidade que elabora e apresenta demonstrações contábeis de acordo com o regime de competência deve aplicar esta Norma na contabilização das combinações."
+  },
+  {
+   "numero": "3",
+   "secao": "Alcance",
+   "texto": "Esta Norma aplica-se à transação ou a outro evento que atenda à definição de combinação. Esta Norma não se aplica:\n(a) à contabilização da formação de acordo em conjunto nas demonstrações contábeis de tal acordo;\n(b) à aquisição ou ao recebimento de ativo ou grupo de ativos (e quaisquer passivos relacionados) que não constitua uma operação. Nesses casos, a entidade deve identificar e reconhecer os ativos individuais identificáveis adquiridos ou recebidos (incluindo aqueles ativos que atendam à definição e aos critérios de reconhecimento de ativos intangíveis na NBC TSP 08 – Ativo Intangível) e os passivos assumidos. Tal transação ou evento não dá origem a ágio por expectativa de rentabilidade futura;\n(c) à assunção de passivo ou grupo de passivos que não constitua uma operação. Nesses casos, a entidade deve identificar e reconhecer os passivos individuais assumidos."
+  },
+  {
+   "numero": "4",
+   "secao": "Alcance",
+   "texto": "As exigências desta Norma não se aplicam à aquisição por entidade de investimento, como definida na NBC TSP 17 – Demonstrações Contábeis Consolidadas, de investimento em controlada que deva ser mensurado pelo valor justo por meio do resultado."
+  },
+  {
+   "numero": "5",
+   "secao": "Definições",
+   "texto": "Os termos a seguir são utilizados nesta Norma com os seguintes significados:\nCombinações no setor público é a união de operações separadas em uma entidade do setor público.\nDefinições gerais relacionadas a todas as combinações\nParticipação patrimonial é utilizada amplamente para representar direitos de propriedade de entidades que pertençam a investidor e participações de proprietário, membro ou participante de entidades de mútuo.\nO ativo é identificável se:\n(a) for separável, ou seja, puder ser separado, totalmente ou em parte, da entidade e vendido, transferido, licenciado, alugado ou trocado, individualmente ou em conjunto com acordo vinculante, ativo ou passivo identificável, independentemente da intenção de a entidade fazer isso ou não; ou\n(b) resultar de acordos vinculantes (incluindo direitos contratuais ou outros direitos legais), independentemente de tais direitos serem transferíveis ou separáveis da entidade ou de outros direitos e obrigações.\nEntidade de mútuo é aquela que não é propriedade de investidor, fornece dividendos, custos mais baixos ou outros benefícios econômicos diretamente aos seus proprietários, membros ou participantes. Por exemplo, companhia de seguros mútuos, sociedade de crédito e cooperativa são todas entidades de mútuo.\nOperação é o conjunto integrado de atividades e de ativos e/ou passivos relacionados que podem ser conduzidos e gerenciados para atingir os objetivos da entidade, por meio do fornecimento de bens e/ou serviços.\nProprietário é utilizado amplamente para incluir qualquer parte que detenha direitos de propriedade quantificáveis em uma operação. Isso inclui, mas não se limita aos titulares de participações nas entidades que pertençam a investidor e, também, proprietários, participantes ou membros de entidades de mútuo.\nCombinação sob controle comum é aquela na qual todas as operações ou entidades envolvidas são, em última instância, controladas pela mesma entidade, tanto antes quanto depois da combinação.\nDefinições relacionadas à fusão\nFusão dá origem a uma entidade resultante e é:\n(a) a combinação em que nenhuma das partes da combinação obtém o controle de uma ou mais operações; ou\n(b) a combinação em que uma das partes da combinação obtém o controle de uma ou mais operações e em que há evidências de que a combinação tem a essência econômica de fusão.\nData da fusão é aquela em que a entidade resultante obtém o controle da operação combinada.\nOperação combinada é aquela que combina uma ou mais operações para formar a entidade resultante da fusão.\nEntidade resultante é o resultado de duas ou mais operações que se combinam em uma fusão.\nDefinições relativas à aquisição\nOperação adquirida é aquela em que a adquirente obtém o controle na aquisição.\nAdquirente é a entidade que obtém o controle de uma ou mais operações na aquisição.\nAquisição é a combinação em que uma parte da combinação obtém o controle de uma ou mais operações e há evidências de que a combinação não é fusão.\nData da aquisição é aquela em que a adquirente obtém o controle da operação adquirida.\nContraprestação contingente é geralmente a obrigação da adquirente de transferir ativos adicionais ou participações para os antigos proprietários da operação adquirida como parte da mudança do controle da operação adquirida, se eventos futuros específicos ocorrerem ou condições forem atendidas. No entanto, a contraprestação contingente também pode dar à adquirente o direito ao retorno da contraprestação previamente transferida, se as condições especificadas forem atendidas.\nÁgio por expectativa de rentabilidade futura (goodwill) é o ativo que representa benefícios econômicos futuros resultantes de outros ativos adquiridos em uma aquisição que não são individualmente identificados e reconhecidos em separado."
+  },
+  {
+   "numero": "6",
+   "secao": "Identificação da combinação no setor público",
+   "texto": "A entidade deve determinar se a transação ou outro evento é uma combinação por meio da aplicação das definições desta Norma, a qual exige que os ativos e os passivos constituam uma operação. Se os ativos e os passivos não constituírem uma operação, a entidade deve contabilizar a transação ou outro evento de acordo com outras NBCs TSP."
+  },
+  {
+   "numero": "7",
+   "secao": "Classificação das combinações no setor público",
+   "texto": "Se nenhuma das partes da combinação obtiver o controle de uma ou mais operações como resultado da combinação, esta deve ser classificada como fusão."
+  },
+  {
+   "numero": "8",
+   "secao": "Classificação das combinações no setor público",
+   "texto": "Se uma das partes da combinação obtiver o controle de uma ou mais operações como resultado desta, a entidade deve considerar a essência econômica da combinação e classificá-la como fusão ou aquisição. A combinação em que uma das partes obtém o controle de uma ou mais operações deve ser classificada como aquisição, a menos que tenha a essência econômica de fusão."
+  },
+  {
+   "numero": "9",
+   "secao": "Classificação das combinações no setor público",
+   "texto": "Ao determinar a classificação da combinação, a entidade deve considerar se o tratamento contábil resultante da combinação fornece informações que atendam aos objetivos das demonstrações contábeis e satisfaçam às características qualitativas. Para avaliar a essência econômica da combinação, a entidade deve considerar os indicadores relacionados à contraprestação e ao processo de tomada de decisão descritos nos itens 12 e 13. Esses indicadores, individualmente ou em conjunto, geralmente fornecem evidências de que a essência econômica da combinação é de fusão. A combinação não precisa satisfazer a esses dois indicadores para ser classificada como fusão."
+  },
+  {
+   "numero": "10",
+   "secao": "Classificação das combinações no setor público",
+   "texto": "A análise dos indicadores relativos à contraprestação e ao processo de tomada de decisão descritos nos itens 12 e 13, geralmente, produz resultados conclusivos e fornece evidências suficientes sobre a essência econômica da combinação para determinar se ela é fusão. Nessas circunstâncias, a classificação resultante e o tratamento contábil associado devem assegurar que os usuários tenham acesso a informações que atendam aos objetivos das demonstrações contábeis e satisfaçam às características qualitativas."
+  },
+  {
+   "numero": "11",
+   "secao": "Classificação das combinações no setor público",
+   "texto": "Em circunstâncias excepcionais, após a aplicação dos indicadores descritos nos itens 12 e 13, os resultados podem ser inconclusivos ou não fornecerem evidências suficientes sobre a essência econômica da combinação. Nessas circunstâncias, a entidade também deve considerar a classificação que poderia fornecer informações que melhor atendam aos objetivos das demonstrações contábeis e satisfaçam às características qualitativas, considerando o contido no item 14."
+  },
+  {
+   "numero": "12",
+   "secao": "Indicadores relacionados à contraprestação",
+   "texto": "Os indicadores a seguir podem fornecer evidências de que a combinação é fusão:\n(a) a contraprestação é paga por outras razões que não a de compensar aqueles que detêm direito aos ativos líquidos da operação transferida em razão da renúncia a esse direito;\n(b) a contraprestação não é paga àqueles que detêm o direito aos ativos líquidos da operação transferida; ou\n(c) a contraprestação não é paga, porque não há ninguém (seja indivíduo ou entidade) com direito aos ativos líquidos da entidade transferida."
+  },
+  {
+   "numero": "13",
+   "secao": "Indicadores relacionados ao processo de tomada de decisão",
+   "texto": "Os indicadores a seguir podem fornecer evidências de que a combinação é uma fusão:\n(a) a combinação é imposta por terceiro sem que qualquer das partes da combinação seja envolvida no processo de tomada de decisão;\n(b) a combinação está sujeita à aprovação dos cidadãos de cada uma das partes por meio de consultas à sociedade; ou\n(c) ocorre a combinação de entidades sob controle comum.\nQuestões adicionais podem ser levadas em consideração quando os indicadores relacionados à contraprestação e ao processo de tomada de decisão não fornecerem evidências suficientes para determinar se a combinação é fusão"
+  },
+  {
+   "numero": "14",
+   "secao": "Indicadores relacionados ao processo de tomada de decisão",
+   "texto": "A análise dos indicadores relacionados à contraprestação e ao processo de tomada de decisão pode, em circunstâncias excepcionais, produzir resultados inconclusivos ou não fornecer evidências suficientes para determinar se a combinação é uma fusão, com base na substância econômica da combinação e nos indicadores descritos nos itens 12 e 13. Nessas circunstâncias, a entidade deve considerar qual classificação e tratamento contábil resultante fornece informações que melhor atendam aos objetivos das demonstrações contábeis. A entidade também deve considerar qual classificação e tratamento contábil resultante poderia fornecer informação que melhor satisfaça às características qualitativas de relevância, representação fidedigna, compreensibilidade, tempestividade, comparabilidade e verificabilidade."
+  },
+  {
+   "numero": "15",
+   "secao": "Contabilização de fusão",
+   "texto": "A entidade resultante deve contabilizar cada fusão aplicando o método modificado da união de participações."
+  },
+  {
+   "numero": "16",
+   "secao": "Método modificado da união de participações",
+   "texto": "A aplicação do método modificado da união de participações exige:\n(a) identificar a entidade resultante;\n(b) determinar a data da fusão;\n(c) reconhecer e mensurar os ativos identificáveis recebidos, os passivos assumidos e qualquer participação de não controladores nas operações da combinação, consistente com as exigências das NBCs TSP; e\n(d) reconhecer e mensurar os componentes do patrimônio líquido e outros ajustes da fusão."
+  },
+  {
+   "numero": "17",
+   "secao": "Identificação da entidade resultante",
+   "texto": "Para cada fusão, a entidade resultante deve ser identificada."
+  },
+  {
+   "numero": "18",
+   "secao": "Identificação da entidade resultante",
+   "texto": "O item 5 define a entidade resultante como \"a entidade que é o resultado de duas ou mais operações que se combinam em uma fusão\". A entidade resultante deve, posteriormente, ser identificada como a entidade que obtém o controle das operações da combinação como resultado da fusão."
+  },
+  {
+   "numero": "19",
+   "secao": "Determinação da data da fusão",
+   "texto": "A entidade resultante deve identificar a data da fusão, que é a aquela em que se obtém o controle das operações da combinação."
+  },
+  {
+   "numero": "20",
+   "secao": "Determinação da data da fusão",
+   "texto": "A data em que a entidade resultante obtém o controle das operações da combinação pode ser aquela em que ela recebe os ativos e assume os passivos das operações da combinação. É possível que a entidade resultante não receba o título de propriedade dos ativos ou assuma responsabilidade legal pelos passivos das operações da combinação. Nessas circunstâncias, a entidade resultante, muitas vezes, obtém o controle dos ativos e dos passivos das operações da combinação na data em que a responsabilidade pelos ativos e passivos é formalmente delegada à entidade resultante. No entanto, a entidade resultante pode obter o controle em data diferente. Por exemplo, a legislação ou o acordo por escrito pode prever que a entidade resultante obtenha o controle dos ativos e passivos das operações da combinação na data especificada. A entidade resultante deve considerar todos os fatos e as circunstâncias pertinentes na identificação da data da fusão.\nReconhecimento e mensuração dos ativos identificáveis, dos passivos assumidos e de qualquer participação de não controladores nas operações combinadas"
+  },
+  {
+   "numero": "21",
+   "secao": "Reconhecimento",
+   "texto": "A partir da data da fusão, a entidade resultante deve reconhecer os ativos identificáveis, os passivos e qualquer participação de não controladores que sejam reconhecidos nas demonstrações contábeis das operações da combinação a partir da data da fusão. O reconhecimento de ativos identificáveis e passivos recebidos está sujeito às condições especificadas nos itens 22 e 23."
+  },
+  {
+   "numero": "22",
+   "secao": "Condições para reconhecimento",
+   "texto": "Os efeitos de todas as transações entre as operações da combinação devem ser eliminados na elaboração das demonstrações contábeis da entidade resultante."
+  },
+  {
+   "numero": "23",
+   "secao": "Condições para reconhecimento",
+   "texto": "Para se enquadrarem no reconhecimento como parte da aplicação do método modificado da união de participações, os ativos e os passivos identificáveis devem atender às definições da NBC TSP Estrutura Conceitual na data da fusão. Por exemplo, os custos que a entidade resultante espera incorrer no futuro, mas não é obrigada, para efetuar o seu plano de saída da atividade da operação combinada ou para rescindir os contratos de trabalho ou mudar os empregados da operação combinada não são passivos na data da fusão. Portanto, a entidade resultante não deve reconhecer esses custos como parte da aplicação do método modificado da união de participações. Em vez disso, a entidade resultante deve reconhecer esses custos nas suas demonstrações contábeis pós-combinação, de acordo com outras NBCs TSP."
+  },
+  {
+   "numero": "24",
+   "secao": "Classificação ou designação de ativos e de passivos na fusão",
+   "texto": "Na data da fusão, a entidade resultante deve classificar ou designar os ativos e passivos recebidos da fusão, utilizando as classificações ou as designações anteriormente aplicadas pelas operações da combinação. A entidade resultante não deve adotar classificações ou designações diferentes no reconhecimento inicial, mesmo que isso seja permitido por outras NBCs TSP."
+  },
+  {
+   "numero": "25",
+   "secao": "Classificação ou designação de ativos e de passivos na fusão",
+   "texto": "Em algumas situações, as NBCs TSP estabelecem diferentes contabilizações, dependendo de como a entidade classifica ou designa o ativo ou o passivo específico. Exemplos de classificações ou designações que a entidade resultante deve fazer com base naquelas anteriormente aplicadas às operações combinadas incluem, mas não estão limitadas a:\n(a) classificação de ativos e de passivos financeiros específicos, quando mensurados pelo valor justo ou pelo custo amortizado, de acordo com a NBC TSP 31 – Instrumentos Financeiros: Reconhecimento e Mensuração;\n(b) designação de instrumento derivativo como instrumento de hedge, de acordo com a NBC TSP 31; e\n(c) avaliação de se o derivativo embutido deve ser separado do contrato principal, de acordo com a NBC TSP 31 (que é uma questão de \"classificação\", conforme é utilizado nesta NBC TSP)."
+  },
+  {
+   "numero": "26",
+   "secao": "Mensuração",
+   "texto": "A entidade resultante deve mensurar os ativos e os passivos identificáveis das operações da combinação por seus valores contábeis nas demonstrações contábeis dessas operações a partir da data da fusão, sujeita às exigências do item 27."
+  },
+  {
+   "numero": "27",
+   "secao": "Mensuração",
+   "texto": "A partir da data da fusão, a entidade resultante deve ajustar os valores contábeis de ativos e de passivos identificáveis das operações da combinação, quando necessário, para se adequarem às políticas contábeis da entidade resultante."
+  },
+  {
+   "numero": "28",
+   "secao": "Mensuração",
+   "texto": "O método modificado da união de participações origina uma única entidade resultante combinada. Um conjunto uniforme de políticas contábeis, consistente com as exigências das NBCs TSP, deve ser adotado por essa entidade, e os valores contábeis dos ativos e dos passivos identificáveis das operações da combinação devem ser ajustados, quando necessário, para se adequar a essas políticas contábeis."
+  },
+  {
+   "numero": "29",
+   "secao": "Mensuração",
+   "texto": "A entidade resultante deve mensurar qualquer participação de não controladores na operação combinada nos valores contábeis das demonstrações contábeis dessa operação combinada a partir da data da fusão, ajustada pela participação proporcional de não controladores nos ajustes realizados de acordo com o item 27."
+  },
+  {
+   "numero": "30",
+   "secao": "Mensuração",
+   "texto": "Os itens 33 a 35 especificam os tipos de ativos e de passivos identificáveis que compreendem itens patrimoniais para os quais esta Norma fornece poucas exceções de mensuração."
+  },
+  {
+   "numero": "31",
+   "secao": "Exceção ao reconhecimento ou à mensuração",
+   "texto": "Esta Norma prevê poucas exceções ao reconhecimento e à mensuração. Os itens 32 a 35 estabelecem os itens específicos para os quais são permitidas as exceções, assim como a natureza de tais exceções. A entidade resultante deve contabilizar esses itens, aplicando as exigências descritas nos itens 32 a 35, que resulta em itens:\n(a) reconhecidos pela aplicação das condições de reconhecimento em adição àquelas constantes nos itens 22 e 23 ou das exigências de outras NBCs TSP, com resultados que diferem da aplicação e das condições;\n(b) mensurados por outro valor que não seja o valor contábil da data da fusão.\nExceção ao reconhecimento\nLicenças e direitos similares previamente concedidos de uma para outra operação da combinação"
+  },
+  {
+   "numero": "32",
+   "secao": "Exceção ao reconhecimento ou à mensuração",
+   "texto": "A licença ou o direito similar, anteriormente concedido por uma operação da combinação a outra e reconhecido como ativo intangível pelo destinatário, deve ser reconhecido da mesma forma pela entidade resultante. A licença ou o direito similar não devem ser eliminados de acordo com o item 22."
+  },
+  {
+   "numero": "33",
+   "secao": "Tributos sobre a renda (quando incluídos nos termos da fusão)",
+   "texto": "As fusões envolvendo entidades do setor público podem resultar da não exigência de tributos por autoridade fiscal como parte dos termos da fusão. A entidade resultante não deve reconhecer quaisquer itens de tributação que não sejam exigíveis como resultado dos termos da fusão."
+  },
+  {
+   "numero": "34",
+   "secao": "Tributos sobre a renda (quando incluídos nos termos da fusão)",
+   "texto": "A entidade resultante deve reconhecer e mensurar quaisquer itens de tributação remanescentes incluídos ou decorrentes da fusão de acordo com outra NBC TSP que trate de tributos sobre a renda. A entidade resultante deve reconhecer e mensurar qualquer receita remanescente de tributação incluída ou decorrente da fusão, de acordo com a norma de receita."
+  },
+  {
+   "numero": "35",
+   "secao": "Benefícios a empregados",
+   "texto": "A entidade resultante deve reconhecer e mensurar o passivo (ou o ativo, se houver) relacionado a acordos de benefício a empregados da operação combinada, de acordo com a NBC TSP 15 – Benefícios a Empregados."
+  },
+  {
+   "numero": "36",
+   "secao": "Reconhecimento e mensuração dos componentes do patrimônio líquido resultantes da fusão",
+   "texto": "A fusão não dá origem ao ágio por expectativa de rentabilidade futura."
+  },
+  {
+   "numero": "37",
+   "secao": "Reconhecimento e mensuração dos componentes do patrimônio líquido resultantes da fusão",
+   "texto": "A entidade resultante deve reconhecer no patrimônio líquido a contrapartida, pelo mesmo valor, dos seguintes itens:\n(a) valores contábeis dos ativos das operações combinadas;\n(b) valores contábeis dos passivos das operações combinadas; e\n(c) valores contábeis da participação de não controladores nas operações combinadas."
+  },
+  {
+   "numero": "38",
+   "secao": "Reconhecimento e mensuração dos componentes do patrimônio líquido resultantes da fusão",
+   "texto": "A entidade resultante deve reconhecer no patrimônio líquido os ajustes correspondentes em relação:\n(a) à eliminação de operações entre as entidades combinadas, de acordo com o item 22;\n(b) aos ajustes realizados no valor contábil dos ativos e dos passivos identificáveis das operações da combinação, quando necessários para se adequarem às políticas contábeis da entidade resultante, de acordo com o item 27; e\n(c) aos ajustes realizados em relação às exceções ao reconhecimento e/ou à mensuração, de acordo com os itens 32 a 35."
+  },
+  {
+   "numero": "39",
+   "secao": "Reconhecimento e mensuração dos componentes do patrimônio líquido resultantes da fusão",
+   "texto": "A entidade resultante pode apresentar os valores reconhecidos no patrimônio líquido, de acordo com os itens 37 e 38, ou como:\n(a) balanço de abertura individual; ou\n(b) componentes separados do patrimônio líquido."
+  },
+  {
+   "numero": "40",
+   "secao": "Período de mensuração",
+   "texto": "Se a contabilização inicial da fusão estiver incompleta até o fim do período a que se referem as demonstrações contábeis em que a fusão ocorre, a entidade resultante deve informar, em suas demonstrações contábeis, os montantes provisórios para os itens cuja contabilização está incompleta. Durante o período de mensuração, a entidade resultante deve ajustar, retrospectivamente, os valores provisórios reconhecidos na data da fusão para refletir novas informações obtidas sobre fatos e circunstâncias que existiam a partir da data da fusão e, se conhecidos, teriam afetado a determinação dos montantes reconhecidos a partir dessa data. Durante o período de mensuração, a entidade resultante também deve reconhecer ativos ou passivos adicionais, se novas informações forem obtidas dos fatos e das circunstâncias que existiam a partir da data da fusão e, se conhecidos, teriam resultado no reconhecimento desses ativos e passivos a partir dessa data. O período de mensuração termina assim que a entidade resultante receber a informação sobre fatos e circunstâncias que existiam a partir da data da fusão ou entenda que não é possível obter mais informações. No entanto, o período de mensuração não deve exceder a um ano a partir da data da fusão."
+  },
+  {
+   "numero": "41",
+   "secao": "Período de mensuração",
+   "texto": "O período de mensuração é aquele em que, após a data da fusão, a entidade resultante pode ajustar os valores provisórios reconhecidos na fusão. O período de mensuração fornece à entidade resultante prazo razoável para obter as informações necessárias para identificar e mensurar os ativos identificáveis, os passivos e qualquer participação de não controladores nas operações da combinação a partir da data da fusão, de acordo com as exigências desta Norma. As informações necessárias para identificar e mensurar os ativos identificáveis, os passivos e qualquer participação de não controladores nas operações da combinação estão geralmente disponíveis na data da fusão. No entanto, esse pode não ser o caso, quando tiverem sido elaboradas as demonstrações das operações combinadas utilizando políticas contábeis diferentes."
+  },
+  {
+   "numero": "42",
+   "secao": "Período de mensuração",
+   "texto": "A entidade resultante deve reconhecer o aumento (diminuição) no valor provisório do ativo (passivo) identificável, ajustando os componentes do patrimônio líquido reconhecidos, de acordo com os itens 37 e 38. No entanto, novas informações obtidas durante o período de mensuração podem, às vezes, resultar em ajuste no valor provisório de mais de um ativo ou passivo. Por exemplo, a entidade resultante pode ter assumido o passivo referente a danos relacionados a acidente em uma das instalações da operação combinada, os quais são cobertos, total ou parcialmente, por apólice de seguro. Se a entidade resultante obtiver nova informação durante o período de mensuração sobre o valor contábil desse passivo, o ajuste do ganho ou da perda resultante da alteração do montante provisório reconhecido para o passivo seria compensado (no todo ou em parte) pelo ajuste correspondente ao ganho ou à perda resultante da alteração do montante provisório reconhecido pela indenização a receber da seguradora."
+  },
+  {
+   "numero": "43",
+   "secao": "Período de mensuração",
+   "texto": "Durante o período de mensuração, a entidade resultante deve reconhecer ajustes no valor provisório como se a contabilização tivesse sido concluída na data da fusão. Assim, a entidade resultante deve revisar informações comparativas de períodos anteriores apresentados nas demonstrações contábeis, se necessário, incluindo a alteração na depreciação ou amortização reconhecida em complemento à contabilização inicial."
+  },
+  {
+   "numero": "44",
+   "secao": "Período de mensuração",
+   "texto": "Após o término do período de mensuração, a entidade resultante não deve revisar a contabilização da fusão, exceto se houver a necessidade de corrigir erro, de acordo com a NBC TSP 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro."
+  },
+  {
+   "numero": "45",
+   "secao": "Custos relacionados à fusão",
+   "texto": "Os custos relacionados à fusão são aqueles que a entidade resultante ou as operações combinadas incorrerem para efetuar a fusão. Esses custos podem incluir honorários de consultores e de profissionais, tais como advogados, contadores, peritos, avaliadores; custos administrativos gerais; e quaisquer custos de registro e emissão de títulos de dívida e de participação no capital. A entidade resultante e as combinações de operações devem considerar os custos relacionados à fusão como despesas nos períodos em que os custos são incorridos e os serviços são recebidos, com uma exceção. Os custos de emissão de títulos de dívida ou instrumentos de patrimônio devem ser reconhecidos de acordo com a NBC TSP 30 – Instrumentos Financeiros: Apresentação, e a NBC TSP 31."
+  },
+  {
+   "numero": "46",
+   "secao": "Mensuração e contabilização subsequente",
+   "texto": "Em geral, a entidade resultante deve mensurar e contabilizar, de forma subsequente, os ativos e os passivos recebidos e os instrumentos patrimoniais emitidos na fusão, de acordo com outras NBCs TSP aplicáveis a esses itens, dependendo da sua natureza. No entanto, esta Norma fornece orientação sobre mensuração e contabilização subsequentes dos seguintes ativos recebidos e passivos assumidos ou incorridos na fusão:\n(a) licenças e direitos similares previamente concedidos de uma operação combinada para outra;\n(b) transferências, empréstimos concedidos e benefícios similares recebidos por meio da operação combinada com base em critérios que mudam como resultado da fusão; e\n(c) tributos sobre a renda (que não estejam incluídos nos termos da fusão)."
+  },
+  {
+   "numero": "47",
+   "secao": "Licenças e direitos similares previamente concedidos de uma para outra operação combinada",
+   "texto": "A licença ou o direito similar previamente concedido de uma operação combinada para outra e reconhecido como ativo intangível deve ser amortizado durante o período restante do acordo vinculado pelo qual o direito foi concedido por período finito. Quando o direito for concedido por tempo indeterminado, a entidade resultante deve realizar o teste de redução ao valor recuperável anualmente e sempre que houver indício de que o direito é objeto de redução ao valor recuperável. A entidade resultante que posteriormente venda essa licença ou esse direito similar a terceiro deve incluir o valor contábil do ativo intangível na determinação do ganho ou da perda na venda.\nTransferências, empréstimos concedidos e benefícios similares recebidos pela operação combinada com base em critérios que podem mudar o resultado da fusão"
+  },
+  {
+   "numero": "48",
+   "secao": "Licenças e direitos similares previamente concedidos de uma para outra operação combinada",
+   "texto": "A transferência, o empréstimo concedido ou o benefício similar previamente recebido por operação combinada com base em critérios que mudam como resultado da fusão devem ser reavaliados prospectivamente de acordo com outras NBCs TSP."
+  },
+  {
+   "numero": "49",
+   "secao": "Tributos sobre a renda (que não estejam incluídos nos termos da fusão)",
+   "texto": "As fusões envolvendo entidades do setor público podem resultar na não exigência de tributos por autoridade fiscal após a fusão. A entidade resultante deve contabilizar a não exigência tributária prospectivamente."
+  },
+  {
+   "numero": "50",
+   "secao": "Apresentação das demonstrações contábeis",
+   "texto": "Exceto quando a entidade resultante não for uma nova entidade resultante da combinação, seu primeiro conjunto de demonstrações contábeis após a fusão deve incluir:\n(a) balanço patrimonial de abertura na data da fusão;\n(b) balanço patrimonial na data a que se referem as demonstrações contábeis;\n(c) demonstração do resultado do período entre a data da fusão e a data a que se referem as demonstrações contábeis;\n(d) demonstração das mutações do patrimônio líquido do período entre a data da fusão e a data a que se referem as demonstrações contábeis;\n(e) demonstração dos fluxos de caixa do período entre a data da fusão e a data a que se referem as demonstrações contábeis;\n(f) se a entidade disponibilizar ao público seu orçamento aprovado, a comparação dos valores orçados e realizados para o período entre a data da fusão e a data a que se referem as demonstrações contábeis, quer como demonstração contábil adicional separada ou como coluna adicional às demonstrações contábeis; e\n(g) notas explicativas, compreendendo o resumo das políticas contábeis significativas, entre outras."
+  },
+  {
+   "numero": "51",
+   "secao": "Apresentação das demonstrações contábeis",
+   "texto": "Quando a combinação não gerar uma nova entidade, a entidade resultante deve divulgar:\n(a) os valores reconhecidos de cada classe principal de ativos, passivos e componentes do patrimônio líquido das operações combinadas incluídas na entidade resultante;\n(b) qualquer ajuste efetuado nos componentes do patrimônio líquido, quando necessário para conformidade das políticas contábeis das operações da combinação com aquelas da entidade resultante; e\n(c) qualquer ajuste realizado para eliminar transações entre as operações combinadas."
+  },
+  {
+   "numero": "52",
+   "secao": "Apresentação das demonstrações contábeis",
+   "texto": "Sujeita às exigências dos itens 54 e 56, a apresentação de demonstrações contábeis para períodos anteriores à data da fusão é permitida, mas não exigida da entidade resultante. Quando a entidade resultante optar por apresentar demonstrações contábeis para períodos anteriores à data da fusão, deve divulgar a informação exigida pelo item 54(g)."
+  },
+  {
+   "numero": "53",
+   "secao": "Divulgação",
+   "texto": "A entidade resultante deve divulgar informações que permitam aos usuários das demonstrações contábeis avaliarem a natureza e o efeito financeiro da fusão."
+  },
+  {
+   "numero": "54",
+   "secao": "Divulgação",
+   "texto": "Para cumprir o objetivo do item 53, a entidade resultante deve divulgar as seguintes informações para cada fusão que ocorrer durante o período a que se referem as demonstrações contábeis:\n(a) o nome e a descrição de cada operação combinada;\n(b) a data da fusão;\n(c) os principais motivos da fusão, incluindo, quando aplicável, a sua base legal;\n(d) os valores reconhecidos a partir da data da fusão para cada classe principal de ativos e passivos transferidos;\n(e) os ajustes realizados nos valores contábeis de ativos e de passivos registrados em cada operação combinada a partir da data da fusão para:\n(i) eliminar o efeito das transações entre operações combinadas, de acordo com o item 22; e\n(ii) adequar-se às políticas contábeis da entidade resultante, de acordo com o item 27;\n(f) a análise do patrimônio líquido, incluindo quaisquer componentes que sejam apresentados separadamente e ajustes significativos, tais como ganhos e perdas de reavaliação, reconhecido de acordo com os itens 37 e 38;\n(g) se a entidade resultante optar por apresentar demonstrações contábeis para períodos anteriores à data da fusão em conformidade com o item 52, deve divulgar as seguintes informações para cada operação combinada:\n(i) balanço patrimonial do fim do período anterior;\n(ii) demonstração do resultado do período anterior;\n(iii) demonstração das mutações do patrimônio líquido do período anterior;\n(iv) demonstração dos fluxos de caixa do período anterior; e\n(v) notas explicativas, que compreendem um resumo das políticas contábeis significativas, entre outras.\nA entidade resultante não deve reapresentar essa informação, mas deve divulgá-la conforme a mesma base utilizada nas demonstrações contábeis das operações combinadas. A entidade resultante deve divulgar a base sobre a qual essa informação é apresentada.\n(h) se, no momento que as demonstrações contábeis da entidade resultante estiverem autorizadas para emissão, a última data a que se referem as demonstrações contábeis de qualquer uma das operações da combinação não antecede imediatamente a data da fusão, a entidade resultante deve divulgar as seguintes informações:\n(i) os valores das receitas, das despesas e do resultado de cada operação combinada, a partir da última data das demonstrações contábeis das operações combinadas até a data da fusão. Os valores da receita devem ser analisados de forma apropriada às operações da entidade, de acordo com o item 108 da NBC TSP 11 – Apresentação das Demonstrações Contábeis. Os valores da despesa devem ser analisados, utilizando a classificação baseada na natureza da despesa1ou na sua função dentro da entidade, que forneça informações fidedignas, representativas e mais relevantes, de acordo com item 109 da NBC TSP 11;\n(ii) os valores divulgados por operação combinada imediatamente antes da data da fusão para cada classe principal de ativos e de passivos;\n(iii) os valores divulgados por operação combinada imediatamente antes da data da fusão no patrimônio líquido.\nA entidade resultante não é obrigada a divulgar essa informação quando tenha optado por apresentar demonstrações contábeis para períodos anteriores à data da fusão, conforme especificado na alínea (g) acima."
+  },
+  {
+   "numero": "55",
+   "secao": "Divulgação",
+   "texto": "A entidade resultante deve divulgar informações que permitam aos usuários de suas demonstrações contábeis avaliar os efeitos financeiros dos ajustes reconhecidos no período corrente a que se referem as demonstrações contábeis relacionadas a fusões ocorridas nesse período ou anteriores."
+  },
+  {
+   "numero": "56",
+   "secao": "Divulgação",
+   "texto": "Para cumprir o objetivo do item 55, a entidade resultante deve divulgar as seguintes informações:\n(a) se a contabilização inicial da fusão estiver incompleta (ver item 40) para ativos ou passivos específicos, os valores reconhecidos nas demonstrações contábeis da fusão foram, assim, determinados somente provisoriamente:\n(i) os motivos pelos quais a contabilização inicial da fusão está incompleta;\n(ii) os ativos ou os passivos para os quais a contabilização inicial está incompleta; e\n(iii) a natureza e o valor de qualquer ajuste do período de mensuração reconhecido durante o período a que se referem as demonstrações contábeis, de acordo com o item 43;\n(b) se os valores do tributo devido não forem mais exigidos como resultado dos termos da fusão (ver itens 33 e 34):\n(i) o valor do tributo devido que não foi mais exigido; e\n(ii) quando a entidade resultante é a autoridade fiscal, detalhes do ajuste realizado nos tributos a receber."
+  },
+  {
+   "numero": "57",
+   "secao": "Divulgação",
+   "texto": "Se as divulgações específicas exigidas por esta e outras NBCs TSP não atenderem aos objetivos estabelecidos nos itens 53 e 55, a entidade resultante deve divulgar qualquer informação adicional necessária para atingir esses objetivos."
+  },
+  {
+   "numero": "58",
+   "secao": "Contabilização da aquisição",
+   "texto": "A adquirente deve contabilizar cada aquisição aplicando o método de contabilização da aquisição."
+  },
+  {
+   "numero": "59",
+   "secao": "Método de contabilização da aquisição",
+   "texto": "A aplicação do método de contabilização da aquisição exige:\n(a) identificação do adquirente;\n(b) determinação da data da aquisição;\n(c) reconhecimento e mensuração dos ativos identificáveis adquiridos, dos passivos assumidos e de qualquer participação de não controladores na operação adquirida; e\n(d) reconhecimento e mensuração do ágio por expectativa de rentabilidade futura, o ganho ou a perda na aquisição."
+  },
+  {
+   "numero": "60",
+   "secao": "Identificação da adquirente",
+   "texto": "Para cada aquisição, a parte da combinação que obtém o controle de uma ou mais operações deve ser identificada como adquirente."
+  },
+  {
+   "numero": "61",
+   "secao": "Identificação da adquirente",
+   "texto": "A parte da combinação que obtém o controle de uma ou mais operações é identificada ao determinar a classificação da combinação, de acordo com os itens 7 e 8."
+  },
+  {
+   "numero": "62",
+   "secao": "Determinação da data da aquisição",
+   "texto": "A adquirente deve identificar a data da aquisição como aquela em que se obtém o controle da operação adquirida."
+  },
+  {
+   "numero": "63",
+   "secao": "Determinação da data da aquisição",
+   "texto": "A data em que a adquirente obtém o controle da operação adquirida pode ser aquela em que transfere legalmente a contraprestação e/ou adquire os ativos e assume os passivos da operação adquirida – a data de encerramento. No entanto, a adquirente pode obter o controle em data que seja anterior ou posterior à data de encerramento. Por exemplo, a data da aquisição precede a data de encerramento, se o acordo por escrito estabelece que a adquirente obtém o controle da operação adquirida em uma data antes do encerramento. A adquirente deve considerar todos os fatos e circunstâncias pertinentes na identificação da data da aquisição.\nReconhecimento e mensuração dos ativos identificáveis adquiridos, dos passivos assumidos e de qualquer participação de não controladores na operação adquirida"
+  },
+  {
+   "numero": "64",
+   "secao": "Reconhecimento",
+   "texto": "A partir da data da aquisição, a adquirente deve reconhecer, separadamente, de qualquer ágio por expectativa de rentabilidade futura, os ativos identificáveis adquiridos, os passivos assumidos e qualquer participação de não controladores na operação adquirida. O reconhecimento de ativos identificáveis adquiridos e passivos recebidos está sujeito às condições especificadas nos itens 65 e 66."
+  },
+  {
+   "numero": "65",
+   "secao": "Condições de reconhecimento",
+   "texto": "A qualificação para o reconhecimento como parte da aplicação do método de aquisição, os ativos identificáveis adquiridos e os passivos assumidos devem atender às definições de ativos e passivos da NBC TSP Estrutura Conceitual na data da aquisição e ser capazes de mensurar de forma a atender às características qualitativas e levar em conta as restrições à informação contida nos relatórios contábeis de propósito geral. Por exemplo, os custos que a adquirente espera incorrer no futuro, mas não é obrigada, para efetuar o seu plano de saída da atividade da operação adquirida ou para rescindir os contratos de trabalho ou mudar os empregados da operação adquirida não são passivos na data da aquisição. Portanto, a adquirente não deve reconhecer esses custos como parte da aplicação do método de aquisição."
+  },
+  {
+   "numero": "66",
+   "secao": "Condições de reconhecimento",
+   "texto": "Além disso, a qualificação para o reconhecimento como parte da aplicação do método de aquisição, os ativos identificáveis adquiridos e passivos assumidos devem fazer parte do que a adquirente e a operação adquirida (ou seus antigos proprietários) trocaram na transação de aquisição, em vez de resultado de transações separadas. A adquirente deve aplicar as orientações contidas nos itens 109 a 111 para determinar quais ativos adquiridos ou passivos assumidos fazem parte da troca da operação adquirida e quais, se houver, são resultado de transações separadas a serem contabilizadas de acordo com a sua natureza e NBCs TSP aplicáveis."
+  },
+  {
+   "numero": "67",
+   "secao": "Condições de reconhecimento",
+   "texto": "A aplicação pela adquirente das condições de reconhecimento pode resultar em reconhecer alguns ativos e passivos que a operação adquirida não tenha reconhecido anteriormente como ativos e passivos nas suas demonstrações contábeis. Por exemplo, a adquirente deve reconhecer os ativos intangíveis identificáveis, como patente ou relacionamento com o cliente, que a operação adquirida não deve reconhecer como ativos nas suas demonstrações contábeis, porque os desenvolveu internamente e alocou os custos relacionados à despesa."
+  },
+  {
+   "numero": "68",
+   "secao": "Condições de reconhecimento",
+   "texto": "Os itens 76 a 82B especificam os tipos de ativos e passivos identificáveis que incluem itens para os quais esta Norma oferece exceções limitadas às condições de reconhecimento.\nClassificação ou designação de ativos identificáveis adquiridos e passivos assumidos na aquisição"
+  },
+  {
+   "numero": "69",
+   "secao": "Condições de reconhecimento",
+   "texto": "Na data da aquisição, a adquirente deve classificar ou designar os ativos identificáveis adquiridos e os passivos assumidos, conforme necessário para posteriormente aplicar outras NBCs TSP. A adquirente deve fazer essas classificações ou designações com base nos termos do acordo vinculante (incluindo termos contratuais), das condições econômicas, das suas políticas contábeis ou operacionais e de outras condições pertinentes, se existentes na data da aquisição."
+  },
+  {
+   "numero": "70",
+   "secao": "Condições de reconhecimento",
+   "texto": "Em algumas situações, as NBCs TSP fornecem diferentes contabilizações, dependendo de como a entidade classifica ou designa ativo ou passivo específico. Exemplos de classificações ou designações que a adquirente deve fazer com base nas condições pertinentes que existiam na data da aquisição, mas não estão limitados à:\n(a) classificação de ativos e passivos financeiros específicos, conforme mensurados ao valor justo por meio do resultado, ao custo amortizado ou como um ativo financeiro mensurado ao valor justo reconhecido diretamente no patrimônio líquido, de acordo com a NBC TSP 31;\n(b) designação de um instrumento derivativo como hedge, de acordo com a NBC TSP 31; e\n(c) avaliação de se o derivativo embutido deve ser separado do contrato principal, de acordo com a NBC TSP 31 (o que constitui uma questão de \"classificação\", de acordo com esta NBC TSP)."
+  },
+  {
+   "numero": "71",
+   "secao": "Condições de reconhecimento",
+   "texto": "Esta Norma fornece duas exceções às disposições do item 69:\n(a) classificação de contrato de arrendamento como arrendamento mercantil operacional ou financeiro, de acordo com a NBC TSP 35 – Arrendamentos;\n(b) classificação de contrato como de seguro, de acordo com outra NBC TSP.\nA adquirente deve classificar esses acordos vinculantes com base nos termos e em outros fatores no início do acordo vinculado (ou se os termos do acordo vinculante tiverem sido modificados de maneira que alterasse sua classificação, na data dessa modificação, que poderia ser a de aquisição)."
+  },
+  {
+   "numero": "72",
+   "secao": "Mensuração",
+   "texto": "O adquirente deve mensurar os ativos identificáveis adquiridos e os passivos assumidos com base nos seus valores justos na data da aquisição, conforme definido na NBC TSP 38 – Mensuração. O Apêndice D da NBC TSP 38 fornece orientações sobre a mensuração de ativos e passivos ao valor justo."
+  },
+  {
+   "numero": "73",
+   "secao": "Mensuração",
+   "texto": "Para cada aquisição, a adquirente deve mensurar, na data da aquisição, componentes de participação de não controladores na operação adquirida que representem nessa data efetivamente instrumentos patrimoniais e confiram a seus detentores uma participação proporcional nos ativos líquidos da adquirida em caso de sua liquidação, por um dos seguintes critérios:\n(a) valor justo; ou\n(b) participação proporcional atual conferida pelos instrumentos patrimoniais nos montantes reconhecidos dos ativos líquidos identificáveis da operação adquirida.\nTodos os outros componentes de participação de não controladores devem ser mensurados na data da aquisição de valores ao valor justo, a menos que outra base de mensuração seja exigida pelas NBCs TSP."
+  },
+  {
+   "numero": "74",
+   "secao": "Mensuração",
+   "texto": "Os itens 78 a 84 especificam os tipos de ativos e de passivos identificáveis que compreendem itens patrimoniais para os quais esta Norma fornece poucas exceções de mensuração."
+  },
+  {
+   "numero": "75",
+   "secao": "Exceções ao reconhecimento e à mensuração",
+   "texto": "Esta Norma oferece exceções limitadas ao reconhecimento e à mensuração. Os itens 76 a 84 estabelecem os itens específicos para os quais são permitidas as exceções. A adquirente deve explicar esses itens aplicando as exigências dos itens 76 a 84, que resultará em itens:\n(a) reconhecidos, quer pela aplicação de condições de reconhecimento, além daquelas descritas nos itens 65 e 66, quer aplicando as exigências de outras NBCs TSP, com resultados que diferem da aplicação e das condições de reconhecimento;\n(b) mensurados por montante diferente dos valores justos na data da aquisição."
+  },
+  {
+   "numero": "76",
+   "secao": "Passivos contingentes",
+   "texto": "A NBC TSP 03 – Provisões, Passivos Contingentes e Ativos Contingentes define passivo contingente como:\n(a) obrigação possível que decorre de eventos passados e cuja existência será confirmada apenas pela ocorrência, ou não, de um ou mais eventos futuros incertos não completamente sobre o controle da entidade; ou\n(b) obrigação presente que decorre de eventos passados, mas não é reconhecida, porque:\n(i) é improvável que a saída de recursos incorpore benefícios econômicos ou potencial de serviços seja exigida para liquidar a obrigação; ou\n(ii) valor da obrigação não pode ser mensurado com suficiente confiabilidade."
+  },
+  {
+   "numero": "77",
+   "secao": "Passivos contingentes",
+   "texto": "As exigências da NBC TSP 03 não se aplicam na determinação de quais passivos contingentes foram reconhecidos a partir da data da aquisição. Em vez disso, a adquirente deve reconhecer, a partir da data da aquisição, o passivo contingente assumido na aquisição que a contraprestação é transferida se for obrigação presente que surge de eventos passados e seu valor justo pode ser mensurado de forma confiável (*). Portanto, ao contrário da NBC TSP 03, a adquirente deve reconhecer o passivo contingente assumido na aquisição em que a contraprestação é transferida nessa data, mesmo que não seja provável que a saída de recursos incorpore benefícios econômicos ou potencial de serviços que serão necessários para liquidar a obrigação. O item 115 fornece orientação sobre posterior contabilização de passivos contingentes.\n(*) Informações confiáveis são livres de erros materiais e vieses, e os usuários podem depender de representar fidedignamente o que se pretende ou poderia razoavelmente esperar."
+  },
+  {
+   "numero": "78",
+   "secao": "Tributos sobre a renda (quando incluídos nos termos da aquisição)",
+   "texto": "As aquisições envolvendo entidades do setor público podem resultar da não exigência de tributos por autoridade fiscal como parte dos seus termos. A adquirente não deve reconhecer quaisquer itens de tributação que não sejam exigíveis como resultado dos termos da aquisição."
+  },
+  {
+   "numero": "79",
+   "secao": "Tributos sobre a renda (quando incluídos nos termos da aquisição)",
+   "texto": "A adquirente deve reconhecer e mensurar quaisquer itens de tributação remanescentes incluídos ou decorrentes da aquisição de acordo com outra NBC TSP que trate de tributos sobre a renda. A entidade adquirente deve reconhecer e mensurar qualquer receita remanescente de tributação incluída decorrente da aquisição, de acordo com a norma de receita."
+  },
+  {
+   "numero": "80",
+   "secao": "Benefícios a empregado",
+   "texto": "A adquirente deve reconhecer e mensurar o passivo (ou o ativo, se houver) relacionado a acordos de benefício a empregados de operação adquirida de acordo com a NBC TSP 15."
+  },
+  {
+   "numero": "81",
+   "secao": "Ativos de indenização",
+   "texto": "O vendedor pode contratualmente indenizar a adquirente, pelo resultado de incerteza ou contingência relacionada com o todo ou parte de ativo ou de passivo específico. Por exemplo, o vendedor pode indenizar a adquirente contra perdas acima da quantidade especificada de passivo resultante de determinada contingência; em outras palavras, o vendedor garante que a obrigação da adquirente não excederá a quantidade especificada. Como resultado, a adquirente obtém o ativo por indenização. A adquirente deve reconhecer o ativo de indenização ao mesmo tempo que reconhece o item objeto da indenização, nas mesmas bases, sujeitos à avaliação da necessidade de constituir provisão para os valores incobráveis. Portanto, se a indenização se refere ao ativo ou ao passivo que é reconhecido na data da aquisição e mensurado pelo seu valor justo nessa data, a adquirente deve reconhecer o ativo de indenização na data da aquisição mensurado pelo seu valor justo. Se o ativo de indenização for mensurado pelo valor justo, os efeitos de incertezas sobre os fluxos de caixa futuros devido à cobrança de compensações são inclusos na mensuração do valor justo e não é necessária a provisão de avaliação separada."
+  },
+  {
+   "numero": "82",
+   "secao": "Ativos de indenização",
+   "texto": "Em algumas circunstâncias, a indenização pode estar relacionada ao ativo ou ao passivo excetuado pelo reconhecimento ou pela mensuração. Por exemplo, a indenização pode estar relacionada ao passivo contingente não reconhecido na data da aquisição, porque seu valor justo não era mensurável na data. Alternativamente, a indenização pode estar relacionada ao ativo ou ao passivo, por exemplo, aquele que resulta em benefício de empregado e que é mensurado em base diferente na data da aquisição pelo valor justo. Nessas circunstâncias, o ativo de indenização deve ser reconhecido e mensurado usando pressupostos consistentes com os utilizados para mensurar o item indenizado, sujeito à avaliação da administração sobre a cobrança do ativo de indenização e quaisquer limitações contratuais sobre o montante indenizado. O item 116 fornece orientação subsequente sobre a contabilização de ativo de indenização."
+  },
+  {
+   "numero": "82A",
+   "secao": "Arrendamentos em que a operação adquirida é a arrendatária",
+   "texto": "A adquirente deve reconhecer ativos de direito de uso e passivos de arrendamento para arrendamentos identificados de acordo com a NBC TSP 35, nos quais a operação adquirida é a arrendatária. A adquirente não é obrigada a reconhecer ativos de direito de uso e passivos de arrendamento para:\n(a) arrendamentos cujo prazo (conforme definido na NBC TSP 35) encerra-se dentro de 12 meses a partir da data de aquisição; ou\n(b) arrendamentos cujo ativo subjacente é de baixo valor (conforme descrito nos itens AG4–AG9 da NBC TSP 35)."
+  },
+  {
+   "numero": "82B",
+   "secao": "Arrendamentos em que a operação adquirida é a arrendatária",
+   "texto": "A adquirente deve mensurar o passivo de arrendamento pelo valor presente dos pagamentos de arrendamento restantes (conforme definido na NBC TSP 35) como se o arrendamento adquirido fosse um novo arrendamento na data de aquisição. A adquirente deve mensurar o ativo de direito de uso pelo mesmo valor do passivo de arrendamento, ajustado para refletir os termos favoráveis ou desfavoráveis do arrendamento quando comparados aos termos de mercado."
+  },
+  {
+   "numero": "83",
+   "secao": "Direito readquirido",
+   "texto": "A adquirente deve mensurar o valor de direito readquirido reconhecido como ativo intangível em função do prazo remanescente do acordo vinculante relacionado, independentemente de os participantes do mercado considerarem a potencial renovação do acordo vinculante ao mensurar seu valor justo."
+  },
+  {
+   "numero": "84",
+   "secao": "Transação com pagamento baseado em ações",
+   "texto": "A adquirente deve mensurar o passivo ou o instrumento patrimonial relacionado às transações com pagamento baseado em ações de transações de operações adquiridas ou à substituição de transações com pagamento baseado em ações da adquirente, de acordo com outra NBC TSP que trata de pagamentos baseados em ações."
+  },
+  {
+   "numero": "84A",
+   "secao": "Ativos Mantidos para Venda",
+   "texto": "A adquirente deve mensurar um ativo não circulante (ou grupo destinado à alienação) adquirido, classificado como mantido para venda na data da aquisição, de acordo com a NBC TSP 36 – Ativos Não Circulantes Mantidos para Venda e Operações Descontinuadas, pelo valor justo deduzido dos custos de venda, conforme os itens 22 a 26 desta Norma.\nReconhecimento e mensuração do ágio por expectativa de rentabilidade futura ou do ganho proveniente de compra vantajosa"
+  },
+  {
+   "numero": "85",
+   "secao": "Ativos Mantidos para Venda",
+   "texto": "A adquirente deve reconhecer o ágio por expectativa de rentabilidade futura a partir da data da aquisição, sujeito às exigências do item 86, e mensurar pelo valor do excesso entre a alínea (a) e (b) abaixo descritas:\n(a) a soma:\n(i) da contraprestação transferida mensurada de acordo com esta Norma, que geralmente requer o valor justo da data da aquisição (ver item 95);\n(ii) do montante de qualquer participação de não controladores na operação adquirida, mensurada de acordo com esta Norma; e\n(iii) na aquisição realizada por estágios (ver itens 99 e 100), do valor justo, na data da aquisição, da participação societária adquirida anteriormente na operação da adquirente;\n(b) o valor líquido na data da aquisição dos ativos identificáveis adquiridos e passivos assumidos mensurados de acordo com esta Norma."
+  },
+  {
+   "numero": "86",
+   "secao": "Ativos Mantidos para Venda",
+   "texto": "A adquirente deve reconhecer o ágio por expectativa de rentabilidade futura apenas na proporção que a aquisição resultará na:\n(a) geração de entradas de caixa (como a aquisição de operação geradora de caixa); e/ou\n(b) redução nas saídas de caixa líquidas da adquirente.\nA adquirente deve reconhecer qualquer excesso da alínea (a) sobre a alínea (b) do item 85 como perda no resultado."
+  },
+  {
+   "numero": "87",
+   "secao": "Ativos Mantidos para Venda",
+   "texto": "Na aquisição em que a adquirente e a operação adquirida (ou seus antigos proprietários) trocam apenas participações patrimoniais, o valor justo da data da aquisição das participações nessa operação pode ser mensurável mais confiavelmente que o valor justo da data da aquisição da participação patrimonial na adquirente. Se esse for o caso, a adquirente deve determinar o valor do ágio por expectativa de rentabilidade futura utilizando o valor justo da data da aquisição da participação patrimonial na adquirida em vez do valor justo da data da aquisição da participação patrimonial transferida. Para determinar o valor do ágio por expectativa de rentabilidade futura na aquisição que nenhuma contraprestação é transferida, a adquirente deve utilizar o valor justo da data da aquisição da participação da adquirente na operação adquirida no lugar do valor justo na data da aquisição da contraprestação transferida (item 85(a)(i))."
+  },
+  {
+   "numero": "88",
+   "secao": "Compra vantajosa",
+   "texto": "Ocasionalmente, na combinação classificada como aquisição, a adquirente fará uma compra vantajosa, quando o montante do item 85(b) for superior à soma dos montantes especificados no item 85(a). Se esse excesso continuar após a aplicação das exigências do item 90, a adquirente deve reconhecer o ganho resultante no resultado do período na data da aquisição. O ganho deve ser atribuído à adquirente."
+  },
+  {
+   "numero": "89",
+   "secao": "Compra vantajosa",
+   "texto": "A compra vantajosa pode acontecer, por exemplo, na aquisição de venda forçada, na qual o vendedor é compelido a agir dessa forma. No entanto, as exceções de reconhecimento ou de mensuração para itens específicos discutidos nos itens 76 a 84 também podem resultar no reconhecimento de ganho (ou na mudança do valor de ganho reconhecido) em compra vantajosa."
+  },
+  {
+   "numero": "90",
+   "secao": "Compra vantajosa",
+   "texto": "Antes de reconhecer o ganho na compra vantajosa, a adquirente deve reavaliar se identificou corretamente todos os ativos adquiridos e passivos assumidos e deve reconhecer quaisquer ativos ou passivos adicionais identificados nessa revisão. A adquirente deve, então, revisar os procedimentos utilizados para mensurar os valores que esta Norma exige para ser reconhecido na data da aquisição para todas as seguintes alíneas:\n(a) os ativos identificáveis adquiridos e os passivos assumidos;\n(b) a participação de não controladores na operação adquirida, se houver;\n(c) para a aquisição realizada por estágios, a participação societária anteriormente adquirida pela adquirente na operação; e\n(d) a contraprestação que foi transferida.\nO objetivo da revisão é assegurar que as mensurações reflitam adequadamente a contraprestação a partir de todas as informações disponíveis na data da aquisição."
+  },
+  {
+   "numero": "91",
+   "secao": "Compra vantajosa",
+   "texto": "No setor público, a entidade, às vezes, obtém o controle de operação em transação sem contraprestação, na qual ela transfere a contraprestação que não é aproximadamente igual ao valor justo da operação adquirida. Tais circunstâncias incluem, mas não estão limitadas a:\n(a) compensações por confiscos de operações ou entidades; e\n(b) transferência da operação para a adquirente por doador para contraprestação nominal."
+  },
+  {
+   "numero": "92",
+   "secao": "Compra vantajosa",
+   "texto": "Quando a fundamentação econômica da combinação é de aquisição, essas aquisições sem contraprestação devem ser tratadas e contabilizadas como tal, de acordo com os itens 88 a 90."
+  },
+  {
+   "numero": "93",
+   "secao": "Aquisição de operação sem a transferência de contraprestação",
+   "texto": "No setor público, a entidade, às vezes, obtém o controle de operação em transação sem contraprestação, na qual não transfere nenhuma contraprestação. Tais circunstâncias incluem, mas não estão limitadas a:\n(a) confiscos não compensados de operações ou entidades (também conhecidas como repatriações);\n(b) transferência de operação para a entidade por doador sem contraprestação. Essas transferências podem assumir a forma de herança; e\n(c) transferência de operação para a entidade na qual a operação possui passivos líquidos. A entidade pode aceitar a transferência de passivos líquidos para evitar o término da operação. Tais operações, às vezes, são conhecidas como “socorros financeiros\"."
+  },
+  {
+   "numero": "94",
+   "secao": "Aquisição de operação sem a transferência de contraprestação",
+   "texto": "Quando a fundamentação econômica da combinação é de aquisição, a adquirente que obtém o controle na operação sem contraprestação em que não transfere a contraprestação não deve reconhecer o ágio por expectativa de rentabilidade futura. A adquirente deve reconhecer o ganho ou a perda no resultado do período em conformidade com o item 86."
+  },
+  {
+   "numero": "95",
+   "secao": "Contraprestação transferida",
+   "texto": "A contraprestação transferida na aquisição deve ser mensurada pelo valor justo, que deve ser calculado como a soma dos valores justos da data da aquisição dos ativos transferidos e passivos incorridos pela adquirente aos antigos proprietários da operação adquirida e as participações patrimoniais emitidas pela adquirente (contudo, qualquer parte dos prêmios de pagamento baseados em ações da adquirente trocados por aqueles obtidos pelos empregados da operação adquirida que estão incluídos na contraprestação transferida na aquisição devem ser mensurados de acordo com o item 84, e não pelo seu valor justo). Exemplos de formas potenciais de contraprestação incluem dinheiro, outros ativos, operação ou entidade controlada pela adquirente, contraprestação contingente, instrumentos patrimoniais ordinários e preferenciais, opções não padronizadas (warrants) e participações em entidades de mútuo."
+  },
+  {
+   "numero": "96",
+   "secao": "Contraprestação transferida",
+   "texto": "A contraprestação transferida pode incluir ativos ou passivos da adquirente que tenham realizado valores que diferem dos seus valores justos na data da aquisição (por exemplo, ativos não monetários ou operação da adquirente). Em caso afirmativo, a adquirente deve remensurar os ativos ou os passivos transferidos a seus valores justos, a partir da data da aquisição, e reconhecer os ganhos ou as perdas resultantes, se houver, no resultado do período. No entanto, às vezes, os ativos ou passivos transferidos permanecem dentro da entidade combinada após a aquisição (por exemplo, porque os ativos ou os passivos foram transferidos para a adquirente em vez de seus antigos proprietários), e a adquirente, portanto, mantém o controle deles. Nessa situação, a adquirente deve mensurar esses ativos e passivos em seus valores contábeis imediatamente antes da data da aquisição e não deve reconhecer o ganho ou a perda no resultado do período de ativos ou de passivos que controla antes e depois da aquisição."
+  },
+  {
+   "numero": "97",
+   "secao": "Contraprestação contingente",
+   "texto": "A contraprestação que a adquirente transfere em troca da operação adquirida inclui qualquer ativo ou passivo resultante de acordo de contraprestação contingente (ver item 95). A adquirente deve reconhecer o valor justo da data da aquisição da contraprestação contingente como parte da contraprestação transferida em troca da operação adquirida."
+  },
+  {
+   "numero": "98",
+   "secao": "Contraprestação contingente",
+   "texto": "A adquirente deve classificar a obrigação de pagar como contraprestação contingente que atenda à definição de instrumento financeiro como passivo financeiro ou como componente do patrimônio líquido, com base nas definições de instrumento patrimonial e de passivo financeiro contidas no item 9 da NBC TSP 30. A adquirente deve classificar como um ativo o direito ao retorno da contraprestação anteriormente transferida, se as condições especificadas são atendidas. O item 117 fornece orientações sobre a contabilização subsequente da contraprestação contingente."
+  },
+  {
+   "numero": "99",
+   "secao": "Aquisição realizada em estágios",
+   "texto": "A adquirente, às vezes, obtém o controle de operação adquirida que possuía participação patrimonial imediatamente antes da data da aquisição. Por exemplo, em 31 de dezembro de 20X1, a entidade A detém a participação de 35% na entidade B, sem controlá-la. Naquela data, a entidade A compra a participação adicional de 40% na entidade B, o que lhe confere o controle da entidade B. Esta Norma refere-se a tal operação como aquisição realizada em estágios, às vezes também referida como aquisição passo a passo."
+  },
+  {
+   "numero": "100",
+   "secao": "Aquisição realizada em estágios",
+   "texto": "Na aquisição realizada em estágios, a adquirente deve mensurar novamente sua participação patrimonial previamente mantida na operação adquirida pelo valor justo na data da aquisição e reconhecer o ganho ou a perda resultante, caso exista, no resultado do período ou no patrimônio líquido, conforme apropriado. Nos períodos anteriores a que se referem as demonstrações contábeis, a adquirente pode ter reconhecido mudanças no valor de sua participação na operação adquirida no patrimônio líquido. Se assim for, o valor reconhecido no patrimônio líquido também deve ser reconhecido nas mesmas bases que seriam exigidas se a adquirente tivesse vendido diretamente a participação anteriormente mantida."
+  },
+  {
+   "numero": "100A",
+   "secao": "Aquisição realizada em estágios",
+   "texto": "Quando a parte de um acordo conjunto (conforme definido na NBC TSP 19 – Acordos em Conjunto) adquire o controle de uma operação classificada como operação conjunta (conforme definido na NBC TSP 19) e já possuía direitos sobre os ativos e as obrigações em relação aos passivos vinculados a essa operação conjunta imediatamente antes da data de aquisição, a transação deve ser tratada como uma aquisição realizada em etapas. Nessa situação, o adquirente deve aplicar os requisitos previstos para aquisições realizadas em etapas, incluindo a remensuração de sua participação anteriormente detida na operação conjunta, conforme descrito no item 100. Ao aplicar essa abordagem, o adquirente deve remensurar integralmente a totalidade de sua participação anteriormente detida na operação conjunta.\nOrientação adicional para a aplicação do método de aquisição que é realizada por meio de alteração nos direitos de voto, somente por contrato e circunstâncias similares que não envolvem a transferência de contraprestação\nA aquisição realizada por meio de alterações nos direitos de voto, por contrato, e circunstâncias semelhantes que não envolvem a transferência de contraprestação"
+  },
+  {
+   "numero": "101",
+   "secao": "Aquisição realizada em estágios",
+   "texto": "A adquirente às vezes obtém o controle de operação adquirida sem a transferência de contraprestação. O método de contabilização de aquisição se aplica a essas combinações. Tais circunstâncias incluem:\n(a) a operação adquirida recompra um número suficiente de suas próprias ações para o investidor (adquirente) obter o controle;\n(b) os direitos de veto de não controladores que anteriormente impediam a adquirente de controlar a operação adquirida, na qual detinha direitos de voto do controlador;\n(c) a adquirente e a operação adquirida concordam em combinar suas operações por contrato somente. A adquirente não transfere nenhuma contraprestação em troca do controle da operação adquirida e não detém direitos de propriedade quantificáveis nessa operação, na data da aquisição ou anteriormente."
+  },
+  {
+   "numero": "102",
+   "secao": "Aquisição realizada em estágios",
+   "texto": "Na aquisição realizada somente por contrato, a adquirente deve atribuir aos proprietários da operação adquirida o valor dos ativos líquidos da operação reconhecidos de acordo com esta Norma. Em outras palavras, os direitos de propriedade quantificáveis na operação adquirida mantida por outras partes que não a adquirente são a participação de não controladores nas demonstrações contábeis de pós-combinação das demonstrações contábeis da adquirente, mesmo que o resultado seja que todos os direitos de propriedade quantificáveis na operação adquirida sejam atribuídos à participação de não controladores."
+  },
+  {
+   "numero": "103",
+   "secao": "Período de mensuração",
+   "texto": "Se a contabilização inicial da aquisição estiver incompleta até o fim do período a que se referem as demonstrações contábeis em que a aquisição ocorre, a adquirente deve informar os montantes provisórios para os itens cuja contabilização está incompleta. Durante o período de mensuração, a adquirente deve ajustar, retrospectivamente, os valores provisórios reconhecidos na data da aquisição para refletir as novas informações obtidas sobre fatos e circunstâncias que existiam a partir da data da aquisição e, se conhecidos, teriam afetado a mensuração dos montantes reconhecidos a partir dessa data. Durante o período de mensuração, a adquirente também deve reconhecer ativos ou passivos adicionais, se novas informações forem obtidas dos fatos e das circunstâncias que existiam a partir da data da aquisição e, se conhecidos, resultariam no reconhecimento desses ativos e passivos a partir dessa data. O período de mensuração termina assim que a adquirente recebe a informação que estava buscando sobre fatos e circunstâncias que existiam a partir da data da aquisição ou entenda que não é possível obter mais informações. No entanto, o período de mensuração não deve exceder um ano a partir da data da aquisição."
+  },
+  {
+   "numero": "104",
+   "secao": "Período de mensuração",
+   "texto": "O período de mensuração é aquele em que, após a data da aquisição, a adquirente pode ajustar os valores provisórios reconhecidos na aquisição. O período de mensuração fornece à adquirente prazo razoável para obter as informações necessárias para identificar e mensurar seguindo a data da aquisição de acordo com as exigências desta Norma:\n(a) os ativos identificáveis adquiridos, os passivos assumidos e qualquer participação de não controladores na operação adquirida;\n(b) a contraprestação transferida para a operação adquirida (ou outro valor utilizado mensurando o ágio por expectativa de rentabilidade futura);\n(c) na aquisição realizada em estágios, a participação na operação adquirida anteriormente realizada pela adquirente; e\n(d) o ágio por expectativa de rentabilidade futura, a perda ou o ganho resultante na compra vantajosa."
+  },
+  {
+   "numero": "105",
+   "secao": "Período de mensuração",
+   "texto": "A adquirente deve considerar todos os fatos pertinentes para determinar se as informações obtidas após a data da aquisição devem resultar em ajuste dos valores provisórios reconhecidos, ou se essas informações resultam de eventos ocorridos após a data da aquisição. Os fatos pertinentes incluem a data que informações adicionais são obtidas e se a adquirente pode identificar o motivo para a alteração nos valores provisórios. As informações obtidas logo após a data da aquisição têm maior probabilidade de refletir as circunstâncias que existiam na data da aquisição do que a informação obtida vários meses depois. Por exemplo, a menos que evento interveniente que altere seu valor justo possa ser identificado, a venda de ativo a terceiro logo após a data da aquisição por valor que difira, significativamente, do seu valor justo provisório mensurado nessa data é suscetível de indicar erro no valor provisório."
+  },
+  {
+   "numero": "106",
+   "secao": "Período de mensuração",
+   "texto": "A adquirente deve reconhecer aumento (diminuição) no valor provisório do ativo identificável (passivo) por meio de redução (aumento) no ágio por expectativa de rentabilidade futura. No entanto, novas informações obtidas durante o período de mensuração podem, às vezes, resultar em ajuste ao valor provisório de mais de um ativo ou passivo. Por exemplo, a adquirente pode ter assumido o passivo referente a danos relacionados a acidente nas instalações da operação adquirida, os quais são cobertos, total ou parcialmente, por apólice de seguro. Se a adquirente obtiver nova informação durante o período de mensuração sobre o valor justo da data da aquisição desse passivo, o ajuste ao ágio por expectativa de rentabilidade futura resultante de alteração do valor provisório reconhecido para o passivo seria compensado (no todo ou em parte) pelo ajuste correspondente ao ágio por expectativa de rentabilidade futura resultante de alteração ao montante provisório reconhecido pela indenização a receber da seguradora."
+  },
+  {
+   "numero": "107",
+   "secao": "Período de mensuração",
+   "texto": "Durante o período de mensuração, a adquirente deve reconhecer os ajustes nos valores provisórios como se a contabilização tivesse sido concluída na data da aquisição. Assim, a adquirente deve revisar as informações comparativas dos períodos anteriores apresentados nas demonstrações contábeis, se necessário, incluindo alterar a depreciação, a amortização ou outros rendimentos reconhecidos em complemento à contabilização inicial."
+  },
+  {
+   "numero": "108",
+   "secao": "Período de mensuração",
+   "texto": "Após o término do período de mensuração, a adquirente não deve revisar a contabilização da aquisição, a menos, para corrigir erro, de acordo com a NBC TSP 23."
+  },
+  {
+   "numero": "109",
+   "secao": "Determinação sobre o que é parte da operação adquirida",
+   "texto": "A adquirente e a operação adquirida podem ter relacionamento preexistente ou outro acordo antes de iniciar as negociações para a aquisição ou entrar em acordo durante as negociações que são separadas da aquisição. Em qualquer das situações, a adquirente deve identificar quaisquer valores que não pertençam ao que a adquirente e a operação adquirida (ou seus ex-proprietários) trocaram na aquisição, ou seja, valores que não fazem parte da troca dessa operação. A adquirente deve reconhecer como parte da aplicação do método de aquisição apenas a contraprestação transferida pela operação adquirida e os ativos adquiridos e passivos assumidos na troca por essa operação. Transações separadas devem ser contabilizadas, de acordo com as demais NBCs TSP."
+  },
+  {
+   "numero": "110",
+   "secao": "Determinação sobre o que é parte da operação adquirida",
+   "texto": "A transação realizada por ou em nome da adquirente ou principalmente em benefício dela ou da entidade combinada, em vez de em benefício da operação adquirida (ou de seus ex-proprietários) antes da aquisição, é provável que seja transação separada. Os exemplos seguintes são de transações separadas que não devem ser incluídas na aplicação do método de aquisição:\n(a) transação que efetivamente estabelece relacionamentos preexistentes entre a adquirente e a operação adquirida;\n(b) transação que remunere empregados ou ex-proprietários da operação adquirida por serviços futuros; e\n(c) transação que reembolsa a operação adquirida ou seus ex-proprietários pelo pagamento dos custos da adquirente relacionados à aquisição."
+  },
+  {
+   "numero": "111",
+   "secao": "Custos relacionados à aquisição",
+   "texto": "Os custos relacionados à aquisição são aqueles que a adquirente incorre para efetuar a aquisição. Esses custos podem incluir honorários de consultores e de profissionais, tais como advogados, contadores, peritos, avaliadores; custos administrativos gerais; e quaisquer custos de registro e emissão de títulos de dívida e de participação no capital. A adquirente deve contabilizar os custos de aquisição como despesas nos períodos em que os custos são incorridos e os serviços recebidos. Os custos de emissão de títulos de dívida ou de instrumentos de patrimônio devem ser reconhecidos de acordo com a NBC TSP 30 e a NBC TSP 31."
+  },
+  {
+   "numero": "112",
+   "secao": "Mensuração e contabilização subsequentes",
+   "texto": "Em geral, a adquirente deve mensurar e contabilizar, de forma subsequente, os ativos adquiridos, passivos assumidos ou incorridos e instrumentos patrimoniais emitidos na aquisição de acordo com outras NBCs TSP aplicáveis a esses itens, dependendo da sua natureza. No entanto, esta Norma fornece orientação sobre mensuração e contabilização subsequentes dos seguintes ativos adquiridos, passivos assumidos ou incorridos e instrumentos patrimoniais emitidos na aquisição:\n(a) direitos readquiridos;\n(b) passivos contingentes reconhecidos a partir da data da aquisição;\n(c) ativos de indenização;\n(d) contraprestação contingente; e\n(e) tributos sobre a renda (quando não incluídos nos termos da aquisição)."
+  },
+  {
+   "numero": "113",
+   "secao": "Direito readquirido",
+   "texto": "O direito readquirido reconhecido como ativo intangível deve ser amortizado durante o período remanescente do acordo vinculante que foi concedido o direito, por período finito. Quando o direito foi concedido por tempo indeterminado, a entidade resultante deve realizar o teste de redução ao valor recuperável anualmente e sempre que houver indício de perda. A adquirente que posteriormente vende o direito readquirido a terceiro deve incluir o valor contábil do ativo intangível na determinação do ganho ou da perda na venda.\nTransferências, empréstimos subsidiados e benefícios similares recebidos pela adquirente ou operação adquirida na base de critérios que podem mudar o resultado da aquisição"
+  },
+  {
+   "numero": "114",
+   "secao": "Direito readquirido",
+   "texto": "A transferência, o empréstimo subsidiado ou qualquer benefício similar, previamente recebidos pela adquirente ou operação adquirida com base em critérios que mudam o resultado da aquisição, devem ser reavaliados prospectivamente, de acordo com outras NBCs TSP."
+  },
+  {
+   "numero": "115",
+   "secao": "Passivos contingentes",
+   "texto": "Após o reconhecimento inicial e até que o passivo seja liquidado, cancelado ou extinto, a adquirente deve mensurar o passivo contingente reconhecido na aquisição pelo maior valor entre:\n(a) o montante que seria reconhecido de acordo com a NBC TSP 03; e\n(b) o montante inicialmente reconhecido menos, se apropriado, a amortização acumulada reconhecida de acordo com a norma de receita.\nEssa exigência não se aplica a contratos contabilizados de acordo com a NBC TSP 31."
+  },
+  {
+   "numero": "116",
+   "secao": "Ativos de indenização",
+   "texto": "Ao fim de cada período subsequente ao que se referem as demonstrações contábeis, a adquirente deve mensurar o bem de indenização que foi reconhecido na data da aquisição nas mesmas bases do passivo ou ativo indenizado, sujeito a quaisquer limitações contratuais em seu valor e, para o ativo de indenização que não seja posteriormente avaliado pelo seu valor justo, sujeito à avaliação da gestão do valor recuperável do ativo de indenização. A adquirente deve desreconhecer o ativo de indenização somente quando for realizado, pelo recebimento ou pela venda ou de outra forma que implique perda do seu direito."
+  },
+  {
+   "numero": "117",
+   "secao": "Contraprestação contingente",
+   "texto": "Algumas mudanças no valor justo da contraprestação contingente que a adquirente reconhecer após a data da aquisição podem ser o resultado de informações adicionais que a adquirente obteve após essa data sobre fatos e circunstâncias que existiam na data da aquisição. Tais mudanças são mensurações ajustadas no período, de acordo com os itens 103 a 107. No entanto, as mudanças resultantes de eventos, após a data da aquisição, tais como o cumprimento da meta de resultados, o alcance de preço por ação especificado ou o alcance de marco em projeto de pesquisa e desenvolvimento, não são ajustes do período de mensuração. A adquirente deve explicar mudanças no valor justo da contraprestação contingente que não são ajustes do período de mensuração da seguinte forma:\n(a) a contraprestação contingente classificada como componente do patrimônio líquido não deve ser remensurada e sua liquidação subsequente deve ser contabilizada dentro do patrimônio líquido;\n(b) Outras contraprestações contingentes que:\n(i) estão dentro do alcance da NBC TSP 31 devem ser mensuradas ao valor justo em cada data de apresentação das demonstrações, e as alterações no valor justo devem ser reconhecidas no resultado, de acordo com a NBC TSP 31.\n(ii) não estão dentro do alcance da NBC TSP 31 devem ser mensuradas ao valor justo em cada data de apresentação das demonstrações, e as alterações no valor justo devem ser reconhecidas no resultado."
+  },
+  {
+   "numero": "118",
+   "secao": "Tributos sobre a renda (quando não incluídos nos termos da aquisição)",
+   "texto": "As aquisições envolvendo entidades do setor público podem resultar da não exigência isenção de tributos por autoridade fiscal após a aquisição. A adquirente deve contabilizar o tributo não mais exigido prospectivamente."
+  },
+  {
+   "numero": "119",
+   "secao": "Divulgação",
+   "texto": "A adquirente deve divulgar aos usuários das suas demonstrações contábeis informações que permitam avaliar a natureza e o efeito financeiro da aquisição que ocorre:\n(a) durante o período atual a que se referem as demonstrações contábeis; ou\n(b) após o período a que se referem as demonstrações contábeis, mas antes que essas sejam autorizadas para emissão."
+  },
+  {
+   "numero": "120",
+   "secao": "Divulgação",
+   "texto": "Para atender ao objetivo constante do item 119, a adquirente deve divulgar as seguintes informações para cada aquisição que ocorre durante o período a que se referem as demonstrações contábeis:\n(a) o nome e a descrição da operação adquirida;\n(b) a data da aquisição;\n(c) o percentual de participações com direito a voto ou equivalentes adquiridas;\n(d) os principais motivos para a aquisição e a descrição de como a adquirente obteve o controle da operação adquirida, incluindo, quando aplicável, a base legal;\n(e) a descrição qualitativa dos fatores que compõem o ágio por expectativa de rentabilidade futura, como sinergias esperadas da combinação das transações da operação adquirida e da adquirente, ativos intangíveis que não se qualificam para reconhecimento em separado ou outros fatores;\n(f) o total do valor justo da data da aquisição da contrapartida transferida e de cada grande classe, tais como:\n(i) caixa;\n(ii) outros ativos tangíveis ou intangíveis, incluindo operação ou entidade controlada da adquirente;\n(iii) passivos incorridos, por exemplo, passivo de contraprestação contingente; e\n(iv) instrumentos patrimoniais da adquirente, incluindo o número daqueles emitidos ou passíveis de emissão e o método de mensuração do valor justo desses instrumentos patrimoniais;\n(g) para acordos de contraprestação e ativos de indenização:\n(i) o valor reconhecido na data da aquisição;\n(ii) a descrição do acordo e a base para determinar o montante do pagamento; e\n(iii) a estimativa da gama de resultados (não descontados) ou, se o intervalo não puder ser estimado, esse fato e as razões pelas quais não pode ser estimado. Se o montante máximo do pagamento é ilimitado, a adquirente deve divulgar esse fato;\n(h) para recebíveis adquiridos:\n(i) o valor justo dos recebíveis;\n(ii) os valores brutos a receber de acordo com o acordo vinculante; e\n(iii) a melhor estimativa na data da aquisição dos fluxos de caixa segundo o acordo vinculante que não se espera que seja cobrado.\nAs divulgações devem ser fornecidas pela classe principal de recebíveis, tais como empréstimos, arrendamentos financeiros diretos e qualquer outra classe de recebíveis;\n(i) os valores reconhecidos a partir da data da aquisição para cada classe principal de ativos adquiridos e passivos assumidos;\n(j) para cada passivo contingente reconhecido, de acordo com o item 77, a informação exigida no item 98 da NBC TSP 03. Se o passivo contingente não for reconhecido porque o valor justo não puder ser mensurado de forma confiável, a adquirente deve divulgar:\n(i) as informações exigidas pelo item 100 da NBC TSP 03; e\n(ii) os motivos pelos quais o passivo não pode ser mensurado de forma confiável;\n(k) o montante total do ágio por expectativa de rentabilidade futura que se espera seja dedutível para fins tributários;\n(l) para operações que são reconhecidas separadamente da aquisição de ativos e assunção de passivos, de acordo com o item 109:\n(i) a descrição de cada operação;\n(ii) como a adquirente contabilizou cada operação;\n(iii) os valores reconhecidos para cada operação e o item das demonstrações contábeis que cada valor é reconhecido; e\n(iv) se a operação for a liquidação efetiva de relação preexistente, o método utilizado para determinar o valor da liquidação;\n(m) a divulgação de operações reconhecidas separadamente exigidas na alínea (l) deve incluir o montante dos custos relacionados com a aquisição e, separadamente, seus valores reconhecidos como despesa e os itens na demonstração do resultado que aquelas despesas são reconhecidas. O montante de qualquer custo de emissão não reconhecido como despesa e como eles foram reconhecidos também devem ser divulgados;\n(n) na aquisição em que a perda é reconhecida como resultado do período (ver item 86):\n(i) o montante da perda reconhecida, de acordo com o item 86, e o item da demonstração do resultado que ela é reconhecida; e\n(ii) a descrição das razões pelas quais a operação resultou em perda;\n(o) na compra vantajosa (ver itens 88 a 90):\n(i) o montante de qualquer ganho reconhecido, de acordo com o item 88, e o item da demonstração do resultado que o ganho é reconhecido; e\n(ii) a descrição das razões pelas quais a operação resultou em ganho;\n(p) para cada aquisição que a adquirente detém menos de 100% das participações quantificáveis ou equivalentes na operação adquirida na data da aquisição:\n(i) o valor da participação de não controladores na operação adquirida reconhecida na data da aquisição e a base de mensuração desse montante; e\n(ii) para cada participação de não controladores na operação adquirida mensurada pelo valor justo, as técnicas de avaliação e insumos significativos utilizados para mensurar esse valor;\n(q) na aquisição realizada em estágios:\n(i) o valor justo da data da aquisição da participação na operação adquirida detida pela adquirente imediatamente anterior a data da aquisição; e\n(ii) o valor de qualquer ganho ou perda reconhecido como resultado da reavaliação ao valor justo da participação na operação adquirida detida pela adquirente antes da aquisição (ver item 100) e o item da demonstração do resultado que esse ganho ou perda são reconhecidos;\n(r) as seguintes informações:\n(i) os valores de receita e de despesa, e o resultado do período da operação adquirida desde a data da aquisição incluída na demonstração consolidada do resultado do período a que se referem as demonstrações contábeis; e\n(ii) a receita, a despesa e o resultado do período da entidade combinado para o atual período a que se referem as demonstrações contábeis, como se a data para todas as aquisições ocorridas durante o ano fosse desde o início do período.\nSe a divulgação de qualquer informação exigida por esse item for impraticável, a adquirente deve divulgar esse fato e explicar por que a divulgação é impraticável. Esta NBC TSP utiliza o termo \"impraticável\" com o mesmo significado dado na NBC TSP 23."
+  },
+  {
+   "numero": "121",
+   "secao": "Divulgação",
+   "texto": "Para aquisições imateriais ocorridas individualmente durante o período a que se referem as demonstrações contábeis, que sejam coletivamente materiais, a adquirente deve divulgar em agregado as informações exigidas pelos itens 120(e) a 120(r)."
+  },
+  {
+   "numero": "122",
+   "secao": "Divulgação",
+   "texto": "Se a data da aquisição for posterior à data final a que se referem as demonstrações contábeis, mas anterior à data que é autorizada a emissão dessas demonstrações, a adquirente deve divulgar as informações exigidas pelo item 120, a menos que a contabilização inicial da aquisição esteja incompleta no momento que é autorizada a emissão das demonstrações contábeis. Nessa situação, a adquirente deve descrever quais informações não poderiam ser divulgadas e os motivos pelos quais não podem ser efetuadas."
+  },
+  {
+   "numero": "123",
+   "secao": "Divulgação",
+   "texto": "A adquirente deve divulgar informações que permitam aos usuários das suas demonstrações contábeis avaliarem os efeitos financeiros dos ajustes reconhecidos no período atual a que se referem as demonstrações contábeis relacionadas com as aquisições que ocorreram no período ou períodos anteriores."
+  },
+  {
+   "numero": "124",
+   "secao": "Divulgação",
+   "texto": "Para cumprir o objetivo do item 123, a adquirente deve divulgar as seguintes informações para cada aquisição material ou no agregado para aquisições individualmente imateriais que sejam coletivamente materiais:\n(a) se a contabilização inicial da aquisição estiver incompleta (ver item 103) para ativos e passivos específicos, participações de não controladores ou itens de contraprestação e os montantes reconhecidos nas demonstrações contábeis para a aquisição foi assim determinada apenas provisoriamente:\n(i) os motivos pelos quais a contabilização inicial da aquisição está incompleta;\n(ii) os ativos, os passivos, as participações quantificáveis (ou equivalentes) ou os itens de contraprestação pela qual a contabilidade inicial está incompleta; e\n(iii) a natureza e o montante de qualquer ajuste do período de mensuração reconhecido durante o período de relatório, de acordo com o item 107;\n(b) para cada período a que se referem as demonstrações contábeis, após a data da aquisição até que a entidade realize, venda ou, de outra forma, perca o direito ao ativo de contraprestação contingente, ou até a entidade liquidar o passivo de contraprestação contingente, ou até que o passivo seja cancelado ou expirado:\n(i) qualquer alteração nos valores reconhecidos, incluindo quaisquer diferenças surgidas na liquidação;\n(ii) qualquer alteração na gama de resultados (não descontados) e os motivos para essas mudanças; e\n(iii) as técnicas de avaliação e os insumos do modelo-chave utilizados para mensurar a contraprestação contingente;\n(c) para os passivos contingentes reconhecidos na aquisição, a adquirente deve divulgar as informações exigidas nos itens 97 e 98 da NBC TSP 03 para cada classe de provisão;\n(d) a conciliação do valor reconhecido do ágio por expectativa de rentabilidade futura no início e no fim do período a que se referem as demonstrações contábeis deve mostrar separadamente:\n(i) o valor bruto e as perdas por redução ao valor recuperável acumuladas no início do período a que se referem as demonstrações contábeis;\n(ii) o ágio por expectativa de rentabilidade futura adicional reconhecido durante o período a que se referem as demonstrações contábeis, exceto o ágio incluído em um grupo destinado à alienação que, na data da aquisição, atenda aos critérios para ser classificado como mantido para venda, conforme a NBC TSP 36.\n(iii) ajustes resultantes do reconhecimento subsequente de valores durante o período a que se referem as demonstrações contábeis de acordo com outra NBC TSP que trate de tributos sobre a renda;\n(iv) ágio por expectativa de rentabilidade futura incluído em um grupo destinado à alienação classificado como mantido para venda, conforme a NBC TSP 36, e ágio baixado durante o período a que se referem as demonstrações contábeis sem ter sido previamente incluído em um grupo classificado como mantido para venda;\n(v) perdas por redução ao valor recuperável reconhecidas durante o período a que se referem as demonstrações contábeis, de acordo com a NBC TSP 10 – Redução ao Valor Recuperável de Ativo Gerador de Caixa (que exige a divulgação de informações sobre o valor recuperável e redução do valor recuperável do ágio por expectativa de rentabilidade futura, em adição a essa exigência);\n(vi) diferenças cambiais líquidas resultantes do período a que se referem as demonstrações contábeis, de acordo com a NBC TSP 24 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis;\n(vii) quaisquer outras alterações no valor contábil durante o período a que se referem as demonstrações contábeis;\n(viii) o valor bruto e as perdas por redução ao valor recuperável acumuladas no fim do período a que se referem as demonstrações contábeis;\n(e) o valor e a explicação de qualquer ganho ou perda reconhecida no período a que se referem as demonstrações contábeis no período corrente, quando:\n(i) relacionam-se com ativos identificáveis ​​adquiridos ou passivos assumidos na aquisição que foi efetuada no período a que se referem as demonstrações contábeis no período corrente ou anterior a que se referem; e\n(ii) são de tal tamanho, natureza ou incidência que a divulgação é relevante para a compreensão das demonstrações contábeis da entidade combinada; e\n(f) se os montantes dos tributos devidos que não forem mais exigidos como resultado dos termos da aquisição (ver itens 78 e 79):\n(i) o montante dos tributos devidos que não forem mais exigidos; e\n(ii) quando a adquirente é a autoridade fiscal, detalhes do ajuste efetuado nos tributos a receber."
+  },
+  {
+   "numero": "125",
+   "secao": "Divulgação",
+   "texto": "Se as divulgações específicas exigidas por esta e por outras NBCs TSP não atenderem aos objetivos estabelecidos nos itens 119 e 123, a adquirente deve divulgar qualquer informação adicional necessária para atingir esses objetivos.\n126 a 126D. (Não convergidos)."
+  },
+  {
+   "numero": "126E",
+   "secao": "Divulgação",
+   "texto": "Os itens 68, 71, 120 foram alterados e os itens 82A e 82B, juntamente com o título correspondente, foram incluídos pela NBC TSP 35. A entidade deve aplicar essas alterações às demonstrações contábeis anuais relativas a períodos iniciados em ou após 1º de janeiro de 2027. É permitida a aplicação antecipada. Caso a entidade aplique essas alterações a um período iniciado antes de 1º de janeiro de 2027, deverá divulgar esse fato e aplicar, simultaneamente, a NBC TSP 35."
+  },
+  {
+   "numero": "126F",
+   "secao": "Divulgação",
+   "texto": "O item 124 foi alterado e o item 84A, juntamente com o respectivo título, foi incluído pela NBC TSP 36, emitida em 2025. A entidade deve aplicar essas alterações às demonstrações contábeis anuais relativas a períodos iniciados em ou após 1º de janeiro de 2027. É permitida a aplicação antecipada. Caso a entidade aplique essas alterações a um período iniciado antes de 1º de janeiro de 2027, deverá divulgar esse fato e aplicar, simultaneamente, a NBC TSP 36."
+  },
+  {
+   "numero": "126G",
+   "secao": "Divulgação",
+   "texto": "O item 72 foi alterado pela NBC TSP 38, emitida em 2025. A entidade deve aplicar essas alterações às demonstrações contábeis anuais relativas a períodos iniciados em ou após 1º de janeiro de 2027. A aplicação antecipada é incentivada. Caso a entidade aplique essa alteração a um período iniciado antes de 1º de janeiro de 2027, deverá divulgar esse fato e aplicar, simultaneamente, a NBC TSP 38."
+  },
+  {
+   "numero": "126H",
+   "secao": "Divulgação",
+   "texto": "(Não convergido)."
+  },
+  {
+   "numero": "127",
+   "secao": "Transição",
+   "texto": "Ativos e passivos decorrentes de combinações no setor público cujas datas de aquisição ou de incorporação sejam anteriores à aplicação desta Norma não devem ser ajustados quando da aplicação desta Norma."
+  },
+  {
+   "numero": "128",
+   "secao": "Transição",
+   "texto": "Os saldos de contraprestações contingentes decorrentes de aquisições cujas datas de aquisição sejam anteriores à data em que a entidade aplicou esta Norma pela primeira vez não devem ser ajustados na primeira aplicação desta Norma. Os itens 129 a 132 devem ser aplicados na contabilização subsequente desses saldos. Os itens 129 a 132 não se aplicam à contabilização de saldos de contraprestações contingentes decorrentes de aquisições com datas de aquisição iguais ou posteriores à data em que a entidade aplicou esta Norma pela primeira vez. Nos itens 129 a 132, o termo “aquisições” refere-se exclusivamente às aquisições cuja data de aquisição seja anterior à aplicação desta Norma."
+  },
+  {
+   "numero": "129",
+   "secao": "Transição",
+   "texto": "Se um contrato de aquisição prever um ajuste ao custo da aquisição condicionado a eventos futuros, o adquirente deverá incluir o valor desse ajuste no custo da aquisição na data da aquisição, caso o ajuste seja provável e possa ser mensurado com confiabilidade."
+  },
+  {
+   "numero": "130",
+   "secao": "Transição",
+   "texto": "Um contrato de aquisição pode prever ajustes ao custo da aquisição condicionados a um ou mais eventos futuros. O ajuste pode, por exemplo, estar condicionado à manutenção ou à obtenção de um determinado nível de lucro em períodos futuros, ou à manutenção do preço de mercado dos instrumentos emitidos. Geralmente, é possível estimar o valor de tal ajuste no momento do reconhecimento inicial da aquisição sem comprometer a confiabilidade das informações, mesmo que haja alguma incerteza. Caso os eventos futuros não ocorram ou a estimativa precise ser revisada, o custo da aquisição deverá ser ajustado de forma correspondente."
+  },
+  {
+   "numero": "131",
+   "secao": "Transição",
+   "texto": "No entanto, quando um contrato de aquisição prever tal ajuste, este não deve ser incluído no custo da aquisição no momento do reconhecimento inicial da aquisição se não for provável ou não puder ser mensurado com confiabilidade. Caso esse ajuste se torne posteriormente provável e possa ser mensurado com confiabilidade, a contraprestação adicional deverá ser tratada como um ajuste ao custo da aquisição."
+  },
+  {
+   "numero": "132",
+   "secao": "Transição",
+   "texto": "Em algumas circunstâncias, o adquirente pode ser obrigado a efetuar um pagamento subsequente ao vendedor como compensação por uma redução no valor dos ativos entregues, dos instrumentos patrimoniais emitidos ou dos passivos incorridos ou assumidos pelo adquirente em troca do controle da operação adquirida. Esse é o caso, por exemplo, quando o adquirente garante o preço de mercado de instrumentos patrimoniais ou de dívida emitidos como parte do custo da aquisição e é obrigado a emitir instrumentos adicionais para restabelecer o custo originalmente determinado. Nesses casos, não se reconhece aumento no custo da aquisição. No caso de instrumentos patrimoniais, o valor justo do pagamento adicional é compensado por uma redução equivalente no valor atribuído aos instrumentos inicialmente emitidos. No caso de instrumentos de dívida, o pagamento adicional é tratado como uma redução no ágio ou um aumento no deságio da emissão inicial."
+  },
+  {
+   "numero": "133",
+   "secao": "Transição",
+   "texto": "(Não convergido)."
+  },
+  {
+   "numero": "134",
+   "secao": "Tributos sobre a renda",
+   "texto": "Para combinações no setor público cuja data de aquisição ou de incorporação seja anterior à aplicação desta Norma, o adquirente ou a entidade resultante deverá aplicar, de forma prospectiva, os requisitos da norma contábil internacional ou nacional relevante que trate de tributos sobre a renda. A partir da data de aplicação desta Norma, o adquirente ou a entidade resultante deverá reconhecer quaisquer alterações exigidas pela norma contábil internacional ou nacional relevante que trate de tributos sobre a renda como um ajuste ao resultado (ou, se exigido pela norma contábil relevante, fora do resultado)."
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "codigo": "NBC TSP 05",
+ "codigoNoTexto": null,
+ "titulo": "Contratos de Concessão de Serviços Públicos: Concedente",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP05(R1).docx",
+  "pagina": null,
+  "arquivo": "NBCTSP05(R1).docx",
+  "sha256": "ab8e5baa2d9359c466b3dfde7e1c88a48c7cf267340543cf7805d7db29bec5b4"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [
+  "NBC TSP 05 (R1), de 13 de novembro de 2025 (DOU 17/03/2026): aplica-se aos exercícios iniciados a partir de 1º de janeiro de 2027; até lá vale a NBC TSP 05 anterior."
+ ],
+ "versao": "9a7199429ddc",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "O objetivo desta Norma é determinar a forma de contabilização dos contratos de concessão pela ótica da concedente, uma entidade do setor público."
+  },
+  {
+   "numero": "2",
+   "secao": "Alcance",
+   "texto": "A entidade que elabore e apresente suas demonstrações contábeis de acordo com o regime de competência deve aplicar esta Norma na contabilização dos contratos de concessão."
+  },
+  {
+   "numero": "3",
+   "secao": "Alcance",
+   "texto": "(Eliminado)"
+  },
+  {
+   "numero": "4",
+   "secao": "Alcance",
+   "texto": "(Eliminado)"
+  },
+  {
+   "numero": "5",
+   "secao": "Alcance",
+   "texto": "No alcance desta Norma, as concessões envolvem a prestação de serviços relacionados aos ativos das concessões por parte da concessionária em nome da concedente."
+  },
+  {
+   "numero": "6",
+   "secao": "Alcance",
+   "texto": "Concessões fora do alcance desta Norma são aquelas que não envolvem a prestação de serviços públicos e acordos que envolvam tanto a gestão quanto a prestação de serviços nos casos em que o ativo não é controlado pela concedente (por exemplo, terceirização, contratos de serviço ou privatização)."
+  },
+  {
+   "numero": "7",
+   "secao": "Alcance",
+   "texto": "Esta Norma não apresenta a contabilização pela ótica das concessionárias."
+  },
+  {
+   "numero": "8",
+   "secao": "Definições 1",
+   "texto": "Os seguintes termos são usados nesta Norma com os significados abaixo:\nAcordo vinculante corresponde a contrato ou outros acordos que conferem às partes direitos e obrigações tal como se estivessem na forma de contrato.\nConcedente é a entidade que confere à concessionária o direito de exploração dos serviços providos pelo ativo da concessão.\nConcessionária corresponde à entidade que usa o ativo da concessão, sujeito ao controle da concedente, para fornecer serviços públicos.\nAcordo de concessão de serviços corresponde a um acordo vinculante entre uma entidade concedente e uma concessionária em que:\n(a) a concessionária usa o ativo da concessão, por prazo determinado, para prover serviços públicos em nome da concedente; e\n(b) a concessionária é compensada por seus serviços durante o período da concessão.\nAtivo da concessão de serviços é o ativo usado para prover serviços públicos no acordo de concessão de serviços que:\n(a) é fornecido pela concessionária, sendo que:\n(i) constrói, desenvolve ou adquire o ativo de terceiro; ou\n(ii) é um ativo preexistente da concessionária;\n(b) é fornecido pela concedente, sendo que:\n(i) é um ativo preexistente da concedente; ou (ii) corresponde a uma melhoria em ativo preexistente da concedente."
+  },
+  {
+   "numero": "9",
+   "secao": "Reconhecimento e mensuração de ativo da concessão de serviço",
+   "texto": "A entidade concedente deve reconhecer um ativo fornecido pela concessionária e/ou uma melhoria em seus ativos preexistentes como ativo da concessão de serviços se:\n(a) a concedente controla ou regula os serviços que a concessionária deve fornecer com o ativo, a quem ela deve entregar os serviços e por qual preço; e\n(b) a concedente controla – por meio da propriedade, usufruto ou de alguma outra forma – qualquer participação residual significativa no ativo ao final do prazo da concessão."
+  },
+  {
+   "numero": "10",
+   "secao": "Reconhecimento e mensuração de ativo da concessão de serviço",
+   "texto": "Esta Norma se aplica a ativo usado em acordo de concessão de serviços por toda a sua vida útil."
+  },
+  {
+   "numero": "11",
+   "secao": "Reconhecimento e mensuração de ativo da concessão de serviço",
+   "texto": "A concedente deve mensurar inicialmente os ativos da concessão de serviços reconhecidos conforme o item 9 pelo valor justo, exceto quando se enquadrarem nas condições do item 12."
+  },
+  {
+   "numero": "12",
+   "secao": "Reconhecimento e mensuração de ativo da concessão de serviço",
+   "texto": "Quando um ativo existente da concedente atende às condições especificadas no parágrafo 9(a) e 9(b) (ou parágrafo 10 para um ativo de vida útil), a concedente deve reclassificar o ativo existente como um ativo de concessão de serviço. O ativo de concessão de serviço reclassificado deve ser contabilizado de acordo com a NBCTSP 08, Ativos Intangíveis ou NBCTSP 37 – Ativos Imobilizados Propriedades, Instalações e equipamentos."
+  },
+  {
+   "numero": "13",
+   "secao": "Reconhecimento e mensuração de ativo da concessão de serviço",
+   "texto": "Após o reconhecimento inicial ou a reclassificação, os ativos de concessão de serviços devem ser contabilizados de acordo com a NBCTSP 08 ou NBCTSP 37, conforme o caso."
+  },
+  {
+   "numero": "14",
+   "secao": "Reconhecimento e mensuração de passivos 2",
+   "texto": "Sempre que a concedente reconhecer o ativo da concessão de serviços em conformidade com os itens 9 ou 10, também deve ser reconhecido um passivo. A concedente não deve reconhecer o passivo quando o ativo seu preexistente for reclassificado como ativo de concessão de serviço em conformidade com o item 12, exceto em circunstâncias em que considerações adicionais sejam fornecidas pela concessionária, conforme destacado no item 15."
+  },
+  {
+   "numero": "15",
+   "secao": "Reconhecimento e mensuração de passivos 2",
+   "texto": "O passivo reconhecido de acordo com o item 14 deve ser inicialmente mensurado pelo mesmo valor que o ativo da concessão de serviço mensurado de acordo com o item 11, ajustado por qualquer outro valor transferido da concedente à concessionária, ou da concessionária para a concedente."
+  },
+  {
+   "numero": "16",
+   "secao": "Reconhecimento e mensuração de passivos 2",
+   "texto": "A natureza do passivo reconhecido é baseada na natureza da transação entre a concedente e a concessionária. A natureza do negócio entregue pela concedente à concessionária é determinada com referência nos termos do acordo vinculante e, quando relevante, do direito dos contratos."
+  },
+  {
+   "numero": "17",
+   "secao": "Reconhecimento e mensuração de passivos 2",
+   "texto": "Na troca pelo ativo da concessão do serviço, a concedente pode compensar a concessionária pelo ativo da concessão do serviço por meio de qualquer combinação de:\n(a) realização de pagamentos à concessionária (modelo de \"financiamento de passivos\");\n(b) compensação à concessionária por quaisquer outros meios (modelo de \"concessão de direitos à concessionária\"), como:\n(i) conceder à concessionária o direito de auferir receitas de usuários dos ativos da concessão; ou\n(ii) conceder à concessionária acesso para uso de outro ativo gerador de receita (por exemplo, ala de hospital em que as demais partes são usadas pela concedente para tratar pacientes, ou estacionamento adjacente ao lugar em que se prestam serviços públicos).\nModelo de financiamento de passivos."
+  },
+  {
+   "numero": "18",
+   "secao": "Reconhecimento e mensuração de passivos 2",
+   "texto": "Sempre que a concedente tiver obrigação incondicional de pagamento à concessionária, em espécie ou por meio de qualquer outro ativo financeiro, decorrente da construção, do desenvolvimento, da aquisição ou da melhoria do ativo da concessão do serviço, a concedente deve contabilizar o passivo reconhecido conforme o item 14 como passivo de financiamento."
+  },
+  {
+   "numero": "19",
+   "secao": "Reconhecimento e mensuração de passivos 2",
+   "texto": "A concedente tem obrigação incondicional de pagar em espécie se for garantido à concessionária:\n(a) valores especificados ou determinados; ou\n(b) a subvenção ao usuário, se houver, correspondendo à diferença entre os montantes recebidos pela concessionária dos usuários do serviço público e qualquer valor especificado ou determinado conforme o item 19(a), mesmo que o pagamento esteja dependente de que a concessionária assegure que o ativo da concessão de serviços atenda a certos requisitos de qualidade ou eficiência."
+  },
+  {
+   "numero": "20",
+   "secao": "Reconhecimento e mensuração de passivos 2",
+   "texto": "Aplicam-se ao passivo financeiro reconhecido, de acordo com o parágrafo 14, as NBCs TSP 30, 31, e 33 - Instrumentos Financeiros, exceto quando esta Norma fornecer requisitos e orientações."
+  },
+  {
+   "numero": "21",
+   "secao": "Reconhecimento e mensuração de passivos 2",
+   "texto": "A concedente deve separar e contabilizar os pagamentos à concessionária de acordo com sua substância, sendo parte como redução do passivo reconhecido em conformidade com o item 14, encargo financeiro, e tarifa por serviços prestados pela concessionária."
+  },
+  {
+   "numero": "22",
+   "secao": "Reconhecimento e mensuração de passivos 2",
+   "texto": "O encargo financeiro e a tarifa pelos serviços prestados pela concessionária em acordo de concessão de serviços determinados conforme o item 21 devem ser contabilizados como despesa."
+  },
+  {
+   "numero": "23",
+   "secao": "Reconhecimento e mensuração de passivos 2",
+   "texto": "Quando o ativo e o componente do serviço de acordo de concessão dos serviços forem identificáveis separadamente, a parcela dos pagamentos recebidos pela concessionária relacionada aos componentes de serviço deve ser alocada usando o valor justo. Quando o ativo e os componentes de serviço não forem identificáveis separadamente, a parcela dos pagamentos da concedente à concessionária relacionada aos serviços deve ser determinada por meio de técnicas de estimação."
+  },
+  {
+   "numero": "24",
+   "secao": "Modelo de concessão de direitos à concessionária.3",
+   "texto": "Quando a concedente não tem obrigação incondicional de pagar em espécie ou por meio de qualquer outro ativo financeiro à concessionária pela construção, pelo desenvolvimento, pela aquisição ou pela melhoria do ativo da concessão de serviços, e concede à concessionária o direito de obter receita dos usuários ou outro ativo gerador de caixa, a concedente deve contabilizar o passivo reconhecido de acordo com o item 14 como o montante não realizado das receitas decorrentes da troca de ativos entre a concedente e a concessionária."
+  },
+  {
+   "numero": "25",
+   "secao": "Modelo de concessão de direitos à concessionária.3",
+   "texto": "A concedente deve reconhecer a receita e reduzir o passivo reconhecido conforme o item 24 de acordo com a substância econômica do acordo da concessão de serviços."
+  },
+  {
+   "numero": "26",
+   "secao": "Modelo de concessão de direitos à concessionária.3",
+   "texto": "Quando a concedente compensa a concessionária por meio da entrega do direito de obter receitas dos usuários da concessão, a transação deve ser qualificada como transação que gera receita. Como o direito concedido à concessionária é efetivo para o período do acordo da concessão de serviço, a concedente não deve reconhecer a receita da transação imediatamente. Em vez disso, deve ser reconhecido um passivo para qualquer parcela da receita ainda não realizada. A receita deve ser realizada de acordo com a substância econômica do acordo de concessão de serviço, e o passivo deve ser reduzido concomitantemente ao reconhecimento da receita."
+  },
+  {
+   "numero": "27",
+   "secao": "Modelo bifurcado4",
+   "texto": "Se a concedente paga pela construção, pelo desenvolvimento, pela aquisição ou pela melhoria de um ativo da concessão de serviço, em parte por meio da assunção de passivo financeiro e em parte pela concessão de direito à concessionária, deve ser contabilizada separadamente cada parte do passivo, conforme o item 14. O montante inicialmente reconhecido para o passivo total deve ser o mesmo que aquele especificado no item 15."
+  },
+  {
+   "numero": "28",
+   "secao": "Modelo bifurcado4",
+   "texto": "A concedente deve contabilizar cada parte do passivo referente ao item 27 de acordo com os itens 18 a 26."
+  },
+  {
+   "numero": "29",
+   "secao": "Outros passivos, compromissos, passivos contingentes e ativos contingentes",
+   "texto": "A concedente deve contabilizar outros passivos, compromissos, passivos contingentes e ativos contingentes resultantes de um acordo da concessão de serviços em conformidade com a NBC TSP 03 – Provisões, Passivos Contingentes e Ativos Contingentes, NBCTSP 30 – Instrumentos Financeiros, NBCTSP 33 – Instrumentos Financeiros – Divulgações, NBCTSP 31 – Instrumentos Financeiros: Reconhecimento e Mensuração."
+  },
+  {
+   "numero": "30",
+   "secao": "Outras receitas",
+   "texto": "A concedente deverá contabilizar as receitas de um acordo de concessão de serviços, exceto aquelas especificadas nos parágrafos 24 a 26, de acordo com a NBCTSP 39 - Receitas."
+  },
+  {
+   "numero": "31",
+   "secao": "Apresentação e divulgação5",
+   "texto": "A concedente deve apresentar as informações contábeis de acordo com outras NBCs TSP."
+  },
+  {
+   "numero": "32",
+   "secao": "Apresentação e divulgação5",
+   "texto": "Todos os aspectos de acordo de concessão de serviços devem ser considerados ao se determinar as divulgações adequadas nas notas explicativas. Em cada exercício, a concedente deve evidenciar as seguintes informações com relação aos acordos de concessão de serviços:\n(a) descrição do acordo;\n(b) termos significativos do acordo que possam afetar o montante, o momento e a segurança acerca dos seus fluxos de caixa futuros (por exemplo, prazo da concessão, datas de revisão/renegociação de valores e bases nas quais as revisões de valores e/ou renegociações serão determinadas);\n(c) a natureza e a extensão (por exemplo, quantidade, prazo ou montante, quando apropriado) de:\n(i) direitos de uso de ativos específicos;\n(ii) direitos esperados de que a concessionária forneça serviços específicos em relação ao acordo de concessão de serviço;\n(iii) ativos de concessão de serviços reconhecidos como ativos no exercício, incluindo ativos existentes da concedente reclassificados como ativos da concessão de serviços;\n(iv) direitos de recebimento de ativos específicos ao final do acordo de concessão de serviços;\n(v) opções de renovação e conclusão do acordo de concessão de serviços;\n(vi) outros direitos e obrigações (por exemplo, reparação geral dos ativos da concessão de serviços); e\n(vii) obrigações de fornecer à concessionária acesso a ativos de concessão de serviços ou outros ativos geradores de receitas; e\n(d) alterações no acordo ocorridas durante o exercício."
+  },
+  {
+   "numero": "33",
+   "secao": "Apresentação e divulgação5",
+   "texto": "As evidenciações exigidas conforme o item 32 devem ser fornecidas individualmente para cada acordo de concessão de serviços significativos, ou de modo agregado para cada classe de acordo de concessão de serviços. Uma classe é um agrupamento de acordos de concessão de serviços envolvendo serviços de natureza similar (por exemplo, serviços de pedágio, de telecomunicações ou de água e esgoto). Essa evidenciação por classe de ativos de concessão de serviços soma-se à segregação por classe de ativo, exigida no item 13. Por exemplo, para os propósitos do item 13, o pedágio em uma ponte pode estar agrupado com outras pontes. Para o propósito deste item, o pedágio na ponte deve estar agrupado com pedágios nas estradas."
+  },
+  {
+   "numero": "34",
+   "secao": "Transição",
+   "texto": "A entidade concedente que reconheceu anteriormente o ativo da concessão de serviços e seus passivos, receitas e despesas correlatos deve aplicar esta norma retrospectivamente."
+  },
+  {
+   "numero": "35",
+   "secao": "Transição",
+   "texto": "(Eliminado)\n36 e 37 (Não convergidos)\n35A e 35B (Não convergidos)\n36A a 36G (Não convergido)"
+  }
+ ]
+}

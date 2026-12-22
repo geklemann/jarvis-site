@@ -1,0 +1,370 @@
+{
+ "codigo": "NBC TSP 12",
+ "codigoNoTexto": null,
+ "titulo": "Demonstração dos Fluxos de Caixa",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP12(R1).docx",
+  "pagina": null,
+  "arquivo": "NBCTSP12(R1).docx",
+  "sha256": "612c989413d3d441ed1ebc93cb560064fe13102d6e0f6d78b6e06ae2c57ae00c"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [
+  "NBC TSP 12 (R1), de 11 de dezembro de 2025 (DOU 17/03/2026): aplica-se aos exercícios iniciados a partir de 1º de janeiro de 2027; até lá vale a NBC TSP 12 anterior."
+ ],
+ "versao": "eb0d7ef5abb1",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "A entidade que elabora e apresenta demonstrações contábeis de acordo com o regime de competência deve elaborar a demonstração dos fluxos de caixa em conformidade com as exigências desta Norma e deve apresentá-la como parte integrante das suas demonstrações contábeis divulgadas ao fim de cada período de apresentação."
+  },
+  {
+   "numero": "2",
+   "secao": null,
+   "texto": "Informações sobre fluxos de caixa podem ser úteis aos usuários das demonstrações contábeis da entidade ao: (a) avaliar os fluxos de caixa da entidade; (b) avaliar a conformidade da entidade com a legislação e os regulamentos (incluindo orçamentos aprovados, quando aplicável); e (c) tomar decisões entre prover recursos à entidade ou transacionar com ela. Os usuários das demonstrações contábeis estão geralmente interessados em saber como a entidade gera e utiliza os recursos de caixa e equivalentes de caixa. Esse é o caso, independentemente da natureza das atividades da entidade e mesmo que o caixa seja considerado como produto da entidade, como pode ser o caso de instituição financeira pública. As entidades necessitam de caixa essencialmente pelas mesmas razões, por mais diferentes que sejam as suas principais atividades geradoras de receita. Elas precisam de caixa para pagar pelos bens e serviços que consomem, para honrar os serviços da dívida e, em alguns casos, para reduzir o seu endividamento. Como consequência, esta Norma exige que todas as entidades apresentem a demonstração dos fluxos de caixa."
+  },
+  {
+   "numero": "3",
+   "secao": null,
+   "texto": "(Eliminado)."
+  },
+  {
+   "numero": "4",
+   "secao": null,
+   "texto": "(Eliminado)."
+  },
+  {
+   "numero": "5",
+   "secao": "Benefícios da informação dos fluxos de caixa",
+   "texto": "Informação sobre fluxos de caixa da entidade é útil ao auxiliar usuários a prever: (a) futuras necessidades de caixa da entidade; (b) sua capacidade de gerar fluxos de caixa no futuro; e (c) sua capacidade de financiar mudanças no alcance e na natureza de suas atividades. A demonstração dos fluxos de caixa também proporciona meios pelos quais a administração da entidade pode demonstrar o cumprimento dos requisitos exigidos pelo processo de prestação de contas e responsabilização referentes às entradas e às saídas de caixa ocorridas durante o período a que se referem as demonstrações contábeis."
+  },
+  {
+   "numero": "6",
+   "secao": "Benefícios da informação dos fluxos de caixa",
+   "texto": "A demonstração dos fluxos de caixa, quando utilizada em conjunto com as demais demonstrações contábeis, disponibiliza informações que permitem aos usuários avaliar as variações ocorridas no patrimônio líquido da entidade, sua estrutura financeira (inclusive sua liquidez e solvência) e sua capacidade para afetar os valores e momentos dos fluxos de caixa, a fim de adaptá-los às mudanças nas circunstâncias e oportunidades. A demonstração dos fluxos de caixa também melhora a comparabilidade dos relatórios de desempenho operacional de diferentes entidades, porque elimina os efeitos decorrentes do uso de diferentes critérios contábeis para as mesmas transações e eventos."
+  },
+  {
+   "numero": "7",
+   "secao": "Benefícios da informação dos fluxos de caixa",
+   "texto": "Informações históricas dos fluxos de caixa são frequentemente utilizadas como elementos que irão compor indicadores do valor, do momento e do grau de certeza dos fluxos de caixa futuros. Também são úteis para verificar a exatidão das avaliações passadas dos fluxos de caixa futuros."
+  },
+  {
+   "numero": "8",
+   "secao": "Definições",
+   "texto": "Os termos a seguir são utilizados nesta Norma com os seguintes significados:\nCaixa compreende numerário em espécie e depósitos bancários disponíveis.\nEquivalentes de caixa são aplicações financeiras de curto prazo, de alta liquidez, que são prontamente conversíveis em valor conhecido de caixa e que estão sujeitas a insignificante risco de mudança de valor.\nFluxos de caixa são as entradas e as saídas de caixa e de equivalentes de caixa.\nControle: a entidade controla outra entidade quando está exposta ou tem direitos a benefícios variáveis de seu envolvimento com a entidade controlada e tem a capacidade de afetar a natureza e o montante desses benefícios por meio de seu poder sobre essa entidade.\nAtividades de financiamento são aquelas que resultam em mudanças no tamanho e na composição do capital próprio e no endividamento da entidade.\nAtividades de investimento são aquelas referentes à aquisição e à venda de ativos de longo prazo e de outros investimentos não incluídos em equivalentes de caixa.\nAtividades operacionais são as atividades da entidade que não as de investimento e de financiamento.\nData das demonstrações contábeis é a data do último dia do período ao qual as demonstrações contábeis se referem.\nPatrimônio líquido corresponde à participação residual nos ativos da entidade após deduzir todos os seus passivos."
+  },
+  {
+   "numero": "9",
+   "secao": "Caixa e equivalentes de caixa",
+   "texto": "Os equivalentes de caixa são mantidos com a finalidade de atender a compromissos de caixa de curto prazo, e não para investimento ou outros fins. Para que o investimento seja qualificado como equivalente de caixa, ele deve ser prontamente conversível em quantia conhecida de caixa e estar sujeito a risco insignificante de mudanças de valor. Portanto, o investimento normalmente se qualifica como equivalente de caixa somente quando tiver vencimento de curto prazo de, por exemplo, três meses ou menos a partir da data de aquisição. Os investimentos em ações de outras entidades são excluídos dos equivalentes de caixa, a menos que sejam, essencialmente, equivalentes de caixa."
+  },
+  {
+   "numero": "10",
+   "secao": "Caixa e equivalentes de caixa",
+   "texto": "Empréstimos bancários são geralmente considerados como atividades de financiamento. Entretanto, saldos bancários negativos decorrentes de empréstimos obtidos por meio de instrumentos como cheques especiais ou contas correntes garantidas que são liquidados em curto espaço de tempo compõem a gestão de caixa da entidade. Nessas circunstâncias, saldos bancários negativos são incluídos como componente de caixa e equivalentes de caixa. Uma característica desses acordos oferecidos pelos bancos é que frequentemente os saldos flutuam de devedor para credor."
+  },
+  {
+   "numero": "11",
+   "secao": "Caixa e equivalentes de caixa",
+   "texto": "Os fluxos de caixa excluem movimentos entre itens que constituem caixa ou equivalentes de caixa, porque esses componentes são parte da gestão de caixa da entidade, e não parte de suas atividades operacionais, de investimento e de financiamento. A gestão de caixa inclui o investimento do excesso de caixa em equivalentes de caixa."
+  },
+  {
+   "numero": "12",
+   "secao": "Entidade econômica",
+   "texto": "O termo “entidade econômica” é utilizado nesta Norma para definir, para fins de demonstrações contábeis, um grupo de entidades que inclui a entidade controladora e quaisquer entidades controladas."
+  },
+  {
+   "numero": "13",
+   "secao": "Entidade econômica",
+   "texto": "Outros termos algumas vezes utilizados para se referir a uma entidade econômica incluem entidade administrativa, entidade financeira, entidade consolidada e grupo."
+  },
+  {
+   "numero": "14",
+   "secao": "Entidade econômica",
+   "texto": "A entidade econômica pode incluir entidades com objetivos direcionados a políticas sociais e objetivos comerciais. Por exemplo, uma secretaria de habitação pode ser a entidade econômica que inclui entidades que fornecem habitação a valor igual ou inferior ao custo, bem como entidades que fornecem moradia com fins comerciais."
+  },
+  {
+   "numero": "15",
+   "secao": "Benefícios econômicos futuros ou potencial de serviços",
+   "texto": "Os ativos fornecem meios para que as entidades alcancem seus objetivos. Os ativos que são utilizados para fornecer bens e serviços de acordo com os objetivos da entidade, mas que não geram diretamente fluxos de caixa líquidos positivos, são geralmente descritos como aqueles que possuem potencial de serviços. Ativos que são utilizados para gerar fluxos de caixa líquidos positivos são geralmente descritos como aqueles que contêm benefícios econômicos futuros. Para abranger todos os propósitos dos ativos, esta Norma utiliza o termo “benefícios econômicos futuros ou potencial de serviços” para descrever as características essenciais dos ativos."
+  },
+  {
+   "numero": "16",
+   "secao": "Benefícios econômicos futuros ou potencial de serviços",
+   "texto": "(Eliminado)."
+  },
+  {
+   "numero": "17",
+   "secao": "Patrimônio líquido",
+   "texto": "Patrimônio líquido é o termo utilizado nesta Norma para se referir à mensuração residual no balanço patrimonial (ativo menos passivo). O patrimônio líquido pode ser positivo ou negativo. Outros termos podem ser utilizados no lugar de patrimônio líquido, desde que seu significado esteja claro."
+  },
+  {
+   "numero": "18",
+   "secao": "Apresentação da demonstração dos fluxos de caixa",
+   "texto": "A demonstração dos fluxos de caixa deve apresentar os fluxos de caixa do período classificados por atividades operacionais, de investimento e de financiamento."
+  },
+  {
+   "numero": "19",
+   "secao": "Apresentação da demonstração dos fluxos de caixa",
+   "texto": "A entidade deve apresentar seus fluxos de caixa decorrentes das atividades operacionais, de investimento e de financiamento da forma que seja mais apropriada às suas atividades. A classificação por atividade proporciona informações que permitem aos usuários avaliar o impacto de tal atividade sobre a posição financeira da entidade e o montante de seu caixa e equivalentes de caixa. Essas informações podem ser utilizadas também para avaliar a relação entre essas atividades."
+  },
+  {
+   "numero": "20",
+   "secao": "Apresentação da demonstração dos fluxos de caixa",
+   "texto": "Uma única transação pode incluir fluxos de caixa classificados em mais de uma atividade. Por exemplo, quando o desembolso de caixa para pagamento de empréstimo inclui tanto os juros como o principal, a parte dos juros pode ser classificada como atividade operacional, mas a parte do principal deve ser classificada como atividade de financiamento."
+  },
+  {
+   "numero": "21",
+   "secao": "Atividades operacionais",
+   "texto": "O montante dos fluxos de caixa líquidos decorrentes das atividades operacionais é um indicador-chave da extensão na qual as operações da entidade são financiadas, por exemplo:\n(a) por meio de tributos (direta e indiretamente);\n(b) (eliminado).\n(c) outras contribuições e taxas obrigatórias;\n(d) transferências; ou\n(e) fornecimento de bens ou serviços a outra entidade em um acordo vinculativo.\nO montante dos fluxos de caixa líquidos também auxilia ao demonstrar a condição da entidade de manter sua capacidade operacional, amortizar empréstimos, pagar dividendos ou distribuições similares e fazer novos investimentos sem recorrer a fontes externas de financiamento. Os fluxos de caixa operacionais consolidados do setor público, em sentido amplo, proporcionam uma indicação da medida do volume de recursos que o governo financia em suas atividades correntes por meio da tributação e de outras cobranças. Informação sobre os componentes específicos dos fluxos de caixa operacionais históricos é útil, em conjunto com outras informações, para a projeção de futuros fluxos de caixa operacionais."
+  },
+  {
+   "numero": "22",
+   "secao": "Atividades operacionais",
+   "texto": "Os fluxos de caixa decorrentes das atividades operacionais são basicamente derivados das principais atividades geradoras de caixa da entidade. São exemplos de fluxos de caixa relacionados às atividades operacionais:\n(a) recebimentos de caixa decorrentes de impostos, taxas, contribuições e multas;\n(b) recebimentos de caixa pela venda de mercadorias e pela prestação de serviços;\n(c) recebimentos de caixa de concessões ou transferências e outras dotações ou autorizações orçamentárias realizadas pelo governo central e subnacionais ou outras entidades do setor público;\n(d) recebimentos de caixa decorrentes de royalties, honorários, comissões e outras receitas;\n(da) pagamentos em caixa para beneficiários de planos de benefícios sociais;\n(e) pagamentos em caixa a outras entidades do setor público para financiar suas operações (não inclui empréstimo);\n(f) pagamentos em caixa a fornecedores de mercadorias e serviços;\n(g) pagamentos em caixa a empregados ou em nome de empregados;\n(h) recebimentos de caixa de sinistros e outros benefícios da apólice; e pagamentos em caixa de prêmios, anuidades, em transações com seguradora;\n(i) pagamentos em caixa de tributos sobre o patrimônio ou a renda (quando aplicável) em relação a atividades operacionais;\n(j) recebimentos e pagamentos em caixa de contratos mantidos para negociação imediata ou disponíveis para venda;\n(k) recebimentos ou pagamentos em caixa decorrentes de operações descontinuadas; e\n(l) recebimentos ou pagamentos em caixa decorrentes da solução de litígios.\nAlgumas transações, como a venda de imobilizado, podem resultar em ganho ou perda incluído no resultado do período. Os fluxos de caixa relacionados a tais transações são provenientes das atividades de investimento. No entanto, os pagamentos em dinheiro para construir ou adquirir ativos mantidos para aluguel a terceiros e, depois, mantidos para venda, conforme descrito no item 68 da NBC TSP 37 – Ativo Imobilizado, são fluxos de caixa das atividades operacionais. As receitas em dinheiro provenientes de aluguéis e venda desses ativos também são fluxos de caixa das atividades operacionais."
+  },
+  {
+   "numero": "23",
+   "secao": "Atividades operacionais",
+   "texto": "A entidade pode manter títulos e empréstimos para fins de negociação imediata ou futura, os quais, nesses casos, são semelhantes a estoques adquiridos especificamente para revenda. Dessa forma, os fluxos de caixa decorrentes da compra e venda desses títulos devem ser classificados como atividades operacionais. Da mesma forma, as antecipações de caixa e os empréstimos feitos por instituições financeiras públicas devem ser comumente classificados como atividades operacionais, uma vez que se referem à principal atividade geradora de caixa dessas entidades."
+  },
+  {
+   "numero": "24",
+   "secao": "Atividades operacionais",
+   "texto": "Em alguns casos, os governos ou outras entidades do setor público destinam recursos para financiar operações da entidade sem efetuar a distinção precisa da destinação desses recursos entre atividades ordinárias, capital de giro e capital integralizado. Quando a entidade não é capaz de identificar separadamente esses recursos entre atividades ordinárias, capital de giro e capital integralizado, eles devem ser classificados como fluxos de caixa das atividades operacionais e esse fato deve ser divulgado nas notas explicativas das demonstrações contábeis."
+  },
+  {
+   "numero": "25",
+   "secao": "Atividades de investimento",
+   "texto": "A divulgação em separado dos fluxos de caixa decorrentes das atividades de investimento é importante, porque tais fluxos de caixa representam a extensão em que as saídas de caixa são realizadas com a finalidade de contribuir para a futura prestação de serviços pela entidade. Somente saídas de caixa que resultam em ativo reconhecido nas demonstrações contábeis são passíveis de classificação como atividades de investimento. São exemplos de fluxos de caixa relacionados às atividades de investimento:\n(a) pagamentos em caixa para aquisição de ativo imobilizado, intangível e outros ativos de longo prazo. Esses pagamentos incluem os custos de desenvolvimento ativados e ativos imobilizados de construção própria;\n(b) recebimentos de caixa resultantes da venda de ativo imobilizado, intangível e outros ativos de longo prazo;\n(c) pagamentos para aquisição de instrumentos patrimoniais ou instrumentos de dívida de outras entidades e participações em empreendimentos controlados em conjunto (exceto aqueles pagamentos referentes a títulos considerados como equivalentes de caixa ou aqueles mantidos para negociação imediata ou disponível para venda);\n(d) recebimentos de caixa provenientes da venda de instrumentos patrimoniais ou instrumentos de dívida de outras entidades e participações em empreendimentos controlados em conjunto (exceto aqueles recebimentos referentes aos títulos considerados como equivalentes de caixa e aqueles mantidos para negociação imediata ou disponível para venda);\n(e) adiantamentos em caixa e empréstimos concedidos a terceiros (exceto aqueles adiantamentos e empréstimos feitos por instituição financeira pública);\n(f) recebimentos de caixa por liquidação de adiantamentos ou amortização de empréstimos concedidos a terceiros (exceto adiantamentos e empréstimos concedidos por instituição financeira pública);\n(g) pagamentos em caixa por contratos futuros, a termo, de opção e swap, exceto quando tais contratos forem mantidos para negociação imediata ou disponível para venda ou os pagamentos forem classificados como atividades de financiamento; e\n(h) recebimentos de caixa por contratos futuros, a termo, de opção e swap, exceto quando tais contratos forem mantidos para negociação imediata ou disponível para venda, ou os recebimentos forem classificados como atividades de financiamento.\nQuando o contrato for contabilizado como hedge de posição identificável, os fluxos de caixa do contrato devem ser classificados do mesmo modo como foram classificados os fluxos de caixa da posição que estiver sendo protegida."
+  },
+  {
+   "numero": "26",
+   "secao": "Atividades de financiamento",
+   "texto": "A divulgação separada dos fluxos de caixa decorrentes das atividades de financiamento é importante por ser útil na previsão de exigências de fluxos futuros de caixa por parte dos provedores de capital à entidade. São exemplos de fluxos de caixa relacionados às atividades de financiamento:\n(a) caixa recebido proveniente da emissão de debêntures, empréstimos contraídos, notas promissórias, títulos e valores, hipotecas e outros empréstimos contraídos de curto e de longo prazos;\n(b) amortização de empréstimos e financiamentos que foram contraídos; e\n(c) pagamentos em caixa por arrendatário, para redução do passivo relativo a arrendamento mercantil financeiro."
+  },
+  {
+   "numero": "27",
+   "secao": "Apresentação de fluxos de caixa das atividades operacionais",
+   "texto": "A entidade deve apresentar a demonstração dos fluxos de caixa das atividades operacionais, utilizando, alternativamente:\n(a) o método direto, segundo o qual as principais classes de recebimentos brutos e pagamentos brutos são informadas; ou\n(b) o método indireto, segundo o qual o resultado do período é ajustado pelos efeitos de transações que não envolvam caixa, pelos efeitos de quaisquer diferimentos ou apropriações por competência sobre recebimentos ou pagamentos em caixa operacionais passados ou futuros e pelos efeitos de itens de receita ou despesa associados com fluxos de caixa das atividades de investimento ou de financiamento."
+  },
+  {
+   "numero": "28",
+   "secao": "Apresentação de fluxos de caixa das atividades operacionais",
+   "texto": "As entidades são incentivadas a divulgar os fluxos de caixa das atividades operacionais utilizando o método direto. Esse método proporciona informações que (a) podem ser úteis na estimativa de fluxos de caixa futuros e (b) não estão disponíveis no método indireto. Por meio do método direto, a informação sobre as principais classes de recebimentos e pagamentos brutos de caixa podem ser obtidas, alternativamente:\n(a) por meio dos registros contábeis da entidade; ou\n(b) pelo ajuste das receitas operacionais, despesas operacionais (as instituições financeiras públicas devem considerar as receitas de juros e as similares e as despesas com juros e encargos similares) e outros itens da demonstração do resultado, referentes a:\n(i) variações ocorridas no período nos estoques e nas contas operacionais a receber e a pagar;\n(ii) outros itens que não envolvam caixa; e\n(iii) outros itens tratados como fluxos de caixa advindos das atividades de investimento e de financiamento."
+  },
+  {
+   "numero": "29",
+   "secao": "Apresentação de fluxos de caixa das atividades operacionais",
+   "texto": "Entidades que elaboram e apresentam fluxos de caixa decorrentes das atividades operacionais, utilizando o método direto, são incentivadas também a apresentar a conciliação do resultado das suas atividades usuais com o fluxo de caixa líquido das atividades operacionais. Essa conciliação deve ser apresentada como parte da demonstração dos fluxos de caixa ou nas notas explicativas das demonstrações contábeis."
+  },
+  {
+   "numero": "30",
+   "secao": "Apresentação de fluxos de caixa das atividades operacionais",
+   "texto": "De acordo com o método indireto, o fluxo de caixa líquido das atividades operacionais é determinado ajustando o resultado das atividades usuais da entidade em relação aos efeitos de:\n(a) variações ocorridas no período nos estoques e nas contas operacionais a receber e a pagar;\n(b) itens que não afetam o caixa, tais como depreciação, provisões, tributos diferidos, ganhos e perdas em moedas estrangeiras não realizados, resultados não distribuídos decorrentes de participações em entidades e participação de não controladores; e\n(c) todos os outros itens cujos efeitos sobre o caixa sejam fluxos de caixa decorrentes das atividades de investimento ou de financiamento.\n(d) (Eliminado)."
+  },
+  {
+   "numero": "31",
+   "secao": "Apresentação dos fluxos de caixa das atividades de investimento e de financiamento",
+   "texto": "A entidade deve apresentar, separadamente, as principais classes de recebimentos e de pagamentos brutos decorrentes das atividades de investimento e de financiamento, exceto quando os fluxos de caixa, nas condições descritas nos itens 32 e 35, forem apresentados em base líquida."
+  },
+  {
+   "numero": "32",
+   "secao": "Apresentação dos fluxos de caixa em base líquida",
+   "texto": "Os fluxos de caixa decorrentes das seguintes atividades operacionais, de investimento e de financiamento, podem ser apresentados em base líquida:\n(a) recebimentos e pagamentos em caixa em favor ou em nome de clientes, contribuintes ou beneficiários, quando os fluxos de caixa refletirem mais as atividades dessas partes do que as da própria entidade; e\n(b) recebimentos e pagamentos em caixa para itens cujo giro seja rápido, os montantes sejam significativos e os vencimentos sejam de curto prazo."
+  },
+  {
+   "numero": "33",
+   "secao": "Apresentação dos fluxos de caixa em base líquida",
+   "texto": "O item 32(a) se refere, exclusivamente, a transações cujos saldos de caixa resultantes são controlados pela entidade que apresenta as demonstrações contábeis. Exemplos de tais recebimentos e pagamentos incluem:\n(a) arrecadação de tributos executada por um nível de governo em favor de outro nível de governo, não incluindo tributos arrecadados pelo governo para seu uso próprio como parte de dispositivo normativo de repartição tributária;\n(b) movimentação (depósitos e saques) em contas de depósitos à vista em instituição financeira pública;\n(c) fundos mantidos para clientes por entidade de fundos de investimento ou de truste; e\n(d) aluguéis cobrados em nome de terceiros e pagos inteiramente aos proprietários do bem alugado."
+  },
+  {
+   "numero": "34",
+   "secao": "Apresentação dos fluxos de caixa em base líquida",
+   "texto": "Exemplos de recebimentos e pagamentos referentes ao item 32(b) são adiantamentos destinados a, e reembolso de:\n(a) compra e venda de investimentos; e\n(b) outros empréstimos tomados a curto prazo, como, por exemplo, os que têm vencimento em três meses ou menos contados a partir da respectiva contratação."
+  },
+  {
+   "numero": "35",
+   "secao": "Apresentação dos fluxos de caixa em base líquida",
+   "texto": "Os fluxos de caixa decorrentes de cada uma das seguintes atividades de instituição financeira pública podem ser apresentados em base líquida:\n(a) recebimentos e pagamentos em caixa por aplicação e resgate de depósitos a prazo fixo;\n(b) alocação de depósitos efetuados por meio da retirada de recursos de outras instituições financeiras; e\n(c) adiantamentos e empréstimos de caixa concedidos a clientes, e amortização desses adiantamentos e empréstimos."
+  },
+  {
+   "numero": "36",
+   "secao": "Fluxos de caixa em moeda estrangeira",
+   "texto": "Os fluxos de caixa decorrentes de transações em moeda estrangeira devem ser registrados na moeda funcional da entidade, convertendo-se o valor em moeda estrangeira à taxa cambial na data da ocorrência do fluxo de caixa."
+  },
+  {
+   "numero": "37",
+   "secao": "Fluxos de caixa em moeda estrangeira",
+   "texto": "Os fluxos de caixa de entidade controlada no exterior devem ser convertidos pela aplicação das taxas de câmbio entre a moeda funcional e a moeda estrangeira observadas na data da ocorrência dos fluxos de caixa."
+  },
+  {
+   "numero": "38",
+   "secao": "Fluxos de caixa em moeda estrangeira",
+   "texto": "Os fluxos de caixa denominados em moeda estrangeira devem ser apresentados de maneira consistente com a NBC TSP 24 - Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis. Essa norma permite o uso de uma taxa de câmbio que se aproxime da taxa real. Por exemplo, pode-se utilizar uma taxa de câmbio média ponderada para um período ao registrar transações em moeda estrangeira ou ao converter os fluxos de caixa de uma entidade controlada no exterior. A NBC TSP 24 não permite o uso da taxa de câmbio na data da demonstração ao converter os fluxos de caixa de uma entidade controlada no exterior."
+  },
+  {
+   "numero": "39",
+   "secao": "Fluxos de caixa em moeda estrangeira",
+   "texto": "Ganhos e perdas não realizados resultantes de mudanças nas taxas de câmbio de moedas estrangeiras não são fluxos de caixa. Todavia, o efeito das mudanças nas taxas cambiais sobre o caixa e os equivalentes de caixa, mantidos ou devidos em moeda estrangeira, deve ser apresentado na demonstração dos fluxos de caixa, a fim de conciliar o caixa e os equivalentes de caixa no começo e no fim do período. Esse valor deve ser apresentado separadamente dos fluxos de caixa das atividades operacionais, de investimento e de financiamento e inclui as diferenças, se existirem, caso tais fluxos de caixa tenham sido convertidos e registrados com base nas taxas de câmbio do fim do período."
+  },
+  {
+   "numero": "40",
+   "secao": "Juros e dividendos ou distribuições similares",
+   "texto": "Os fluxos de caixa referentes a juros, dividendos ou distribuições similares recebidos e pagos devem ser apresentados separadamente. Cada um deles deve ser classificado de maneira consistente, de período a período, como atividades operacionais, de investimento ou de financiamento."
+  },
+  {
+   "numero": "41",
+   "secao": "Juros e dividendos ou distribuições similares",
+   "texto": "O valor total dos juros pagos durante o período deve ser apresentado na demonstração dos fluxos de caixa, quer tenha sido reconhecido como despesa na demonstração do resultado, quer tenha sido capitalizado, de acordo com o tratamento alternativo permitido pela NBC TSP 14 – Custos de Empréstimos."
+  },
+  {
+   "numero": "42",
+   "secao": "Juros e dividendos ou distribuições similares",
+   "texto": "Os juros pagos e recebidos e os dividendos ou distribuições similares recebidos são comumente classificados como fluxos de caixa operacionais em instituições financeiras públicas. Todavia, não há consenso sobre a classificação desses fluxos de caixa para os outros tipos de entidades. Os juros pagos e recebidos e os dividendos ou as distribuições similares recebidos podem ser classificados como fluxos de caixa operacionais, porque eles entram na determinação do resultado. Alternativamente, podem ser classificados como fluxos de caixa de financiamento e fluxos de caixa de investimento, respectivamente, porque são custos de obtenção de recursos financeiros ou de retorno sobre investimentos."
+  },
+  {
+   "numero": "43",
+   "secao": "Juros e dividendos ou distribuições similares",
+   "texto": "Dividendos ou distribuições similares pagos podem ser classificados como fluxos de caixa de financiamento, porque são custos da obtenção de recursos financeiros. Alternativamente, podem ser classificados como componente dos fluxos de caixa decorrentes das atividades operacionais, a fim de auxiliar os usuários a determinar a capacidade de a entidade pagar dividendos utilizando os fluxos de caixa operacionais."
+  },
+  {
+   "numero": "44",
+   "secao": "Tributos sobre o resultado",
+   "texto": "Os fluxos de caixa referentes aos tributos incidentes sobre o resultado devem ser apresentados separadamente e classificados como fluxos de caixa das atividades operacionais, a menos que possam ser especificamente identificados como atividades de financiamento e de investimento."
+  },
+  {
+   "numero": "45",
+   "secao": "Tributos sobre o resultado",
+   "texto": "Entidades do setor público normalmente são isentas de tributos sobre o resultado. Todavia, algumas entidades do setor público podem operar sob regime de equivalência tributária, nos quais os tributos são cobrados da mesma forma daqueles de entidades do setor privado."
+  },
+  {
+   "numero": "46",
+   "secao": "Tributos sobre o resultado",
+   "texto": "Os tributos incidentes sobre o resultado decorrem de transações que originam fluxos de caixa que são classificados como atividades operacionais, de investimento ou de financiamento na demonstração dos fluxos de caixa. Embora a despesa com esses tributos possa ser prontamente identificável com as atividades de investimento ou de financiamento, torna-se, às vezes, impraticável identificar os respectivos fluxos de caixa dos tributos, que podem, também, ocorrer em período diferente dos fluxos de caixa da transação subjacente. Portanto, os tributos pagos devem ser comumente classificados como fluxos de caixa das atividades operacionais. Todavia, quando for praticável identificar o fluxo de caixa dos tributos com uma determinada transação, da qual resultem fluxos de caixa que sejam classificados como atividades de investimento ou de financiamento, o fluxo de caixa dos tributos deve ser classificado como atividade de investimento ou de financiamento, conforme apropriado. Quando os fluxos de caixa dos tributos forem alocados em mais de uma classe de atividade, o valor total dos tributos pagos no período também deve ser divulgado."
+  },
+  {
+   "numero": "47",
+   "secao": "Investimento em controlada, em coligada e em empreendimento controlado em conjunto",
+   "texto": "Quando a contabilização de investimento em controlada, em coligada ou em empreendimento controlado em conjunto basear-se no método da equivalência patrimonial ou no método de custo, a entidade investidora fica limitada a apresentar, na demonstração dos fluxos de caixa, os fluxos de caixa entre a própria entidade investidora e a investida, representados, por exemplo, por dividendos ou distribuições similares e por adiantamentos."
+  },
+  {
+   "numero": "48",
+   "secao": "Investimento em controlada, em coligada e em empreendimento controlado em conjunto",
+   "texto": "A entidade que apresente suas participações em coligada ou em empreendimento controlado em conjunto, utilizando o método da equivalência patrimonial, deve incluir, em sua demonstração dos fluxos de caixa, os fluxos referentes a esses investimentos e as distribuições e outros pagamentos ou recebimentos entre a entidade e a coligada ou o empreendimento controlado em conjunto."
+  },
+  {
+   "numero": "49",
+   "secao": "Aquisição e venda de controlada e outras unidades operacionais",
+   "texto": "Os fluxos de caixa agregados decorrentes da aquisição e da alienação de entidades controladas ou outras unidades operacionais devem ser apresentados separadamente e classificados como atividades de investimento."
+  },
+  {
+   "numero": "50",
+   "secao": "Aquisição e venda de controlada e outras unidades operacionais",
+   "texto": "A entidade deve divulgar, de modo agregado, com relação tanto à aquisição quanto à venda das entidades controladas ou outras unidades operacionais durante o período, cada um dos seguintes itens:\n(a) o valor total pago para aquisição ou o valor total recebido na venda;\n(b) a parcela do valor total da compra ou da venda que foi paga ou recebida exclusivamente por meio de caixa e equivalentes de caixa;\n(c) o montante de caixa e equivalentes de caixa de entidade controlada ou de outra unidade operacional adquirida ou vendida; e\n(d) o montante dos ativos e passivos, exceto caixa e equivalentes de caixa, reconhecidos pela entidade controlada ou por outra unidade operacional adquirida ou vendida, resumido pelas principais classificações."
+  },
+  {
+   "numero": "50A",
+   "secao": "Aquisição e venda de controlada e outras unidades operacionais",
+   "texto": "A entidade de investimento, conforme definido pela NBC TSP 17 – Demonstrações Contábeis Consolidadas, não precisa aplicar os itens 50(c) ou 50(d) ao investimento em controlada que deva ser mensurado ao valor justo por meio do resultado. A entidade controladora que não seja entidade de investimento não precisa aplicar os itens 50(c) ou 50(d) ao investimento em entidade de investimento controlada, na medida em que o investimento seja mensurado pelo valor justo por meio do resultado."
+  },
+  {
+   "numero": "51",
+   "secao": "Aquisição e venda de controlada e outras unidades operacionais",
+   "texto": "A apresentação separada dos efeitos dos fluxos de caixa resultantes da aquisição ou da venda de entidades controladas ou de outras unidades operacionais, em linhas específicas da demonstração, com a apresentação separada dos montantes dos ativos e passivos adquiridos ou alienados, possibilita a distinção desses fluxos de caixa daqueles decorrentes de outras atividades operacionais, de investimento e de financiamento. Os efeitos dos fluxos de caixa decorrentes da venda não devem ser deduzidos dos efeitos decorrentes da aquisição."
+  },
+  {
+   "numero": "52",
+   "secao": "Aquisição e venda de controlada e outras unidades operacionais",
+   "texto": "O montante consolidado pago (quando houver mais pagamentos que recebimentos) ou recebido (quando houver mais recebimentos do que pagamentos) como aquisição ou venda deve ser apresentado na demonstração dos fluxos de caixa como valor líquido de caixa e equivalentes de caixa resultante da aquisição ou da alienação."
+  },
+  {
+   "numero": "52A",
+   "secao": "Aquisição e venda de controlada e outras unidades operacionais",
+   "texto": "Os fluxos de caixa decorrentes de mudanças no percentual de participação em controlada que não resultem em perda do controle devem ser classificados como fluxos de caixa das atividades de financiamento, a menos que a controlada seja detida por entidade de investimento, conforme definido na NBC TSP 17, ou por meio de entidade de investimento controlada e deva ser mensurada ao valor justo por meio do resultado."
+  },
+  {
+   "numero": "52B",
+   "secao": "Aquisição e venda de controlada e outras unidades operacionais",
+   "texto": "As mudanças no percentual de participação em entidade controlada que não resultem na perda de controle, tais como compras ou vendas subsequentes de instrumentos patrimoniais da entidade controlada pela entidade controladora, devem ser tratadas contabilmente como transações patrimoniais (ver NBC TSP 17), a menos que a entidade controlada seja detida por entidade de investimento, ou por meio de entidade de investimento controlada e deva ser mensurada ao valor justo por meio do resultado. Portanto, os fluxos de caixa resultantes devem ser classificados da mesma forma que outras transações, conforme descrito no item 26."
+  },
+  {
+   "numero": "53",
+   "secao": "Aquisição e venda de controlada e outras unidades operacionais",
+   "texto": "Os ativos e os passivos, exceto os de caixa ou equivalentes de caixa, da entidade controlada ou outra unidade operacional adquirida ou alienada somente devem ser divulgados quando a entidade controlada ou a unidade operacional tiver reconhecido previamente esses ativos ou passivos. Por exemplo, quando a entidade do setor público que elabora demonstrações contábeis sob o regime de caixa é adquirida por outra entidade do setor público, a adquirente não precisa apresentar os ativos e os passivos (exceto caixa e equivalentes de caixa) da entidade adquirida, uma vez que aquela entidade não teria reconhecido ativos e passivos que não sejam caixa e equivalentes de caixa."
+  },
+  {
+   "numero": "54",
+   "secao": "Transações que não envolvem caixa ou equivalentes de caixa",
+   "texto": "Transações de investimento e de financiamento que não envolvam o uso de caixa ou equivalentes de caixa não devem ser incluídas na demonstração dos fluxos de caixa. Tais transações devem ser divulgadas nas notas explicativas às demonstrações contábeis, de modo que forneçam todas as informações relevantes sobre essas atividades de investimento e de financiamento."
+  },
+  {
+   "numero": "55",
+   "secao": "Transações que não envolvem caixa ou equivalentes de caixa",
+   "texto": "Muitas atividades de investimento e de financiamento não impactam diretamente os fluxos de caixa correntes, embora afetem a estrutura de capital e de ativos da entidade. A não inclusão dessas transações que não envolvem caixa na demonstração dos fluxos de caixa é consistente com o objetivo dessa demonstração, visto que tais itens não envolvem fluxos de caixa no período corrente. São exemplos de transações que não envolvem caixa ou equivalentes de caixa:\n(a) a aquisição de ativos por meio da troca de ativos, por meio da assunção direta do respectivo passivo ou ainda por meio de arrendamento financeiro; e\n(b) a conversão de dívida com terceiros em patrimônio líquido."
+  },
+  {
+   "numero": "55A",
+   "secao": "Mudanças em Passivos Decorrentes de Atividades de Financiamento",
+   "texto": "A entidade deve fornecer divulgações de informações que permitam aos usuários das demonstrações contábeis avaliar as mudanças nos passivos decorrentes de atividades de financiamento, incluindo tanto as alterações decorrentes de fluxos de caixa quanto as mudanças não monetárias."
+  },
+  {
+   "numero": "55B",
+   "secao": "Mudanças em Passivos Decorrentes de Atividades de Financiamento",
+   "texto": "Na medida necessária para satisfazer o requisito do item 55A, a entidade deve divulgar as seguintes mudanças nos passivos decorrentes de atividades de financiamento:\n(a) alterações decorrentes de fluxos de caixa de financiamento;\n(b) alterações resultantes da obtenção ou perda de controle de entidades controladas ou outras operações;\n(c) efeito das variações nas taxas de câmbio;\n(d) alterações nos valores justos; e\n(e) outras alterações."
+  },
+  {
+   "numero": "55C",
+   "secao": "Mudanças em Passivos Decorrentes de Atividades de Financiamento",
+   "texto": "Os passivos decorrentes de atividades de financiamento são aqueles para os quais os fluxos de caixa foram, ou os fluxos de caixa futuros serão, classificados na demonstração dos fluxos de caixa como fluxos de caixa das atividades de financiamento. Além disso, o requisito de divulgação do parágrafo 55A também se aplica às alterações em ativos financeiros (por exemplo, ativos que fazem proteção (hedge) de passivos decorrentes de atividades de financiamento) se os fluxos de caixa desses ativos financeiros foram, ou os fluxos de caixa futuros serão, incluídos nos fluxos de caixa das atividades de financiamento."
+  },
+  {
+   "numero": "55D",
+   "secao": "Mudanças em Passivos Decorrentes de Atividades de Financiamento",
+   "texto": "Uma forma de cumprir o requisito de divulgação do parágrafo 55A é por meio da apresentação de uma conciliação entre os saldos iniciais e finais no balanço patrimonial dos passivos decorrentes de atividades de financiamento, incluindo as alterações identificadas no parágrafo 55B. Quando a entidade divulgar tal conciliação, deverá fornecer informações suficientes para permitir que os usuários das demonstrações contábeis relacionem os itens incluídos na conciliação com o balanço patrimonial e a demonstração dos fluxos de caixa."
+  },
+  {
+   "numero": "55E",
+   "secao": "Mudanças em Passivos Decorrentes de Atividades de Financiamento",
+   "texto": "Se uma entidade fornecer a divulgação exigida pelo parágrafo 55A em conjunto com divulgações sobre alterações em outros ativos e passivos, deverá divulgar separadamente as alterações de passivo decorrentes de atividades de financiamento das alterações nesses outros ativos e passivos."
+  },
+  {
+   "numero": "56",
+   "secao": "Componente de caixa e equivalentes de caixa",
+   "texto": "A entidade deve divulgar os componentes de caixa e equivalentes de caixa e deve apresentar a conciliação dos valores em sua demonstração dos fluxos de caixa com os respectivos itens apresentados no balanço patrimonial."
+  },
+  {
+   "numero": "57",
+   "secao": "Componente de caixa e equivalentes de caixa",
+   "texto": "Em função da variedade de práticas de gestão de caixa e de produtos bancários e com vistas a atentar para a NBC TSP 11 – Apresentação das Demonstrações Contábeis, a entidade deve divulgar a política que adota na determinação da composição do caixa e dos equivalentes de caixa."
+  },
+  {
+   "numero": "58",
+   "secao": "Componente de caixa e equivalentes de caixa",
+   "texto": "O efeito de qualquer mudança na política para determinar os componentes de caixa e equivalentes de caixa, por exemplo, uma mudança na classificação de instrumentos financeiros anteriormente considerados como parte da carteira de investimentos de uma entidade, deve ser reportado de acordo com a NBC TSP 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro."
+  },
+  {
+   "numero": "59",
+   "secao": "Outras divulgações",
+   "texto": "A entidade deve divulgar, com comentário da administração em nota explicativa, os valores significativos de saldos de caixa e equivalentes de caixa que não estejam disponíveis para uso pela entidade econômica."
+  },
+  {
+   "numero": "60",
+   "secao": "Outras divulgações",
+   "texto": "Existem diversas circunstâncias em que os saldos de caixa e equivalentes de caixa da entidade não estão disponíveis para uso pela entidade econômica. Entre os exemplos, estão saldos de caixa e equivalentes de caixa em poder de entidade controlada que opere em país no qual se apliquem controles cambiais ou outras restrições legais que impeçam o uso geral dos saldos pela entidade controladora ou por outras entidades controladas."
+  },
+  {
+   "numero": "61",
+   "secao": "Outras divulgações",
+   "texto": "Informações adicionais podem ser importantes para que os usuários entendam a posição financeira e a liquidez da entidade. A divulgação de tais informações, com as respectivas descrições contidas em notas explicativas, é recomendada e pode incluir:\n(a) o montante de linhas de crédito obtidas, mas não utilizadas, que podem estar disponíveis para futuras atividades operacionais e para satisfazer a compromissos de capital, indicando restrições, se houver, sobre o uso de tais linhas de crédito; e\n(b) (eliminada);\n(c) o montante e a natureza de saldos de caixa não disponíveis."
+  },
+  {
+   "numero": "62",
+   "secao": "Outras divulgações",
+   "texto": "Quando recursos ou alocações orçamentárias são elaborados sob o regime de caixa, a demonstração dos fluxos de caixa pode auxiliar os usuários a compreender a relação entre as atividades ou os programas da entidade e a informação orçamentária do governo. Consulte a NBC TSP 11 e a NBC TSP 13 – Apresentação de Informação Orçamentária nas Demonstrações Contábeis para mais informações sobre a comparação dos valores orçados e realizados.\n63 a 64. (Não convergidos)."
+  }
+ ]
+}

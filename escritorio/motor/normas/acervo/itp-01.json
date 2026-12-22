@@ -1,0 +1,93 @@
+{
+ "codigo": "ITP 01",
+ "codigoNoTexto": null,
+ "titulo": "Apuração de Haveres",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/ITP_01_Apuracao%20de%20Haveres.docx",
+  "pagina": null,
+  "arquivo": "ITP_01_Apuracao de Haveres.docx",
+  "sha256": "7ffdea5237b3fa504f16fbed58a8aa89ad9e0c63a7ba65174986fb7a8d5b544d"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [],
+ "versao": "c5d6055b9908",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "Esta Interpretação estabelece regras e procedimentos específicos aplicáveis à apuração de haveres de sociedades empresárias e não empresárias, personificadas ou não; alinha as práticas contábeis com a legislação vigente, por decisão judicial, arbitral ou voluntária; e assegura a equidade, transparência e fidedignidade na apuração das participações societárias."
+  },
+  {
+   "numero": "2",
+   "secao": null,
+   "texto": "O objetivo é constituir um conjunto de orientações técnico-científicas que possibilitem a aplicação dos procedimentos de identificação, mensuração e quantificação do valor patrimonial na apuração de haveres devidos a sócios, acionistas ou terceiros interessados nos casos de dissolução total ou parcial de sociedade."
+  },
+  {
+   "numero": "3",
+   "secao": null,
+   "texto": "Esta Interpretação deve ser adotada por todos os profissionais e empresas contábeis, independentemente da forma processual na qual se insere a apuração de haveres, observadas as exigências da legislação e de outras normas aplicáveis, se houver."
+  },
+  {
+   "numero": "4",
+   "secao": "Definições",
+   "texto": "Apuração de haveres é o processo que congrega um conjunto de procedimentos técnicos contábeis destinados à avaliação do patrimônio de uma sociedade, com vistas a estipular o valor dos haveres, ou deveres, a cada sócio, acionista ou terceiro interessado, conforme descrito no item 2 desta Norma, em determinada data-base."
+  },
+  {
+   "numero": "5",
+   "secao": "Definições",
+   "texto": "A apuração de haveres judicial é realizada em processos que tramitam no Poder Judiciário. A apuração de haveres extrajudicial é aquela que ocorre voluntariamente entre os sócios, acionistas ou interessados, no procedimento arbitral ou em qualquer outro meio e que venham a resultar na apuração do patrimônio da sociedade."
+  },
+  {
+   "numero": "6",
+   "secao": "Princípios Gerais",
+   "texto": "Além dos aspectos jurídicos e contratuais envolvidos, o processo de apuração de haveres deve ser conduzido e executado de acordo com as normas legais associadas, com especial destaque para os princípios da transparência, equidade, fidedignidade e legalidade, definidos a seguir:\na) transparência refere-se à garantia de clareza, rastreabilidade e acessibilidade das informações a todos os envolvidos no processo;\nb) equidade refere-se à necessária aplicação compromissada da técnica, com imparcialidade e respeito no tratamento de todos os sócios, acionistas ou interessados;\nc) fidedignidade refere-se à aplicação de técnicas e procedimentos, em obediência às Normas Brasileiras de Contabilidade, que permitam uma apuração que reflita com confiabilidade o valor do patrimônio avaliado em determinada data e, consequentemente, a quantificação dos haveres de seus sócios, acionistas ou interessados; e\nd) legalidade refere-se à utilização das legislações vigentes na época da apuração dos haveres."
+  },
+  {
+   "numero": "7",
+   "secao": "Procedimentos",
+   "texto": "Aplicam-se à apuração de haveres os procedimentos técnicos estabelecidos na NBC TP 01, e cabe ao perito contábil indicar e fundamentar a escolha do método, nos termos estabelecidos na NBC TP 01."
+  },
+  {
+   "numero": "8",
+   "secao": "Métodos Aplicáveis",
+   "texto": "São aplicáveis aos processos de apuração de haveres, além do previsto nos atos constitutivos, em outros instrumentos de relações jurídicas estabelecidas e nas decisões proferidas em processos judiciais, extrajudiciais ou procedimentos arbitrais, conforme o caso, os seguintes métodos:\na) Valor Patrimonial Contábil (VPC): é o valor resultante da comparação entre ativos e passivos escriturados, em Balanço Patrimonial, levantado na data da resolução, aceitos pelos sócios e acionistas como valores de saída.\nb) Balanço de Determinação (BD): para fins desta Norma, considera-se o Balanço de Determinação o método de apuração de todos os bens e direitos do ativo, tangíveis e intangíveis, e de todo o passivo, a preço de saída. Este método é aplicável, preferencialmente, em situações de dissenso entre sócios, acionistas ou interessados.\nc) Fluxo de Caixa Descontado (FCD): apuração com base na projeção do valor presente dos fluxos de caixa futuros da sociedade, ajustado por uma taxa de desconto apropriada. Este método é aplicável em situações com disponibilidade de dados financeiros e contábeis, com destaque para sociedades com ativos intangíveis significativos ou potencial de crescimento elevado.\nd) Múltiplos de Mercado (MM): apuração comparada com outras empresas do mesmo setor de negócios, utilizando-se um conjunto de múltiplos financeiros adequados ao contexto da sociedade avalianda. Esse método é aplicável quando há padrões de apuração, e dados que permitam comparação."
+  },
+  {
+   "numero": "9",
+   "secao": "Métodos Aplicáveis",
+   "texto": "Nos casos de autocomposição direta entre as partes interessadas, estas podem estabelecer o critério a ser seguido, devendo o profissional, no que couber, atrelar o seu trabalho às exigências desta ITP, observando que se trata de critérios ajustados para o trabalho específico."
+  },
+  {
+   "numero": "10",
+   "secao": "Métodos Aplicáveis",
+   "texto": "O perito contábil nomeado ou contratado deverá seguir o método estabelecido em instrumento contratual, decisão judicial ou deliberação específica. Na ausência de definição expressa, deverá adotar o balanço de determinação como método na apuração dos haveres. Caso não seja possível aplicar o método indicado no item 9, o perito contábil deverá justificar e fundamentar a escolha do método adotado, considerando as características do objeto, em conformidade com as diretrizes estabelecidas na NBC TP 01."
+  },
+  {
+   "numero": "11",
+   "secao": "DEMONSTRAÇÕES CONTÁBEIS E RELATÓRIOS APLICÁVEIS",
+   "texto": "As demonstrações contábeis e os relatórios adequados a instrumentalizar a apuração de haveres são de natureza contábil e consistem em:\na) Balanço Patrimonial: é a demonstração contábil que apresenta ativos, passivos e patrimônio líquido da entidade em uma data específica, na data da apuração dos haveres. Também denominado de balanço especial ou balanço de determinação, deve ser elaborado conforme as normas brasileiras de contabilidade e o modelo contábil a ela aplicável, no que couber.\nb) Demonstração do Fluxo de Caixa: é a demonstração contábil que avalia a capacidade da entidade para gerar caixa e seus equivalentes e as necessidades da entidade para utilizar esses fluxos de caixa. Independentemente dos critérios e das variáveis definidas para mensurar os haveres, sua elaboração deve seguir os requisitos para a apresentação da demonstração dos fluxos de caixa editados pelo Conselho Federal de Contabilidade (CFC), em especial aqueles apresentados na NBC TG 03, que define os requisitos para a apresentação da demonstração dos fluxos de caixa e das respectivas divulgações.\nc) Demonstração dos Múltiplos de Mercado: é a demonstração comparada dos indicadores financeiros (múltiplos financeiros) da entidade objeto da apuração de haveres com os indicadores de outras empresas do mesmo setor de negócios.\nd) Demonstrações específicas: são demonstrações com estruturas próprias definidas em contratos, ou definidas e homologadas em processos de autocomposição."
+  },
+  {
+   "numero": "12",
+   "secao": "Notas Explicativas",
+   "texto": "Independentemente da demonstração definida para o caso, esta deverá ser acompanhada por notas explicativas que detalhem a composição dos saldos ou valores apurados, incluindo, no mínimo:\na) o critério adotado para apuração dos haveres;\nb) o tipo e a estrutura das demonstrações apresentadas;\nc) os critérios e ajustes utilizados na avaliação dos elementos que compõem as demonstrações (ativos, passivos e variáveis que influenciam os fluxos);\nd) os parâmetros de materialidade e relevância aplicados na avaliação dos elementos."
+  },
+  {
+   "numero": "13",
+   "secao": "Notas Explicativas",
+   "texto": "Quando for utilizada demonstração específica, conforme a alínea “d” do item 12, o perito contábil deverá destacar essa condição em nota explicativa indicar as condições que o levaram a adoção de modelo diverso e destacar a aderência aos termos gerais desta ITP e a sua compatibilidade às normas brasileiras de contabilidade, em especial, a NBC TP 01."
+  },
+  {
+   "numero": "14",
+   "secao": "Premissa de Continuidade Operacional",
+   "texto": "A Estrutura Conceitual para Relatório Financeiro e as demais normas editadas pelo Conselho Federal de Contabilidade (CFC) preveem que as demonstrações contábeis devem ser elaboradas sob a premissa de continuidade operacional, pressupondo que a entidade permanecerá em funcionamento no futuro previsível, sem intenção ou necessidade de encerramento ou liquidação. Essa premissa se mantém válida no contexto da apuração de haveres, conforme disposto a seguir:\na) essa diretriz distingue a apuração de haveres dos processos de liquidação regidos pela NBC TG 900 – Entidades em Liquidação, nos quais as demonstrações são elaboradas sob bases distintas da premissa de continuidade operacional.\nb) no contexto de apuração de haveres, a elaboração das demonstrações e dos relatórios deve seguir as normas contábeis aplicáveis às entidades em continuidade."
+  },
+  {
+   "numero": "15",
+   "secao": "LAUDO PERICIAL CONTÁBIL E PARECER PERICIAL CONTÁBIL",
+   "texto": "O laudo pericial contábil e o parecer técnico contábil, para fins de apuração de haveres, devem seguir as mesmas delimitações expostas na NBC TP 01."
+  }
+ ]
+}

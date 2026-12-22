@@ -1,0 +1,233 @@
+{
+ "codigo": "NBC PP 01",
+ "codigoNoTexto": null,
+ "titulo": "Perito Contábil",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPP01(R2).doc",
+  "pagina": null,
+  "arquivo": "NBCPP01(R2).doc",
+  "sha256": "73f082b9f9384181620d2b8bda0b0dd553bf9335e6dda91bba8504bc66e656b1"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [],
+ "versao": "a51a003b4aaa",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "Esta Norma estabelece diretrizes inerentes à atuação do contador na função pericial contábil."
+  },
+  {
+   "numero": "2",
+   "secao": "CONCEITO",
+   "texto": "Perito contábil é o contador detentor de conhecimento técnico e científico, regularmente registrado em Conselho Regional de Contabilidade (CRC) e, preferencialmente, no Cadastro Nacional dos Peritos Contábeis (CNPC), que exerce a atividade pericial de forma pessoal ou por meio de órgão técnico ou científico, com as seguintes denominações:\n(a) perito do juízo é o contador nomeado pelo Poder Judiciário para exercício da perícia contábil;\n(b) perito arbitral é o contador nomeado em arbitragem para exercício da perícia contábil;\n(c) perito oficial é o contador investido na função por lei e pertencente a órgão especial do Estado; e\n(d) assistente técnico é o contador ou órgão técnico ou científico indicado e contratado pela parte em perícias contábeis."
+  },
+  {
+   "numero": "3",
+   "secao": "ALCANCE",
+   "texto": "Esta Norma aplica-se aos contadores que exercem a função pericial."
+  },
+  {
+   "numero": "4",
+   "secao": "ALCANCE",
+   "texto": "Aplica-se ao perito contábil as normas técnicas, éticas e profissionais, especialmente a NBC PG 01 – Código de Ética Profissional do Contador, a NBC PG 100 – Cumprimento do Código, dos Princípios Fundamentais e da Estrutura Conceitual e a NBC PG 300 – Contadores que Prestam Serviços (Contadores Externos) e a NBC PG 12 – Educação Profissional Continuada naqueles aspectos não abordados por esta Norma."
+  },
+  {
+   "numero": "5",
+   "secao": "HABILITAÇÃO PROFISSIONAL",
+   "texto": "O perito contábil deve comprovar sua habilitação por intermédio de Certidão de Regularidade Profissional atualizada, emitida pelos Conselhos Regionais de Contabilidade ou do Cadastro Nacional de Peritos Contábeis do CFC. O perito contábil deve anexá-las no primeiro ato de sua manifestação e no laudo pericial contábil ou parecer técnico contábil para o cumprimento do dever informacional, do reconhecimento profissional e da especialização na matéria."
+  },
+  {
+   "numero": "6",
+   "secao": "HABILITAÇÃO PROFISSIONAL",
+   "texto": "A indicação ou a contratação de assistente técnico ocorre quando a parte ou o contratante desejar ser assistida por contador, ou comprovar algo que dependa de conhecimento técnico-científico, razão pela qual o profissional só deve aceitar o encargo se reconhecer estar capacitado com conhecimento, discernimento e independência técnica e profissional para a realização do trabalho, respeitado o alcance de sua assistência técnica pericial."
+  },
+  {
+   "numero": "7",
+   "secao": "IMPEDIMENTOS PROFISSIONAIS",
+   "texto": "Impedimentos profissionais são situações fáticas ou circunstanciais que impossibilitam o perito contábil de exercer, regularmente, suas funções ou realizar atividade pericial em processo judicial ou extrajudicial, inclusive arbitral. Os itens previstos nesta Norma explicitam os conflitos de interesse motivadores dos impedimentos a que está sujeito o perito contábil, nos termos da legislação vigente."
+  },
+  {
+   "numero": "8",
+   "secao": "IMPEDIMENTOS PROFISSIONAIS",
+   "texto": "Caso o perito contábil não possa exercer suas atividades com isenção, é fator determinante que ele se declare impedido, após nomeado ou indicado, quando ocorrerem as situações previstas nesta Norma."
+  },
+  {
+   "numero": "9",
+   "secao": "IMPEDIMENTOS PROFISSIONAIS",
+   "texto": "Quando nomeado, o perito contábil deve dirigir petição, no prazo legal, justificando a escusa ou o motivo do impedimento."
+  },
+  {
+   "numero": "10",
+   "secao": "IMPEDIMENTOS PROFISSIONAIS",
+   "texto": "Quando indicado nos autos pela parte e não aceitando o encargo, o assistente técnico deve comunicar sua recusa e solicitar a formalização da sua retirada nos autos, devidamente justificada por escrito."
+  },
+  {
+   "numero": "11",
+   "secao": "IMPEDIMENTOS PROFISSIONAIS",
+   "texto": "O assistente técnico vinculado ao cliente, por contratação, deve ter consciência de que a sua função é um meio de contribuir para que a perícia alcance o seu objetivo sob as questões colocadas pelos interessados para as soluções justas, deve zelar pela sua liberdade e independência profissional, sendo-lhe defeso expor os fatos falseando deliberadamente a verdade ou induzir o perito nomeado ou os interessados a erro."
+  },
+  {
+   "numero": "12",
+   "secao": "IMPEDIMENTOS PROFISSIONAIS",
+   "texto": "O assistente técnico não deve aceitar sua indicação nos autos de quem já tenha assistente constituído, sem prévio conhecimento deste, salvo por motivo justo ou para adoção de medidas judiciais ou arbitrais urgentes e inadiáveis."
+  },
+  {
+   "numero": "13",
+   "secao": "IMPEDIMENTOS PROFISSIONAIS",
+   "texto": "Os contadores integrantes da mesma sociedade profissional, ou reunidos em caráter permanente para cooperação recíproca, não podem prestar assistência técnica no âmbito extrajudicial ou judicial ou na arbitragem para clientes com interesses opostos."
+  },
+  {
+   "numero": "14",
+   "secao": "IMPEDIMENTO E SUSPEIÇÃO LEGAL",
+   "texto": "O perito nomeado deve se declarar impedido quando não puder exercer suas atividades, observadas as disposições legais. Os casos de impedimento a que está sujeito o perito nomeado são os seguintes:\n(a) quanto nele estiver postulando, como defensor público, advogado ou membro do Ministério Público, seu cônjuge ou companheiro, ou qualquer parente, consanguíneo ou afim, em linha reta ou colateral até o terceiro grau, inclusive;\n(b) quando for parte no processo ele próprio, seu cônjuge ou companheiro, ou parente, consanguíneo ou afim, em linha reta ou na colateral até o terceiro grau, inclusive;\n(c) quando for sócio ou membro de direção ou de administração de pessoa jurídica parte no processo;\n(d) quando for herdeiro presuntivo, donatário ou empregador de qualquer das partes;\n(e) em que figure como parte instituição de ensino com a qual tenha relação de emprego ou decorrente de contrato de prestação de serviços;\n(f) em que figure como parte cliente do escritório de advocacia de seu cônjuge, companheiro ou parente, consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau, inclusive, mesmo que patrocinado por advogado de outro escritório;\n(g) quando promover ação contra a parte ou seu advogado;\n(h) quando for amigo íntimo ou inimigo de qualquer das partes ou de seus advogados; e\n(i) quando tiver atuado como assistente técnico de qualquer uma das partes nos 3 anos anteriores, observada a ciência da sua nomeação."
+  },
+  {
+   "numero": "15",
+   "secao": "IMPEDIMENTO E SUSPEIÇÃO LEGAL",
+   "texto": "O perito contábil deve declarar-se suspeito quando, após nomeado ou contratado, verificar a ocorrência de situações que venham suscitar suspeição em função da sua imparcialidade ou independência e, dessa maneira, comprometer o resultado do seu trabalho em relação à decisão."
+  },
+  {
+   "numero": "16",
+   "secao": "IMPEDIMENTO E SUSPEIÇÃO LEGAL",
+   "texto": "Os casos de suspeição a que está sujeito o perito nomeado são os seguintes:\n(a) quando receber presentes de pessoas que tiverem interesse na causa antes ou depois de iniciado o processo;\n(b) quando tiver aconselhado alguma das partes acerca do objeto da causa ou que subministrar meios para atender às despesas do litígio;\n(c) quando qualquer das partes for sua credora ou devedora, de seu cônjuge ou companheiro ou de parentes destes, em linha reta até o terceiro grau, inclusive;\n(d) quando for interessado no julgamento do processo em favor de qualquer das partes; e\n(e) por motivo de foro íntimo."
+  },
+  {
+   "numero": "17",
+   "secao": "RESPONSABILIDADE E ZELO PROFISSIONAL",
+   "texto": "O perito contábil deve conhecer as responsabilidades sociais, éticas, profissionais e legais às quais está sujeito no momento em que aceita o encargo para a execução de perícias contábeis judiciais e extrajudiciais, inclusive arbitral."
+  },
+  {
+   "numero": "18",
+   "secao": "RESPONSABILIDADE E ZELO PROFISSIONAL",
+   "texto": "O termo “responsabilidade” refere-se à obrigação do perito contábil de respeitar os princípios da ética e do direito, atuando com lealdade, idoneidade e honestidade no desempenho de suas atividades, sob pena de responder civil, criminal, ética e profissionalmente por seus atos."
+  },
+  {
+   "numero": "19",
+   "secao": "RESPONSABILIDADE E ZELO PROFISSIONAL",
+   "texto": "Ciente do livre exercício profissional, deve o perito nomeado, sempre que possível e se não houver prejuízo aos seus compromissos profissionais e às suas finanças pessoais, em colaboração com o Poder Judiciário, aceitar o encargo confiado ou escusar-se do encargo, no prazo legal, apresentando suas razões."
+  },
+  {
+   "numero": "20",
+   "secao": "RESPONSABILIDADE E ZELO PROFISSIONAL",
+   "texto": "O perito nomeado, no desempenho de suas funções, deve propugnar pela imparcialidade, dispensando igualdade de tratamento às partes e, especialmente, aos assistentes técnicos. Não se considera parcialidade, entre outros, os seguintes aspectos:\n(a) atender às partes ou a assistentes técnicos, desde que se assegure igualdade de oportunidades; ou\n(b) fazer uso de trabalho técnico-científico anteriormente publicado pelo perito nomeado que verse sobre matéria em discussão."
+  },
+  {
+   "numero": "21",
+   "secao": "Responsabilidade civil e penal",
+   "texto": "A legislação civil determina responsabilidades e penalidades para o profissional que exerce a função de perito, as quais consistem em multa, indenização e inabilitação."
+  },
+  {
+   "numero": "22",
+   "secao": "Responsabilidade civil e penal",
+   "texto": "A legislação penal estabelece penas de multa e reclusão para os profissionais que exercem a atividade pericial que descumprirem as normas legais."
+  },
+  {
+   "numero": "23",
+   "secao": "Zelo profissional",
+   "texto": "O termo “zelo”, para o perito contábil, refere-se ao cuidado que ele deve dispensar, na execução de suas tarefas, em relação à sua conduta, a documentos, prazos, tratamento dispensado às autoridades, aos integrantes da lide e aos demais profissionais, de forma que sua pessoa seja respeitada, seu trabalho levado a bom termo e, consequentemente, o laudo pericial contábil e o parecer técnico contábil sejam dignos de fé pública."
+  },
+  {
+   "numero": "24",
+   "secao": "Zelo profissional",
+   "texto": "O zelo profissional do perito contábil na realização dos trabalhos periciais compreende:\n(a) cumprir os prazos fixados pelo juiz em perícia judicial e nos termos contratados em perícia extrajudicial, inclusive arbitral;\n(b) comunicar ao juízo, antes do início da perícia, caso o prazo estipulado no despacho judicial para entrega do laudo pericial contábil seja incompatível com a extensão do trabalho, e sugerir o prazo que entenda adequado;\n(c) assumir a responsabilidade pessoal por todas as informações prestadas em matéria objeto da perícia, os quesitos respondidos, os procedimentos adotados, as diligências realizadas, os valores apurados e as conclusões apresentadas no laudo pericial contábil e no parecer técnico contábil;\n(d) prestar os esclarecimentos determinados pela autoridade competente, respeitados os prazos legais ou contratuais;\n(e) propugnar pela celeridade processual, valendo-se dos meios que garantam eficiência, segurança, publicidade dos atos periciais, economicidade, o contraditório e a ampla defesa;\n(f) ser prudente, no limite dos aspectos técnico-científicos, e atento às consequências advindas dos seus atos; e\n(g) ser receptivo aos argumentos e críticas, podendo ratificar ou retificar o posicionamento anterior."
+  },
+  {
+   "numero": "25",
+   "secao": "Zelo profissional",
+   "texto": "A transparência e o respeito recíprocos entre o perito nomeado e os assistentes técnicos pressupõem tratamento impessoal, restringindo os trabalhos, exclusivamente, ao conteúdo técnico-científico."
+  },
+  {
+   "numero": "26",
+   "secao": "Zelo profissional",
+   "texto": "O perito contábil é responsável pelo trabalho de sua equipe técnica."
+  },
+  {
+   "numero": "27",
+   "secao": "Zelo profissional",
+   "texto": "Quando não for possível concluir o laudo pericial contábil no prazo fixado pela autoridade competente, deve o perito nomeado requerer a sua dilação antes de vencido aquele, apresentando os motivos que ensejaram a solicitação."
+  },
+  {
+   "numero": "28",
+   "secao": "Zelo profissional",
+   "texto": "Na perícia extrajudicial, o perito contábil deve estipular, na proposta de trabalho e honorários, os prazos necessários para a execução dos serviços e a respectiva descrição. Essas informações devem ser formalizadas posteriormente no contrato de prestação de serviços firmado com o contratante."
+  },
+  {
+   "numero": "29",
+   "secao": "Zelo profissional",
+   "texto": "A realização de diligências, para a busca de elementos de provas, quando necessária, deve ser comunicada aos assistentes técnicos com antecedência legal."
+  },
+  {
+   "numero": "30",
+   "secao": "UTILIZAÇÃO DE TRABALHO DE ESPECIALISTA EM TRABALHOS MULTIDISCIPLINARES",
+   "texto": "Tratando-se de perícia que abranja mais de uma área de conhecimento especializado, o perito contábil deve comunicar ao juízo a necessidade de utilização de trabalho de especialista para realização da perícia."
+  },
+  {
+   "numero": "31",
+   "secao": "UTILIZAÇÃO DE TRABALHO DE ESPECIALISTA EM TRABALHOS MULTIDISCIPLINARES",
+   "texto": "Esse tipo de trabalho difere da perícia complexa relacionada no item 07 da NBC TP 01."
+  },
+  {
+   "numero": "32",
+   "secao": "PLANEJAMENTO E HONORÁRIOS",
+   "texto": "Na elaboração do planejamento e da respectiva proposta de honorários, o perito contábil deve considerar, entre outros fatores: o tempo, as etapas de trabalho previstas, a relevância, o vulto, os recursos tecnológicos, a extensão e profundidade dos exames e testes periciais, o risco, a responsabilidade, a complexidade operacional, a equipe técnica, o lugar e o tempo de execução e gestão exigidos para a prestação do serviço, as peculiaridades regionais, a forma de recebimento, os requisitos específicos de formação técnica, de habilitação legal e experiência e as condições especiais que envolvem a independência profissional, a competência e o renome do profissional e a possibilidade de ficar o perito contábil impedido de atuar em outros casos."
+  },
+  {
+   "numero": "33",
+   "secao": "PLANEJAMENTO E HONORÁRIOS",
+   "texto": "O perito contábil deve primar pela evidenciação dos critérios orientativos adotados na formação do preço dentro da proporcionalidade e razoabilidade que cada caso requer, objetivando a aprovação da sua proposta de honorários."
+  },
+  {
+   "numero": "34",
+   "secao": "Elaboração de proposta",
+   "texto": "O perito contábil deve elaborar a proposta de honorários, quando possível, descrevendo o planejamento de forma a atender ao objeto e alcance do objetivo da perícia, e considerar as várias etapas do trabalho pericial até o término da instrução ou homologação do laudo pericial contábil."
+  },
+  {
+   "numero": "35",
+   "secao": "Elaboração de proposta",
+   "texto": "O perito contábil deve ressalvar que as despesas com viagens, hospedagens, transporte, alimentação e outras despesas não estão inclusas na proposta de honorários, os quais devem ser objeto de pedido formal de ressarcimento."
+  },
+  {
+   "numero": "36",
+   "secao": "Elaboração de proposta",
+   "texto": "O assistente técnico deve celebrar contrato de prestação de serviços com o seu cliente, observando as normas estabelecidas pelo Conselho Federal de Contabilidade."
+  },
+  {
+   "numero": "37",
+   "secao": "Quesitos suplementares",
+   "texto": "O perito contábil deve ressaltar em sua proposta de honorários que essa não contempla os honorários relativos a quesitos suplementares. Quando houver necessidade de complementação de honorários, deverão ser apresentadas as justificativas objetivando à sua aprovação."
+  },
+  {
+   "numero": "38",
+   "secao": "Levantamento dos honorários",
+   "texto": "O perito nomeado pode requerer a liberação de até 50% dos honorários depositados, quando julgar necessário para o custeio antes do início dos trabalhos, sendo defeso o perito contábil receber honorários diretamente dos litigantes ou de seus procuradores ou prepostos, salvo disposição em contrário determinada pela autoridade competente."
+  },
+  {
+   "numero": "39",
+   "secao": "Devolução de honorários",
+   "texto": "Quando a perícia for considerada inconclusiva ou deficiente, ou quando o perito for substituído, pode a autoridade competente determinar a redução ou a devolução do valor dos honorários já recebidos, condição que obriga o perito contábil a obedecer ao comando decisório e efetuar a devolução do valor determinado."
+  },
+  {
+   "numero": "40",
+   "secao": "Execução de honorários periciais",
+   "texto": "Os honorários periciais fixados ou arbitrados e não quitados podem ser executados, judicialmente, pelo perito contábil em conformidade com os dispositivos do Código de Processo Civil."
+  },
+  {
+   "numero": "41",
+   "secao": "ESCLARECIMENTOS",
+   "texto": "O perito contábil deve prestar esclarecimentos sobre o conteúdo do laudo pericial contábil ou do parecer técnico contábil, em atendimento à determinação da autoridade competente."
+  },
+  {
+   "numero": "42",
+   "secao": "ESCLARECIMENTOS",
+   "texto": "Se o pedido de esclarecimentos tratar de matéria relacionada ao objeto da perícia, mas, para além do planejamento previamente definido, o pedido será caracterizado como quesito suplementar."
+  },
+  {
+   "numero": "43",
+   "secao": "TERMOS OFENSIVOS",
+   "texto": "Palavras e termos ofensivos: o perito contábil que se sentir ofendido por expressões injuriosas, de forma escrita ou verbal, pode tomar as seguintes providências:\n(a) sendo a ofensa escrita ou verbal, por qualquer das partes, peritos ou advogados, o perito contábil ofendido pode requerer da autoridade competente que mande riscar os termos ofensivos dos autos ou cassada a palavra;\n(b) as providências adotadas, na forma prevista na alínea (a), não impedem outras medidas de ordem administrativa, civil ou criminal; e\n(c) quando a perícia ocorrer no âmbito extrajudicial e houver ofensas entre peritos contábeis, o fato pode ser comunicado pelo ofendido ao Conselho Regional de Contabilidade para as providências cabíveis, independentemente de outras medidas de ordem administrativa, civil ou criminal."
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "codigo": "NBC PP 02",
+ "codigoNoTexto": null,
+ "titulo": "Exame de Qualificação Técnica para Perito Contábil",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPP02(R1).doc",
+  "pagina": null,
+  "arquivo": "NBCPP02(R1).doc",
+  "sha256": "dba84b6ff577f62c65d134ab0fe6f7dad333505088466699bcd3e23b5514cad7"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [],
+ "versao": "9ec5b8bef85f",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "O Exame de Qualificação Técnica (EQT) para perito contábil tem por objetivo aferir o nível de conhecimento e a competência técnico-profissional necessários ao contador que pretende atuar na atividade de perícia contábil."
+  },
+  {
+   "numero": "2",
+   "secao": null,
+   "texto": "O EQT para perito contábil será implementado pela aplicação de prova escrita, conforme definido nesta norma."
+  },
+  {
+   "numero": "3",
+   "secao": null,
+   "texto": "A aprovação na prova de Qualificação Técnica para perito contábil assegura ao contador, com registro profissional ativo, o registro no Cadastro Nacional de Peritos Contábeis (CNPC) do Conselho Federal de Contabilidade (CFC)."
+  },
+  {
+   "numero": "4",
+   "secao": "Administração",
+   "texto": "O EQT para Perito é regido pelo CFC, que institui a Comissão Técnica do Exame - Perícia, formada por contadores, com experiência em Perícia Contábil e registro no CNPC."
+  },
+  {
+   "numero": "5",
+   "secao": "Administração",
+   "texto": "A Comissão Técnica do Exame - Perícia deve se reunir, em conjunto ou separadamente, sempre que convocada pelo presidente CFC."
+  },
+  {
+   "numero": "6",
+   "secao": "Forma e conteúdo das provas",
+   "texto": "O Exame de Qualificação Técnica para Perito será realizado por meio de aplicação de provas no formato presencial ou digital, contemplando questões para respostas objetivas e/ou questões para respostas dissertativas, conforme regras previstas em edital."
+  },
+  {
+   "numero": "7",
+   "secao": "Forma e conteúdo das provas",
+   "texto": "As provas são aplicadas em ambientes físicos ou virtuais, a serem divulgados, por meio de edital, pelo CFC e pela empresa contratada."
+  },
+  {
+   "numero": "8",
+   "secao": "Forma e conteúdo das provas",
+   "texto": "Os conteúdos cobrados na prova estarão dispostos no edital de cada edição."
+  },
+  {
+   "numero": "9",
+   "secao": "Forma e conteúdo das provas",
+   "texto": "O CFC deve providenciar a divulgação em seu portal, na internet, do edital, com a antecedência mínima 60 (sessenta) dias em relação à data do início da aplicação das provas."
+  },
+  {
+   "numero": "10",
+   "secao": "Aprovação e periodicidade",
+   "texto": "O candidato será aprovado se obtiver, no mínimo, 60% (sessenta por cento) dos pontos das questões objetivas e 60% (sessenta por cento) dos pontos da soma das questões dissertativas previstos para cada prova, conforme regras previstas no edital."
+  },
+  {
+   "numero": "11",
+   "secao": "Aprovação e periodicidade",
+   "texto": "A prova deve ser aplicada, pelo menos, uma vez por ano, conforme estabelecido em edital."
+  },
+  {
+   "numero": "12",
+   "secao": "Certidão de aprovação",
+   "texto": "O CFC disponibilizará em seu portal a Certidão de Aprovação no Exame, a partir da data de publicação do resultado final no Diário Oficial da União (DOU)."
+  },
+  {
+   "numero": "13",
+   "secao": "Recursos",
+   "texto": "O candidato inscrito no exame pode interpor recurso sobre o teor das provas objetivas e/ou dissertativas, sem efeito suspensivo, dentro dos prazos e instâncias definidos no edital."
+  },
+  {
+   "numero": "14",
+   "secao": "Impedimentos: preparação de candidatos e participação",
+   "texto": "O CFC e os CRCs, seus conselheiros efetivos e suplentes, seus funcionários, seus delegados, seus representantes, os integrantes de suas Comissões e de Grupos de Trabalho de Perícia e os integrantes da CAE não podem oferecer ou apoiar, a qualquer título, cursos preparatórios para os candidatos ao EQT para perito contábil ou deles participar, a qualquer título ou função, exceto na condição de aluno."
+  },
+  {
+   "numero": "15",
+   "secao": "Impedimentos: preparação de candidatos e participação",
+   "texto": "Os membros efetivos da CAE não podem se submeter ao EQT para perito contábil de que trata esta norma, no período em que estiverem nessa condição."
+  },
+  {
+   "numero": "16",
+   "secao": "Impedimentos: preparação de candidatos e participação",
+   "texto": "O descumprimento do disposto no item anterior caracteriza infração de natureza ética, sujeitando-se o infrator às penalidades previstas no Código de Ética Profissional do Contador."
+  },
+  {
+   "numero": "17",
+   "secao": "Divulgação",
+   "texto": "O CFC deve desenvolver campanha no sentido de esclarecer e divulgar o Exame de Qualificação Técnica para Peritos e compartilhar com os CRCs, visando a divulgação no âmbito de sua jurisdição."
+  },
+  {
+   "numero": "18",
+   "secao": "Disposições finais",
+   "texto": "O CFC adotará as providências necessárias ao atendimento do disposto na presente norma, competindo ao seu Plenário interpretá-la quando se fizer necessário."
+  },
+  {
+   "numero": "19",
+   "secao": "Disposições finais",
+   "texto": "O profissional da contabilidade, registrado no CNPC, deve manter os seus dados cadastrais atualizados no Conselho Regional de Contabilidade (CRC) de sua jurisdição."
+  },
+  {
+   "numero": "20",
+   "secao": "Disposições finais",
+   "texto": "A permanência do profissional no CNPC é condicionada ao cumprimento do Programa de Educação Profissional Continuada (PEPC)."
+  },
+  {
+   "numero": "21",
+   "secao": "Disposições finais",
+   "texto": "Será excluído, de ofício, do CNPC o profissional que:\n(a) não comprovar o cumprimento do PEPC, nos termos das resoluções do CFC, esgotados os prazos recursais previstos na Norma que disciplina o Programa;\n(b) tiver o registro profissional baixado, cancelado ou cassado;\n(c) solicitar a baixa do CNPC."
+  },
+  {
+   "numero": "22",
+   "secao": "Disposições finais",
+   "texto": "Na aplicação das alíneas (a) e (c) do item 20, e quando houver o restabelecimento do registro profissional, o CNPC será restabelecido após a aprovação do profissional em novo Exame de Qualificação Técnica, para perito."
+  },
+  {
+   "numero": "23",
+   "secao": "Vigência",
+   "texto": "Esta Norma entra em vigor na data de sua publicação, quando será revogada a NBC PP02, publicada no DOU, Seção 1, de 21/10/2016."
+  }
+ ]
+}

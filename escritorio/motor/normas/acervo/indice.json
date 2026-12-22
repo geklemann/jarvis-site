@@ -2153,6 +2153,22 @@
    "ficticio": false
   },
   {
+   "codigo": "ITP 01",
+   "titulo": "Apuração de Haveres",
+   "arquivo": "itp-01.json",
+   "versao": "c5d6055b9908",
+   "itens": 15,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/ITP_01_Apuracao%20de%20Haveres.docx",
+    "pagina": null,
+    "arquivo": "ITP_01_Apuracao de Haveres.docx",
+    "sha256": "7ffdea5237b3fa504f16fbed58a8aa89ad9e0c63a7ba65174986fb7a8d5b544d"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
    "codigo": "NBC PA 01",
    "titulo": "Gestão de Qualidade para Firmas (Pessoas Jurídicas e Físicas) de Auditores Independentes",
    "arquivo": "nbc-pa-01.json",
@@ -2329,6 +2345,38 @@
     "arquivo": "NBCPO900.doc",
     "sha256": "5951231dc0a3eb723402a462bd9e6b897d84760872ccec75e841bdce9765c775",
     "secoes": true
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC PP 01",
+   "titulo": "Perito Contábil",
+   "arquivo": "nbc-pp-01.json",
+   "versao": "a51a003b4aaa",
+   "itens": 43,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPP01(R2).doc",
+    "pagina": null,
+    "arquivo": "NBCPP01(R2).doc",
+    "sha256": "73f082b9f9384181620d2b8bda0b0dd553bf9335e6dda91bba8504bc66e656b1"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC PP 02",
+   "titulo": "Exame de Qualificação Técnica para Perito Contábil",
+   "arquivo": "nbc-pp-02.json",
+   "versao": "9ec5b8bef85f",
+   "itens": 23,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCPP02(R1).doc",
+    "pagina": null,
+    "arquivo": "NBCPP02(R1).doc",
+    "sha256": "dba84b6ff577f62c65d134ab0fe6f7dad333505088466699bcd3e23b5514cad7"
    },
    "importadoEm": "2026-12-21",
    "ficticio": false
@@ -2991,6 +3039,23 @@
    "ficticio": false
   },
   {
+   "codigo": "NBC TI 01",
+   "titulo": "Da Auditoria Interna",
+   "arquivo": "nbc-ti-01.json",
+   "versao": "ae7d9ba5bdbf",
+   "itens": 32,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/Res_986.DOC",
+    "pagina": null,
+    "arquivo": "Res_986.DOC",
+    "sha256": "bc45a9b8cd3686242fb32e10edff1e6ad47b9af212c7f2ece10b02eb1fdb5d51",
+    "travessao": true
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
    "codigo": "NBC TO 3000",
    "titulo": "Trabalho de Asseguração Diferente de Auditoria e Revisão",
    "arquivo": "nbc-to-3000.json",
@@ -3055,6 +3120,22 @@
    "ficticio": false
   },
   {
+   "codigo": "NBC TP 01",
+   "titulo": "Perícia Contábil",
+   "arquivo": "nbc-tp-01.json",
+   "versao": "886c866b1f39",
+   "itens": 60,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTP01(R2).doc",
+    "pagina": null,
+    "arquivo": "NBCTP01(R2).doc",
+    "sha256": "340e7505442a1a00465affb782071a1ede8689c785fd84ba4fae2c265ec765d9"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
    "codigo": "NBC TR 2400",
    "titulo": "Trabalhos de Revisão de Demonstrações Contábeis",
    "arquivo": "nbc-tr-2400.json",
@@ -3114,6 +3195,614 @@
     "pagina": null,
     "arquivo": "NBCTSC4410.doc",
     "sha256": "485167e965414c6951312ce95df3d1935b6e8bf62d0b65ddfdd1a4c6d77beaeb"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 01",
+   "titulo": "Receita de Transação sem Contraprestação",
+   "arquivo": "nbc-tsp-01.json",
+   "versao": "ecad2ec43a5f",
+   "itens": 117,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP01.doc",
+    "pagina": null,
+    "arquivo": "NBCTSP01.doc",
+    "sha256": "6b7f79ddfbd494af830e7861771728e7d484280e25f5452189c527d8d958e813"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 02",
+   "titulo": "Receita de Transação com Contraprestação",
+   "arquivo": "nbc-tsp-02.json",
+   "versao": "67dc04f41fb1",
+   "itens": 40,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP02.doc",
+    "pagina": null,
+    "arquivo": "NBCTSP02.doc",
+    "sha256": "91c97324e6ceb501d4bf7849552b8abb5c8b694e8c0aed9136f284742e17e771"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 03",
+   "titulo": "Provisões, Passivos Contingentes e Ativos Contingentes",
+   "arquivo": "nbc-tsp-03.json",
+   "versao": "07291181c4e5",
+   "itens": 112,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP03(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP03(R1).docx",
+    "sha256": "c10977115fdc21f6ed5f23eac2f248189b3a60698c7c6de4ca95e5d9d31e46eb"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 04",
+   "titulo": "Estoques",
+   "arquivo": "nbc-tsp-04.json",
+   "versao": "dfa64e0c1768",
+   "itens": 50,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP04(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP04(R1).docx",
+    "sha256": "8b4e0b5a065551d1579e3ac33163ed752675f7957560888cfdde7d62b74803fe"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 05",
+   "titulo": "Contratos de Concessão de Serviços Públicos: Concedente",
+   "arquivo": "nbc-tsp-05.json",
+   "versao": "9a7199429ddc",
+   "itens": 35,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP05(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP05(R1).docx",
+    "sha256": "ab8e5baa2d9359c466b3dfde7e1c88a48c7cf267340543cf7805d7db29bec5b4"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 06",
+   "titulo": "Propriedade para Investimento",
+   "arquivo": "nbc-tsp-06.json",
+   "versao": "34218306e60e",
+   "itens": 108,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP06(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP06(R1).docx",
+    "sha256": "803304f17c15c90ba9d90ede0dc9cb21e8be0466060a61c19ccc16d84366cd8a"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 08",
+   "titulo": "Ativo Intangível",
+   "arquivo": "nbc-tsp-08.json",
+   "versao": "169ab1664d44",
+   "itens": 146,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP08(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP08(R1).docx",
+    "sha256": "56f607a87d6dc5a93afa3dfa01b2411a64ca25422791fc8fd47e94ca4bf2b5dd"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 09",
+   "titulo": "Redução ao Valor Recuperável de Ativo Não Gerador de Caixa",
+   "arquivo": "nbc-tsp-09.json",
+   "versao": "8293cc640a1b",
+   "itens": 92,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP09(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP09(R1).docx",
+    "sha256": "ba9bb9a86c839adbe89be4c438dbdc7885ea7cf38e2df963e5b1e4050dbd4043"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 10",
+   "titulo": "Redução ao Valor Recuperável de Ativo Gerador de Caixa",
+   "arquivo": "nbc-tsp-10.json",
+   "versao": "83887fad4768",
+   "itens": 149,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP10(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP10(R1).docx",
+    "sha256": "2cc4cdc08968e84fe4b46a6711e435e2cee08bf5dfb1518968d0af4a0a8dbd4a"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 11",
+   "titulo": "Apresentação das Demonstrações Contábeis",
+   "arquivo": "nbc-tsp-11.json",
+   "versao": "213df56c7658",
+   "itens": 161,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP11(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP11(R1).docx",
+    "sha256": "4bcdefb1bc983308087a529847be0dd52370b072f9120c4df8e4802d8ddfe7c5"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 12",
+   "titulo": "Demonstração dos Fluxos de Caixa",
+   "arquivo": "nbc-tsp-12.json",
+   "versao": "eb0d7ef5abb1",
+   "itens": 70,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP12(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP12(R1).docx",
+    "sha256": "612c989413d3d441ed1ebc93cb560064fe13102d6e0f6d78b6e06ae2c57ae00c"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 13",
+   "titulo": "Apresentação de Informação Orçamentária nas Demonstrações Contábeis",
+   "arquivo": "nbc-tsp-13.json",
+   "versao": "f5b7a0142fe7",
+   "itens": 55,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP13(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP13(R1).docx",
+    "sha256": "a5261c58a06fca48c043fbdac5316c95d500a94221cb9a9e2e205b8259237605"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 14",
+   "titulo": "Custos de Empréstimos",
+   "arquivo": "nbc-tsp-14.json",
+   "versao": "be7835acc863",
+   "itens": 42,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP14(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP14(R1).docx",
+    "sha256": "b54f5724f554be38b6c4d79c0abb4eaf4592296a6e141ff9efb6f5b35d2cbbbe"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 15",
+   "titulo": "Benefícios a Empregados",
+   "arquivo": "nbc-tsp-15.json",
+   "versao": "9c232c7ad093",
+   "itens": 177,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP15(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP15(R1).docx",
+    "sha256": "1ab584151ac1fff44b2a5fad8d9bf58817806432c3173821da6d5115652a6d92"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 16",
+   "titulo": "Demonstrações Contábeis Separadas",
+   "arquivo": "nbc-tsp-16.json",
+   "versao": "078c774ec747",
+   "itens": 37,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP16(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP16(R1).docx",
+    "sha256": "f1a891b79e4d90989d91d60d12f9056ebe5ae4f762f932ba82ae2ff49992b4e3"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 17",
+   "titulo": "Demonstrações Contábeis Consolidadas",
+   "arquivo": "nbc-tsp-17.json",
+   "versao": "b550f6b740c7",
+   "itens": 73,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP17(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP17(R1).docx",
+    "sha256": "79cecfac37704d12538d7c46ae4c3a4c13cdd052f08fbbea657e7d5f196b715a"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 18",
+   "titulo": "Investimento em Coligada e em Empreendimento Controlado em Conjunto",
+   "arquivo": "nbc-tsp-18.json",
+   "versao": "37c2f4649838",
+   "itens": 55,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP18(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP18(R1).docx",
+    "sha256": "b1d4b2c9724a7248790650403867c7c5350ea2f90da6f6c074f2a88d139a4ece"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 19",
+   "titulo": "Acordos em Conjunto",
+   "arquivo": "nbc-tsp-19.json",
+   "versao": "87f02eb97d74",
+   "itens": 41,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP19(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP19(R1).docx",
+    "sha256": "4de4307eb6e5785deed09d42cf266c607adb085b7a78c930f7e9dece9a5df12f"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 20",
+   "titulo": "Divulgação de Participações em Outras Entidades",
+   "arquivo": "nbc-tsp-20.json",
+   "versao": "ee7b92c5896b",
+   "itens": 91,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP20(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP20(R1).docx",
+    "sha256": "4ad9ba51e7e026ca89a059cb73e3cc80998d4460ae746d79881c4b1e0ee917d4"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 21",
+   "titulo": "Combinações No Setor Público",
+   "arquivo": "nbc-tsp-21.json",
+   "versao": "a4b57c7dabbb",
+   "itens": 141,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP21(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP21(R1).docx",
+    "sha256": "47c48884a871f34829962932f6cc091e15d637dd383ff2d16f344f1413d8e7b9"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 22",
+   "titulo": "Divulgação sobre Partes Relacionadas",
+   "arquivo": "nbc-tsp-22.json",
+   "versao": "3abe8352a6fe",
+   "itens": 41,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP22(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP22(R1).docx",
+    "sha256": "298adf01831874a7ba53059366fb3e4dc7a1b612a430190bedc0233f3a0f8e4a"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 23",
+   "titulo": "Políticas Contábeis, Mudança de Estimativa e Retificação de Erro",
+   "arquivo": "nbc-tsp-23.json",
+   "versao": "ac87653c2469",
+   "itens": 58,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP23(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP23(R1).docx",
+    "sha256": "43e248db4d45641afc384e4386ef7f0a109fc7d6bb1693b0c12782fcdb78343d"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 24",
+   "titulo": "Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis",
+   "arquivo": "nbc-tsp-24.json",
+   "versao": "58516f0c56a1",
+   "itens": 81,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP24(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP24(R1).docx",
+    "sha256": "e4838b6987c997e0b88aca3dacf7a1d501eaa31ada571000815dc11fc581c93f"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 25",
+   "titulo": "Evento Subsequente",
+   "arquivo": "nbc-tsp-25.json",
+   "versao": "e7383f7bd2e5",
+   "itens": 32,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP25(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP25(R1).docx",
+    "sha256": "55d7d9904e756639857b922bf7a8736733df7e37b57a486c82ce408fe4e5a821"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 26",
+   "titulo": "Ativo Biológico e Produto Agrícola",
+   "arquivo": "nbc-tsp-26.json",
+   "versao": "05139146fd52",
+   "itens": 56,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP26(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP26(R1).docx",
+    "sha256": "ca3879aea5f26ec844e5ea912565471ed43f363cb947f0a1f9c6913c12f6fbe8"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 27",
+   "titulo": "Informações por Segmento",
+   "arquivo": "nbc-tsp-27.json",
+   "versao": "16bd7324cf88",
+   "itens": 77,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP27(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP27(R1).docx",
+    "sha256": "eadef41b0dd2ae6139587af2e64702661ee0aa9fd0f05a0dbc0d823f87e6da4c"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 28",
+   "titulo": "Divulgação de informação Financeira do Setor Governo Geral",
+   "arquivo": "nbc-tsp-28.json",
+   "versao": "8214dac96966",
+   "itens": 44,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP28(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP28(R1).docx",
+    "sha256": "30c1391240e37212ceeaab18b59ffce0159bdb4a5049d71e13ebc7c4913779d1"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 29",
+   "titulo": "Benefícios Sociais",
+   "arquivo": "nbc-tsp-29.json",
+   "versao": "8f5f035427a1",
+   "itens": 58,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP29(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP29(R1).docx",
+    "sha256": "96e5f336e2b28dfc0862dffc9a36703a8e59eebf135bd29f4a20def5df5ffddb"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 30",
+   "titulo": "Instrumentos Financeiros: Apresentação",
+   "arquivo": "nbc-tsp-30.json",
+   "versao": "e2feb6a88dd1",
+   "itens": 55,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP30(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP30(R1).docx",
+    "sha256": "bf6c76273723667a7e4413ca03ae9a6dd045808727ca268da9dd4cc6796cb589"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 31",
+   "titulo": "Instrumentos Financeiros: Reconhecimento e Mensuração",
+   "arquivo": "nbc-tsp-31.json",
+   "versao": "9a6e76b4008b",
+   "itens": 168,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP31(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP31(R1).docx",
+    "sha256": "caa9a1e4d92b1e0ffaaa7337cdc185cc2f98abeffb3e61e5619f6ee24b0ead6d"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 32",
+   "titulo": "Instrumentos Financeiros: Reconhecimento e Mensuração (Contabilidade de Hedge - Aplicação Residual)",
+   "arquivo": "nbc-tsp-32.json",
+   "versao": "c67be22dfaba",
+   "itens": 73,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP32(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP32(R1).docx",
+    "sha256": "3a44f65ea0ad95f44d3317175638bb9fe1902d1c261325394a6403ad352a0e14"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 33",
+   "titulo": "Instrumentos Financeiros: Divulgações",
+   "arquivo": "nbc-tsp-33.json",
+   "versao": "805f7da18131",
+   "itens": 129,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP33(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP33(R1).docx",
+    "sha256": "06b6bc589ff38e85d0f715c06805bb5af1d67c8ea3bd3e3187b198398b19ecdc"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 34",
+   "titulo": "Custos no Setor Público",
+   "arquivo": "nbc-tsp-34.json",
+   "versao": "872a11061a41",
+   "itens": 78,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP34.doc",
+    "pagina": null,
+    "arquivo": "NBCTSP34.doc",
+    "sha256": "6ebafd336043731a5ce86f440a0981493cd003ff64a50df13339c0b0b08d6360"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 35",
+   "titulo": "Arrendamentos",
+   "arquivo": "nbc-tsp-35.json",
+   "versao": "9a8f628b7508",
+   "itens": 216,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP35.docx",
+    "pagina": null,
+    "arquivo": "NBCTSP35.docx",
+    "sha256": "4c59e411d29391f1db0cfcd6771da7de348bcfb8225ff32f28d5769d00e08e70"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 36",
+   "titulo": "Ativo Não Circulante Mantido Para Venda E Operação Descontinuada",
+   "arquivo": "nbc-tsp-36.json",
+   "versao": "b45d9e890a1c",
+   "itens": 60,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBC_TSP_36.docx",
+    "pagina": null,
+    "arquivo": "NBC_TSP_36.docx",
+    "sha256": "a4e04a0254e094aace7766687e3ba7bd006a70c6f8cb8872db295fab0422baa6"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 37",
+   "titulo": "Ativo Imobilizado",
+   "arquivo": "nbc-tsp-37.json",
+   "versao": "b95e27b17ac0",
+   "itens": 127,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBC_TSP_37.docx",
+    "pagina": null,
+    "arquivo": "NBC_TSP_37.docx",
+    "sha256": "886ba156c6f99e13bf6c277fc5e95120d203a53a73bbe8682a49e9223f8cc66b"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP 38",
+   "titulo": "Mensuração",
+   "arquivo": "nbc-tsp-38.json",
+   "versao": "18d5ac44330a",
+   "itens": 238,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP38.docx",
+    "pagina": null,
+    "arquivo": "NBCTSP38.docx",
+    "sha256": "779e8890be7f00f88dc3c06bb75229243d9e3dea246b6205c85552e00e78783e"
+   },
+   "importadoEm": "2026-12-21",
+   "ficticio": false
+  },
+  {
+   "codigo": "NBC TSP ESTRUTURA CONCEITUAL",
+   "titulo": "Estrutura Conceitual para Elaboração e Divulgação de Informação Contábil de Propósito Geral pelas Entidades do Setor Público",
+   "arquivo": "nbc-tsp-estrutura-conceitual.json",
+   "versao": "31b72285ff72",
+   "itens": 340,
+   "correlacao": null,
+   "fonte": {
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP_Estrutura(R1).docx",
+    "pagina": null,
+    "arquivo": "NBCTSP_Estrutura(R1).docx",
+    "sha256": "b786ef162bd13b7a90fdb987dee3d17f8cfd783f0634aec545f460f1c2fcb34e"
    },
    "importadoEm": "2026-12-21",
    "ficticio": false

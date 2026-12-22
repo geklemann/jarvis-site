@@ -1,0 +1,179 @@
+{
+ "codigo": "NBC TI 01",
+ "codigoNoTexto": null,
+ "titulo": "Da Auditoria Interna",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/Res_986.DOC",
+  "pagina": null,
+  "arquivo": "Res_986.DOC",
+  "sha256": "bc45a9b8cd3686242fb32e10edff1e6ad47b9af212c7f2ece10b02eb1fdb5d51",
+  "travessao": true
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [],
+ "versao": "ae7d9ba5bdbf",
+ "itens": [
+  {
+   "numero": "12.1.1.1",
+   "secao": null,
+   "texto": "Esta norma trata da atividade e dos procedimentos de Auditoria Interna Contábil, doravante denominada Auditoria Interna."
+  },
+  {
+   "numero": "12.1.1.2",
+   "secao": null,
+   "texto": "A Auditoria Interna é exercida nas pessoas jurídicas de direito público, interno ou externo, e de direito privado."
+  },
+  {
+   "numero": "12.1.1.3",
+   "secao": null,
+   "texto": "A Auditoria Interna compreende os exames, análises, avaliações, levantamentos e comprovações, metodologicamente estruturados para a avaliação da integridade, adequação, eficácia, eficiência e economicidade dos processos, dos sistemas de informações e de controles internos integrados ao ambiente, e de gerenciamento de riscos, com vistas a assistir à administração da entidade no cumprimento de seus objetivos."
+  },
+  {
+   "numero": "12.1.1.4",
+   "secao": null,
+   "texto": "A atividade da Auditoria Interna está estruturada em procedimentos, com enfoque técnico, objetivo, sistemático e disciplinado, e tem por finalidade agregar valor ao resultado da organização, apresentando subsídios para o aperfeiçoamento dos processos, da gestão e dos controles internos, por meio da recomendação de soluções para as não-conformidades apontadas nos relatórios."
+  },
+  {
+   "numero": "12.1.2.1",
+   "secao": "Papéis de Trabalho",
+   "texto": "A Auditoria Interna deve ser documentada por meio de papéis de trabalho, elaborados em meio físico ou eletrônico, que devem ser organizados e arquivados de forma sistemática e racional."
+  },
+  {
+   "numero": "12.1.2.2",
+   "secao": "Papéis de Trabalho",
+   "texto": "Os papéis de trabalho constituem documentos e registros dos fatos, informações e provas, obtido no curso da auditoria, a fim de evidenciar os exames realizados e dar suporte à sua opinião, críticas, sugestões e recomendações."
+  },
+  {
+   "numero": "12.1.2.3",
+   "secao": "Papéis de Trabalho",
+   "texto": "Os papéis de trabalho devem ter abrangência e grau de detalhe suficientes para propiciarem a compreensão do planejamento, da natureza, da oportunidade e da extensão dos procedimentos de Auditoria Interna aplicados, bem como do julgamento exercido e do suporte das conclusões alcançadas."
+  },
+  {
+   "numero": "12.1.2.4",
+   "secao": "Papéis de Trabalho",
+   "texto": "Análises, demonstrações ou quaisquer outros documentos devem ter sua integridade verificada sempre que forem anexados aos papéis de trabalho."
+  },
+  {
+   "numero": "12.1.3.1",
+   "secao": "Fraude e Erro",
+   "texto": "A Auditoria Interna deve assessorar a administração da entidade no trabalho de prevenção de fraudes e erros, obrigando-se a informá-la, sempre por escrito, de maneira reservada, sobre quaisquer indícios ou confirmações de irregularidades detectadas no decorrer de seu trabalho."
+  },
+  {
+   "numero": "12.1.3.2",
+   "secao": "Fraude e Erro",
+   "texto": "O termo “fraude” aplica-se a ato intencional de omissão e/ou manipulação de transações e operações, adulteração de documentos, registros, relatórios, informações e demonstrações contábeis, tanto em termos físicos quanto monetários."
+  },
+  {
+   "numero": "12.1.3.3",
+   "secao": "Fraude e Erro",
+   "texto": "O termo “erro” aplica-se a ato não-intencional de omissão, desatenção, desconhecimento ou má interpretação de fatos na elaboração de registros, informações e demonstrações contábeis, bem como de transações e operações da entidade, tanto em termos físicos quanto monetários."
+  },
+  {
+   "numero": "12.2.1.1",
+   "secao": "Planejamento da Auditoria Interna",
+   "texto": "O planejamento do trabalho da Auditoria Interna compreende os exames preliminares das áreas, atividades, produtos e processos, para definir a amplitude e a época do trabalho a ser realizado, de acordo com as diretrizes estabelecidas pela administração da entidade."
+  },
+  {
+   "numero": "12.2.1.2",
+   "secao": "Planejamento da Auditoria Interna",
+   "texto": "O planejamento deve considerar os fatores relevantes na execução dos trabalhos, especialmente os seguintes:\na) o conhecimento detalhado da política e dos instrumentos de gestão de riscos da entidade;\nb) o conhecimento detalhado das atividades operacionais e dos sistemas contábil e de controles internos e seu grau de confiabilidade da entidade;\nc) a natureza, a oportunidade e a extensão dos procedimentos de auditoria interna a serem aplicados, alinhados com a política de gestão de riscos da entidade;\nd) a existência de entidades associadas, filiais e partes relacionadas que estejam no âmbito dos trabalhos da Auditoria Interna;\ne) o uso do trabalho de especialistas;\nf) os riscos de auditoria, quer pelo volume ou pela complexidade das transações e operações;\ng) o conhecimento do resultado e das providências tomadas em relação a trabalhos anteriores, semelhantes ou relacionados;\nh) as orientações e as expectativas externadas pela administração aos auditores internos; e\ni) o conhecimento da missão e objetivos estratégicos da entidade."
+  },
+  {
+   "numero": "12.2.1.3",
+   "secao": "Planejamento da Auditoria Interna",
+   "texto": "O planejamento deve ser documentado e os programas de trabalho formalmente preparados, detalhando-se o que for necessário à compreensão dos procedimentos que serão aplicados, em termos de natureza, oportunidade, extensão, equipe técnica e uso de especialistas."
+  },
+  {
+   "numero": "12.2.1.4",
+   "secao": "Planejamento da Auditoria Interna",
+   "texto": "Os programas de trabalho devem ser estruturados de forma a servir como guia e meio de controle de execução do trabalho, devendo ser revisados e atualizados sempre que as circunstâncias o exigirem."
+  },
+  {
+   "numero": "12.2.2.1",
+   "secao": "Riscos da Auditoria Interna",
+   "texto": "A análise dos riscos da Auditoria Interna deve ser feita na fase de planejamento dos trabalhos; estão relacionados à possibilidade de não se atingir, de forma satisfatória, o objetivo dos trabalhos. Nesse sentido, devem ser considerados, principalmente, os seguintes aspectos:\na) a verificação e a comunicação de eventuais limitações ao alcance dos procedimentos da Auditoria Interna, a serem aplicados, considerando o volume ou a complexidade das transações e das operações;\nb) a extensão da responsabilidade do auditor interno no uso dos trabalhos de especialistas."
+  },
+  {
+   "numero": "12.2.3.1",
+   "secao": "Procedimentos da Auditoria Interna",
+   "texto": "Os procedimentos da Auditoria Interna constituem exames e investigações, incluindo testes de observância e testes substantivos, que permitem ao auditor interno obter subsídios suficientes para fundamentar suas conclusões e recomendações à administração da entidade."
+  },
+  {
+   "numero": "12.2.3.2",
+   "secao": "Procedimentos da Auditoria Interna",
+   "texto": "Os testes de observância visam à obtenção de razoável segurança de que os controles internos estabelecidos pela administração estão em efetivo funcionamento, inclusive quanto ao seu cumprimento pelos funcionários e administradores da entidade. Na sua aplicação, devem ser considerados os seguintes procedimentos:\na) inspeção – verificação de registros, documentos e ativos tangíveis;\nb) observação – acompanhamento de processo ou procedimento quando de sua execução; e\nc) investigação e confirmação – obtenção de informações perante pessoas físicas ou jurídicas conhecedoras das transações e das operações, dentro ou fora da entidade."
+  },
+  {
+   "numero": "12.2.3.3",
+   "secao": "Procedimentos da Auditoria Interna",
+   "texto": "Os testes substantivos visam à obtenção de evidência quanto à suficiência, exatidão e validade dos dados produzidos pelos sistemas de informação da entidade."
+  },
+  {
+   "numero": "12.2.3.4",
+   "secao": "Procedimentos da Auditoria Interna",
+   "texto": "As informações que fundamentam os resultados da Auditoria Interna são denominadas de “evidências”, que devem ser suficientes, fidedignas, relevantes e úteis, de modo a fornecer base sólida para as conclusões e recomendações à administração da entidade."
+  },
+  {
+   "numero": "12.2.3.5",
+   "secao": "Procedimentos da Auditoria Interna",
+   "texto": "O processo de obtenção e avaliação das informações compreende:\nI – a obtenção de informações sobre os assuntos relacionados aos objetivos e ao alcance da Auditoria Interna, devendo ser observado que:\na) a informação suficiente é aquela que é factual e convincente, de tal forma que uma pessoa prudente e informada possa entendê-la da mesma forma que o auditor interno;\nb) a informação adequada é aquela que, sendo confiável, propicia a melhor evidência alcançável, por meio do uso apropriado das técnicas de Auditoria Interna;\nc) a informação relevante é a que dá suporte às conclusões e às recomendações da Auditoria Interna;\nd) a informação útil é a que auxilia a entidade a atingir suas metas.\nII – a avaliação da efetividade das informações obtidas, mediante a aplicação de procedimentos da Auditoria Interna, incluindo testes substantivos, se as circunstâncias assim o exigirem."
+  },
+  {
+   "numero": "12.2.3.6",
+   "secao": "Procedimentos da Auditoria Interna",
+   "texto": "O processo deve ser supervisionado para alcançar razoável segurança de que o objetivo do trabalho da Auditoria Interna está sendo atingido."
+  },
+  {
+   "numero": "12.2.3.7",
+   "secao": "Procedimentos da Auditoria Interna",
+   "texto": "Devem ser adotados procedimentos adequados para assegurar que as contingências ativas e passivas relevantes - decorrentes de processos judiciais e extrajudiciais, reivindicações e reclamações, bem como de lançamentos de tributos e de contribuições em disputa, - foram identificadas e são do conhecimento da administração da entidade."
+  },
+  {
+   "numero": "12.2.3.8",
+   "secao": "Procedimentos da Auditoria Interna",
+   "texto": "No trabalho da Auditoria Interna, quando aplicável, deve ser examinada a observância dos Princípios Fundamentais de Contabilidade, das Normas Brasileiras de Contabilidade e da legislação tributária, trabalhista e societária, bem como o cumprimento das normas reguladoras a que estiver sujeita a entidade."
+  },
+  {
+   "numero": "12.2.4.1",
+   "secao": "Amostragem",
+   "texto": "Ao determinar a extensão de um teste de auditoria ou um método de seleção de itens a serem testados, podem ser empregadas técnicas de amostragem."
+  },
+  {
+   "numero": "12.2.4.2",
+   "secao": "Amostragem",
+   "texto": "Ao usar método de amostragem, estatística ou não, deve ser projetada e selecionada uma amostra que possa proporcionar evidência de auditoria suficiente e apropriada."
+  },
+  {
+   "numero": "12.2.5.1",
+   "secao": "Processamento Eletrônico de Dados – PED",
+   "texto": "A utilização de processamento eletrônico de dados pela entidade requer que exista, na equipe da Auditoria Interna, profissional com conhecimento suficiente sobre a tecnologia da informação e os sistemas de informação utilizados."
+  },
+  {
+   "numero": "12.2.5.2",
+   "secao": "Processamento Eletrônico de Dados – PED",
+   "texto": "O uso de técnicas de Auditoria Interna, que demandem o emprego de recursos tecnológicos de processamento de informações, requer que exista na equipe da Auditoria Interna profissional com conhecimento suficiente de forma a implementar os próprios procedimentos ou, se for o caso, orientar, supervisionar e revisar os trabalhos de especialistas."
+  },
+  {
+   "numero": "12.3.1",
+   "secao": "NORMAS RELATIVAS AO RELATÓRIO DA AUDITORIA INTERNA",
+   "texto": "O relatório é o documento pelo qual a Auditoria Interna apresenta o resultado dos seus trabalhos, devendo ser redigido com objetividade e imparcialidade, de forma a expressar, claramente, suas conclusões, recomendações e providências a serem tomadas pela administração da entidade."
+  },
+  {
+   "numero": "12.3.2",
+   "secao": "NORMAS RELATIVAS AO RELATÓRIO DA AUDITORIA INTERNA",
+   "texto": "O relatório da Auditoria Interna deve abordar, no mínimo, os seguintes aspectos:\na) o objetivo e a extensão dos trabalhos;\nb) a metodologia adotada;\nc) os principais procedimentos de auditoria aplicados e sua extensão;\nd) eventuais limitações ao alcance dos procedimentos de auditoria;\ne) a descrição dos fatos constatados e as evidências encontradas;\nf) os riscos associados aos fatos constatados; e\ng) as conclusões e as recomendações resultantes dos fatos constatados."
+  },
+  {
+   "numero": "12.3.3",
+   "secao": "NORMAS RELATIVAS AO RELATÓRIO DA AUDITORIA INTERNA",
+   "texto": "O relatório da Auditoria Interna deve ser apresentado a quem tenha solicitado o trabalho ou a quem este autorizar, devendo ser preservada a confidencialidade do seu conteúdo."
+  },
+  {
+   "numero": "12.3.4",
+   "secao": "NORMAS RELATIVAS AO RELATÓRIO DA AUDITORIA INTERNA",
+   "texto": "A Auditoria Interna deve avaliar a necessidade de emissão de relatório parcial, na hipótese de constatar impropriedades/irregularidades/ ilegalidades que necessitem providências imediatas da administração da entidade, e que não possam aguardar o final dos exames, considerando o disposto no item 12.1.3.1."
+  }
+ ]
+}

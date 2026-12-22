@@ -1,0 +1,230 @@
+{
+ "codigo": "NBC TSP 14",
+ "codigoNoTexto": null,
+ "titulo": "Custos de Empréstimos",
+ "correlacao": null,
+ "ficticio": false,
+ "fonte": {
+  "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTSP14(R1).docx",
+  "pagina": null,
+  "arquivo": "NBCTSP14(R1).docx",
+  "sha256": "b54f5724f554be38b6c4d79c0abb4eaf4592296a6e141ff9efb6f5b35d2cbbbe"
+ },
+ "importadoEm": "2026-12-21",
+ "avisos": [
+  "NBC TSP 14 (R1), de 13 de novembro de 2025 (DOU 17/03/2026): aplica-se aos exercícios iniciados a partir de 1º de janeiro de 2027; até lá vale a NBC TSP 14 anterior."
+ ],
+ "versao": "be7835acc863",
+ "itens": [
+  {
+   "numero": "1",
+   "secao": null,
+   "texto": "Esta Norma deve ser aplicada na contabilização dos custos de empréstimos."
+  },
+  {
+   "numero": "2",
+   "secao": null,
+   "texto": "(Eliminado)"
+  },
+  {
+   "numero": "3",
+   "secao": null,
+   "texto": "(Eliminado)"
+  },
+  {
+   "numero": "4",
+   "secao": null,
+   "texto": "Esta Norma não trata do custo efetivo ou imputado a títulos patrimoniais (do patrimônio líquido)."
+  },
+  {
+   "numero": "5",
+   "secao": "Definições",
+   "texto": "Os termos a seguir são utilizados nesta Norma com os seguintes significados:\nCustos de empréstimos são os juros e outros custos que a entidade incorre relacionados com o empréstimo de recursos.\nAtivo qualificável é o ativo que, necessariamente, leva um período substancial para ficar pronto para uso ou venda pretendidos.\nOs termos definidos em outras NBCs TSP são usados nesta Norma com o mesmo significado."
+  },
+  {
+   "numero": "6",
+   "secao": "Custos de empréstimos",
+   "texto": "Os custos de empréstimos podem incluir:\n(a) Despesa com juros calculada usando o \"método de juros efetivos\", conforme descrito na NBC TSP 31, Instrumentos Financeiros;\n(b) (Eliminado)\n(c) (Eliminado)\n(d) encargos financeiros relativos a arrendamentos mercantis financeiros e contratos de concessão de serviços públicos; e\n(e) variações cambiais decorrentes de empréstimos em moeda estrangeira, na extensão em que elas sejam consideradas como ajuste do custo dos juros."
+  },
+  {
+   "numero": "7",
+   "secao": "Entidade econômica",
+   "texto": "O termo “entidade econômica” é utilizado nesta Norma para definir, para fins de demonstrações contábeis, um grupo de entidades que inclui a entidade controladora e quaisquer entidades controladas."
+  },
+  {
+   "numero": "8",
+   "secao": "Entidade econômica",
+   "texto": "Outros termos algumas vezes utilizados para se referir a uma entidade econômica incluem entidade administrativa, entidade financeira, entidade consolidada e grupo."
+  },
+  {
+   "numero": "9",
+   "secao": "Entidade econômica",
+   "texto": "A entidade econômica pode incluir entidades com objetivos direcionados a políticas sociais e objetivos comerciais. Por exemplo, a secretaria de habitação pode ser a entidade econômica que inclui entidades que fornecem habitação a valor igual ou inferior ao custo, bem como entidades que fornecem moradia com fins comerciais."
+  },
+  {
+   "numero": "10",
+   "secao": "Benefícios econômicos futuros ou potencial de serviços",
+   "texto": "Os ativos fornecem meios para que as entidades alcancem seus objetivos. Os ativos utilizados para fornecer bens e serviços de acordo com os objetivos da entidade, mas que não geram diretamente fluxos de caixa líquidos positivos, são geralmente descritos como aqueles que possuem potencial de serviços. Ativos utilizados para gerar fluxos de caixa líquidos positivos são, geralmente, descritos como aqueles que contêm benefícios econômicos futuros. Para abranger todos os propósitos dos ativos, esta Norma utiliza o termo “benefícios econômicos futuros ou potencial de serviços” para descrever as características essenciais dos ativos."
+  },
+  {
+   "numero": "11",
+   "secao": "Benefícios econômicos futuros ou potencial de serviços",
+   "texto": "(Eliminado)"
+  },
+  {
+   "numero": "12",
+   "secao": "Patrimônio líquido",
+   "texto": "Patrimônio líquido é o termo utilizado nesta Norma para se referir à mensuração residual no balanço patrimonial (ativo menos passivo). O patrimônio líquido pode ser positivo ou negativo. Outros termos podem ser utilizados no lugar de patrimônio líquido, desde que seu significado esteja claro."
+  },
+  {
+   "numero": "13",
+   "secao": "Ativo qualificável",
+   "texto": "Exemplos de ativos qualificáveis são edifícios, ativos de infraestrutura, como rodovias, pontes, usinas de geração de energia elétrica e estoques que exijam um considerável período para alcançarem a condição de estarem prontos para uso ou venda. Outros investimentos e ativos produzidos repetidamente durante curto período não são ativos qualificáveis. Os ativos prontos para o seu devido uso ou venda, quando adquiridos, também não são ativos qualificáveis."
+  },
+  {
+   "numero": "14",
+   "secao": "Reconhecimento",
+   "texto": "Os custos de empréstimos devem ser reconhecidos como despesa do período em que são incorridos."
+  },
+  {
+   "numero": "15",
+   "secao": "Reconhecimento",
+   "texto": "De acordo com o tratamento-padrão, os custos de empréstimos devem ser reconhecidos como despesa no período que são incorridos, independentemente de como os empréstimos são aplicados."
+  },
+  {
+   "numero": "16",
+   "secao": "Divulgação",
+   "texto": "As demonstrações contábeis devem divulgar a política contábil adotada para os custos de empréstimos."
+  },
+  {
+   "numero": "17",
+   "secao": "Reconhecimento",
+   "texto": "Os custos de empréstimos devem ser reconhecidos como despesa no período em que são incorridos, exceto aqueles que são capitalizados de acordo com o item 18."
+  },
+  {
+   "numero": "18",
+   "secao": "Reconhecimento",
+   "texto": "Os custos de empréstimos diretamente atribuíveis à aquisição, à construção ou à produção de ativo qualificável devem ser capitalizados como parte do custo desse ativo. O valor dos custos de empréstimos elegíveis para capitalização deve ser determinado de acordo com esta Norma."
+  },
+  {
+   "numero": "19",
+   "secao": "Reconhecimento",
+   "texto": "De acordo com o tratamento alternativo permitido, os custos de empréstimos diretamente atribuíveis à aquisição, construção ou produção de ativo devem ser incluídos no custo desse ativo. Esses custos de empréstimos são capitalizados como parte do custo do ativo quando: (a) for provável que deles resultem benefícios econômicos futuros ou potencial de serviços para a entidade; e (b) que esses custos possam ser mensurados confiavelmente1. Outros custos de empréstimos devem ser reconhecidos como despesa no período em que são incorridos."
+  },
+  {
+   "numero": "20",
+   "secao": "Reconhecimento",
+   "texto": "Quando a entidade adota o tratamento alternativo permitido, esse tratamento deve ser aplicado consistentemente a todos os custos de empréstimos que são diretamente atribuíveis à aquisição, construção ou produção de todos os seus ativos qualificáveis."
+  },
+  {
+   "numero": "21",
+   "secao": "Custos de empréstimos capitalizáveis",
+   "texto": "Os custos de empréstimos que são atribuíveis diretamente à aquisição, à construção ou à produção de ativo qualificável são aqueles que seriam evitados se os gastos com esse ativo não tivessem sido realizados. Quando a entidade obtém emprestados recursos especificamente com o propósito de obter determinado ativo qualificável, os custos do empréstimo que são diretamente atribuíveis a esse ativo podem ser prontamente identificados."
+  },
+  {
+   "numero": "22",
+   "secao": "Custos de empréstimos capitalizáveis",
+   "texto": "Pode ser difícil identificar uma relação direta entre empréstimos específicos e um ativo qualificável e determinar os empréstimos que poderiam, de outra maneira, ter sido evitados. Tal dificuldade ocorre, por exemplo, quando a atividade de financiamento da entidade é coordenada de forma centralizada. Dificuldades também surgem quando a entidade usa uma gama variada de instrumentos de endividamento para obter recursos com taxas de juros variadas e transfere tais recursos, de diversas maneiras, para outras entidades que compõem a entidade econômica. Recursos que foram captados centralizadamente podem ser transferidos para outras entidades dentro da entidade econômica como empréstimo, subsídio ou aporte de capital. Essas transferências podem ser livres de juros ou exigir que somente parte do custo dos juros efetivos seja recuperada. Outras complicações surgem por meio do uso de empréstimos com valor nominal em moeda estrangeira ou indexados a moedas estrangeiras, quando o grupo opera em economias altamente inflacionárias ou sujeitas a flutuações nas taxas de câmbio. Como resultado, pode ser difícil a determinação do montante dos custos de empréstimos que são diretamente atribuíveis à aquisição, à construção ou à produção de ativo qualificável, sendo necessário o exercício de julgamento nessas circunstâncias."
+  },
+  {
+   "numero": "23",
+   "secao": "Custos de empréstimos capitalizáveis",
+   "texto": "Na extensão em que a entidade obtém emprestados recursos especificamente com o propósito de obter ativo qualificável, ela deve determinar o montante dos custos de empréstimos elegíveis à capitalização como sendo aqueles efetivamente incorridos sobre tais empréstimos durante o período, menos qualquer receita financeira decorrente do investimento temporário de tais empréstimos."
+  },
+  {
+   "numero": "24",
+   "secao": "Custos de empréstimos capitalizáveis",
+   "texto": "Os acordos financeiros para ativo qualificável podem levar a entidade a obter recursos emprestados e incorrer em custos relacionados aos empréstimos antes que uma parte ou a totalidade dos recursos seja utilizada para gastos relacionados com o ativo qualificável. Em tais circunstâncias, os recursos são muitas vezes temporariamente investidos, aguardando a sua utilização no ativo qualificável. Na determinação do montante dos custos de empréstimos elegíveis à capitalização durante o período, quaisquer receitas financeiras obtidas sobre tais recursos devem ser deduzidas dos custos de empréstimos incorridos."
+  },
+  {
+   "numero": "25",
+   "secao": "Custos de empréstimos capitalizáveis",
+   "texto": "À medida que a entidade obtém emprestados recursos genericamente (sem destinação específica) e os utiliza com o propósito de obter ativo qualificável, ela deve determinar o montante dos custos de empréstimos elegíveis à capitalização, aplicando uma taxa de capitalização aos gastos com o ativo. A taxa de capitalização deve ser a média ponderada dos custos de empréstimos que estiveram vigentes durante o período. No entanto, a entidade deverá excluir deste cálculo os custos de empréstimo feitos especificamente com a finalidade de obter um ativo qualificável até que substancialmente todas as atividades necessárias para preparar esse ativo para seu uso pretendido ou venda estejam concluídas. O montante do custo de empréstimos que a entidade capitaliza durante o período não deve exceder o montante do custo de empréstimos incorridos durante aquele período."
+  },
+  {
+   "numero": "26",
+   "secao": "Custos de empréstimos capitalizáveis",
+   "texto": "Somente os custos de empréstimos assumidos pela entidade podem ser capitalizados. Quando a entidade controladora obtém empréstimos que serão repassados à entidade controlada sem cobrar os custos de empréstimos, ou cobrando-os parcialmente, a entidade controlada somente pode capitalizar os custos de empréstimos nos quais ela mesma incorreu. Caso a entidade controlada receba contribuição de capital ou transferência de capital sem a incidência de juros, isso não acarreta custo de empréstimo obtido e, consequentemente, não deve capitalizá-lo."
+  },
+  {
+   "numero": "27",
+   "secao": "Custos de empréstimos capitalizáveis",
+   "texto": "Quando a entidade controladora transfere empréstimos a custos parciais para a entidade controlada, a entidade controlada pode capitalizar a parcela dos custos de empréstimos na qual ela mesma incorreu. Nas demonstrações contábeis da entidade econômica, o valor total dos custos de empréstimos pode ser capitalizado ao ativo qualificável, desde que os devidos ajustes de consolidação sejam feitos para eliminar os custos capitalizados pela entidade controlada."
+  },
+  {
+   "numero": "28",
+   "secao": "Custos de empréstimos capitalizáveis",
+   "texto": "Quando a entidade controladora transferir empréstimos sem custos para a entidade controlada, nenhuma das duas preenche os critérios para capitalização dos custos de empréstimos. No entanto, se a entidade econômica preenchesse os critérios para capitalização dos custos de empréstimos, ela seria capaz de capitalizar esses custos ao ativo qualificável em suas demonstrações contábeis."
+  },
+  {
+   "numero": "29",
+   "secao": "Custos de empréstimos capitalizáveis",
+   "texto": "Em algumas circunstâncias, pode ser apropriado incluir todos os empréstimos da controladora e de suas controladas no cálculo da média ponderada dos custos de empréstimos; em outras circunstâncias, é apropriado para cada controlada utilizar a média ponderada dos custos de empréstimos aplicável aos seus próprios empréstimos."
+  },
+  {
+   "numero": "30",
+   "secao": "Excesso do valor contábil do ativo qualificável sobre o montante recuperável",
+   "texto": "Quando o valor contábil ou o custo final esperado do ativo qualificável exceder seu valor recuperável ou valor realizável líquido de realização, o valor contábil deve ser baixado ou ter seu valor reduzido de acordo com as exigências da NBC TSP 09 – Redução ao Valor Recuperável de Ativo Não Gerador de Caixa e da NBC TSP 10 – Redução ao Valor Recuperável de Ativo Gerador de Caixa. Em certas circunstâncias, o montante da baixa ou redução pode ser revertido de acordo com essas outras normas."
+  },
+  {
+   "numero": "31",
+   "secao": "Início da capitalização",
+   "texto": "A entidade deve iniciar a capitalização dos custos de empréstimos como parte do custo do ativo qualificável quando:\n(a) incorrer em gastos com o ativo;\n(b) incorrer em custos de empréstimos; e\n(c) iniciar as atividades que são necessárias para colocar o ativo em uso ou venda pretendidos."
+  },
+  {
+   "numero": "32",
+   "secao": "Início da capitalização",
+   "texto": "Gastos com o ativo qualificável incluem somente aqueles que resultam em pagamento em caixa, transferências de outros ativos ou assunção de passivos onerosos. O saldo médio do ativo durante o período, incluindo os custos de empréstimos anteriormente capitalizados, é normalmente uma razoável aproximação dos gastos aos quais a taxa de capitalização deve ser aplicada naquele período."
+  },
+  {
+   "numero": "33",
+   "secao": "Início da capitalização",
+   "texto": "As atividades necessárias para colocar o ativo em uso ou venda pretendidos abrangem mais do que a construção física do ativo. Elas incluem trabalho técnico e administrativo anterior ao início da construção física, tais como atividades associadas à obtenção de licenças. Entretanto, tais atividades excluem a de manter o ativo quando nenhuma produção ou desenvolvimento que alterem as condições do ativo estiverem sendo efetuados. Por exemplo, custos de empréstimos incorridos enquanto o terreno está em preparação são capitalizados durante o período em que tais atividades relacionadas ao desenvolvimento estiverem sendo executadas. Entretanto, custos de empréstimos incorridos, quando o terreno adquirido para fins de construção for mantido sem atividade de preparação associada, não se qualificam para capitalização."
+  },
+  {
+   "numero": "34",
+   "secao": "Suspensão da capitalização",
+   "texto": "A entidade deve suspender a capitalização dos custos de empréstimos durante períodos extensos nos quais as atividades de desenvolvimento do ativo qualificável são suspensas e deve reconhecê-los como despesa."
+  },
+  {
+   "numero": "35",
+   "secao": "Suspensão da capitalização",
+   "texto": "A entidade pode incorrer em custos de empréstimos durante um período extenso no qual as atividades necessárias para colocar o ativo em uso ou venda pretendidos são suspensas. Esses custos são aqueles necessários para a manutenção de ativos parcialmente completos e não se qualificam para capitalização. Entretanto, a entidade normalmente não suspende a capitalização dos custos de empréstimos durante o período no qual substancial trabalho técnico e administrativo está sendo feito. A entidade também não suspende a capitalização de custos de empréstimos quando o atraso temporário é parte necessária do processo de concluir o ativo para seu uso ou venda pretendidos. Por exemplo, a capitalização continua durante o período em que o nível elevado das águas atrasar a construção de uma ponte, se esse nível for comum durante o período de construção naquela região geográfica envolvida."
+  },
+  {
+   "numero": "36",
+   "secao": "Término da capitalização",
+   "texto": "A entidade deve finalizar a capitalização dos custos de empréstimos quando substancialmente todas as atividades necessárias para colocar o ativo qualificável em uso ou venda pretendidos estiverem concluídas."
+  },
+  {
+   "numero": "37",
+   "secao": "Término da capitalização",
+   "texto": "O ativo normalmente está pronto para seu uso ou venda pretendidos quando a sua construção física estiver completa, mesmo que trabalho administrativo de rotina possa ainda continuar. Se modificações menores, tal como a decoração da propriedade sob especificação do comprador ou do usuário, forem tudo o que está faltando, isso é indicador de que substancialmente todas as atividades estão completas."
+  },
+  {
+   "numero": "38",
+   "secao": "Término da capitalização",
+   "texto": "Quando a entidade completa a construção do ativo qualificável em partes e cada parte é capaz de ser utilizada enquanto a construção de outras partes continuar, a entidade deve finalizar a capitalização dos custos de empréstimos quando completar substancialmente todas as atividades necessárias para colocar aquela parte em uso ou venda pretendidos."
+  },
+  {
+   "numero": "39",
+   "secao": "Término da capitalização",
+   "texto": "Um centro de negócios compreendendo diversos edifícios, cada um deles podendo ser utilizado individualmente, é um exemplo de ativo qualificável no qual cada parte é capaz de ser utilizada enquanto a construção das outras partes continuar. Um exemplo de ativo qualificável que precisa estar completo antes de qualquer parte poder ser utilizada é uma sala de cirurgia em hospital quando toda a construção precisa ser finalizada para que a sala possa ser utilizada; uma estação de tratamento de esgoto onde diversos processos são realizados em sequência, em diferentes partes da estação; e uma ponte que faz parte da rodovia."
+  },
+  {
+   "numero": "40",
+   "secao": "Divulgação",
+   "texto": "A entidade deve divulgar:\n(a) a política contábil adotada para os custos de empréstimos;\n(b) o total dos custos de empréstimos capitalizados durante o período; e\n(c) a taxa de capitalização utilizada na determinação do montante dos custos de empréstimos elegíveis à capitalização (quando for necessário utilizar taxa de capitalização para montantes obtidos em conjunto)."
+  },
+  {
+   "numero": "41",
+   "secao": "Disposições Transitórias",
+   "texto": "(Eliminado)"
+  },
+  {
+   "numero": "41A",
+   "secao": "Disposições Transitórias",
+   "texto": "Considerações à alteração da NBC TSP 14 (R1) ao item 25. A entidade deve aplicar esta alteração aos custos de empréstimos incorridos a partir do período a que se referem as demonstrações contábeis quando a entidade aplicar essas alterações pela primeira vez, bem como para períodos posteriores.\n42 a 43. (Não convergidos)"
+  }
+ ]
+}

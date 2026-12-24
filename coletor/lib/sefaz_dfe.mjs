@@ -54,12 +54,15 @@ export const formatarNsu = (n) => String(BigInt(so(n) || '0')).padStart(15, '0')
 /** @param {unknown} v */
 export const r2 = (v) => Math.round((Number(v) || 0) * 100) / 100;
 
-/** DV módulo 11 da chave de 44 dígitos. @param {string} chave */
+/** A chave sem espaço e ponto; o CNPJ dentro dela pode ter letras (o mesmo de web/escritorio/motor/chave.js). @param {unknown} v */
+export const soChave = (v) => String(v ?? '').toUpperCase().replace(/[^0-9A-Z]/g, '');
+
+/** DV módulo 11 da chave de 44 posições (a letra vale o código ASCII menos 48). @param {string} chave */
 export function chaveValida(chave) {
-  const c = so(chave);
-  if (c.length !== 44) return false;
+  const c = soChave(chave);
+  if (!/^\d{6}[0-9A-Z]{12}\d{26}$/.test(c)) return false;
   let soma = 0, peso = 2;
-  for (let k = 42; k >= 0; k--) { soma += Number(c[k]) * peso; peso = peso === 9 ? 2 : peso + 1; }
+  for (let k = 42; k >= 0; k--) { soma += (c.charCodeAt(k) - 48) * peso; peso = peso === 9 ? 2 : peso + 1; }
   const r = soma % 11;
   return (r < 2 ? 0 : 11 - r) === Number(c[43]);
 }
@@ -72,11 +75,11 @@ export function chaveValida(chave) {
 export function xmlDistribuicao(o) {
   const cUF = CODIGO_UF[o.uf || 'SC'] || so(o.uf) || '91';
   const doc = so(o.cnpj) ? `<CNPJ>${so(o.cnpj)}</CNPJ>` : `<CPF>${so(o.cpf)}</CPF>`;
-  const pedido = o.chave ? `<consChNFe><chNFe>${so(o.chave)}</chNFe></consChNFe>` : o.nsu != null ? `<consNSU><NSU>${formatarNsu(o.nsu)}</NSU></consNSU>` : `<distNSU><ultNSU>${formatarNsu(o.ultNSU || 0)}</ultNSU></distNSU>`;
+  const pedido = o.chave ? `<consChNFe><chNFe>${soChave(o.chave)}</chNFe></consChNFe>` : o.nsu != null ? `<consNSU><NSU>${formatarNsu(o.nsu)}</NSU></consNSU>` : `<distNSU><ultNSU>${formatarNsu(o.ultNSU || 0)}</ultNSU></distNSU>`;
   return `<distDFeInt xmlns="http://www.portalfiscal.inf.br/nfe" versao="1.01"><tpAmb>${TP_AMB[o.ambiente || 'producao']}</tpAmb><cUFAutor>${cUF}</cUFAutor>${doc}${pedido}</distDFeInt>`;
 }
 /** @param {string} evento @param {string} chave @param {number} [seq] */
-export const idEvento = (evento, chave, seq = 1) => `ID${evento}${so(chave)}${String(seq).padStart(2, '0')}`;
+export const idEvento = (evento, chave, seq = 1) => `ID${evento}${soChave(chave)}${String(seq).padStart(2, '0')}`;
 /** A data e hora de Brasília (-03:00). @param {Date} [d] */
 export function dataHoraBrasilia(d = new Date()) { return `${new Date(d.getTime() - 3 * 3600e3).toISOString().slice(0, 19)}-03:00`; }
 /**
@@ -92,7 +95,7 @@ export function xmlEvento(o) {
   const doc = so(o.cnpj) ? `<CNPJ>${so(o.cnpj)}</CNPJ>` : `<CPF>${so(o.cpf)}</CPF>`;
   const xj = just && ev.conclusivo ? `<xJust>${xe(just)}</xJust>` : '';
   const seq = o.sequencia || 1;
-  return `<envEvento xmlns="http://www.portalfiscal.inf.br/nfe" versao="1.00"><idLote>${String(o.lote ?? 1).slice(0, 15)}</idLote><evento versao="1.00"><infEvento Id="${idEvento(o.evento, o.chave, seq)}"><cOrgao>91</cOrgao><tpAmb>${TP_AMB[o.ambiente || 'producao']}</tpAmb>${doc}<chNFe>${so(o.chave)}</chNFe><dhEvento>${o.dhEvento || dataHoraBrasilia()}</dhEvento><tpEvento>${o.evento}</tpEvento><nSeqEvento>${seq}</nSeqEvento><verEvento>1.00</verEvento><detEvento versao="1.00"><descEvento>${ev.desc}</descEvento>${xj}</detEvento></infEvento></evento></envEvento>`;
+  return `<envEvento xmlns="http://www.portalfiscal.inf.br/nfe" versao="1.00"><idLote>${String(o.lote ?? 1).slice(0, 15)}</idLote><evento versao="1.00"><infEvento Id="${idEvento(o.evento, o.chave, seq)}"><cOrgao>91</cOrgao><tpAmb>${TP_AMB[o.ambiente || 'producao']}</tpAmb>${doc}<chNFe>${soChave(o.chave)}</chNFe><dhEvento>${o.dhEvento || dataHoraBrasilia()}</dhEvento><tpEvento>${o.evento}</tpEvento><nSeqEvento>${seq}</nSeqEvento><verEvento>1.00</verEvento><detEvento versao="1.00"><descEvento>${ev.desc}</descEvento>${xj}</detEvento></infEvento></evento></envEvento>`;
 }
 /**
  * O pedido da distribuição de CT-e (distDFeInt 1.00, namespace do CT-e): só pelo último NSU, como o CRIVO.
@@ -359,7 +362,7 @@ export const MODELOS_CTE = Object.freeze(['57', '67', '64']);
  * @param {string} chave @param {Ambiente} [ambiente]
  */
 export function ondeConsultar(chave, ambiente = 'producao') {
-  const c = so(chave);
+  const c = soChave(chave);
   if (!chaveValida(c)) return { erro: 'Chave de acesso inválida (44 dígitos com o dígito verificador).' };
   // A NFC-e (65) tem endereços próprios em cada UF (fora desta tabela): por isso aqui só a NF-e e o CT-e.
   const modelo = c.slice(20, 22);
@@ -373,7 +376,7 @@ export function ondeConsultar(chave, ambiente = 'producao') {
 }
 
 /** O pedido consSitNFe 4.00. @param {{ ambiente?: Ambiente, chave: string }} o */
-export const xmlConsultaSituacao = (o) => `<consSitNFe xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00"><tpAmb>${TP_AMB[o.ambiente || 'producao']}</tpAmb><xServ>CONSULTAR</xServ><chNFe>${so(o.chave)}</chNFe></consSitNFe>`;
+export const xmlConsultaSituacao = (o) => `<consSitNFe xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00"><tpAmb>${TP_AMB[o.ambiente || 'producao']}</tpAmb><xServ>CONSULTAR</xServ><chNFe>${soChave(o.chave)}</chNFe></consSitNFe>`;
 
 /**
  * A situação pelo cStat do retConsSitNFe (MOC da NF-e, tabela de códigos de status): autorizada, cancelada, denegada,
@@ -439,7 +442,7 @@ export const CONSULTA_CTE = Object.freeze({
 export const WSDL_CTE_CONSULTA = Object.freeze(['http://www.portalfiscal.inf.br/cte/wsdl/CTeConsultaV4', 'http://www.portalfiscal.inf.br/cte/wsdl/CTeConsulta']);
 
 /** O pedido consSitCTe 4.00. @param {{ ambiente?: Ambiente, chave: string }} o */
-export const xmlConsultaSituacaoCte = (o) => `<consSitCTe xmlns="http://www.portalfiscal.inf.br/cte" versao="4.00"><tpAmb>${TP_AMB[o.ambiente || 'producao']}</tpAmb><xServ>CONSULTAR</xServ><chCTe>${so(o.chave)}</chCTe></consSitCTe>`;
+export const xmlConsultaSituacaoCte = (o) => `<consSitCTe xmlns="http://www.portalfiscal.inf.br/cte" versao="4.00"><tpAmb>${TP_AMB[o.ambiente || 'producao']}</tpAmb><xServ>CONSULTAR</xServ><chCTe>${soChave(o.chave)}</chCTe></consSitCTe>`;
 
 /**
  * A chamada SOAP 1.2 da consulta (XML sem compactação dentro de cteDadosMsg): { acao, corpo }.

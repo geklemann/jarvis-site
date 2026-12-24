@@ -113,6 +113,11 @@ tarefa nem atalho; é o que `testes/coletor_instalador.test.mjs` roda).
 | `computador` | O nome que aparece no Jarvis (vazio = o nome do computador) |
 | `estado` | Onde o coletor anota o que já leu da pasta (padrão `./estado-coletor.json`; sem o conteúdo das notas) |
 
+## A chave de acesso com letras (desde a 2.7.3, 24/12/2026)
+
+A NFS-e do leiaute 1.02 e as notas de quem tem CNPJ alfanumérico trazem letras na chave. O Coletor reconhece essas notas nas pastas, no
+confronto e nos números que faltam. Da 2.6.0 em diante a troca é sozinha.
+
 ## As NFS-e das filiais sem cadastro próprio e o ADN no diagnóstico (desde a 2.7.2, 18/12/2026)
 
 O ADN da NFS-e nacional entrega a nota pelo CNPJ consultado. As filiais que a empresa incluiu em **Empresas e certificados ›

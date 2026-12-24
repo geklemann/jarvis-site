@@ -16,7 +16,7 @@ import crypto from 'node:crypto';
 
 export const PASTA_BAIXADOS = 'Baixados da SEFAZ';
 const MODELOS = { 55: 'NF-e', 65: 'NFC-e', 57: 'CT-e', 67: 'CT-e OS' };
-const soNumeros = (s) => String(s ?? '').replace(/\D/g, '');
+const semPontos = (s) => String(s ?? '').toUpperCase().replace(/[^0-9A-Z]/g, ''); // o CNPJ e a chave podem ter letras
 const igualOuDentro = (filha, mae) => {
   const a = path.resolve(filha).toLowerCase(), b = path.resolve(mae).toLowerCase();
   return a === b || a.startsWith(b.endsWith(path.sep) ? b : b + path.sep);
@@ -39,21 +39,22 @@ export const chaveDoArquivo = (indicePasta, total, rel) => (total > 1 ? `${indic
 
 /**
  * A nota do XML: { chave, tipo: 'nfe'|'cte'|'nfse', modelo, cnpjEmitente, serie, numero, aamm } ou null (evento, resumo,
- * outro XML). A chave de 44 dígitos traz o CNPJ do emitente, o modelo, a série e o número; a da NFS-e tem 50.
+ * outro XML). A chave de 44 posições traz o CNPJ do emitente, o modelo, a série e o número; a da NFS-e tem 50 e, desde o
+ * leiaute 1.02, pode ter letras.
  */
 export function notaDoXml(texto) {
   const t = String(texto ?? '').slice(0, 200000);
   if (/<\s*(?:\w+:)?(?:resNFe|resEvento|procEventoNFe|procEventoCTe|eventoCTe|evento)\b/.test(t.slice(0, 600)) && !/<\s*(?:\w+:)?inf(?:NFe|Cte)\b/.test(t)) return null;
-  let m = /<\s*(?:\w+:)?inf(NFe|Cte)\b[^>]*\bId\s*=\s*["'](?:NFe|CTe)(\d{44})["']/.exec(t);
+  let m = /<\s*(?:\w+:)?inf(NFe|Cte)\b[^>]*\bId\s*=\s*["'](?:NFe|CTe)(\d{6}[0-9A-Z]{12}\d{26})["']/.exec(t);
   if (m) return daChave(m[2], m[1] === 'NFe' ? 'nfe' : 'cte');
-  m = /<\s*(?:\w+:)?infNFSe\b[^>]*\bId\s*=\s*["']NFS(\d{50})["']/.exec(t);
+  m = /<\s*(?:\w+:)?infNFSe\b[^>]*\bId\s*=\s*["']NFS([0-9A-Z]{50})["']/.exec(t);
   if (m) return { chave: m[1], tipo: 'nfse', modelo: null, cnpjEmitente: null, serie: null, numero: null, aamm: null };
   return null;
 }
 /** Os campos da chave de 44 dígitos (NT: cUF 2, AAMM 4, CNPJ 14, mod 2, série 3, nNF 9, tpEmis 1, cNF 8, DV 1). */
 export function daChave(chave, tipo = null) {
-  const c = soNumeros(chave);
-  if (c.length !== 44) return null;
+  const c = semPontos(chave);
+  if (!/^\d{6}[0-9A-Z]{12}\d{26}$/.test(c)) return null;
   const modelo = Number(c.slice(20, 22));
   return { chave: c, tipo: tipo || (modelo === 57 || modelo === 67 ? 'cte' : 'nfe'), modelo, cnpjEmitente: c.slice(6, 20), serie: Number(c.slice(22, 25)), numero: Number(c.slice(25, 34)), aamm: c.slice(2, 6) };
 }
@@ -64,7 +65,7 @@ export function daChave(chave, tipo = null) {
  * → [{ cnpj, modelo, nome, serie, de, ate, faltam: [números] (até 20), total }], do maior furo para o menor.
  */
 export function furos(chaves, cnpjEmpresa, { meses = 12, maxPorSerie = 20 } = {}) {
-  const base = soNumeros(cnpjEmpresa).slice(0, 8);
+  const base = semPontos(cnpjEmpresa).slice(0, 8);
   if (base.length !== 8) return [];
   const notas = [...chaves].map((c) => daChave(c)).filter((n) => n && n.cnpjEmitente.startsWith(base) && MODELOS[n.modelo]);
   if (!notas.length) return [];
@@ -107,7 +108,7 @@ export function textoFuros(lista) {
 /** Um nome de arquivo seguro: "<chave>-<tipo>.xml". */
 function nomeDoDocumento(d, nota) {
   const tipo = String(d.schema || '').replace(/_v[\d.]+\.xsd$/i, '').replace(/\.xsd$/i, '').replace(/[^\w-]+/g, '') || (nota?.tipo ?? 'documento');
-  const id = nota?.chave || soNumeros(d.chave) || `nsu-${Number(d.nsu) || 0}`;
+  const id = nota?.chave || semPontos(d.chave) || `nsu-${Number(d.nsu) || 0}`;
   return `${id}-${tipo}.xml`;
 }
 /** O mês da nota para a subpasta: o dhEmi/dEmi do XML, senão o AAMM da chave, senão o mês de hoje. */
@@ -160,7 +161,7 @@ export function raizesPadrao() {
  * → [{ caminho, xml (quantos da empresa vistos), recente (ms) }].
  */
 export async function descobrir(cnpjEmpresa, { raizes = raizesPadrao(), profundidade = 7, maxPastas = 40000, ms = 90000, ignorar = [] } = {}) {
-  const base = soNumeros(cnpjEmpresa).slice(0, 8);
+  const base = semPontos(cnpjEmpresa).slice(0, 8);
   if (base.length !== 8) return [];
   const re = new RegExp(`<(?:\\w+:)?CNPJ>${base}\\d{6}</`);
   const fim = Date.now() + ms;

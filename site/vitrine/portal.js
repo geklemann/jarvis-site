@@ -111,13 +111,18 @@ function paint(t,f){
   }
   ctx.globalCompositeOperation='source-over'
 }
+// Leva a demonstração do Reforma ao XML fictício, mantendo os endereços dos outros produtos.
+function demonstracao(p){
+  if(p.slug!=='reforma-tributaria')return p.demo;
+  return p.demo+'&guia=nota';
+}
 function render(ms){
   const cur=Math.floor(ms/duration)%4,phase=(ms%duration)/duration;
   if(cur!==idx){
     idx=cur;
     const product=products[focusProducts[idx]];
-    $('heroTrial').href=product.demo;
-    $('heroTrial').textContent='Testar '+product.name;
+    $('heroTrial').href=demonstracao(product);
+    $('heroTrial').textContent=product.slug==='reforma-tributaria'?'Conferir nota de exemplo':'Testar '+product.name;
     [stories,artwork,tracks].forEach(group=>group.forEach((el,i)=>el.classList.toggle('current',idx===i)));
     stage.style.setProperty('--accent',colors[focusProducts[idx]]);
     stage.style.setProperty('--end',['#73caff','#a9b5ff','#ffb3ee','#ff915f'][idx])
@@ -273,7 +278,7 @@ function updateOffers(keep=false){
   $('audience').hidden=!both;
   all('#audience button').forEach(b=>b.setAttribute('aria-pressed',office===(b.dataset.target==='office')));
   $('prodLogo').innerHTML=icon(selected);$('name').textContent='Jarvis '+p.name;
-  $('segment').textContent=descriptions[selected];$('testProduct').href=p.demo;
+  $('segment').textContent=descriptions[selected];$('testProduct').href=demonstracao(p);
   $('terms').textContent=annual?'Pagamento único por 12 meses':'Pagamento mensal';
   $('announcement').textContent='Jarvis '+p.name+' · '+(annual?'Anual':'Mensal')+' · '+available.length+' '+(available.length===1?'plano':'planos');
   $('rates').innerHTML=available.map(item=>{

@@ -1,0 +1,6 @@
+{
+"fonte":{"documento":"IT 2026.005 v1.00","publicacao":"2026-12-24","arquivo":"IT 2026.005 v.1.00 - Redutor de Compras Governamentais para CBS.csv","obtidoEm":"2026-12-24","observacoes":"pRedutor em percentual, como o campo pRedutor do gCompraGov. Base legal: a coluna da planilha (Resolução do Senado Federal); LC 214/2025, arts. 370 e 472."},
+"redutores":[
+{"ano":2027,"pRedutor":39.7}
+]
+}

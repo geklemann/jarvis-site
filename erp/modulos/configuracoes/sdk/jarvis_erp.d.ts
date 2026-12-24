@@ -269,7 +269,8 @@ export type Pedidos = {
   /** Soma bruta dos itens (R$). */ produtos: number;
   /** Descontos (R$). */ descontos: number;
   /** Frete (R$). */ frete: number;
-  /** Total do pedido (R$). */ total: number;
+  /** IPI, ICMS-ST e, desde 01/03/2027, IBS, CBS e Imposto Seletivo cobrados por fora (R$). Já estão no total. */ tributos_por_fora: number;
+  /** Total do pedido, com os tributos por fora: o que o cliente paga (R$). */ total: number;
   /** Aprovação do desconto: pendente, aprovada ou recusada (vazio = não precisou). */ aprovacao: string | null;
   /** Data do faturamento. */ faturado_em: string | null;
   /** A nota fiscal do pedido. */ nota: {

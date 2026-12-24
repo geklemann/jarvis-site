@@ -17,7 +17,8 @@ em `../tabelas.js`.
 | `ccredpres.json` | IT 2025.002 v1.70, aba cCredPres, portal SVRS, publicada em 01/10/2026 |
 | `tabela-cfop.json` | IT 2023.002 v2.10 (CFOP com os indicadores da NF-e), Portal da NF-e, 04/09/2026 |
 | `combustiveis-monofasicos.json` | IT 2023.003 v1.08 (combustíveis da tributação monofásica, ad rem do ICMS por período), 05/12/2025 |
-| `aliquotas-cbs.json` | IT 2026.002 v1.00 (alíquota da CBS por ano; 2027 "aguarda legislação"), 12/05/2026 |
+| `redutor-compras-gov.json` | IT 2026.005 v1.00 (redutor das compras governamentais por ano: 39,7% em 2027), portal SVRS, 24/12/2026; as próximas entram pelo robô das tabelas |
+| `aliquotas-cbs.json` | IT 2026.002 v2.00 (alíquota da CBS por ano: 0,9% em 2026 e 10,4% em 2027), portal SVRS, 24/12/2026; as próximas entram pelo robô das tabelas |
 | `lc214-ncm.json` | LC 214/2025, Anexo I (cesta básica) e Anexo XVII / art. 409 (Imposto Seletivo), DOU 16/01/2025, conferido com as LC 227/2026 e 235/2026 |
 | `lc214-anexos.json` | LC 214/2025, Anexos IV a XV, DOU 16/01/2025, conferido com a LC 227/2026 |
 | `historico.json` | O histórico das versões de cClassTrib, CST, cCredPres (e do IS), com o que mudou campo a campo. Não é carregado pelo motor |

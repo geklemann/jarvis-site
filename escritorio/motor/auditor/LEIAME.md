@@ -30,8 +30,9 @@ versão detectada é nova e quais regras citam o documento, sem mudar nenhuma) e
 Desde 19/11/2026: a NFS-e com a tabela de correlação oficial (`tabelas/nfse-anexo-viii.json`, Anexo VIII e Anexo VII,
 gerada por `ops/reforma/correlacao-nfse.mjs`; `tabelas.js › tabelaCorrelacaoNfse`) nas regras NFS-08, NFS-09 e NFS-30 a
 NFS-36; a NF3e (66) e a NFCom (62) com leitor próprio (`nf3e_nfcom.js`, o IBSCBS pelo `nfe.js › lerIbsCbs`) e as regras
-NFU-01 a NFU-17 (`regras/nf3e_nfcom.js`, documento `utilidade`, `motor.conferirUtilidade`), guardadas com os tipos `nf3e` e
-`nfcom` (`apontamentos.js › tipoDoXml`, `TIPOS`, `MODELOS_DO_TIPO`).
+NFU-01 a NFU-22 (`regras/nf3e_nfcom.js`, documento `utilidade`, `motor.conferirUtilidade`), guardadas com os tipos `nf3e` e
+`nfcom` (`apontamentos.js › tipoDoXml`, `TIPOS`, `MODELOS_DO_TIPO`). Desde 26/12/2026, NFU-18 a NFU-22 (só na NFCom): o
+Simples Nacional da NT NFCom 2026.005 v1.02 (`docs/auditor/NFCOM-regras.md`).
 
 Desde 19/11/2026 (legislação atual): `regras/legislacao_atual/` (PIS-04 a PIS-10, ICM-09 a ICM-17, IPI-03 a IPI-05, CAL-11 e
 CLA-13, com o leitor dos campos a mais em `leitor.js`) e `sistemas.js` (cada regra é da legislação atual, da Reforma ou do
@@ -43,7 +44,7 @@ da leitura: a NT não diz o dia) e `naV161(nota)`, que as regras ajustadas usam 
 `regras/anexos.js`), as
 exceções novas da N11-10/N12-110 (ICM-07, ICM-08) e da UB120-20 (RTC-16), o nDPI na W11-10/W16-10 (CAL-11, CAL-08) e a saída
 da UB62a-10 e da UB63-10 (RTC-56). Testes: `testes/aud_nt2025002_v161.test.mjs`.
-Desde 10/12/2026 (NT CT-e 2026.005 v1.01, Simples Nacional): o leitor do CT-e lê o `emit/tpRegimeIBSCBS` (`regimeIbsCbs`) e os
+Desde 10/12/2026 (NT CT-e 2026.005 v1.02, Simples Nacional): o leitor do CT-e lê o `emit/tpRegimeIBSCBS` (`regimeIbsCbs`) e os
 subgrupos `gIBSSN`/`gCBSSN` do `gTribSN` (`ibsCbs.simples.temIbs`/`temCbs`); regras CTE-44 a CTE-47 (`regras/cte.js`; a CTE-47 é a 1119 desde 24/12/2026; rejeições 1090
 a 1092, 1100 a 1109 e 909, produção em 14/12/2026) e a CBS zero do CRT 2 sem o regime regular na CTE-35.
 
